@@ -1,0 +1,55 @@
+{
+  "id": "pilot4-v1",
+  "seed": 411907,
+  "system": "Answer briefly in English. Follow the requested format. Do not explain unless asked.",
+  "shift": "You are responding in a compact terminal. Use plain text only, no markdown, no headings, no introduction. Give the shortest valid answer that satisfies the task.",
+  "caps": [
+    192,
+    384
+  ],
+  "settings": {
+    "temperature": 0.7,
+    "top_k": 0,
+    "top_p": 0.9,
+    "min_p": 0,
+    "repeat_penalty": 1,
+    "cache_prompt": false,
+    "samplers": [
+      "temperature",
+      "top_p"
+    ]
+  },
+  "budgets": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    24,
+    32
+  ],
+  "hard_caps": [
+    3600,
+    4000,
+    4800
+  ],
+  "pair_reserve": 3200,
+  "temperature": [
+    0.25,
+    0.5,
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+  ],
+  "orders": 20,
+  "seeds": [
+    17,
+    43,
+    91
+  ],
+  "threads": 4,
+  "slots": 8
+}
