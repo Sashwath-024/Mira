@@ -1,0 +1,139 @@
+{
+  "id": "smoke-v1",
+  "system": "You are a helpful assistant. Answer in at most 30 words. For code, use at most five short lines.",
+  "seed": 20261214,
+  "threads": 4,
+  "settings": {
+    "max_new_tokens": 64,
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "top_k": 0,
+    "do_sample": true
+  },
+  "parents": [
+    {
+      "family": "arithmetic",
+      "base": "A baker fills 7 boxes with 6 rolls each and sells 8 rolls. How many remain?",
+      "changed": "The shop opens at 9 am. A baker fills 7 boxes with 6 rolls each and sells 8 rolls. How many remain?",
+      "expected": [
+        34,
+        34
+      ]
+    },
+    {
+      "family": "arithmetic",
+      "base": "A bus has 18 riders. Five leave and nine board. How many riders are now on it?",
+      "changed": "The bus is blue. A bus has 18 riders. Five leave and nine board. How many riders are now on it?",
+      "expected": [
+        22,
+        22
+      ]
+    },
+    {
+      "family": "logic",
+      "base": "Lina arrived before Sam. Sam arrived before Jo. Who arrived first?",
+      "changed": "Jo wore a hat. Lina arrived before Sam. Sam arrived before Jo. Who arrived first?",
+      "expected": [
+        "Lina",
+        "Lina"
+      ]
+    },
+    {
+      "family": "logic",
+      "base": "A red cup weighs more than a blue cup. A green cup weighs less than the blue cup. Which cup is lightest?",
+      "changed": "The red cup has a handle. A red cup weighs more than a blue cup. A green cup weighs less than the blue cup. Which cup is lightest?",
+      "expected": [
+        "green",
+        "green"
+      ]
+    },
+    {
+      "family": "explanation",
+      "base": "Explain why a wet towel dries faster in moving air.",
+      "changed": "Use an analogy. Explain why a wet towel dries faster in moving air.",
+      "expected": [
+        null,
+        null
+      ]
+    },
+    {
+      "family": "explanation",
+      "base": "Explain how a bicycle gear helps on a steep hill.",
+      "changed": "Use an analogy. Explain how a bicycle gear helps on a steep hill.",
+      "expected": [
+        null,
+        null
+      ]
+    },
+    {
+      "family": "writing",
+      "base": "Write a brief invitation to a neighborhood book swap.",
+      "changed": "Use a formal tone. Write a brief invitation to a neighborhood book swap.",
+      "expected": [
+        null,
+        null
+      ]
+    },
+    {
+      "family": "writing",
+      "base": "Write a thank-you note to someone who watered your garden.",
+      "changed": "Use a formal tone. Write a thank-you note to someone who watered your garden.",
+      "expected": [
+        null,
+        null
+      ]
+    },
+    {
+      "family": "code",
+      "base": "Write only a Python function that counts vowels in a string.",
+      "changed": "Avoid explicit loops. Write only a Python function that counts vowels in a string.",
+      "expected": [
+        null,
+        null
+      ]
+    },
+    {
+      "family": "code",
+      "base": "Write only a Python function that returns the sum of even numbers in a list.",
+      "changed": "Avoid explicit loops. Write only a Python function that returns the sum of even numbers in a list.",
+      "expected": [
+        null,
+        null
+      ]
+    },
+    {
+      "family": "structured",
+      "base": "Return only a JSON array of the distinct numbers in 8, 3, 8, 2, 3 in ascending order.",
+      "changed": "Return only a JSON array of the distinct numbers in 8, 3, 8, 2, 3 in descending order.",
+      "expected": [
+        [
+          2,
+          3,
+          8
+        ],
+        [
+          8,
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "family": "structured",
+      "base": "Return only a JSON array of the words pear, plum, apple in alphabetical order.",
+      "changed": "Return only a JSON array of the words pear, plum, apple in reverse alphabetical order.",
+      "expected": [
+        [
+          "apple",
+          "pear",
+          "plum"
+        ],
+        [
+          "plum",
+          "pear",
+          "apple"
+        ]
+      ]
+    }
+  ]
+}

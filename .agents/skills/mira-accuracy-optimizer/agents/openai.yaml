@@ -1,0 +1,3 @@
+interface:
+  display_name: "MIRA Accuracy Optimizer"
+  short_description: "Run the MIRA Accuracy Optimizer workflow"

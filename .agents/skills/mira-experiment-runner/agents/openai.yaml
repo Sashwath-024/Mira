@@ -1,0 +1,3 @@
+interface:
+  display_name: "MIRA Experiment Runner"
+  short_description: "Run the MIRA Experiment Runner workflow"

@@ -1,0 +1,3 @@
+interface:
+  display_name: "MIRA Dataset Auditor"
+  short_description: "Run the MIRA Dataset Auditor workflow"

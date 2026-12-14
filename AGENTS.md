@@ -1,10 +1,12 @@
-# MIRA development rules
+# MIRA research and development
 
-Read STATUS.md, reports/phase-0.md and catalogue/README.md before editing. Update status and record architectural decisions after milestones. Keep the initial population limited to the Agent overall index. Preserve historical files. Exact model is primary. Family, revision and verified effort are distinct outcomes.
+Read STATUS.md, research/protocol.md and docs/decisions.md first. Preserve the original Phase 0 report, catalogue and tests. MIRA accepts any lawfully usable, independently identified LLM configuration. Arena is a historical reference only. Never automate Arena or infer training labels from anonymous routing.
 
-* Do not scrape or automate Arena. Use the separately licensed release for catalogue research. Anonymous predictions cannot establish ground truth.
-* No paid inference without explicit prior approval. Check permissions for collection, storage, training, reporting and redistribution per route. Never commit credentials, private data, generated projects, model weights or checkpoints.
-* Treat generated code and archives as hostile. Use static analysis by default. Never run untrusted code on the host.
-* Freeze groups before collection. Keep related tasks, sessions and source projects together. Shield labels, billing and provider metadata from features. Separate synthetic fixtures, smoke tests, controlled research and anonymous cases.
-* Run the README checks. Report real results, failures, limitations, coverage, uncertainty and costs. No unsupported novelty, venue or performance claims. Record AI assistance, datasets and licenses. Keep responses concise and documentation reproducible.
-* Build the research engine before the UI. Prefer one repository and minimal dependencies.
+Prioritize scientifically valid exact-model top-1 accuracy, genuine contribution, robustness, effort attribution, coverage, then interaction and compute cost. Report version, family and effort separately. Train independent classifiers, compare sparse, scratch and pretrained alternatives fairly. Use hardware-portable configurations. Choose by replicated evidence. A near-perfect score is aspirational.
+
+* Authorized spend is ₹0 / $0. No paid calls, subscriptions, remote jobs or publishing without explicit approval. Verify provider permissions for automated collection, retention, training, reporting and redistribution separately. Never commit credentials, raw data, private artifacts or weights.
+* Precommit split units, controls, estimands and budgets. Isolate smoke, synthetic, development, calibration, unknown and sealed evaluation. No optimization access to final data. No cherry-picking, metadata shortcuts or tuning on final outcomes. Always report coverage with selective accuracy.
+* Use independent review for consequential architecture, data and result decisions. Assign separate file ownership. Treat subagent definitions as instructions, never access controls. Limit credits by using deterministic scripts and scoped reviewers.
+* Treat code, archives and model artifacts as untrusted. No arbitrary execution, remote model code or pickle imports. Prefer static analysis. Before archive support enforce compressed and expanded size limits, file counts, validated destinations, link and traversal rejection, and independent security review. No secrets or user content in logs.
+* Examine source, dependencies, license, data sharing, permissions and maintenance before adding tools. Prefer local isolation and exact pins. Collect no unnecessary third-party data.
+* Follow README.md checks and verify actual outputs. Preserve unsuccessful runs and document limitations, costs, evidence, AI assistance and architectural choices. Keep STATUS.md current. Use focused Git commits. Distinguish facts, proposals and measured findings. Never promise novelty, acceptance or certification. Research pipeline first, UI later.

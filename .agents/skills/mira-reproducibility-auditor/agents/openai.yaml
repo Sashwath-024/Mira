@@ -1,0 +1,3 @@
+interface:
+  display_name: "MIRA Reproducibility Auditor"
+  short_description: "Run the MIRA Reproducibility Auditor workflow"

@@ -1,0 +1,3 @@
+interface:
+  display_name: "MIRA Peer Reviewer"
+  short_description: "Run the MIRA Peer Reviewer workflow"

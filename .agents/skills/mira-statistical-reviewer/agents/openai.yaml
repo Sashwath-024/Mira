@@ -1,0 +1,3 @@
+interface:
+  display_name: "MIRA Statistical Reviewer"
+  short_description: "Run the MIRA Statistical Reviewer workflow"
