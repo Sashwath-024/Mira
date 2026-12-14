@@ -62,7 +62,8 @@ def read():
                     g=grade(task,v,text)
                     stats["valid_calls"]+=int(ok)
                     stats["redacted"]+=int(ok and text!=r["text"])
-                    rows[key]=(text,g,ok,sum(x["input"]+x["output"] for x in attempts),len(attempts))
+                    rows[key]=(text,g,ok,sum(x["input"]+x["output"] for x in attempts),
+                               len(attempts),sum(x["output"] for x in attempts))
                     answers.append((g,ok))
                 a,b=[x[0] for x in answers]
                 if all(x[1] for x in answers):
