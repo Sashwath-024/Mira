@@ -1,5 +1,13 @@
 # MIRA status • 14 December 2026
 
+## Current milestone • pilot 2 complete
+
+**Hold expansion and optimization.** Five local deployments across three families, 640 planned cells, 663 attempts, 629 usable individual answers. Only 29/32 tasks were complete across targets, below the prespecified 31. Strict matching kept 26 tasks covering all eight domains. Ordered pairs scored 64/260 and differential features 65/260, p = 1.0. No convincing differential advantage. Formatting remained competitive. No paid requests, remote generation, sealed test use or publication. See [report](reports/pilot2.md), [tables](reports/pilot2-tables.md), [aggregate JSON](reports/pilot2.json) and [reproduction guide](docs/pilot2.md).
+
+Private archive data/pilot2/MIRA-DB-pilot2-v1-991ff89332b1.zip, SHA-256 84459d5fa908f86f16eddd0460e8f344ab9fb51489d8a5a93ed67bab0bddebfd. Run pilot2-1797250353898553800. All 35 tests passed. Verified 100 evaluation artifacts and 45 method/panel prediction grids. Codex assisted with task drafting, license review, GPU collection, implementation, evaluation and reporting. Independent Codex review checked design, controls and measurements. Verify sources and disclosure requirements before external use.
+
+## Historical milestone • smoke v1
+
 **Hold expansion.** The 96-row smoke run is complete. Only 2/12 parent blocks met the prespecified EOS requirement. The length-only diagnostic exceeded each CNN seed. No model is cleared for deployment. See [measurements](reports/smoke-v1.md), [protocol](research/protocol.md) and [next decisions](docs/roadmap.md).
 
 ## Scope and evidence
