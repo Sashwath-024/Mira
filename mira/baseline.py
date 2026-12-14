@@ -1,6 +1,8 @@
 """Disposable diagnostics on the local smoke run only. No sealed-data input."""
 import argparse
 import json
+import platform
+from importlib.metadata import version
 import re
 import subprocess
 import time
@@ -18,6 +20,7 @@ from sklearn.preprocessing import StandardScaler
 from torch import nn
 
 from mira.audit import audited, normalize, report
+from mira.storage import atomic_text, direct, staging
 from mira.smoke import PLAN, ROOT, SOURCES, sha, utc
 
 CONFIG = ROOT / "configs/diagnostics.json"
@@ -66,7 +69,7 @@ def fit_cnn(x, y, train, val, seed, path, previous=None):
     torch.manual_seed(seed)
     model = ByteCNN()
     if previous is not None:
-        if sha(path) != previous:
+        if sha(direct(path)) != previous:
             raise ValueError("Checkpoint digest mismatch")
         model.load_state_dict(load_file(str(path)), strict=True)
         model.eval()
@@ -85,7 +88,8 @@ def fit_cnn(x, y, train, val, seed, path, previous=None):
     model.eval()
     with torch.no_grad():
         prediction = model(x[val]).argmax(1)
-    save_file(model.state_dict(), str(path))
+    with staging(path) as temp:
+        save_file(model.state_dict(), str(temp))
     return prediction.numpy()
 
 
@@ -149,7 +153,7 @@ def evaluate(rows, directory, checkpoints, persist):
         if len(set(idx)) != len(idx):
             raise ValueError("duplicate out-of-fold prediction")
         results[name]["pooled"] = scores(labels[list(idx)], np.array(pred), overlap)
-    (directory/"predictions.json").write_text(json.dumps(predictions), encoding="utf8")
+    atomic_text(directory/"predictions.json", json.dumps(predictions))
     return dict(metrics=results, prediction_sha256=sha(directory/"predictions.json"),
                 cnn_clipped=sum(len(t.encode()) > C["bytes"] for t in strings),
                 redacted=sum(t != rows[k]["raw_response"] for t,k in zip(strings,keys,strict=True)))
@@ -168,11 +172,17 @@ def main():
     if directory.resolve() != directory:
         raise ValueError("Refusing redirected run directory")
     identity = dict(revision=revision, audit=audit, config_sha256=sha(CONFIG),
+                    runtime=[platform.python_version(),*(version(p) for p in
+                             ("torch","numpy","scikit-learn","scipy","safetensors"))],
                     lock_sha256=sha(ROOT/"requirements-win-cpu.txt"),
                     script_sha256=sha(Path(__file__)), labels=LABELS, groups=GROUPS)
-    manifest = directory/"run.json"
+    manifest = direct(directory/"run.json")
     if args.resume:
         state = json.loads(manifest.read_text(encoding="utf8"))
+        for child in directory.iterdir():
+            direct(child)
+            if child.name not in {"run.json","predictions.json",*state["weights"]}:
+                raise ValueError("Untracked resume artifact")
         if state["status"] == "completed" or any(state[k] != v for k,v in identity.items()):
             raise ValueError("Incompatible or completed run")
         state.setdefault("restarts", []).append([utc(),state.pop("error", "interrupted")])
@@ -182,9 +192,7 @@ def main():
         state = dict(identity, started=utc(), weights={}, status="running")
 
     def persist():
-        temporary = manifest.with_suffix(".tmp")
-        temporary.write_text(json.dumps(state, indent=2), encoding="utf8")
-        temporary.replace(manifest)
+        atomic_text(manifest, json.dumps(state, indent=2))
 
     persist()
     try:

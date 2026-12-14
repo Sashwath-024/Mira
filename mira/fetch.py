@@ -1,7 +1,6 @@
 """Fetch public pinned local model data only. No hub token, executable downloads or uploads."""
-import os
 import subprocess
-from pathlib import Path
+from mira.storage import direct, staging
 
 from mira.smoke import ROOT, SOURCES, artifact, sha
 
@@ -16,7 +15,7 @@ def fetch(source):
     if set(source["sha256"]) != ALLOWED or len(source["revision"]) != 40 or not all(
             c in "0123456789abcdef" for c in source["revision"]):
         raise ValueError("Unexpected source manifest")
-    directory = ROOT / "data/weights" / key
+    directory = direct(ROOT / "data/weights" / key)
     directory.mkdir(parents=True, exist_ok=True)
     if directory.resolve() != directory:
         raise ValueError("Refusing redirected destination")
@@ -29,14 +28,13 @@ def fetch(source):
                 raise ValueError(f"Existing artifact mismatch: {name}")
             continue
         link = f"https://huggingface.co/{source['model_id']}/resolve/{source['revision']}/{name}"
-        temp = Path(str(path) + ".part")
-        with temp.open("xb") as stream:
-            subprocess.run(["curl", "-q", "--proto", "=https", "--location", "--silent",
-                            "--show-error", "--fail", "--max-time", "2400", link],
-                           stdout=stream, check=True)
-        if sha(temp) != digest:
-            raise ValueError(f"Download mismatch: {name}")
-        os.replace(temp, path)
+        with staging(path) as temp:
+            with temp.open("wb") as stream:
+                subprocess.run(["curl", "-q", "--proto", "=https", "--location", "--silent",
+                                "--show-error", "--fail", "--max-time", "2400", link],
+                               stdout=stream, check=True)
+            if sha(temp) != digest:
+                raise ValueError(f"Download mismatch: {name}")
     artifact(source)
 
 

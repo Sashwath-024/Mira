@@ -4,6 +4,7 @@ import json
 from collections import Counter
 from mira.smoke import ROOT, PLAN, SOURCES, artifact, prompts, seed_for, utc
 from mira.audit import audited
+from mira.storage import atomic_text, direct
 
 
 def main():
@@ -16,7 +17,7 @@ def main():
     if len(pending) != 25:
         raise ValueError("This follow-up requires the original capped subset")
     bodies = {p[0]:p[4] for p in prompts()}
-    output = ROOT / "runs/censor-v1.json"
+    output = direct(ROOT / "runs/censor-v1.json")
     output.parent.mkdir(exist_ok=True)
     state = {"started":utc(),"status":"running","calls":0,"generated":0,"counts":{}}
     with output.open("x", encoding="utf8") as f:
@@ -55,11 +56,11 @@ def main():
             state["counts"][s] = dict(counts)
             state["calls"] += 1
             state["generated"] += len(tokens)
-            output.write_text(json.dumps(state),encoding="utf8")
+            atomic_text(output, json.dumps(state))
         del model
     state.update(status="completed", ended=utc(),
                  remaining_blocks={str(k):len(v) for k,v in affected.items()})
-    output.write_text(json.dumps(state,indent=2),encoding="utf8")
+    atomic_text(output, json.dumps(state,indent=2))
     print(state)
 
 

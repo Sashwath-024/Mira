@@ -14,6 +14,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from mira.plan import ROOT
+from mira.storage import direct
 
 CONFIG = ROOT / "configs/smoke.json"
 CATALOGUE = ROOT / "catalogue/local.json"
@@ -33,11 +34,11 @@ def utc():
 
 
 def artifact(source):
-    directory = ROOT / "data/weights" / source["key"]
+    directory = direct(ROOT / "data/weights" / source["key"])
     if directory.is_symlink() or set(p.name for p in directory.iterdir()) != set(source["sha256"]):
         raise ValueError("Unexpected artifact layout")
     for name, digest in source["sha256"].items():
-        path = directory / name
+        path = direct(directory / name)
         if path.is_symlink() or sha(path) != digest:
             raise ValueError(f"Artifact mismatch: {name}")
     return directory
@@ -141,7 +142,9 @@ def main():
     args = parser.parse_args()
     os.environ.update(HF_HUB_OFFLINE="1", HF_HUB_DISABLE_TELEMETRY="1",
                       TOKENIZERS_PARALLELISM="false", HF_HUB_DISABLE_PROGRESS_BARS="1")
-    DB.parent.mkdir(exist_ok=True)
+    direct(DB).parent.mkdir(exist_ok=True)
+    for suffix in ("-journal","-wal","-shm"):
+        direct(str(DB)+suffix)
     revision = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip()
     if subprocess.call(["git", "diff", "--quiet", "HEAD", "--", "mira/smoke.py", "mira/schema.sql",
                         "catalogue/local.json", "configs/smoke.json"], cwd=ROOT):
