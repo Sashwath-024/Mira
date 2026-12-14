@@ -15,3 +15,9 @@ Dec 14, 2026. Original decisions 001–004 are preserved in the baseline Git his
 010. Pilot 2 uses five pinned Q4_K_M deployments under one local Vulkan runtime. Compare two related pairs across three families without paid inference. The estimand includes quantization and inference stack. Native templates were recorded and rendered inputs compared. Do not pool these data with the FP32 smoke run.
 
 011. Full responses, normalized retained responses and equal-byte responses address different questions. Keep all three and disclose selection. The 29/32 complete blocks fail the 31-block requirement. No post hoc cutoff changes. The supplemental training-count match corrects unequal exposure for the repeat comparison without replacing the primary estimand.
+
+012. Pilot 3 retains natural response length as an explicit baseline. Keep the original Pilot 2 results frozen. Post hoc length strata, shared-width panels and residualized features measure different sources of sensitivity. Avoid an all-model block exclusion under which one failed call deletes nineteen valid records.
+
+013. Inference budgets are independent tasks paired within a known deployment, with history only for self-review. Use rotating calibration panels, train-only routing likelihoods, shared response pools and panel-level paired comparisons. The held orders are recoverable in the local run. No assumption of independent posterior evidence or automatic deployment confidence.
+
+014. Do not promote transition features or adaptive routing based on pilot 3. The leading architecture for replication is a simple pooled joint classifier with a format-only challenger. Separate prompt-specific correctness from parse adherence. Measure whether the remaining distinction between sibling deployments transfers beyond wrapper formatting.

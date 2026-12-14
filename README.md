@@ -3,7 +3,9 @@
 
 Adaptive Black-Box Identification of Large Language Models Using Behavioural Fingerprinting
 
-**Latest milestone** • [Five-model controlled pilot](reports/pilot2.md) | [Statistical tables](reports/pilot2-tables.md) | [Reproduce pilot 2](docs/pilot2.md). The instructions below cover the original two-model smoke run.
+**Latest milestone** • [Pilot 3 multi-response results](reports/pilot3.md) | [Accuracy curves](reports/pilot3-curves.svg) | [Reproduce pilot 3](docs/pilot3.md).
+
+Earlier work • [Five-model controlled pilot](reports/pilot2.md) | [Statistical tables](reports/pilot2-tables.md) | [Reproduce pilot 2](docs/pilot2.md). The instructions below cover the original two-model smoke run.
 
 MIRA is a general-purpose attribution research project for verified, lawfully usable model revisions. Start with [status](STATUS.md), [actual pilot results](reports/smoke-v1.md), [research protocol](research/protocol.md) and [roadmap](docs/roadmap.md). The [Phase 0 report](reports/phase-0.md), [76-configuration catalogue](catalogue/agent-2026-12-12.csv), [source key](catalogue/README.md) and [literature register](research/literature.md) are historical research inputs. The pilot uses a [separate local manifest](catalogue/local.json).
 

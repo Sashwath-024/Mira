@@ -1,5 +1,11 @@
 # Development roadmap
 
+## Current decision after pilot 3
+
+The [third study](../reports/pilot3.md) passed collection checks. The formal differential and adaptive claims did not pass. Prioritize within-family discrimination under a second wrapper. Reuse the early joint classifier and an independently frozen formatting baseline. Cross exact-repeat and changed arms on every fresh root, vary prompt order, quantify per-configuration randomness and match both actual tokens and training counts. Measure whether queries reduce Qwen sibling swaps. Keep code and protocol review independent, estimate discordance and clustering before sizing a replication, and keep the sealed panel with a separate custodian. No unrestricted optimization or large collection yet.
+
+## Original staged plan and remaining infrastructure
+
 Custodian command for step 3: `python -m mira.partitions --grid frozen-grid.json` reads JSONL on standard input. The independently frozen JSON grid is a list of unique five-string arrays in split, parent, variant, environment, repeat order. Each row additionally requires prompt_sha256, a lower-case SHA-256 of the canonical prompt. The custodian computes the digest before any provider-specific rendering. Check all planned cells even when every provider failed. Preserve the failure ledger separately.
 
 1. **Done for the local smoke scope.** Audit repository and capabilities, define project skills and review roles, register evidence, pin identities, collect 96 outputs, audit groups, fit sparse and neural controls, compare pair interactions and repeat training. Read [results](../reports/smoke-v1.md). Completion gate failed. Preserve the result.

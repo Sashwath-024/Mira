@@ -1,6 +1,14 @@
 # MIRA status • 14 December 2026
 
-## Current milestone • pilot 2 complete
+## Current milestone • pilot 3 complete
+
+Five pinned deployments, 10 development panels, 800 answers, 400 complete pairs, 50 same-model episodes. All calls ended at EOS. No replacements, no costs, no cloud job, no sealed data. The combined classifier reached 41/50 after sixteen calls. Eight of nine errors were Qwen sibling swaps. Explicit transitions scored 35/50 versus ordered behaviour 37/50. Adaptive selection at eight calls scored 35/50 versus fixed 31/50. Both Holm-adjusted p-values exceeded .60. An exploratory formatting control reached 43/50. No superiority, semantic fingerprint, novelty or publication claim.
+
+Read the [statistical report](reports/pilot3.md), [length reassessment](reports/pilot3-reassessment.md), [curves](reports/pilot3-curves.svg), [aggregate metrics](reports/pilot3.json), [protocol](research/pilot3-protocol.md) and [reproduction guide](docs/pilot3.md). The next priority is repeat-controlled, within-family identification and cross-wrapper replication. Keep optimization disabled. Do not extrapolate these closed-set rates to anonymous services.
+
+Private archive data/MIRA-DB-pilot3-v1-f1081d0bb1a5.zip, SHA-256 d3a22f2bbb6dcad93c4f300a72f67b27b8e5703d0fd0ebc943de6fd6034c11c7. First run pilot3-1797267015831797600, repeat fit pilot3-1797267374776897000. Both produced identical hashes for 33 artifacts including 30 scratch CNN checkpoints and identical logits for 13 methods. This verifies retraining on fixed data only. All 195 replay grids were checked, including independent aggregate review. Codex assisted with tasks, data acquisition, code, statistics and reporting. The student authors must independently check the work and institutional rules before submission.
+
+## Historical milestone • pilot 2 complete
 
 **Hold expansion and optimization.** Five local deployments across three families, 640 planned cells, 663 attempts, 629 usable individual answers. Only 29/32 tasks were complete across targets, below the prespecified 31. Strict matching kept 26 tasks covering all eight domains. Ordered pairs scored 64/260 and differential features 65/260, p = 1.0. No convincing differential advantage. Formatting remained competitive. No paid requests, remote generation, sealed test use or publication. See [report](reports/pilot2.md), [tables](reports/pilot2-tables.md), [aggregate JSON](reports/pilot2.json) and [reproduction guide](docs/pilot2.md).
 
