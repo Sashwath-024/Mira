@@ -2,6 +2,8 @@
 
 Focused review of active and passive model identification, perturbation, version shift and configuration recognition. Results below belong to the authors. Different candidate sets, access, endpoints, tasks and denominators prevent ranking these figures. Conference records verify publication. For arXiv entries only the preprint is asserted. An unrecorded count or result is unknown. No experimental replication yet.
 
+The [Pilot 4 addendum](pilot4-literature.md) covers active sequential testing, typographic attribution, system prompts and correspondence-based verification.
+
 ## Closest comparisons
 
 | Work and source | Design, evidence and budget | Boundary and comparison |

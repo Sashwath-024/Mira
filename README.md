@@ -3,7 +3,9 @@
 
 Adaptive Black-Box Identification of Large Language Models Using Behavioural Fingerprinting
 
-**Latest milestone** • [Pilot 3 multi-response results](reports/pilot3.md) | [Accuracy curves](reports/pilot3-curves.svg) | [Reproduce pilot 3](docs/pilot3.md).
+**Latest milestone** • [Pilot 4 results](reports/pilot4.md) | [Interaction curves](reports/pilot4-curves.svg) | [Comparisons](reports/pilot4-tables.md) | [Reproduce Pilot 4](docs/pilot4.md).
+
+Previous milestone • [Pilot 3 multi-response results](reports/pilot3.md) | [Accuracy curves](reports/pilot3-curves.svg) | [Reproduce pilot 3](docs/pilot3.md).
 
 Earlier work • [Five-model controlled pilot](reports/pilot2.md) | [Statistical tables](reports/pilot2-tables.md) | [Reproduce pilot 2](docs/pilot2.md). The instructions below cover the original two-model smoke run.
 

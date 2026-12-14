@@ -28,7 +28,13 @@ $py = ".\.venv\Scripts\python.exe"
 & $py -m mira.pilot4.package
 & $py -m mira.pilot4.train
 # Supply only the directory name printed by training
+$run = "p4-1797273117265719500"
 & $py -m mira.pilot4.evaluate $run
+# For the study's two saved fits or replace both names with fresh run IDs
+& $py -m mira.pilot4.export $run p4-1797273167106714600
+& $py -m mira.pilot4.tables
+& $py -m mira.pilot4.quality
+& $py -m mira.pilot4.followup
 ```
 
 For existing data begin with read. Use the run name in the report to replay without fitting. Each new train command allocates a fresh folder. Evaluation checks input hashes, saved artifact hashes, full trajectories and regenerated metrics when repeated. The retrospective module reads the prior private Pilot 3 records and writes only reports/pilot4-retrospect.json. The previous study is not needed to fit Pilot 4.

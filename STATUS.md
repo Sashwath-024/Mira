@@ -1,6 +1,12 @@
-# MIRA status • 14 December 2026
+# MIRA status • 15 December 2026
 
-## Current milestone • pilot 3 complete
+## Current milestone • Pilot 4 complete
+
+Eight verified deployments, 16 held panels, 128 development episodes, 5,440 scheduled answers, 5,650 attempts. At 32 slots fusion reached 109/128 and the ensemble 111/128. At eight slots candidate-specific selection trailed fixed 80 to 84. Both prespecified Holm p-values were .906. Nine of 19 fusion errors confused Qwen500 and Coder1500. The system instruction shift sharply reduced accuracy. LFM350 native and seven plain strata failed the completion gate. Keep search disabled, the final test sealed and all raw artifacts private. Zero spend. No novelty claim.
+
+Read the [study](reports/pilot4.md), [measurement tables](reports/pilot4-tables.md), [curves](reports/pilot4-curves.svg), [methods and reproduction](docs/pilot4.md), [prior art](research/pilot4-literature.md) and [next steps](docs/roadmap.md). Archive data/MIRA-DB-pilot4-v1-e00b2999a157.zip. The two fits matched on 26 artifacts and an independent review checked primary results. Codex assisted with research, software and reporting.
+
+## Historical milestone • pilot 3 complete
 
 Five pinned deployments, 10 development panels, 800 answers, 400 complete pairs, 50 same-model episodes. All calls ended at EOS. No replacements, no costs, no cloud job, no sealed data. The combined classifier reached 41/50 after sixteen calls. Eight of nine errors were Qwen sibling swaps. Explicit transitions scored 35/50 versus ordered behaviour 37/50. Adaptive selection at eight calls scored 35/50 versus fixed 31/50. Both Holm-adjusted p-values exceeded .60. An exploratory formatting control reached 43/50. No superiority, semantic fingerprint, novelty or publication claim.
 

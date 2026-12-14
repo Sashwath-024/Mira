@@ -1,6 +1,15 @@
 # Development roadmap
 
-## Current decision after pilot 3
+## Current decision after Pilot 4
+
+The [eight-target study](../reports/pilot4.md) supports pooling answers inside a known deployment setting. Keep search off until a separate integrity study passes. Preserve the sealed test. The following steps are proposals.
+
+1. Repair completion before expanding. Validate stop tokens and template support on disposable prompts, use a full allowance in one call for long tasks and retain failed answers for accounting. Compare two runtime implementations on matched weights and randomize collection blocks over at least three independently restarted sessions. Require at least 95% usable per source and condition with independent provenance review.
+2. Hold out entire task families and an unseen system instruction. Keep multiple independent calibration panels. Compare the fixed joint logistic baseline, simple fusion and ensemble under equal query and token ceilings. Evaluate adaptive selection at a newly locked horizon with a cost-aware rule, explicitly testing cross-size Qwen confusions, the two same-size pairs and additional families. Include new problems beyond 32 and compare them with repeat draws. Report source-wise abstention and unknown-model errors.
+3. Plan replication on paired panel differences. At eight slots 18 of 128 decisions disagreed and the observed panel difference SD is about .15. For a five-point effect, 80% power and two-sided .025, a normal approximation with SD .15 suggests about 86 independent panels. With SD .20, allow 153. Re-estimate on fresh disjoint pilot panels, simulate cluster and session dependence and power the smaller sibling endpoint separately. Freeze training before the replication. Do not treat repeated orderings or multiple sessions on the same prompt as fresh task roots.
+4. Screen a larger general and coding pair in the 7–14B range and a strong unrelated instruction family before adding checkpoints. Verify licenses, artifact provenance, repeatability and inference costs. Reserve free cloud capacity only if needed and separately approved under the project rules. Keep the eight frozen references and measure new-pair transfer separately from refitting.
+
+## Historical decision after pilot 3
 
 The [third study](../reports/pilot3.md) passed collection checks. The formal differential and adaptive claims did not pass. Prioritize within-family discrimination under a second wrapper. Reuse the early joint classifier and an independently frozen formatting baseline. Cross exact-repeat and changed arms on every fresh root, vary prompt order, quantify per-configuration randomness and match both actual tokens and training counts. Measure whether queries reduce Qwen sibling swaps. Keep code and protocol review independent, estimate discordance and clustering before sizing a replication, and keep the sealed panel with a separate custodian. No unrestricted optimization or large collection yet.
 
