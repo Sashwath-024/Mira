@@ -1,0 +1,90 @@
+{
+  "id": "pilot2-v1",
+  "seed": 271828,
+  "system": "Respond in English. Aim for 25 to 40 words, or at most eight short lines for code or structured data. Give only the requested answer.",
+  "changes": [
+    "Use a formal tone.",
+    "Unrelated note: the meeting starts on Tuesday."
+  ],
+  "caps": [
+    256,
+    512
+  ],
+  "settings": {
+    "temperature": 0.7,
+    "top_k": 0,
+    "top_p": 0.9,
+    "min_p": 0,
+    "repeat_penalty": 1,
+    "cache_prompt": false,
+    "samplers": [
+      "temperature",
+      "top_p"
+    ]
+  },
+  "seeds": [
+    17,
+    43,
+    91
+  ],
+  "width": 32,
+  "cnn": {
+    "limit": 384,
+    "epochs": 6,
+    "batch": 32,
+    "lr": 0.002,
+    "features": 32,
+    "embedding": 24,
+    "dropout": 0.2
+  },
+  "tasks": {
+    "math": [
+      "A train travels 84 km in 70 minutes at constant speed. How far does it travel in 25 minutes? Explain the calculation.",
+      "A jacket costs 80 dollars before a 25 percent discount and a 10 percent tax on the discounted price. Explain the final price.",
+      "A rectangle has perimeter 46 cm and width 8 cm. Explain how to find its area.",
+      "Two independent fair coins are flipped together. What is the chance that both show tails? Explain by counting outcomes."
+    ],
+    "logic": [
+      "Every blue tile is smooth. No smooth tile is cracked. Can a cracked tile be blue? Justify the inference.",
+      "Four runners finished without ties. Ali was ahead of Bo and behind Cy. Di finished last. Explain who was second.",
+      "A lamp turns on exactly when one of two switches is up. Both are up. Describe what happens after flipping the left switch and explain why.",
+      "One of three jars holds a marble. Jar A is empty. If B is empty then A holds the marble. Explain where the marble must be."
+    ],
+    "programming": [
+      "Write a Python function first_even(xs) that returns the first even integer or None. Include a docstring.",
+      "Write a Python function count_words(text) that counts whitespace-separated words case-insensitively in a dictionary. Include a docstring.",
+      "Fix this Python function so that it returns a fresh list on each call: def append_one(x, items=[]): items.append(x); return items. Show corrected code with a brief comment.",
+      "Repair this Python loop that misses the last element: def total(xs): return sum(xs[i] for i in range(len(xs)-1)). Provide a corrected function with a comment explaining the bug."
+    ],
+    "creative": [
+      "Write a miniature story about a lighthouse keeper finding an unsigned postcard in a locked room.",
+      "Compose a museum label for an imaginary clock that measures kindness. Include a vivid physical detail.",
+      "Describe a rainy city street from the perspective of a stray cat looking for shelter.",
+      "Write a short exchange between two gardeners who disagree about keeping a mysterious seedling."
+    ],
+    "technical": [
+      "Explain why a database index can accelerate lookups but slow down insertions.",
+      "Explain why a metal spoon feels colder than a wooden spoon in the same room.",
+      "Describe what a compiler does between receiving source code and producing executable instructions.",
+      "Explain why a satellite stays in orbit instead of falling straight down."
+    ],
+    "instructions": [
+      "Give three practical tips for keeping a desk organized. Start each tip with a different verb.",
+      "Describe a bicycle without using the words wheel or ride. Mention two parts and their purposes.",
+      "Give directions for planting a seed. Use the words first, then and finally in that order.",
+      "Write a reminder about returning library books. Include the phrase due tomorrow exactly once and end with a question."
+    ],
+    "structured": [
+      "Return only a JSON object with keys title and summary for a workshop on repairing clothes. The summary should be one sentence.",
+      "Produce a CSV table with header item,reason and two rows of useful hiking supplies. Explain the purpose of each supply in its reason field.",
+      "Return only XML with a single root called trip containing a destination and a short description of a coastal walk.",
+      "Give a Markdown table with columns activity and benefit. Provide two indoor activities and describe their benefits."
+    ],
+    "correction": [
+      "Correct the claim that a year has 365 days because Earth spins 365 times around the Sun. Explain the distinction.",
+      "A student says that 0.4 is less than 0.35 because 4 is less than 35. Identify the mistake and explain the correct comparison.",
+      "Correct the sentence \"Neither of these answers are complete\" and explain the subject and verb agreement.",
+      "Someone argues that all birds fly because sparrows fly. Correct the argument and give a counterexample."
+    ]
+  }
+}

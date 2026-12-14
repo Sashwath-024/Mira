@@ -1,0 +1,15 @@
+# Pilot 2 | selection and access, 14 Dec 2026
+
+A matched, deliberately small cohort of post-trained English-capable models with native chat interfaces. All GGUF Q4_K_M, 0.35–0.70B advertised sizes. The [artifact manifest](../catalogue/pilot2.json) pins exact conversion repository, revision, filename and SHA-256 from public LFS metadata. Each downloaded byte stream was verified before use. No anonymous routing, remote model code, hosted inference, account or paid allowance. The unit of attribution is a **specific quantized deployment**. The original training checkpoint cannot be inferred from a name alone.
+
+| Label and source | Rationale | Use |
+|---|---|---|
+| Smol360 • [SmolLM2 Instruct](https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct) via [bartowski](https://huggingface.co/bartowski/SmolLM2-360M-Instruct-GGUF) | Connects to v1 and contrasts with similar-sized LFM350. Changed representation and runtime prevent a direct historical comparison. Third-party conversion with documented base, no independent bit-level equivalence claim. | Apache 2.0 |
+| Qwen500 • [Qwen2.5-0.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF) | General instruction control at the midpoint of the range. | Apache 2.0 |
+| Coder500 • [Qwen2.5-Coder-0.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-Coder-0.5B-Instruct-GGUF) | Same nominal size and family as Qwen500. Ask whether code specialization leaves transferable evidence outside programming. | Apache 2.0 |
+| LFM350 • [LiquidAI](https://huggingface.co/LiquidAI/LFM2-350M-GGUF) | Third architecture and tokenizer family, close size to Smol360. | LFM 1.0 |
+| LFM700 • [LiquidAI](https://huggingface.co/LiquidAI/LFM2-700M-GGUF) | Within-family size contrast. Training mix and architecture also vary. | LFM 1.0 |
+
+Reviewed the [Apache grant](https://www.apache.org/licenses/LICENSE-2.0) and [Liquid license](https://huggingface.co/LiquidAI/LFM2-350M/raw/main/LICENSE). Liquid's commercial threshold is $10M annual revenue. This scope is private, noncommercial student research using original tasks, local storage, classifier fitting and internal metrics. No release of models, outputs or generated code. Review rights and disclosure before distribution. These licenses do not guarantee output ownership. No paid service. No institution-wide permission assumed.
+
+Runtime: [llama.cpp b13171](https://github.com/ggml-org/llama.cpp/releases/tag/b13171), MIT, Windows Vulkan. The official archive matches GitHub's SHA-256. Local allowlisted server executable and runtime libraries with pinned archive comparison. Single private authenticated 127.0.0.1 slot, UI and prompt caching off, offline model loading, no tools. The [server API](https://github.com/ggml-org/llama.cpp/blob/b13171/tools/server/README.md) renders native templates and returns explicit termination states. Test rendering before generation preserved the system and user messages. No generated code is executed. This is one common inference stack. Tokenization, quantization details, chat formatting and training data remain possible explanations.
