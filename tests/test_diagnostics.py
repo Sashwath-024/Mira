@@ -21,3 +21,17 @@ class DiagnosticTests(unittest.TestCase):
         self.assertEqual(summary["correct"],1)
         self.assertEqual(summary["no_overlap_correct"],0)
         self.assertEqual(summary["no_overlap_n"],2)
+
+    def test_verified_checkpoint(self):
+        import tempfile
+        from pathlib import Path
+        from mira.baseline import encode, fit_cnn, torch, sha
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp)/"synthetic.safetensors"
+            args = (encode(["a","b","c"]), torch.tensor([0,1,0]), torch.tensor([0,1]),
+                    torch.tensor([2]), 17, path)
+            torch.set_num_threads(2)
+            pred = fit_cnn(*args)
+            self.assertEqual(pred.tolist(), fit_cnn(*args, sha(path)).tolist())
+            with self.assertRaises(ValueError):
+                fit_cnn(*args, "0"*64)

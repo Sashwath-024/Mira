@@ -1,4 +1,5 @@
 """Disposable diagnostics on the local smoke run only. No sealed-data input."""
+import argparse
 import json
 import re
 import subprocess
@@ -7,7 +8,7 @@ from pathlib import Path
 
 import numpy as np
 import torch
-from safetensors.torch import save_file
+from safetensors.torch import load_file, save_file
 from scipy.sparse import hstack
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
@@ -61,9 +62,16 @@ def encode(texts):
     return x
 
 
-def fit_cnn(x, y, train, val, seed, path):
+def fit_cnn(x, y, train, val, seed, path, previous=None):
     torch.manual_seed(seed)
     model = ByteCNN()
+    if previous is not None:
+        if sha(path) != previous:
+            raise ValueError("Checkpoint digest mismatch")
+        model.load_state_dict(load_file(str(path)), strict=True)
+        model.eval()
+        with torch.no_grad():
+            return model(x[val]).argmax(1).numpy()
     opt = torch.optim.AdamW(model.parameters(), lr=C["lr"])
     batch = C["batch"]
     for _ in range(C["epochs"]):
@@ -89,7 +97,7 @@ def scores(y, pred, overlap):
             "no_overlap_n":int(keep.sum()), "no_overlap_correct":int(np.sum(y[keep] == pred[keep]))}
 
 
-def evaluate(rows, directory):
+def evaluate(rows, directory, checkpoints, persist):
     torch.set_num_threads(C["threads"])
     torch.use_deterministic_algorithms(True)
     keys = sorted(rows)
@@ -100,7 +108,6 @@ def evaluate(rows, directory):
     lengths = np.array([len(t) for t in strings]).reshape(-1, 1)
     x, y = encode(strings), torch.tensor(labels, dtype=torch.long)
     predictions = {}
-    checks = {}
     results = {}
     lookup = {k:i for i,k in enumerate(keys)}
     base = np.array([i for i,(_,p,r) in enumerate(keys) if p.endswith("base") and r == 1])
@@ -118,15 +125,16 @@ def evaluate(rows, directory):
             results.setdefault(name, {})[str(fold)] = scores(labels[idx], pred, overlap)
 
         record("majority", va, np.zeros(len(va), dtype=int))
-        length_fit = make_pipeline(StandardScaler(), LogisticRegression(C=C["C"]))
+        length_fit = make_pipeline(StandardScaler(), LogisticRegression(alpha=1/C["C"]))
         record("length", va, length_fit.fit(lengths[tr], labels[tr]).predict(lengths[va]))
         tfidf = vectorizer().fit(strings[tr])
         matrix = tfidf.transform(strings)
-        record("char", va, LogisticRegression(C=C["C"]).fit(matrix[tr], labels[tr]).predict(matrix[va]))
+        record("char", va, LogisticRegression(alpha=1/C["C"]).fit(matrix[tr], labels[tr]).predict(matrix[va]))
         for seed in C["seeds"]:
             path = directory / f"cnn-{fold}-{seed}.safetensors"
-            pred = fit_cnn(x, y, torch.tensor(tr), torch.tensor(va), seed, path)
-            checks[path.name] = sha(path)
+            pred = fit_cnn(x, y, torch.tensor(tr), torch.tensor(va), seed, path, checkpoints.get(path.name))
+            checkpoints[path.name] = sha(path)
+            persist()
             record(f"cnn-{seed}", va, pred)
         use = folds[base] != fold
         for name, partner in (("repeat",repeat),("ordered",changed),("interactions",changed)):
@@ -134,7 +142,7 @@ def evaluate(rows, directory):
             vec = vectorizer().fit(strings[np.r_[base[use], partner[use]]])
             design = pair_features(vec.transform(strings[base]),vec.transform(strings[partner]),
                                    name == "interactions")
-            fit = LogisticRegression(C=C["C"]).fit(design[use], labels[base[use]])
+            fit = LogisticRegression(alpha=1/C["C"]).fit(design[use], labels[base[use]])
             record(name, base[~use], fit.predict(design[~use]), partner[~use])
     for name, items in predictions.items():
         idx, pred, overlap = zip(*items, strict=True)
@@ -142,30 +150,52 @@ def evaluate(rows, directory):
             raise ValueError("duplicate out-of-fold prediction")
         results[name]["pooled"] = scores(labels[list(idx)], np.array(pred), overlap)
     (directory/"predictions.json").write_text(json.dumps(predictions), encoding="utf8")
-    return dict(metrics=results, weights=checks, prediction_sha256=sha(directory/"predictions.json"),
+    return dict(metrics=results, prediction_sha256=sha(directory/"predictions.json"),
                 cnn_clipped=sum(len(t.encode()) > C["bytes"] for t in strings),
                 redacted=sum(t != rows[k]["raw_response"] for t,k in zip(strings,keys,strict=True)))
 
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--resume", help="Name of an interrupted local diagnostics run")
+    args = parser.parse_args()
     revision = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True, cwd=ROOT).strip()
     rows = audited()
     audit = report(rows)
-    directory = ROOT / "runs" / f"diagnostics-{time.time_ns()}"
-    directory.mkdir(parents=True)
-    state = dict(started=utc(), revision=revision, audit=audit, config_sha256=sha(CONFIG),
-                 script_sha256=sha(Path(__file__)), labels=LABELS, groups=GROUPS, status="running")
+    if args.resume and not re.fullmatch(r"diagnostics-[0-9]+", args.resume):
+        parser.error("Invalid run name")
+    directory = ROOT / "runs" / (args.resume or f"diagnostics-{time.time_ns()}")
+    if directory.resolve() != directory:
+        raise ValueError("Refusing redirected run directory")
+    identity = dict(revision=revision, audit=audit, config_sha256=sha(CONFIG),
+                    lock_sha256=sha(ROOT/"requirements-win-cpu.txt"),
+                    script_sha256=sha(Path(__file__)), labels=LABELS, groups=GROUPS)
     manifest = directory/"run.json"
-    manifest.write_text(json.dumps(state), encoding="utf8")
+    if args.resume:
+        state = json.loads(manifest.read_text(encoding="utf8"))
+        if state["status"] == "completed" or any(state[k] != v for k,v in identity.items()):
+            raise ValueError("Incompatible or completed run")
+        state.setdefault("restarts", []).append([utc(),state.pop("error", "interrupted")])
+        state["status"] = "running"
+    else:
+        directory.mkdir(parents=True)
+        state = dict(identity, started=utc(), weights={}, status="running")
+
+    def persist():
+        temporary = manifest.with_suffix(".tmp")
+        temporary.write_text(json.dumps(state, indent=2), encoding="utf8")
+        temporary.replace(manifest)
+
+    persist()
     try:
-        state.update(evaluate(rows, directory))
+        state.update(evaluate(rows, directory, state["weights"], persist))
         state["status"] = "completed"
     except Exception as exc:
         state.update(status="failed", error=type(exc).__name__)
         raise
     finally:
         state["ended"] = utc()
-        manifest.write_text(json.dumps(state, indent=2), encoding="utf8")
+        persist()
     print(directory)
     for name, values in state["metrics"].items():
         print(name, values["pooled"])

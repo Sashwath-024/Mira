@@ -108,7 +108,11 @@ def report(rows):
     near = sum(a[2] != b[2] and SequenceMatcher(None, normalize(a[4]), normalize(b[4])).ratio() >= .85
                for i, a in enumerate(bodies) for b in bodies[:i])
     digest = hashlib.sha256(json.dumps(list(rows.values()), sort_keys=True).encode()).hexdigest()
-    return dict(dataset_sha256=digest, rows=len(rows), by_source=summary,
+    stable = [[key, rows[key]["raw_response"], rows[key]["error_category"],
+               rows[key]["input_tokens"], rows[key]["output_tokens"],
+               json.loads(rows[key]["settings_json"])] for key in sorted(rows)]
+    content = hashlib.sha256(json.dumps([sha(CONFIG), sha(CATALOGUE), stable], sort_keys=True).encode())
+    return dict(dataset_sha256=digest, content_sha256=content.hexdigest(), rows=len(rows), by_source=summary,
                 cross_parent_prompt_similarity_flags=near,
                 redundant_normalized_answers=len(rows)-len(normal),
                 shared_normalized_strings=sum(len(x) > 1 for x in normal.values()),
