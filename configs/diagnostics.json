@@ -1,0 +1,26 @@
+{
+  "seeds": [
+    17,
+    43,
+    91
+  ],
+  "epochs": 5,
+  "batch": 8,
+  "accumulation": 2,
+  "lr": 0.002,
+  "bytes": 384,
+  "embedding": 16,
+  "filters": 24,
+  "widths": [
+    3,
+    5,
+    7
+  ],
+  "dropout": 0.2,
+  "ngrams": [
+    3,
+    5
+  ],
+  "C": 1,
+  "threads": 4
+}

@@ -1,0 +1,7 @@
+# Design review before generation
+
+Independent reviewer, Dec 14, accepted 2c24112 for feasibility only. Intervention type is confounded with task family. One wrapper prevents any cross-environment claim. Two checkpoints cannot isolate the effect of parameter count. Enforce the smoke-only database boundary, count final-token EOS as complete and hash every artifact. Preserve capped rows. Use one paired observation per parent and source for matched comparisons (A1+A2 versus A1+B1). Freeze settings before inspection.
+
+Diagnostics use configs/diagnostics.json. One answer per row for passive classifiers, 24 observations for paired comparisons. For interactions, append absolute differences and elementwise products of TF-IDF vectors to ordered concatenation. Normalize obvious self-identification before attribution. Report exact normalized train-overlap rate and accuracy on the remainder. Use class 0 to break majority ties, standardize response length within fold. No search. CNN uses AdamW, CPU FP32 and fixed epochs. Engineering checkpoints for each seed and fold are private and disposable.
+
+Design distinction: the smoke paired test controls number of calls and maximum lengths. Measured tokens may differ. No conclusion about equal actual token use is supported. Retain first attempts and disclose runtime failures. Protocol and diagnostic settings may change only prospectively under a new version.
