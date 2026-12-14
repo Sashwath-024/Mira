@@ -1,18 +1,21 @@
-# Status • 2026-12-14
+# MIRA status • 14 December 2026
 
-Phase 0 produced an initial decision and a verified public roster. Direct IDs, precise release dates, permissions, quotas and reproducibility remain partial. No endpoint has been cleared. Zero generated samples, no model training, no expenditure, no measured accuracy.
+**Hold expansion.** The 96-row smoke run is complete. Only 2/12 parent blocks met the prespecified EOS requirement. The length-only diagnostic exceeded each CNN seed. No model is cleared for deployment. See [measurements](reports/smoke-v1.md), [protocol](research/protocol.md) and [next decisions](docs/roadmap.md).
 
-Phase 1 has an offline catalogue audit, scenario calculator, template allocation, dataset schema and synthetic tests. No training pipeline yet. The next gate is a documented provider review of Gemini 3.8 Flash High and Gemini 4 Hydrogen xHigh. If both pass, implement a zero-spend collector, original smoke tasks and verifiers. Confirm actual immutable identities before using the outputs as exact labels. Otherwise pursue a licensed institutional deployment. Do not expand until the smoke quality gate passes.
+## Scope and evidence
 
-Open academic dependency — obtain the university's written D1/D2 definition and AI-use policy before selecting venues. Remaining survey work includes code attribution and checking primary versions of secondary leads.
+The project accepts verified and legally usable models beyond Arena. Preserved the original Phase 0 commit 3858a3a, 76-row roster, SQL schema, allocation and all eight tests. No anonymous Arena data. Two pinned local SmolLM2 Instruct checkpoints were used under the [private smoke scope](research/access.md). No hosted inference, publication or paid services. Spend ₹0 / $0.
 
-## Verification
+* Tooling audit, [decision log](docs/decisions.md), project instructions, nine validated skills and four parsed role definitions are in Git. Open MIRA as the workspace root for discovery. Project registration in this chat was not demonstrated. Independent reviews used the available subagent service.
+* Generated 48 outputs per artifact, audited database, fitted character n-gram and length controls, trained nine small CNNs from random initialization per run and tested ordered, repeat and differential pairs. Four runs reproduced all predictions and weight hashes. These are exploratory pipeline diagnostics only.
+* All 29 tests passed in the project environment, with no broken package requirements. Windows sandbox restrictions required a simulated link-count check in the sandbox. The real hard-link test also passed separately in a temporary directory outside the sandbox. The final two fits also compared installed runtime versions.
+* Test with the isolated Windows CPU environment. Secrets, weights, raw responses and checkpoints are ignored. No GPU training, cloud job, full optimization, calibrated model, unknown-model benchmark, cross-wrapper replication, application or journal manuscript yet. The adaptive math uses synthetic tests only. Sealed evaluation material has not been collected.
+* Next study requires fresh tasks and redesigned controls for truncation and actual token use. Do not tune or scale using the current 96 observations. University D1/D2 eligibility and AI disclosure remain unresolved without the applicable institutional policy.
 
-Eight offline unittest cases passed on CPython 3.15.3 with SQLite 3.53.4. The scenario calculator returned 3,000 planned outputs and $1.88805 or $6.96765 in hypothetical token charges. This verifies the arithmetic only. Both agent and agent_capability overall releases agreed on rank, display name, organization and license for all 76 rows.
+## Prior decisions and contributions
 
-## Decisions and attribution
+The separate 25-call cap diagnostic matched all original prefixes. Three responses still lacked EOS by 256 tokens, leaving 9/12 blocks complete in the replay scenario. There are still only 96 primary observations. See [results](reports/smoke-v1.md). The independent security review identified linked artifact writes and missing whole cells. Local staging, redirect checks and the separate frozen-grid validator address these cases. These controls assume a trusted local workspace. No arbitrary upload support exists.
 
-* 001 — Keep published roster, possible routes and verified sources separate because an API alias can drift and the Arena orchestrator may change.
-* 002 — Compare controlled pairs with the same two responses and with repeated controls before adaptive training. Extra response volume is a confound.
-* 003 — Standard Python and SQLite for offline checks. Avoid GPU dependencies until ingestion is viable. Runtime licenses are [PSF](https://docs.python.org/3/license.html) and [SQLite public domain](https://sqlite.org/copyright.html).
-* 004 — Codex assisted with literature screening, data normalization, report drafting, schema, planning code and tests on Dec 14. Student authors must verify evidence and follow disclosure rules. Catalogue attribution and external data sources are documented in catalogue/README.md. No research implementation was imported.
+001. Separate listings, routes and verified labels. 002. Compare paired evidence with matched controls. 003. Python and SQLite remain the foundation. 004. Codex assisted with public-source review, experiment design, code, data generation orchestration, testing, analysis and documentation. An independent Codex reviewer checked design and measurements. Student authors must verify claims, licenses and institutional disclosure obligations. Subsequent decisions are logged in docs/decisions.md.
+
+Runtime dependencies and versions are in requirements-win-cpu.txt. Python uses the PSF license and SQLite is public domain. Core packages include PyTorch, NumPy, SciPy and scikit-learn (BSD-family), Transformers and safetensors (Apache-2.0), PyYAML (MIT). Retain package license notices and audit all transitive licenses before redistribution. No third-party research code was imported into the methodology.

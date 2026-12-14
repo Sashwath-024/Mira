@@ -3,21 +3,43 @@
 
 Adaptive Black-Box Identification of Large Language Models Using Behavioural Fingerprinting
 
-Start with the [Phase 0 decision](reports/phase-0.md), [76-row catalogue](catalogue/agent-2026-12-12.csv), [evidence key](catalogue/README.md), [literature](research/literature.md) and [living status](STATUS.md).
+MIRA is a general-purpose attribution research project for verified, lawfully usable model revisions. Start with [status](STATUS.md), [actual pilot results](reports/smoke-v1.md), [research protocol](research/protocol.md) and [roadmap](docs/roadmap.md). The [Phase 0 report](reports/phase-0.md), [76-configuration catalogue](catalogue/agent-2026-12-12.csv), [source key](catalogue/README.md) and [literature register](research/literature.md) are historical research inputs. The pilot uses a [separate local manifest](catalogue/local.json).
 
-## Offline reproduction
+## Reproduce the existing local run
 
-From the repository root use CPython 3.11+ with SQLite 3.38+ and JSON support. Tested with CPython 3.15.3 and SQLite 3.53.4. No installation, network or secrets needed. In PowerShell use the full interpreter path if the Windows python alias is inactive.
+PowerShell, from MIRA. The project interpreter is isolated. No activation or API key needed.
 
 ```powershell
-python -m unittest discover -s tests -v
-python -m mira.plan
+$python = ".\.venv\Scripts\python.exe"
+& $python -m pip check
+& $python -m unittest discover -s tests -v
+& $python -m mira.plan
+& $python -m mira.audit
+& $python -m mira.reproduce
 ```
 
-The planner validates this historical snapshot, allocates parent slots, fingerprints the inputs and computes hypothetical token charges. It never contacts a model. Values in configs/pilot.json describe an experiment design. No prompts or responses are bundled. The test suite creates the [MIRA-DB schema](mira/schema.sql) in memory. The synthetic fixtures make no statement about model behavior.
+The plan command preserves the Phase 0 cost scenario. Audit reads the local smoke database and verifies artifacts. Reproduce compares the most recent two run directories. The private database, raw answers, weight cache and checkpoints are deliberately absent from Git. Do not send them to remote services. The original unit tests still work on standard Python without ML libraries. Optional training tests skip outside the ML environment.
 
-## Tracking
+## Rebuild on a clean Windows checkout
 
-For each future experiment record the Git revision, configuration digest, source snapshot digest, seed, dataset version, raw data manifest digest and frozen group map. The plan hash covers config and group allocation. Use the run table for collection provenance, local ignored runs/ for private artifacts and research/ for reviewed summaries and failures. Enable foreign keys on every SQLite connection. Keep each dataset immutable after review. The SQL guards check inserts and declared statuses. They cannot authenticate a provider, verify a legal decision or protect against arbitrary database edits. Timestamp and near-duplicate checks belong in the future ingestion pipeline.
+Tested CPython 3.15.3 x64 and SQLite 3.53.4. The lock records installed versions for this Windows CPU environment. Verify repository origin and dependency versions on a new host. Use a clean directory. The first two installation steps and fetch need internet. No remote inference.
 
-This is an offline foundation. There is no endpoint client, trained detector or application yet.
+```powershell
+python -m venv .venv
+$python = ".\.venv\Scripts\python.exe"
+& $python -m pip install --only-binary=:all: --no-deps --index-url https://download.pytorch.org/whl/cpu "torch==2.15.0+cpu"
+& $python -m pip install --only-binary=:all: -r requirements-win-cpu.txt
+& $python -m pip check
+& $python -m mira.fetch
+& $python -m mira.smoke
+& $python -m mira.audit
+& $python -m mira.baseline
+```
+
+Fetch uses curl and pinned digests for about 1 GB. Generation requires the original local configuration and uses CPU FP32. The smoke command resumes missing cells at the same Git revision. Use a separate clean checkout for a new collection on a different revision. Do not overwrite a partially downloaded or incompatible artifact. Inspect any .part file first. The original run is archived under data/smoke-v1.sqlite locally. Diagnostics always retain failed blocks, never train production weights and create a fresh runs/diagnostics-* folder with predictions and nine safetensors checkpoints. Rerun baseline and then reproduce for comparison. For interruption use `python -m mira.baseline --resume diagnostics-<run-number>` in the same environment. Recovery is at completed fold/seed boundaries. An unfinished fit restarts. The optional `python -m mira.censor` was a one-time diagnostic on capped generations and refuses to replace its existing file.
+
+## Research controls
+
+[Source rights](research/access.md) • [Decisions](docs/decisions.md) • [Tooling review](docs/tooling.md) • [Reviewer notes](research/smoke-review.md) • [MIRA-DB schema](mira/schema.sql).
+
+No trained user-facing attribution service. Code generation is stored as untrusted text. No uploaded program is executed. The research smoke database is separate from future studies. Status flags are declarations, never proof of consent, provider identity or license. The custodian must keep final material outside this workspace.
