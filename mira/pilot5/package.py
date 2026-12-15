@@ -7,20 +7,26 @@ from .collect import ROOT,file,REPAIR,digest,ensure,direct
 from .bridge import BRIDGE
 from .study import OUT,repaired,manifest
 from .evidence import RECEIPT,LARGE
+from .tasks import AUX
 
 
 def package():
     repaired()
     ensure(file(OUT/"lock.json")==manifest(),"collection design")
     records={}
+    expected={OUT:{"lock.json"},BRIDGE:{"lock.json"}|{f"{v}-{p}.json" for v in ("fp32","rounded") for p in AUX},
+              REPAIR:set(file(ROOT/"reports/pilot5-repair.json")["hashes"])}
+    bridge=file(ROOT/"reports/pilot5.json")["bridge"]["hashes"]
+    ensure(bridge=={name:digest(direct(BRIDGE/name)) for name in expected[BRIDGE]},"bridge mismatch")
     for receipt,index in [(RECEIPT,"pilot5-index.json"),(LARGE,"pilot5-large-index.json")]:
         hashes=file(OUT.parent/index)
+        expected[OUT].update(hashes)
         ensure(sha256(json.dumps(hashes,sort_keys=True).encode()).hexdigest()==file(receipt)["sha256"],"index drift")
         for k,h in hashes.items():
             ensure(k==direct(OUT/k).name and digest(OUT/k)==h,"record drift")
     for folder,count in [(OUT,1233),(BRIDGE,9),(REPAIR,49)]:
         paths=list(folder.glob("*.json"))
-        ensure(len(paths)==count,"grid incomplete")
+        ensure(len(paths)==count and {p.name for p in paths}==expected[folder],"grid incomplete")
         for p in paths:
             records[folder.name+"/"+p.name]=direct(p)
     for k in ["catalogue/pilot4.json","research/pilot5-protocol.md","research/pilot5-repair.md",

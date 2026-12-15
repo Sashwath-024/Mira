@@ -3,7 +3,7 @@ import argparse,csv,io,json,re
 from pathlib import Path
 import numpy as np
 from .collect import ROOT,direct,file,save,digest,ensure,atomic_text
-from .evidence import LABELS,RECEIPT
+from .evidence import LABELS,RECEIPT,LARGE
 from .stats import BUDGETS,LEVELS
 
 DIR=ROOT/"reports"
@@ -34,7 +34,7 @@ def csv_text(r):
     writer.writerow(["condition","slots","method","accuracy","macro_f1","family_accuracy","groups","episodes","temperature",
         "nll","ece","brier","mean_tokens","usable","no_evidence","coverage_at_90","selective_at_90",*r["labels"]])
     for e,budgets in r["scenarios"].items():
-        for n,row in budgets.items():
+        for n,row in sorted(budgets.items(),key=lambda item:int(item[0])):
             cost=row["cost"]
             for name,s in row["methods"].items():
                 a=s.get("selective",{}).get("0.9",{})
@@ -46,7 +46,7 @@ def csv_text(r):
 
 def tables(r):
     lines=["# Pilot 5 | Measurement tables",
-        "All accuracy, coverage, recall, F1 and ECE figures are percentages. Each assessment condition uses the same 24 task panels. [Main study](pilot5.md) · [Curves CSV](pilot5-curves.csv) · [Full metrics](pilot5.json)"]
+        "All accuracy, coverage, recall, F1 and ECE figures are percentages. Three main conditions share 24 panels. Auxiliary conditions share four. [Main study](pilot5.md) · [Curves CSV](pilot5-curves.csv) · [Full metrics](pilot5.json)"]
     def table(cols,rows):
         lines.append("| "+" | ".join(cols)+" |\n|"+"---|"*len(cols)+"\n"+
                      "\n".join("| "+" | ".join(map(str,row))+" |" for row in rows))
@@ -62,7 +62,7 @@ def tables(r):
     table(["Slots","Groups","Episodes","Tokens","Usable",*["Control","Augmented","Joint","Attention","Hybrid"]],
         ([n,v["cost"]["groups"],v["methods"]["raw"]["episodes"],round(v["cost"]["tokens"]),round(v["cost"]["usable"],2),
           *[pct(v["methods"][k]["accuracy"]) for k in ["control","raw","joint","attention","hybrid"]]]
-          for n,v in r["scenarios"]["new"].items()))
+          for n,v in sorted(r["scenarios"]["new"].items(),key=lambda item:int(item[0]))))
     lines.append("Intervals are suppressed below twelve groups. A 64-slot estimate uses only three groups. The 24-slot partition differs from the prefixes used in 64-slot stopping.")
     lines.append("## Exact recall per deployment, unseen instruction at eight slots")
     names=["control","raw","joint","hard_family","specialist","attention","hybrid"]
@@ -92,7 +92,7 @@ def tables(r):
     lines.append("Sequential decisions require the same leader at two successive checkpoints and at least .90 confidence at the later checkpoint, starting at four slots.")
     table(["Method","Limit","Accepted","Coverage","Selective accuracy","Mean slots"],
         ([k,n,v["accepted"],pct(v["coverage"]),pct(v["accuracy"]),round(v["mean_slots"],2)]
-          for k,res in r["stopping"]["new"].items() for n,v in res.items()))
+          for k,res in r["stopping"]["new"].items() for n,v in sorted(res.items(),key=lambda item:int(item[0]))))
     lines.append("## Paired auxiliary shifts")
     lines.append("Four matched panels, 32 episodes per condition. Each row compares exactly those panels with base. Agent simulates a worker message. Cool changes temperature alone. Fold retains native turn delimiters and places system text inside the user message.")
     table(["Change","Method","Matched base","Changed"],([mode,k,pct(v["base"]["accuracy"]),pct(v["other"]["accuracy"])]
@@ -157,7 +157,10 @@ def run(names):
                         z=v[f"{mode}-{n}-{method}"]
                         hit=z.argmax(-1)==np.arange(8)
                         ensure(hit.mean()==s["accuracy"] and np.allclose(hit.mean(1),s["panels"]),"score mismatch")
-    a.update(large=file(folders[0]/"unknown.json"),runs={p.name:file(p/"training.json") for p in folders})
+    unknown=file(folders[0]/"unknown.json")
+    ensure(unknown==file(folders[1]/"unknown.json") and unknown["dataset"]==file(LARGE)["sha256"],"unknown drift")
+    ensure(a["dataset"]==file(RECEIPT)["sha256"],"known receipt")
+    a.update(large=unknown,runs={p.name:file(p/"training.json") for p in folders})
     save(DIR/"pilot5.json",a)
     write("pilot5-tables.md",tables(a))
     write("pilot5-curves.csv",csv_text(a))
