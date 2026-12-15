@@ -1,6 +1,16 @@
 # Development roadmap
 
-## Current decision after Pilot 4
+## Current decision after Pilot 5
+
+The [fifth study](../reports/pilot5.md) isolated a systematic transfer error. More responses reinforced the wrong label for Qwen500. The next decision is whether a detector preserves exact recall on every source under changes in task domain and environment.
+
+1. Build an independent replication matrix. Sample multiple instruction families, hold out complete programming, data transformation and prose task families, randomize collection days and use identical source weights in two serving frameworks wherever possible. Record tokenizer, precision, template, sampler and generation configuration separately. Keep replacement-wrapper and natural deployment estimates separate.
+2. Target Qwen500 versus Coder500, Qwen1500 versus Coder1500 and the earlier cross-size pair together. Compare a full Qwen-family scorer and soft expert mixture against neutral character logistic. Test set attention at 16 and 32 slots. Retain normalized and raw views. Measure losses on unambiguous sources before accepting a gain. Treat the post hoc arithmetic and edge-case margin findings as hypotheses.
+3. Promote the verified 7B checkpoint to a known class only in a new version. Add a matched 7B general model and unrelated larger models. Reserve different unseen siblings and whole unseen families. Cross documented reasoning settings on each supported model. Prefer independently verified weights, private offline inference and authorized no-charge accelerators. Never recycle an exposed unknown as a fresh unknown.
+4. Calibrate with independent deployment groups. Compare energy, distance and conformal rejection against maximum probability. Lock a minimum per-source recall and maximum false acceptance with uncertainty bounds before collecting. With zero false accepts, at least 59 independent unknown units are needed for a one-sided 95% upper bound under 5% under the binomial model. Repeated tasks for one checkpoint cannot substitute for independent unknown deployments. Simulate clustered power and sample sizes from an independent screen for all primary endpoints.
+5. Keep the final evaluation inaccessible. The completed grid does not warrant further automatic search. Require a new reviewed protocol before optimizing across multiple factors. Collect a fresh replication for any proposed change.
+
+## Historical decision after Pilot 4
 
 The [eight-target study](../reports/pilot4.md) supports pooling answers inside a known deployment setting. Keep search off until a separate integrity study passes. Preserve the sealed test. The following steps are proposals.
 

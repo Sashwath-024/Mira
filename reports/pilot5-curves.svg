@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 610" width="1080" height="610">
+<title>Transfer under matched training budgets, eight-way top-1</title>
+<rect width="1080" height="610" fill="#f8fafb"/><g font-family="Segoe UI,Arial,sans-serif" fill="#163045">
+<text x="40" y="42" font-size="15" font-weight="700" text-anchor="start">MIRA   /   05     •     HELD COMPOSITIONS</text>
+<text x="40" y="87" font-size="32" font-weight="700" text-anchor="start">Can the detector transfer to a new instruction?</text>
+<text x="40" y="120" font-size="17" font-weight="400" text-anchor="start">Exact deployment accuracy    ·    8 candidates    ·    equal training slots    ·    12.5% uniform chance</text>
+<path d="M40 155 L72 155" stroke="#525e9b" stroke-width="4"/>
+<text x="82" y="160" font-size="16" font-weight="600" text-anchor="start">Neutral repeats</text>
+<path d="M250 155 L282 155" stroke="#008278" stroke-width="4"/>
+<text x="292" y="160" font-size="16" font-weight="600" text-anchor="start">Instruction augmentation</text>
+<text x="66" y="212" font-size="19" font-weight="600" text-anchor="start">Base instruction</text>
+<path d="M78 478.0 L350 478.0" stroke="#d7e0e9" stroke-width="1"/>
+<text x="69" y="482.0" font-size="12" font-weight="400" text-anchor="end">0%</text>
+<path d="M78 418.5 L350 418.5" stroke="#d7e0e9" stroke-width="1"/>
+<text x="69" y="422.5" font-size="12" font-weight="400" text-anchor="end">25%</text>
+<path d="M78 359.0 L350 359.0" stroke="#d7e0e9" stroke-width="1"/>
+<text x="69" y="363.0" font-size="12" font-weight="400" text-anchor="end">50%</text>
+<path d="M78 299.5 L350 299.5" stroke="#d7e0e9" stroke-width="1"/>
+<text x="69" y="303.5" font-size="12" font-weight="400" text-anchor="end">75%</text>
+<path d="M78 240.0 L350 240.0" stroke="#d7e0e9" stroke-width="1"/>
+<text x="69" y="244.0" font-size="12" font-weight="400" text-anchor="end">100%</text>
+<text x="78.0" y="503" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="116.8" y="503" font-size="14" font-weight="400" text-anchor="middle">2</text>
+<text x="155.6" y="503" font-size="14" font-weight="400" text-anchor="middle">4</text>
+<text x="194.39999999999998" y="503" font-size="14" font-weight="400" text-anchor="middle">8</text>
+<text x="233.2" y="503" font-size="14" font-weight="400" text-anchor="middle">16</text>
+<text x="272.0" y="503" font-size="14" font-weight="400" text-anchor="middle">24</text>
+<text x="310.79999999999995" y="503" font-size="14" font-weight="400" text-anchor="middle">32</text>
+<text x="349.59999999999997" y="503" font-size="14" font-weight="400" text-anchor="middle">64</text>
+<path d="M78.0 359.0 L116.8 321.8125" stroke="#525e9b" stroke-width="3"/>
+<path d="M116.8 321.8125 L155.6 279.66666666666663" stroke="#525e9b" stroke-width="3"/>
+<path d="M155.6 279.66666666666663 L194.39999999999998 248.67708333333334" stroke="#525e9b" stroke-width="3"/>
+<path d="M194.39999999999998 248.67708333333334 L233.2 242.47916666666666" stroke="#525e9b" stroke-width="3"/>
+<path d="M233.2 242.47916666666666 L272.0 243.71875" stroke="#525e9b" stroke-width="3"/>
+<path d="M272.0 243.71875 L310.79999999999995 240.0" stroke="#525e9b" stroke-width="3"/>
+<path d="M310.79999999999995 240.0 L349.59999999999997 240.0" stroke="#525e9b" stroke-width="3"/>
+<circle cx="78.0" cy="359.0" r="4" fill="#525e9b"><title>50.0%</title></circle>
+<circle cx="116.8" cy="321.8125" r="4" fill="#525e9b"><title>65.6%</title></circle>
+<circle cx="155.6" cy="279.66666666666663" r="4" fill="#525e9b"><title>83.3%</title></circle>
+<circle cx="194.39999999999998" cy="248.67708333333334" r="4" fill="#525e9b"><title>96.4%</title></circle>
+<circle cx="233.2" cy="242.47916666666666" r="4" fill="#525e9b"><title>99.0%</title></circle>
+<circle cx="272.0" cy="243.71875" r="4" fill="#525e9b"><title>98.4%</title></circle>
+<circle cx="310.79999999999995" cy="240.0" r="4" fill="#525e9b"><title>100.0%</title></circle>
+<circle cx="349.59999999999997" cy="240.0" r="4" fill="#525e9b"><title>100.0%</title></circle>
+<path d="M78.0 366.4375 L116.8 335.44791666666663" stroke="#008278" stroke-width="3"/>
+<path d="M116.8 335.44791666666663 L155.6 290.82291666666663" stroke="#008278" stroke-width="3"/>
+<path d="M155.6 290.82291666666663 L194.39999999999998 257.35416666666663" stroke="#008278" stroke-width="3"/>
+<path d="M194.39999999999998 257.35416666666663 L233.2 257.35416666666663" stroke="#008278" stroke-width="3"/>
+<path d="M233.2 257.35416666666663 L272.0 251.15625" stroke="#008278" stroke-width="3"/>
+<path d="M272.0 251.15625 L310.79999999999995 244.95833333333334" stroke="#008278" stroke-width="3"/>
+<path d="M310.79999999999995 244.95833333333334 L349.59999999999997 240.0" stroke="#008278" stroke-width="3"/>
+<circle cx="78.0" cy="366.4375" r="4" fill="#008278"><title>46.9%</title></circle>
+<circle cx="116.8" cy="335.44791666666663" r="4" fill="#008278"><title>59.9%</title></circle>
+<circle cx="155.6" cy="290.82291666666663" r="4" fill="#008278"><title>78.6%</title></circle>
+<circle cx="194.39999999999998" cy="257.35416666666663" r="4" fill="#008278"><title>92.7%</title></circle>
+<circle cx="233.2" cy="257.35416666666663" r="4" fill="#008278"><title>92.7%</title></circle>
+<circle cx="272.0" cy="251.15625" r="4" fill="#008278"><title>95.3%</title></circle>
+<circle cx="310.79999999999995" cy="244.95833333333334" r="4" fill="#008278"><title>97.9%</title></circle>
+<circle cx="349.59999999999997" cy="240.0" r="4" fill="#008278"><title>100.0%</title></circle>
+<text x="403" y="212" font-size="19" font-weight="600" text-anchor="start">Terse instruction</text>
+<path d="M415 478.0 L687 478.0" stroke="#d7e0e9" stroke-width="1"/>
+<text x="406" y="482.0" font-size="12" font-weight="400" text-anchor="end">0%</text>
+<path d="M415 418.5 L687 418.5" stroke="#d7e0e9" stroke-width="1"/>
+<text x="406" y="422.5" font-size="12" font-weight="400" text-anchor="end">25%</text>
+<path d="M415 359.0 L687 359.0" stroke="#d7e0e9" stroke-width="1"/>
+<text x="406" y="363.0" font-size="12" font-weight="400" text-anchor="end">50%</text>
+<path d="M415 299.5 L687 299.5" stroke="#d7e0e9" stroke-width="1"/>
+<text x="406" y="303.5" font-size="12" font-weight="400" text-anchor="end">75%</text>
+<path d="M415 240.0 L687 240.0" stroke="#d7e0e9" stroke-width="1"/>
+<text x="406" y="244.0" font-size="12" font-weight="400" text-anchor="end">100%</text>
+<text x="415.0" y="503" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="453.8" y="503" font-size="14" font-weight="400" text-anchor="middle">2</text>
+<text x="492.6" y="503" font-size="14" font-weight="400" text-anchor="middle">4</text>
+<text x="531.4" y="503" font-size="14" font-weight="400" text-anchor="middle">8</text>
+<text x="570.2" y="503" font-size="14" font-weight="400" text-anchor="middle">16</text>
+<text x="609.0" y="503" font-size="14" font-weight="400" text-anchor="middle">24</text>
+<text x="647.8" y="503" font-size="14" font-weight="400" text-anchor="middle">32</text>
+<text x="686.5999999999999" y="503" font-size="14" font-weight="400" text-anchor="middle">64</text>
+<path d="M415.0 397.4270833333333 L453.8 381.3125" stroke="#525e9b" stroke-width="3"/>
+<path d="M453.8 381.3125 L492.6 356.52083333333337" stroke="#525e9b" stroke-width="3"/>
+<path d="M492.6 356.52083333333337 L531.4 330.48958333333337" stroke="#525e9b" stroke-width="3"/>
+<path d="M531.4 330.48958333333337 L570.2 329.25" stroke="#525e9b" stroke-width="3"/>
+<path d="M570.2 329.25 L609.0 340.40625" stroke="#525e9b" stroke-width="3"/>
+<path d="M609.0 340.40625 L647.8 324.29166666666663" stroke="#525e9b" stroke-width="3"/>
+<path d="M647.8 324.29166666666663 L686.5999999999999 339.16666666666663" stroke="#525e9b" stroke-width="3"/>
+<circle cx="415.0" cy="397.4270833333333" r="4" fill="#525e9b"><title>33.9%</title></circle>
+<circle cx="453.8" cy="381.3125" r="4" fill="#525e9b"><title>40.6%</title></circle>
+<circle cx="492.6" cy="356.52083333333337" r="4" fill="#525e9b"><title>51.0%</title></circle>
+<circle cx="531.4" cy="330.48958333333337" r="4" fill="#525e9b"><title>62.0%</title></circle>
+<circle cx="570.2" cy="329.25" r="4" fill="#525e9b"><title>62.5%</title></circle>
+<circle cx="609.0" cy="340.40625" r="4" fill="#525e9b"><title>57.8%</title></circle>
+<circle cx="647.8" cy="324.29166666666663" r="4" fill="#525e9b"><title>64.6%</title></circle>
+<circle cx="686.5999999999999" cy="339.16666666666663" r="4" fill="#525e9b"><title>58.3%</title></circle>
+<path d="M415.0 363.9583333333333 L453.8 339.16666666666663" stroke="#008278" stroke-width="3"/>
+<path d="M453.8 339.16666666666663 L492.6 304.45833333333337" stroke="#008278" stroke-width="3"/>
+<path d="M492.6 304.45833333333337 L531.4 274.70833333333337" stroke="#008278" stroke-width="3"/>
+<path d="M531.4 274.70833333333337 L570.2 259.83333333333337" stroke="#008278" stroke-width="3"/>
+<path d="M570.2 259.83333333333337 L609.0 254.875" stroke="#008278" stroke-width="3"/>
+<path d="M609.0 254.875 L647.8 254.875" stroke="#008278" stroke-width="3"/>
+<path d="M647.8 254.875 L686.5999999999999 249.91666666666666" stroke="#008278" stroke-width="3"/>
+<circle cx="415.0" cy="363.9583333333333" r="4" fill="#008278"><title>47.9%</title></circle>
+<circle cx="453.8" cy="339.16666666666663" r="4" fill="#008278"><title>58.3%</title></circle>
+<circle cx="492.6" cy="304.45833333333337" r="4" fill="#008278"><title>72.9%</title></circle>
+<circle cx="531.4" cy="274.70833333333337" r="4" fill="#008278"><title>85.4%</title></circle>
+<circle cx="570.2" cy="259.83333333333337" r="4" fill="#008278"><title>91.7%</title></circle>
+<circle cx="609.0" cy="254.875" r="4" fill="#008278"><title>93.8%</title></circle>
+<circle cx="647.8" cy="254.875" r="4" fill="#008278"><title>93.8%</title></circle>
+<circle cx="686.5999999999999" cy="249.91666666666666" r="4" fill="#008278"><title>95.8%</title></circle>
+<text x="740" y="212" font-size="19" font-weight="600" text-anchor="start">Unseen instruction</text>
+<path d="M752 478.0 L1024 478.0" stroke="#d7e0e9" stroke-width="1"/>
+<text x="743" y="482.0" font-size="12" font-weight="400" text-anchor="end">0%</text>
+<path d="M752 418.5 L1024 418.5" stroke="#d7e0e9" stroke-width="1"/>
+<text x="743" y="422.5" font-size="12" font-weight="400" text-anchor="end">25%</text>
+<path d="M752 359.0 L1024 359.0" stroke="#d7e0e9" stroke-width="1"/>
+<text x="743" y="363.0" font-size="12" font-weight="400" text-anchor="end">50%</text>
+<path d="M752 299.5 L1024 299.5" stroke="#d7e0e9" stroke-width="1"/>
+<text x="743" y="303.5" font-size="12" font-weight="400" text-anchor="end">75%</text>
+<path d="M752 240.0 L1024 240.0" stroke="#d7e0e9" stroke-width="1"/>
+<text x="743" y="244.0" font-size="12" font-weight="400" text-anchor="end">100%</text>
+<text x="752.0" y="503" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="790.8" y="503" font-size="14" font-weight="400" text-anchor="middle">2</text>
+<text x="829.6" y="503" font-size="14" font-weight="400" text-anchor="middle">4</text>
+<text x="868.4" y="503" font-size="14" font-weight="400" text-anchor="middle">8</text>
+<text x="907.2" y="503" font-size="14" font-weight="400" text-anchor="middle">16</text>
+<text x="946.0" y="503" font-size="14" font-weight="400" text-anchor="middle">24</text>
+<text x="984.8" y="503" font-size="14" font-weight="400" text-anchor="middle">32</text>
+<text x="1023.5999999999999" y="503" font-size="14" font-weight="400" text-anchor="middle">64</text>
+<path d="M752.0 376.3541666666667 L790.8 350.32291666666663" stroke="#525e9b" stroke-width="3"/>
+<path d="M790.8 350.32291666666663 L829.6 320.57291666666663" stroke="#525e9b" stroke-width="3"/>
+<path d="M829.6 320.57291666666663 L868.4 283.38541666666663" stroke="#525e9b" stroke-width="3"/>
+<path d="M868.4 283.38541666666663 L907.2 282.14583333333337" stroke="#525e9b" stroke-width="3"/>
+<path d="M907.2 282.14583333333337 L946.0 273.46875" stroke="#525e9b" stroke-width="3"/>
+<path d="M946.0 273.46875 L984.8 274.70833333333337" stroke="#525e9b" stroke-width="3"/>
+<path d="M984.8 274.70833333333337 L1023.5999999999999 269.75" stroke="#525e9b" stroke-width="3"/>
+<circle cx="752.0" cy="376.3541666666667" r="4" fill="#525e9b"><title>42.7%</title></circle>
+<circle cx="790.8" cy="350.32291666666663" r="4" fill="#525e9b"><title>53.6%</title></circle>
+<circle cx="829.6" cy="320.57291666666663" r="4" fill="#525e9b"><title>66.1%</title></circle>
+<circle cx="868.4" cy="283.38541666666663" r="4" fill="#525e9b"><title>81.8%</title></circle>
+<circle cx="907.2" cy="282.14583333333337" r="4" fill="#525e9b"><title>82.3%</title></circle>
+<circle cx="946.0" cy="273.46875" r="4" fill="#525e9b"><title>85.9%</title></circle>
+<circle cx="984.8" cy="274.70833333333337" r="4" fill="#525e9b"><title>85.4%</title></circle>
+<circle cx="1023.5999999999999" cy="269.75" r="4" fill="#525e9b"><title>87.5%</title></circle>
+<path d="M752.0 366.4375 L790.8 362.71875" stroke="#008278" stroke-width="3"/>
+<path d="M790.8 362.71875 L829.6 318.09375" stroke="#008278" stroke-width="3"/>
+<path d="M829.6 318.09375 L868.4 292.0625" stroke="#008278" stroke-width="3"/>
+<path d="M868.4 292.0625 L907.2 279.66666666666663" stroke="#008278" stroke-width="3"/>
+<path d="M907.2 279.66666666666663 L946.0 273.46875" stroke="#008278" stroke-width="3"/>
+<path d="M946.0 273.46875 L984.8 269.75" stroke="#008278" stroke-width="3"/>
+<path d="M984.8 269.75 L1023.5999999999999 269.75" stroke="#008278" stroke-width="3"/>
+<circle cx="752.0" cy="366.4375" r="4" fill="#008278"><title>46.9%</title></circle>
+<circle cx="790.8" cy="362.71875" r="4" fill="#008278"><title>48.4%</title></circle>
+<circle cx="829.6" cy="318.09375" r="4" fill="#008278"><title>67.2%</title></circle>
+<circle cx="868.4" cy="292.0625" r="4" fill="#008278"><title>78.1%</title></circle>
+<circle cx="907.2" cy="279.66666666666663" r="4" fill="#008278"><title>83.3%</title></circle>
+<circle cx="946.0" cy="273.46875" r="4" fill="#008278"><title>85.9%</title></circle>
+<circle cx="984.8" cy="269.75" r="4" fill="#008278"><title>87.5%</title></circle>
+<circle cx="1023.5999999999999" cy="269.75" r="4" fill="#008278"><title>87.5%</title></circle>
+<text x="540" y="543" font-size="16" font-weight="600" text-anchor="middle">Scheduled responses per episode   ·   discrete budgets</text>
+<text x="40" y="583" font-size="14" font-weight="400" text-anchor="start">24 panels at eight slots. Longer budgets pool disjoint panels, leaving only three groups at 64. Descriptive beyond the primary endpoint.</text>
+</g></svg>

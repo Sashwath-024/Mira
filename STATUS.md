@@ -1,6 +1,12 @@
 # MIRA status • 15 December 2026
 
-## Current milestone • Pilot 4 complete
+## Current milestone • Pilot 5 complete
+
+The [remediation screen](reports/pilot5-remediation.md) and fresh completion checks passed. Eight known deployments, a separate 7B sibling and a held-family rejection study. The primary unseen-instruction comparison at eight responses favored neutral repeats 157/192 over instruction augmentation 150/192. Augmentation helped on the specific terse instruction seen in training. The augmented classifier missed Qwen500 in all 24 unseen episodes. Unknown family false acceptance was 19/48. Do not promote any model or threshold to deployment.
+
+The five-weight search completed 25 comparisons with no qualifying improvement. No additional search authorized by these results. The sealed test remains untouched. Zero service spending. Both fits and unknown replays matched. Read the [study](reports/pilot5.md), [tables](reports/pilot5-tables.md), [reproduction guide](docs/pilot5.md), [research assessment](research/pilot5-literature.md) and [roadmap](docs/roadmap.md). Private archive data/MIRA-DB-pilot5-v1-a371f932be56.zip.
+
+## Historical milestone • Pilot 4 complete
 
 Eight verified deployments, 16 held panels, 128 development episodes, 5,440 scheduled answers, 5,650 attempts. At 32 slots fusion reached 109/128 and the ensemble 111/128. At eight slots candidate-specific selection trailed fixed 80 to 84. Both prespecified Holm p-values were .906. Nine of 19 fusion errors confused Qwen500 and Coder1500. The system instruction shift sharply reduced accuracy. LFM350 native and seven plain strata failed the completion gate. Keep search disabled, the final test sealed and all raw artifacts private. Zero spend. No novelty claim.
 

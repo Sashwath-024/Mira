@@ -4,6 +4,8 @@ Focused review of active and passive model identification, perturbation, version
 
 The [Pilot 4 addendum](pilot4-literature.md) covers active sequential testing, typographic attribution, system prompts and correspondence-based verification.
 
+The [Pilot 5 addendum](pilot5-literature.md) covers runtime attribution, fine-grained transfer, attention, calibration and access to larger models.
+
 ## Closest comparisons
 
 | Work and source | Design, evidence and budget | Boundary and comparison |

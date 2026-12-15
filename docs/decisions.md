@@ -25,3 +25,9 @@ Dec 14, 2026. Original decisions 001–004 are preserved in the baseline Git his
 015. Pilot 4 expanded to eight exact deployments and retained all attempted episodes. Candidate selection missed both eight-slot contrasts. Keep the fixed schedule as a reference. Treat the 24-slot advantage, cross-size confusion and two-decision ensemble lead as exploratory. Retain formatting as a component subject to wrapper controls. Recheck calibration and conditional coverage before use.
 
 016. Disable the two planned weight variations because eight source-condition strata missed the quality threshold. The scratch byte CNN was included as locked, with an additional descriptive MLP. No trial changed the primary scoring rule. Preserve prior study files and the new data privately. No second framework replication or unrestricted optimization was authorized by these results.
+
+017. Pilot 5 replaced raw transcript completion with native turn framing and used a single allowance. The engineering and fresh screens passed. Keep the earlier failures and all capped slots in scope. Restrict the Transformers precision bridge to separate diagnostic evidence.
+
+018. Retain neutral character logistic as a comparison baseline. The bounded five-weight grid found no improvement. Terse augmentation transferred negatively in the primary eight-response comparison. No neural or hierarchical promotion. Explicitly report zero recall on a target even when pooled accuracy looks competitive.
+
+019. Reject maximum probability as sufficient evidence of an unknown deployment. Distinguish withholding a larger sibling from withholding a whole family. Keep the original 7B unknown results frozen, with no reuse as independent evaluation after learning its signature.
