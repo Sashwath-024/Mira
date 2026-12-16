@@ -132,10 +132,13 @@ def export(names):
     paths=[direct(ROOT/"runs"/name) for name in names]
     r=file(paths[0]/"results.json")
     ensure(r==file(paths[1]/"results.json") and r["dataset"]==file(REPORT)["sha256"],"reproduction")
+    ensure(r["quality_pass"]==file(REPORT)["passed"] and r["labels"]==LABELS,"audit mismatch")
+    artifacts={"decisions.npz","linear.npz"}|{f"net-{flag}-{seed}.safetensors" for flag in (0,1) for seed in (17,43,91)}
+    ensure(set(r["hashes"])==artifacts,"artifact list")
     for folder in paths:
         ensure(file(folder/"training.json")["status"]=="complete","failed run")
         for f,h in r["hashes"].items():
-            ensure(re.fullmatch("[a-z0-9.-]+",f) and digest(folder/f)==h,"artifact drift")
+            ensure(re.fullmatch("[a-z0-9.-]+",f) and digest(direct(folder/f))==h,"artifact drift")
         with np.load(folder/"decisions.npz",allow_pickle=False) as data:
             for e,curves in r["scenarios"].items():
                 for n,block in curves.items():
