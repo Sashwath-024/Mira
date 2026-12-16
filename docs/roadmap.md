@@ -1,5 +1,15 @@
 # Development roadmap
 
+## Next decision after Pilot 6 • 17 December 2026
+
+The [locked challenger](../reports/pilot6.md) failed. Preserve its results and keep optimization off. The next study must address previously unseen models being routed into LFM350 with high confidence. No further broad search is warranted by these data.
+
+1. Reproduce Danube completion on disposable prompts before scaling. Check the prompt template, output boundary and length distribution on repair, code and JSON. Keep one allowance and an empirical ≥95% screen in all conditions. Preserve the failed historical group.
+2. Investigate how LFM350 becomes the dominant false match. Compare known and exposed unknown margins by answer length, incomplete status, programming versus prose and template. Measure whether a class intercept, boilerplate or shared formatting can explain the concentration. Use the two exposed unknowns only for development. Require separate, untouched unknown families, sibling revisions and time windows for confirmation.
+3. Calibrate novelty separately from closed-set confidence. Compare class-conditional distance and density using distinct known and unknown validation sources. Evaluate at frozen known coverage and precommit maximum false acceptance on each new family. No post hoc sign change for energy. Keep all false accepts and true abstentions in the accounting.
+4. For identification accuracy, isolate the selected-order raw classifier from the rejected reweighting. Require paired evidence against both global diagnostic ordering and conventional adaptive selection on fresh task families, multiple instructions and dates. Power using independent families, sessions and task clusters. Protect per-source recall as well as the mean.
+5. Continue the [frontier program](frontier-plan.md) with unfiltered matched reference answers and verified snapshots. Quarantine [NVIDIA intake v1](../reports/frontier-intake.md). Keep the sealed benchmark inaccessible and zero spend. Admission and promotion require a new independent review.
+
 ## Frontier program • 16 December 2026
 
 Follow the [frontier phase plan](frontier-plan.md). Run frontier identity and access review alongside the locked [Pilot 6 study](../research/pilot6-protocol.md). Measure coverage of the dated candidate universe separately from accuracy on admitted models. Use [worst-source performance](../reports/pilot5-robustness-floor.csv) and calibrated rejection to decide which candidates can advance. Keep all prior studies intact.

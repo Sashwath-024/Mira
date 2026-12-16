@@ -3,9 +3,11 @@
 
 Adaptive Black-Box Identification of Large Language Models Using Behavioural Fingerprinting
 
-**Frontier program** • [Phase plan and decision gates](docs/frontier-plan.md) | [Candidate review queue](catalogue/frontier-review-2026-12-16.csv) | [Robustness scorecard](reports/pilot5-robustness-floor.csv). Pilot 6 has a [prospective lock](research/pilot6-protocol.md). Pilot 5 remains the latest completed study.
+**Frontier program** • [Phase plan and decision gates](docs/frontier-plan.md) | [Candidate review queue](catalogue/frontier-review-2026-12-16.csv) | [First separate acquisition](reports/frontier-intake.md).
 
-**Latest milestone** • [Pilot 5 instruction transfer and rejection](reports/pilot5.md) | [Accuracy curves](reports/pilot5-curves.svg) | [Tables](reports/pilot5-tables.md) | [Reproduce Pilot 5](docs/pilot5.md).
+**Latest milestone** • [Pilot 6 decision](reports/pilot6.md) | [Per-model recall](reports/pilot6-recall.svg) | [Tables](reports/pilot6-tables.md) | [Reproduce Pilot 6](docs/pilot6.md).
+
+Previous milestone • [Pilot 5 instruction transfer and rejection](reports/pilot5.md) | [Accuracy curves](reports/pilot5-curves.svg) | [Tables](reports/pilot5-tables.md) | [Reproduce Pilot 5](docs/pilot5.md).
 
 Previous milestone • [Pilot 4 results](reports/pilot4.md) | [Interaction curves](reports/pilot4-curves.svg) | [Comparisons](reports/pilot4-tables.md) | [Reproduce Pilot 4](docs/pilot4.md).
 

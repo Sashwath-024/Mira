@@ -6,6 +6,8 @@ The [Pilot 4 addendum](pilot4-literature.md) covers active sequential testing, t
 
 The [Pilot 5 addendum](pilot5-literature.md) covers runtime attribution, fine-grained transfer, attention, calibration and access to larger models.
 
+The [Pilot 6 addendum](pilot6-literature.md) compares challenger selection, sequential identification and open-set recognition with the closest prior methods.
+
 ## Closest comparisons
 
 | Work and source | Design, evidence and budget | Boundary and comparison |

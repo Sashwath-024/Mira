@@ -33,6 +33,7 @@ $py = ".\.venv\Scripts\python.exe"
 & $py -m mira.pilot6.evaluate
 # Set $a and $b to the two run directory names printed by evaluate
 & $py -m mira.pilot6.export $a $b
+& $py -m mira.pilot6.sensitivity
 & $py -m mira.pilot6.package
 ```
 

@@ -33,3 +33,7 @@ Dec 14, 2026. Original decisions 001–004 are preserved in the baseline Git his
 019. Reject maximum probability as sufficient evidence of an unknown deployment. Distinguish withholding a larger sibling from withholding a whole family. Keep the original 7B unknown results frozen, with no reuse as independent evaluation after learning its signature.
 
 020. Frontier coverage is a dated inventory question, distinct from classifier accuracy. Maintain separate passive text, code, project and active benchmarks. Investigate reference-based enrollment with a flat control and explicit worst-cell and rejection gates. Review provider evidence in parallel with Pilot 6. Preserve its locked comparison without retroactive changes. See the [frontier plan](frontier-plan.md).
+
+021. Pilot 6 completed with a failed Danube gate. Qwen500 recall improved inconclusively and two targets regressed beyond the limit. Keep simple pooled scoring as the baseline. Do not promote the challenger. Its question selection and reweighting require separate treatment.
+
+022. LFM350 absorbed 39/40 forced predictions from each formerly unseen source under fixed scoring. Both holdouts are now development-only. Keep the new filtered gpt-oss-120b sample isolated, even from open-set testing. Freeze new unknown sources for independent confirmation.

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="620" viewBox="0 0 1120 620">
+<title>Eight-answer attribution by source, fixed versus challenger</title>
+<rect width="1120" height="620" fill="#fafbfc"/><g font-family="Segoe UI,Arial,sans-serif" fill="#152d3d">
+<text x="36" y="38" text-anchor="start" font-size="14" font-weight="700">MIRA    /    PILOT 06    •    BLIND INSTRUCTION</text>
+<text x="36" y="82" text-anchor="start" font-size="31" font-weight="700">Which deployments benefit from reconsideration?</text>
+<text x="36" y="112" text-anchor="start" font-size="17" font-weight="400">Exact recall   ·   40 decisions per deployment   ·   8 responses   ·   10 candidates</text>
+<text x="893" y="148" text-anchor="end" font-size="16" font-weight="600">Fixed</text>
+<text x="1060" y="148" text-anchor="end" font-size="16" font-weight="600">Challenge</text>
+<text x="203.0" y="148" text-anchor="middle" font-size="13" font-weight="400">0%</text>
+<path d="M203.0 158 V558" stroke="#d9e3e9"/>
+<text x="343.0" y="148" text-anchor="middle" font-size="13" font-weight="400">25%</text>
+<path d="M343.0 158 V558" stroke="#d9e3e9"/>
+<text x="483.0" y="148" text-anchor="middle" font-size="13" font-weight="400">50%</text>
+<path d="M483.0 158 V558" stroke="#d9e3e9"/>
+<text x="623.0" y="148" text-anchor="middle" font-size="13" font-weight="400">75%</text>
+<path d="M623.0 158 V558" stroke="#d9e3e9"/>
+<text x="763.0" y="148" text-anchor="middle" font-size="13" font-weight="400">100%</text>
+<path d="M763.0 158 V558" stroke="#d9e3e9"/>
+<text x="36" y="186" text-anchor="start" font-size="17" font-weight="400">Smol360</text>
+<rect x="203" y="171" width="560.0" height="8" rx="3" fill="#4561aa"/>
+<circle cx="823" cy="181" r="5" fill="#4561aa"/>
+<text x="893" y="186" text-anchor="end" font-size="16" font-weight="600">100.0%</text>
+<rect x="203" y="183" width="560.0" height="8" rx="3" fill="#008271"/>
+<circle cx="990" cy="181" r="5" fill="#008271"/>
+<text x="1060" y="186" text-anchor="end" font-size="16" font-weight="600">100.0%</text>
+<rect x="23" y="203" width="1064" height="37" rx="4" fill="#fff0d2"/>
+<text x="36" y="226" text-anchor="start" font-size="17" font-weight="600">Qwen500</text>
+<rect x="203" y="211" width="336.0" height="8" rx="3" fill="#4561aa"/>
+<circle cx="823" cy="221" r="5" fill="#4561aa"/>
+<text x="893" y="226" text-anchor="end" font-size="16" font-weight="600">60.0%</text>
+<rect x="203" y="223" width="406.0" height="8" rx="3" fill="#008271"/>
+<circle cx="990" cy="221" r="5" fill="#008271"/>
+<text x="1060" y="226" text-anchor="end" font-size="16" font-weight="600">72.5%</text>
+<text x="36" y="266" text-anchor="start" font-size="17" font-weight="400">Coder500</text>
+<rect x="203" y="251" width="504.0" height="8" rx="3" fill="#4561aa"/>
+<circle cx="823" cy="261" r="5" fill="#4561aa"/>
+<text x="893" y="266" text-anchor="end" font-size="16" font-weight="600">90.0%</text>
+<rect x="203" y="263" width="462.0" height="8" rx="3" fill="#008271"/>
+<circle cx="990" cy="261" r="5" fill="#008271"/>
+<text x="1060" y="266" text-anchor="end" font-size="16" font-weight="600">82.5%</text>
+<text x="36" y="306" text-anchor="start" font-size="17" font-weight="400">LFM350</text>
+<rect x="203" y="291" width="476.0" height="8" rx="3" fill="#4561aa"/>
+<circle cx="823" cy="301" r="5" fill="#4561aa"/>
+<text x="893" y="306" text-anchor="end" font-size="16" font-weight="600">85.0%</text>
+<rect x="203" y="303" width="462.0" height="8" rx="3" fill="#008271"/>
+<circle cx="990" cy="301" r="5" fill="#008271"/>
+<text x="1060" y="306" text-anchor="end" font-size="16" font-weight="600">82.5%</text>
+<text x="36" y="346" text-anchor="start" font-size="17" font-weight="400">LFM700</text>
+<rect x="203" y="331" width="504.0" height="8" rx="3" fill="#4561aa"/>
+<circle cx="823" cy="341" r="5" fill="#4561aa"/>
+<text x="893" y="346" text-anchor="end" font-size="16" font-weight="600">90.0%</text>
+<rect x="203" y="343" width="462.0" height="8" rx="3" fill="#008271"/>
+<circle cx="990" cy="341" r="5" fill="#008271"/>
+<text x="1060" y="346" text-anchor="end" font-size="16" font-weight="600">82.5%</text>
+<text x="36" y="386" text-anchor="start" font-size="17" font-weight="400">Qwen1500</text>
+<rect x="203" y="371" width="322.0" height="8" rx="3" fill="#4561aa"/>
+<circle cx="823" cy="381" r="5" fill="#4561aa"/>
+<text x="893" y="386" text-anchor="end" font-size="16" font-weight="600">57.5%</text>
+<rect x="203" y="383" width="350.0" height="8" rx="3" fill="#008271"/>
+<circle cx="990" cy="381" r="5" fill="#008271"/>
+<text x="1060" y="386" text-anchor="end" font-size="16" font-weight="600">62.5%</text>
+<text x="36" y="426" text-anchor="start" font-size="17" font-weight="400">Coder1500</text>
+<rect x="203" y="411" width="378.0" height="8" rx="3" fill="#4561aa"/>
+<circle cx="823" cy="421" r="5" fill="#4561aa"/>
+<text x="893" y="426" text-anchor="end" font-size="16" font-weight="600">67.5%</text>
+<rect x="203" y="423" width="420.0" height="8" rx="3" fill="#008271"/>
+<circle cx="990" cy="421" r="5" fill="#008271"/>
+<text x="1060" y="426" text-anchor="end" font-size="16" font-weight="600">75.0%</text>
+<text x="36" y="466" text-anchor="start" font-size="17" font-weight="400">Granite2B</text>
+<rect x="203" y="451" width="336.0" height="8" rx="3" fill="#4561aa"/>
+<circle cx="823" cy="461" r="5" fill="#4561aa"/>
+<text x="893" y="466" text-anchor="end" font-size="16" font-weight="600">60.0%</text>
+<rect x="203" y="463" width="378.0" height="8" rx="3" fill="#008271"/>
+<circle cx="990" cy="461" r="5" fill="#008271"/>
+<text x="1060" y="466" text-anchor="end" font-size="16" font-weight="600">67.5%</text>
+<text x="36" y="506" text-anchor="start" font-size="17" font-weight="400">Coder7B</text>
+<rect x="203" y="491" width="476.0" height="8" rx="3" fill="#4561aa"/>
+<circle cx="823" cy="501" r="5" fill="#4561aa"/>
+<text x="893" y="506" text-anchor="end" font-size="16" font-weight="600">85.0%</text>
+<rect x="203" y="503" width="462.0" height="8" rx="3" fill="#008271"/>
+<circle cx="990" cy="501" r="5" fill="#008271"/>
+<text x="1060" y="506" text-anchor="end" font-size="16" font-weight="600">82.5%</text>
+<text x="36" y="546" text-anchor="start" font-size="17" font-weight="400">Qwen7B</text>
+<rect x="203" y="531" width="406.0" height="8" rx="3" fill="#4561aa"/>
+<circle cx="823" cy="541" r="5" fill="#4561aa"/>
+<text x="893" y="546" text-anchor="end" font-size="16" font-weight="600">72.5%</text>
+<rect x="203" y="543" width="406.0" height="8" rx="3" fill="#008271"/>
+<circle cx="990" cy="541" r="5" fill="#008271"/>
+<text x="1060" y="546" text-anchor="end" font-size="16" font-weight="600">72.5%</text>
+<text x="36" y="596" text-anchor="start" font-size="15" font-weight="400">Highlighted row is the prespecified endpoint. Paired differences on the other nine sources are exploratory.</text>
+</g></svg>

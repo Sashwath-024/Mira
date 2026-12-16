@@ -1,12 +1,18 @@
-# MIRA status • 16 December 2026
+# MIRA status • 17 December 2026
 
-## Current direction • frontier identification
+## Latest completed milestone • Pilot 6
+
+The [sixth study](reports/pilot6.md) collected 14,000 scheduled slots plus 160 separate framework controls. Ten known deployments including the matched Qwen 7B pair and two previously unseen model lines. Qwen500 recall rose from 24/40 to 29/40, p=.125. Fixed achieved 307/400 overall and challenger 312/400. Danube completed only 376/400. The quality, source regression, statistical and confidence gates failed. The locked policy is rejected for promotion. No search, paid calls, publication or sealed access. Both fits reproduced. Independent review confirmed the decision.
+
+Start with the [tables](reports/pilot6-tables.md), [reproduction guide](docs/pilot6.md) and [next experiment](docs/roadmap.md). The separate [frontier intake](reports/frontier-intake.md) retained 75 attributed high-effort gpt-oss-120b answers from NVIDIA for provenance review. No frontier label admitted. No proprietary inference. Private archive data/MIRA-DB-pilot6-v1-47ca6f0d524c.zip.
+
+## Historical planning review • 16 December
 
 The [phase plan](docs/frontier-plan.md) covers verified frontier data, active and passive identification, robust representation learning, rejection and independent confirmation. [Pilot 6](research/pilot6-protocol.md) was locked at f19793c. At the planning review downloads were partial and no Pilot 6 response collection was present. The plan preserves the protocol. Zero financial expenditure remains authorized.
 
 The [review queue](catalogue/frontier-review-2026-12-16.csv) has 76 historical configuration leads and a separate DeepSeek alias update. All are on hold for admission. The [Pilot 5 scorecard](reports/pilot5-robustness-floor.csv) reports the mean, worst environment and worst individual model-condition recall. These are retrospective comparisons. No frontier-wide accuracy has been demonstrated.
 
-## Latest completed milestone • Pilot 5
+## Historical milestone • Pilot 5
 
 The [remediation screen](reports/pilot5-remediation.md) and fresh completion checks passed. Eight known deployments, a separate 7B sibling and a held-family rejection study. The primary unseen-instruction comparison at eight responses favored neutral repeats 157/192 over instruction augmentation 150/192. Augmentation helped on the specific terse instruction seen in training. The augmented classifier missed Qwen500 in all 24 unseen episodes. Unknown family false acceptance was 19/48. Do not promote any model or threshold to deployment.
 
