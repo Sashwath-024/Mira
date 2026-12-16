@@ -1,0 +1,78 @@
+lead_id,organization,candidate_label,effort_lead,historical_label,id_lead,next_review,evidence,collection_status,reference
+hist-001,anthropic,Claude Fable 5.2,Max,Claude Fable 5.2 (Max),claude-fable-5-2,verify direct access,historical only,hold,https://platform.claude.com/docs/en/models/overview
+hist-002,openai,GPT-6.3 Astra,Max,GPT-6.3 Astra (Max),gpt-6.3-astra,verify direct access,historical only,hold,https://developers.openai.com/api/docs/models
+hist-003,anthropic,Claude Opus 5.5,Max,Claude Opus 5.5 (Max),claude-opus-5-5,verify direct access,historical only,hold,https://platform.claude.com/docs/en/models/overview
+hist-004,google,Gemini 4 Neon,xHigh,Gemini 4 Neon (xHigh),gemini-4-neon,verify direct access,historical only,hold,https://aistudio.google.com/docs/models
+hist-005,google,Gemini 4 Carbon,High,Gemini 4 Carbon (High),gemini-4-carbon,verify direct access,historical only,hold,https://aistudio.google.com/docs/models
+hist-006,anthropic,Claude Opus 5.5,High,Claude Opus 5.5 (High),claude-opus-5-5,verify direct access,historical only,hold,https://platform.claude.com/docs/en/models/overview
+hist-007,anthropic,Claude Fable 5.1,Max,Claude Fable 5.1 (Max),claude-fable-5-1,verify direct access,historical only,hold,https://platform.claude.com/docs/en/models/overview
+hist-008,anthropic,Claude Sonnet 5.5,Max,Claude Sonnet 5.5 (Max),claude-sonnet-5-5,verify direct access,historical only,hold,https://platform.claude.com/docs/en/models/overview
+hist-009,google,Gemini 4 Hydrogen,xHigh,Gemini 4 Hydrogen (xHigh),gemini-4-hydrogen,verify free lead,historical only,hold,https://aistudio.google.com/docs/models
+hist-010,openai,GPT-6 Astra,Max,GPT-6 Astra (Max),gpt-6-astra,verify direct access,historical only,hold,https://developers.openai.com/api/docs/models
+hist-011,openai,GPT-6.1 Terra,Max,GPT-6.1 Terra (Max),gpt-6.1-terra,verify direct access,historical only,hold,https://developers.openai.com/api/docs/models
+hist-012,openai,GPT-6.1 Sol,Max,GPT-6.1 Sol (Max),gpt-6.1-sol,verify direct access,historical only,hold,https://developers.openai.com/api/docs/models
+hist-013,openai,GPT-6.2 Astra,Max,GPT-6.2 Astra (Max),gpt-6.2-astra,verify direct access,historical only,hold,https://developers.openai.com/api/docs/models
+hist-014,google,Gemini 4 Argon,High,Gemini 4 Argon (High),,resolve identity,historical only,hold,https://aistudio.google.com/docs/models
+hist-015,anthropic,Claude Sonnet 5.5,High,Claude Sonnet 5.5 (High),claude-sonnet-5-5,verify direct access,historical only,hold,https://platform.claude.com/docs/en/models/overview
+hist-016,meta,Muse Wonder Full,Max,Muse Wonder Full (Max),,resolve identity,historical only,hold,
+hist-017,anthropic,Claude Opus 5,Max,Claude Opus 5 (Max),claude-opus-5,verify direct access,historical only,hold,https://platform.claude.com/docs/en/models/overview
+hist-018,openai,GPT-6.1 Sol,Medium,GPT-6.1 Sol (Medium),gpt-6.1-sol,verify direct access,historical only,hold,https://developers.openai.com/api/docs/models
+hist-019,minimax,MiniMax-M4,,MiniMax-M4,,resolve identity,historical only,hold,
+hist-020,openai,GPT-6 Sol,Max,GPT-6 Sol (Max),gpt-6-sol,verify direct access,historical only,hold,https://developers.openai.com/api/docs/models
+hist-021,anthropic,Claude Fable 5,High,Claude Fable 5 (High),claude-fable-5,verify direct access,historical only,hold,https://platform.claude.com/docs/en/models/overview
+hist-022,openai,GPT-6.2 Sol,Max,GPT-6.2 Sol (Max),gpt-6.2-sol,verify direct access,historical only,hold,https://developers.openai.com/api/docs/models
+hist-023,openai,GPT-6.1 Terra,Medium,GPT-6.1 Terra (Medium),gpt-6.1-terra,verify direct access,historical only,hold,https://developers.openai.com/api/docs/models
+hist-024,tencent,Hy4,,Hy4,,verify weight provenance,historical only,hold,
+hist-025,alibaba,Qwen4-Max,xHigh,Qwen4-Max (xHigh),,resolve identity,historical only,hold,https://www.alibabacloud.com/help/en/model-studio/models
+hist-026,moonshot,Kimi K3.1 Pro,Max,Kimi K3.1 Pro (Max),,verify weight provenance,historical only,hold,
+hist-027,openai,GPT-5.6 Sol,xHigh,GPT-5.6 Sol (xHigh),gpt-5.6-sol,verify direct access,historical only,hold,https://developers.openai.com/api/docs/models
+hist-028,google,Gemini 3.8 Flash,High,Gemini 3.8 Flash (High),gemini-3.8-flash,verify free lead,historical only,hold,https://aistudio.google.com/docs/models
+hist-029,xai,Grok 4.7,xHigh,Grok 4.7 (xHigh),grok-4.7,verify direct access,historical only,hold,https://docs.grok.com/developers/models
+hist-030,meta,Muse Ember 1.1,Max,Muse Ember 1.1 (Max),,verify free lead,historical only,hold,
+hist-031,meta,Muse Wonder,Max,Muse Wonder (Max),muse-wonder-1.0,verify direct access,historical only,hold,
+hist-032,anthropic,Claude Sonnet 5,High,Claude Sonnet 5 (High),claude-sonnet-5,verify direct access,historical only,hold,https://platform.claude.com/docs/en/models/overview
+hist-033,meta,Muse Spark 1.3,Max,Muse Spark 1.3 (Max),muse-spark-1.3,verify direct access,historical only,hold,
+hist-034,zai,GLM-5.4,Max,GLM-5.4 (Max),,verify weight provenance,historical only,hold,
+hist-035,moonshot,Kimi K3,Max,Kimi K3 (Max),,verify weight provenance,historical only,hold,
+hist-036,xai,Grok 4.6,xHigh,Grok 4.6 (xHigh),grok-4.6,verify direct access,historical only,hold,https://docs.grok.com/developers/models
+hist-037,xiaomi,MiMo-V2.6-Pro,,MiMo-V2.6-Pro,,verify weight provenance,historical only,hold,
+hist-038,thinky,Inkling 2 Small,,Inkling 2 Small,,verify weight provenance,historical only,hold,
+hist-039,zai,GLM-5.3,Max,GLM-5.3 (Max),,verify weight provenance,historical only,hold,
+hist-040,anthropic,Claude Haiku 5.5,High,Claude Haiku 5.5 (High),claude-haiku-5-5,verify direct access,historical only,hold,https://platform.claude.com/docs/en/models/overview
+hist-041,deepseek,DeepSeek-V4.1-Flash-20261017,Max,DeepSeek-V4.1-Flash-20261017 (Max),deepseek-flash,alias conflict,historical only,hold,https://api-docs.deepseek.com/quick_start/pricing/
+hist-042,openai,GPT-6 Luna,Max,GPT-6 Luna (Max),gpt-6-luna,verify direct access,historical only,hold,https://developers.openai.com/api/docs/models
+hist-043,alibaba,Qwen3.8-Max,,Qwen3.8-Max,,resolve identity,historical only,hold,https://www.alibabacloud.com/help/en/model-studio/models
+hist-044,meta,Muse Ember,Max,Muse Ember (Max),muse-ember-1.0,verify direct access,historical only,hold,
+hist-045,zai,GLM-5.2,Max,GLM-5.2 (Max),,verify weight provenance,historical only,hold,
+hist-046,alibaba,Qwen4-35B-A3B,,Qwen4-35B-A3B,,verify weight provenance,historical only,hold,https://www.alibabacloud.com/help/en/model-studio/models
+hist-047,xiaomi,MiMo-V2.6-Flash,,MiMo-V2.6-Flash,,verify weight provenance,historical only,hold,
+hist-048,google,Gemini 3.7 Flash,High,Gemini 3.7 Flash (High),,resolve identity,historical only,hold,https://aistudio.google.com/docs/models
+hist-049,deepseek,DeepSeek-V4-Pro 20260813,High,"DeepSeek-V4-Pro (High, 20260813)",deepseek-v4-pro,verify weight provenance,historical only,hold,https://api-docs.deepseek.com/quick_start/pricing/
+hist-050,openai,GPT-5.6 Terra,xHigh,GPT-5.6 Terra (xHigh),gpt-5.6-terra,verify direct access,historical only,hold,https://developers.openai.com/api/docs/models
+hist-051,amazon,Ergo,,Ergo,,verify weight provenance,historical only,hold,
+hist-052,openai,GPT-6 Luna,Medium,GPT-6 Luna (Medium),gpt-6-luna,verify direct access,historical only,hold,https://developers.openai.com/api/docs/models
+hist-053,zai,GLM-5.3-Flash,,GLM-5.3-Flash,,verify weight provenance,historical only,hold,
+hist-054,minimax,MiniMax-M3.1-Flash,,MiniMax-M3.1-Flash,,verify weight provenance,historical only,hold,
+hist-055,stepfun,Step 5 Preview,,Step 5 Preview,,resolve identity,historical only,hold,
+hist-056,alibaba,Qwen3.8-Flash-Next,,Qwen3.8-Flash-Next,,verify weight provenance,historical only,hold,https://www.alibabacloud.com/help/en/model-studio/models
+hist-057,google,Gemini 3.1 Pro Preview,,Gemini 3.1 Pro Preview,gemini-3.1-pro-preview,verify direct access,historical only,hold,https://aistudio.google.com/docs/models
+hist-058,alibaba,Qwen3.8-27B,,Qwen3.8-27B,,verify weight provenance,historical only,hold,https://www.alibabacloud.com/help/en/model-studio/models
+hist-059,thinky,Inkling 2 Mini,,Inkling 2 Mini,,verify free lead,historical only,hold,
+hist-060,mistral,Mistral Large 4,,Mistral Large 4,mistral-large-4-0,verify weight provenance,historical only,hold,https://docs.mistral.ai/models
+hist-061,openai,GPT-6 Luna,Low,GPT-6 Luna (Low),gpt-6-luna,verify direct access,historical only,hold,https://developers.openai.com/api/docs/models
+hist-062,tencent,Hy3,,Hy3,,verify weight provenance,historical only,hold,
+hist-063,alibaba,Qwen3.7-Max,,Qwen3.7-Max,,resolve identity,historical only,hold,https://www.alibabacloud.com/help/en/model-studio/models
+hist-064,reflection,Beam 1.0 501B A23B,,Beam 1.0 501B A23B,,verify weight provenance,historical only,hold,
+hist-065,meta,Muse Spark 1.1,,Muse Spark 1.1,muse-spark-1.1,verify direct access,historical only,hold,
+hist-066,meta,Muse Spark 1.2,xHigh,Muse Spark 1.2 (xHigh),muse-spark-1.2,verify direct access,historical only,hold,
+hist-067,alibaba,Qwen3.7-Plus,,Qwen3.7-Plus,,resolve identity,historical only,hold,https://www.alibabacloud.com/help/en/model-studio/models
+hist-068,xiaomi,MiMo-V2.5-Pro,,MiMo-V2.5-Pro,,verify weight provenance,historical only,hold,
+hist-069,minimax,MiniMax-M3,,MiniMax-M3,,verify weight provenance,historical only,hold,
+hist-070,synlan,Spark-X2.6,,Spark-X2.6,,resolve identity,historical only,hold,
+hist-071,mistral,Mistral Medium 3.5,,Mistral Medium 3.5,mistral-medium-3-5,verify weight provenance,historical only,hold,https://docs.mistral.ai/models
+hist-072,nvidia,NVIDIA-Nemotron-3.5-Super-VL-120B-A12B,,NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4),,verify free lead,historical only,hold,
+hist-073,nvidia,Nemotron 3 Ultra,,Nemotron 3 Ultra,,verify free lead,historical only,hold,
+hist-074,thinky,Inkling-Small,,Inkling-Small,,verify weight provenance,historical only,hold,
+hist-075,thinky,Inkling,,Inkling,,verify weight provenance,historical only,hold,
+hist-076,upstage,Solar Pro 4,,Solar Pro 4,,resolve identity,historical only,hold,
+new-001,deepseek,DeepSeek-V4.1-Flash-1214,,,deepseek-flash,verify snapshot and terms,documented alias only,hold,https://api-docs.deepseek.com/quick_start/pricing/

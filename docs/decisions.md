@@ -31,3 +31,5 @@ Dec 14, 2026. Original decisions 001–004 are preserved in the baseline Git his
 018. Retain neutral character logistic as a comparison baseline. The bounded five-weight grid found no improvement. Terse augmentation transferred negatively in the primary eight-response comparison. No neural or hierarchical promotion. Explicitly report zero recall on a target even when pooled accuracy looks competitive.
 
 019. Reject maximum probability as sufficient evidence of an unknown deployment. Distinguish withholding a larger sibling from withholding a whole family. Keep the original 7B unknown results frozen, with no reuse as independent evaluation after learning its signature.
+
+020. Frontier coverage is a dated inventory question, distinct from classifier accuracy. Maintain separate passive text, code, project and active benchmarks. Investigate reference-based enrollment with a flat control and explicit worst-cell and rejection gates. Review provider evidence in parallel with Pilot 6. Preserve its locked comparison without retroactive changes. See the [frontier plan](frontier-plan.md).

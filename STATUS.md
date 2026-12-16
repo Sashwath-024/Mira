@@ -1,6 +1,12 @@
-# MIRA status • 15 December 2026
+# MIRA status • 16 December 2026
 
-## Current milestone • Pilot 5 complete
+## Current direction • frontier identification
+
+The [phase plan](docs/frontier-plan.md) covers verified frontier data, active and passive identification, robust representation learning, rejection and independent confirmation. [Pilot 6](research/pilot6-protocol.md) was locked at f19793c. At the planning review downloads were partial and no Pilot 6 response collection was present. The plan preserves the protocol. Zero financial expenditure remains authorized.
+
+The [review queue](catalogue/frontier-review-2026-12-16.csv) has 76 historical configuration leads and a separate DeepSeek alias update. All are on hold for admission. The [Pilot 5 scorecard](reports/pilot5-robustness-floor.csv) reports the mean, worst environment and worst individual model-condition recall. These are retrospective comparisons. No frontier-wide accuracy has been demonstrated.
+
+## Latest completed milestone • Pilot 5
 
 The [remediation screen](reports/pilot5-remediation.md) and fresh completion checks passed. Eight known deployments, a separate 7B sibling and a held-family rejection study. The primary unseen-instruction comparison at eight responses favored neutral repeats 157/192 over instruction augmentation 150/192. Augmentation helped on the specific terse instruction seen in training. The augmented classifier missed Qwen500 in all 24 unseen episodes. Unknown family false acceptance was 19/48. Do not promote any model or threshold to deployment.
 

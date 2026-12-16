@@ -1,6 +1,10 @@
 # Development roadmap
 
-## Current decision after Pilot 5
+## Frontier program • 16 December 2026
+
+Follow the [frontier phase plan](frontier-plan.md). Run frontier identity and access review alongside the locked [Pilot 6 study](../research/pilot6-protocol.md). Measure coverage of the dated candidate universe separately from accuracy on admitted models. Use [worst-source performance](../reports/pilot5-robustness-floor.csv) and calibrated rejection to decide which candidates can advance. Keep all prior studies intact.
+
+## Historical decision after Pilot 5
 
 The [fifth study](../reports/pilot5.md) isolated a systematic transfer error. More responses reinforced the wrong label for Qwen500. The next decision is whether a detector preserves exact recall on every source under changes in task domain and environment.
 
