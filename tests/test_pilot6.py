@@ -93,3 +93,39 @@ class Analysis6(unittest.TestCase):
         self.assertTrue(np.allclose(a,aggregate([row,np.zeros(10)],[0,2],t)))
         self.assertEqual(a.argmax(),9)
         self.assertEqual(group(np.tile(row,(40,1)),8).shape,(5,10))
+
+    def test_end_to_end_synthetic(self):
+        from types import SimpleNamespace
+        from tempfile import TemporaryDirectory
+        from pathlib import Path
+        from threadpoolctl import threadpool_limits
+        import numpy as np
+        import torch
+        import json
+        from mira.pilot6.models import Bank
+        from mira.pilot6.policy import learn
+        from mira.pilot6.evaluate import bundle,decisions
+        rng=np.random.default_rng(42)
+        def block(n,e,count=10):
+            y=np.tile(np.repeat(np.arange(count),10),n)
+            shape=(n,count,10)
+            return SimpleNamespace(ids=list(range(count)),panels=list(range(n)),env=e,y=y,
+                good=np.ones(len(y),bool),shape=shape,cost=np.ones(shape),
+                text=np.array(["Synthetic output "+str(i) for i in y],object),
+                embedding=np.eye(10)[y],kind=np.broadcast_to(np.arange(10),shape))
+        torch.set_num_threads(2)
+        with TemporaryDirectory() as tmp,threadpool_limits(1):
+            bank=Bank(block(16,"base"),block(16,"tight"),Path(tmp))
+            dev=block(8,"base")
+            tab=learn([(bank.raw(dev),dev.kind)]*2)
+            b=block(40,"blind")
+            z,orders,x=bundle(bank,b,tab)
+            t={n:{k:1. for k in values} for n,values in z.items()}
+            records={}
+            scores,stops=decisions(b,z,orders,x,t,tab,records,"blind")
+            self.assertEqual(scores[64]["methods"]["fixed"]["episodes"],50)
+            self.assertEqual(scores[8]["methods"]["fixed"]["accuracy"],1.)
+            self.assertEqual(stops["fixed"]["persistent"]["total"],400)
+            u=bundle(bank,block(40,"blind",2),tab)[0]
+            self.assertEqual(u[8]["challenge"].shape,(40,2,10))
+            json.dumps(scores)
