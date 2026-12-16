@@ -197,8 +197,10 @@ def run(folder):
     result["criteria"]={k:bool(v) for k,v in guard(result).items()}
     result["eligible_for_replication"]=all(result["criteria"].values())
     for mode in ("base","old","fold","cool","words"):
-        indices=[p-32 for p in tests[mode].panels]
-        result.setdefault("matched",{})[mode]={k:metrics(records[f"blind-8-{k}"][indices])["accuracy"] for k in METHODS}
+        reference="blind" if mode=="base" else "base"
+        indices=[tests[reference].panels.index(p) for p in tests[mode].panels]
+        result.setdefault("matched",{})[mode]=dict(reference=reference,accuracy={
+            k:metrics(records[f"{reference}-8-{k}"][indices])["accuracy"] for k in METHODS})
     np.savez_compressed(folder/"decisions.npz",**records)
     result["hashes"]={p.name:digest(p) for p in folder.iterdir() if p.suffix in (".npz",".safetensors")}
     save(folder/"results.json",result)
