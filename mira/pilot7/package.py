@@ -3,7 +3,8 @@ from hashlib import sha256
 import json
 from zipfile import ZipFile,ZipInfo,ZIP_DEFLATED
 from mira.storage import staging
-from .collect import ROOT,OUT,batch,schedule,file,save,design,ensure,direct,digest,REPAIR
+from .resume import design
+from .collect import ROOT,OUT,batch,schedule,file,save,ensure,direct,digest,REPAIR
 from .data import INDEX,QUALITY
 
 

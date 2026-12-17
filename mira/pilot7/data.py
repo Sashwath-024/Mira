@@ -4,7 +4,8 @@ from collections import Counter,defaultdict
 import numpy as np
 from mira.pilot6.data import IDENTITY as earlier
 from mira.pilot6.tasks import GRID as previous,WORDS
-from .collect import (ROOT,OUT,design,file,direct,digest,ensure,save,schedule,weight,SOURCES,
+from .resume import design
+from .collect import (ROOT,OUT,file,direct,digest,ensure,save,schedule,weight,SOURCES,
                       SIX,SHARDS,check,LABELS,batch,valid)
 from .tasks import GRID,KINDS,key,spec,mode,DEV,CAL,TEST
 
