@@ -1,0 +1,3 @@
+# Pilot 7 | Danube engineering gate
+
+17 December 2026. Engineering only. Reuse the pinned Danube source. Run 32 disposable tasks crossed with two conditions. Eight tasks each for Python writing, list repair, structured output and simple reasoning. Keep generation settings and seed fixed across treatments. Compare a two-role instruction at 512 tokens to a single user message explicitly combining both parts and a single 768-token allowance. Inspect actual rendered prompts. Report nonempty EOS without overflow and counts above 512. No retries within a slot or reuse of smoke answers. Require at least 31/32 in the new condition before using Danube as a development-only outlier. If it fails, omit Danube entirely from novelty training. Preserve all prior findings. Zero spend.
