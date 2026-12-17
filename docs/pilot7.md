@@ -30,6 +30,7 @@ $py = ".\.venv\Scripts\python.exe"
 & $py -m mira.pilot7.data
 & $py -m mira.pilot7.evaluate
 & $py -m mira.pilot7.export
+& $py -m mira.pilot7.transfer
 # Once per verified dataset, local creation only
 & $py -m mira.pilot7.package
 # Separate checks requiring the private intake snapshots

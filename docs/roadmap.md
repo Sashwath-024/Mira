@@ -1,5 +1,14 @@
 # Development roadmap
 
+## Next decision after Pilot 7 • 17 December 2026
+
+The [rejection and question study](../reports/pilot7.md) exposed a large transfer failure. Freeze these results. Treat all three unknowns as exposed going forward. No unrestricted tuning.
+
+1. On new development panels cross task bank, instruction placement and response format independently. Compare terse answers with bounded structured responses containing two or three independently verifiable fields. Match underlying reasoning, seeds and token allowances. Track completion, zero vectors, answer collisions and per-class logit shifts. Include Danube and Smol135 engineering controls. Require adequate completion under each condition before scaling.
+2. Test whether same-question reference outputs add information. Compare the frozen character baseline with byte features covering one- and two-character answers, objective error and formatting profiles, and reference similarity conditioned on question. Isolate the contribution of each by removing it on development data. Group by problem generator and hold out entire templates, dates and wrappers. Measure Coder7B and adjacent Qwen confusions explicitly.
+3. Retain centroid distance and ordinary adaptation as serious controls. Evaluate novelty on multiple new families and siblings with verification on another date. Separate unknown detection from known correctness. Set coverage and acceptable per-source false acceptance before collection. Power using unknown families as independent units for any family-wide claim. Test the selector under equal token caps and require gains without severe source losses.
+4. Seek permitted, paired and dated frontier deployment receipts. The [public intake](../reports/frontier-pilot7.md) cannot establish them. Maintain the zero-cost restriction and sealed benchmark. Precommit the replication after the controlled development comparison and independent review.
+
 ## Next decision after Pilot 6 • 17 December 2026
 
 The [locked challenger](../reports/pilot6.md) failed. Preserve its results and keep optimization off. The next study must address previously unseen models being routed into LFM350 with high confidence. No further broad search is warranted by these data.

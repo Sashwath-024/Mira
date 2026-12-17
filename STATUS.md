@@ -1,6 +1,12 @@
 # MIRA status • 17 December 2026
 
-## Latest completed milestone • Pilot 6
+## Latest completed milestone • Pilot 7
+
+[Pilot 7](reports/pilot7.md) completed 9,920 slots and 64 separate repair controls. Two of 70 groups failed completion. Six-question unknown false acceptance fell from 164/168 to 88/168. Known selective accuracy declined and coverage drifted. Neither question challenger passed. Best exploratory exact score 243/560 at eight adaptive questions. No promotion or autonomous optimization. Repeat scoring and independent review agree. Zero service spend and no sealed access.
+
+[Public intake](reports/frontier-pilot7.md) added 485 quarantined records. Zero verified frontier deployments admitted. [Reproduction](docs/pilot7.md) and [next experiment](docs/roadmap.md). Private archive data/MIRA-DB-pilot7-v1-877efade4407.zip.
+
+## Earlier completed milestone • Pilot 6
 
 The [sixth study](reports/pilot6.md) collected 14,000 scheduled slots plus 160 separate framework controls. Ten known deployments including the matched Qwen 7B pair and two previously unseen model lines. Qwen500 recall rose from 24/40 to 29/40, p=.125. Fixed achieved 307/400 overall and challenger 312/400. Danube completed only 376/400. The quality, source regression, statistical and confidence gates failed. The locked policy is rejected for promotion. No search, paid calls, publication or sealed access. Both fits reproduced. Independent review confirmed the decision.
 

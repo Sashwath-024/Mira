@@ -37,3 +37,7 @@ Dec 14, 2026. Original decisions 001–004 are preserved in the baseline Git his
 021. Pilot 6 completed with a failed Danube gate. Qwen500 recall improved inconclusively and two targets regressed beyond the limit. Keep simple pooled scoring as the baseline. Do not promote the challenger. Its question selection and reweighting require separate treatment.
 
 022. LFM350 absorbed 39/40 forced predictions from each formerly unseen source under fixed scoring. Both holdouts are now development-only. Keep the new filtered gpt-oss-120b sample isolated, even from open-set testing. Freeze new unknown sources for independent confirmation.
+
+023. [Pilot 7](../reports/pilot7.md) failed the quality, coverage comparability and selective accuracy gates. Keep the pooled detector experimental. The sibling dominated the aggregate gain. Treat each assessed unknown as exposed in future work. Public benchmark labels remain unverified.
+
+024. Neither weak-pair nor portfolio ordering passed against conventional adaptation. Keep ordinary adaptive selection as a control. Test matched reference evidence and short-answer feature coverage before expanding architecture search.

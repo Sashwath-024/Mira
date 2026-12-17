@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 490" role="img">
+<title>Known identification and unknown false acceptance by question budget</title>
+<rect width="1040" height="490" fill="#fcfcfa"/>
+<g font-family="Segoe UI, sans-serif" fill="#182234" font-size="15">
+<text x="35" y="40" font-size="24">MIRA    /    Pilot 7     •     Performance by interaction budget</text>
+<text x="85" y="89" font-size="19">Known exact top-one  ↑</text>
+<text x="34" y="355.0" font-size="15">0%</text>
+<path d="M85 350.0h378" stroke="#d8dbe1"/>
+<text x="34" y="308.0" font-size="15">20%</text>
+<path d="M85 303.0h378" stroke="#d8dbe1"/>
+<text x="34" y="261.0" font-size="15">40%</text>
+<path d="M85 256.0h378" stroke="#d8dbe1"/>
+<text x="34" y="214.0" font-size="15">60%</text>
+<path d="M85 209.0h378" stroke="#d8dbe1"/>
+<text x="34" y="167.0" font-size="15">80%</text>
+<path d="M85 162.0h378" stroke="#d8dbe1"/>
+<text x="34" y="120.0" font-size="15">100%</text>
+<path d="M85 115.0h378" stroke="#d8dbe1"/>
+<text x="79" y="375" font-size="15">4</text>
+<text x="205" y="375" font-size="15">6</text>
+<text x="331" y="375" font-size="15">8</text>
+<text x="457" y="375" font-size="15">10</text>
+<circle cx="85" cy="292.0892857142857" r="4" fill="#454e63"/>
+<circle cx="211" cy="285.375" r="4" fill="#454e63"/>
+<circle cx="337" cy="268.1696428571429" r="4" fill="#454e63"/>
+<circle cx="463" cy="253.90178571428572" r="4" fill="#454e63"/>
+<polyline points="85,292.0892857142857 211,285.375 337,268.1696428571429 463,253.90178571428572" stroke="#454e63" stroke-width="2.5" fill="none"/>
+<circle cx="85" cy="283.2767857142857" r="4" fill="#08766b"/>
+<circle cx="211" cy="274.04464285714283" r="4" fill="#08766b"/>
+<circle cx="337" cy="253.48214285714286" r="4" fill="#08766b"/>
+<circle cx="463" cy="253.90178571428572" r="4" fill="#08766b"/>
+<polyline points="85,283.2767857142857 211,274.04464285714283 337,253.48214285714286 463,253.90178571428572" stroke="#08766b" stroke-width="2.5" fill="none"/>
+<circle cx="85" cy="274.88392857142856" r="4" fill="#2a5ec0"/>
+<circle cx="211" cy="263.9732142857143" r="4" fill="#2a5ec0"/>
+<circle cx="337" cy="248.02678571428572" r="4" fill="#2a5ec0"/>
+<circle cx="463" cy="253.90178571428572" r="4" fill="#2a5ec0"/>
+<polyline points="85,274.88392857142856 211,263.9732142857143 337,248.02678571428572 463,253.90178571428572" stroke="#2a5ec0" stroke-width="2.5" fill="none"/>
+<circle cx="85" cy="272.7857142857143" r="4" fill="#af3c36"/>
+<circle cx="211" cy="261.4553571428571" r="4" fill="#af3c36"/>
+<circle cx="337" cy="249.28571428571428" r="4" fill="#af3c36"/>
+<circle cx="463" cy="253.90178571428572" r="4" fill="#af3c36"/>
+<polyline points="85,272.7857142857143 211,261.4553571428571 337,249.28571428571428 463,253.90178571428572" stroke="#af3c36" stroke-width="2.5" fill="none"/>
+<circle cx="85" cy="274.04464285714283" r="4" fill="#8043a1"/>
+<circle cx="211" cy="265.2321428571429" r="4" fill="#8043a1"/>
+<circle cx="337" cy="250.54464285714286" r="4" fill="#8043a1"/>
+<circle cx="463" cy="253.90178571428572" r="4" fill="#8043a1"/>
+<polyline points="85,274.04464285714283 211,265.2321428571429 337,250.54464285714286 463,253.90178571428572" stroke="#8043a1" stroke-width="2.5" fill="none"/>
+<text x="585" y="89" font-size="19">Unknown false acceptance  ↓</text>
+<text x="534" y="355.0" font-size="15">0%</text>
+<path d="M585 350.0h378" stroke="#d8dbe1"/>
+<text x="534" y="308.0" font-size="15">20%</text>
+<path d="M585 303.0h378" stroke="#d8dbe1"/>
+<text x="534" y="261.0" font-size="15">40%</text>
+<path d="M585 256.0h378" stroke="#d8dbe1"/>
+<text x="534" y="214.0" font-size="15">60%</text>
+<path d="M585 209.0h378" stroke="#d8dbe1"/>
+<text x="534" y="167.0" font-size="15">80%</text>
+<path d="M585 162.0h378" stroke="#d8dbe1"/>
+<text x="534" y="120.0" font-size="15">100%</text>
+<path d="M585 115.0h378" stroke="#d8dbe1"/>
+<text x="579" y="375" font-size="15">4</text>
+<text x="705" y="375" font-size="15">6</text>
+<text x="831" y="375" font-size="15">8</text>
+<text x="957" y="375" font-size="15">10</text>
+<circle cx="585" cy="232.5" r="4" fill="#454e63"/>
+<circle cx="711" cy="226.9047619047619" r="4" fill="#454e63"/>
+<circle cx="837" cy="228.30357142857142" r="4" fill="#454e63"/>
+<circle cx="963" cy="228.30357142857142" r="4" fill="#454e63"/>
+<polyline points="585,232.5 711,226.9047619047619 837,228.30357142857142 963,228.30357142857142" stroke="#454e63" stroke-width="2.5" fill="none"/>
+<circle cx="585" cy="190.53571428571428" r="4" fill="#08766b"/>
+<circle cx="711" cy="221.3095238095238" r="4" fill="#08766b"/>
+<circle cx="837" cy="236.69642857142856" r="4" fill="#08766b"/>
+<circle cx="963" cy="228.30357142857142" r="4" fill="#08766b"/>
+<polyline points="585,190.53571428571428 711,221.3095238095238 837,236.69642857142856 963,228.30357142857142" stroke="#08766b" stroke-width="2.5" fill="none"/>
+<circle cx="585" cy="198.92857142857142" r="4" fill="#2a5ec0"/>
+<circle cx="711" cy="219.91071428571428" r="4" fill="#2a5ec0"/>
+<circle cx="837" cy="253.48214285714286" r="4" fill="#2a5ec0"/>
+<circle cx="963" cy="228.30357142857142" r="4" fill="#2a5ec0"/>
+<polyline points="585,198.92857142857142 711,219.91071428571428 837,253.48214285714286 963,228.30357142857142" stroke="#2a5ec0" stroke-width="2.5" fill="none"/>
+<circle cx="585" cy="187.73809523809524" r="4" fill="#af3c36"/>
+<circle cx="711" cy="233.89880952380952" r="4" fill="#af3c36"/>
+<circle cx="837" cy="229.70238095238096" r="4" fill="#af3c36"/>
+<circle cx="963" cy="228.30357142857142" r="4" fill="#af3c36"/>
+<polyline points="585,187.73809523809524 711,233.89880952380952 837,229.70238095238096 963,228.30357142857142" stroke="#af3c36" stroke-width="2.5" fill="none"/>
+<circle cx="585" cy="211.51785714285714" r="4" fill="#8043a1"/>
+<circle cx="711" cy="231.10119047619048" r="4" fill="#8043a1"/>
+<circle cx="837" cy="222.70833333333334" r="4" fill="#8043a1"/>
+<circle cx="963" cy="228.30357142857142" r="4" fill="#8043a1"/>
+<polyline points="585,211.51785714285714 711,231.10119047619048 837,222.70833333333334 963,228.30357142857142" stroke="#8043a1" stroke-width="2.5" fill="none"/>
+<path d="M72 411h32" stroke="#454e63" stroke-width="4"/>
+<text x="114" y="416" font-size="15">fixed</text>
+<path d="M262 411h32" stroke="#08766b" stroke-width="4"/>
+<text x="304" y="416" font-size="15">global</text>
+<path d="M452 411h32" stroke="#2a5ec0" stroke-width="4"/>
+<text x="494" y="416" font-size="15">adaptive</text>
+<path d="M642 411h32" stroke="#af3c36" stroke-width="4"/>
+<text x="684" y="416" font-size="15">weak</text>
+<path d="M832 411h32" stroke="#8043a1" stroke-width="4"/>
+<text x="874" y="416" font-size="15">portfolio</text>
+<text x="35" y="461" font-size="15">56 shared panels    •    560 known and 168 unknown episodes    •    Pooled detector recalibrated for each order and budget</text>
+</g></svg>
