@@ -1,0 +1,5 @@
+# Same-bank robustness check, locked after Pilot 8
+
+Keep the two reference draws and all trained parameters fixed. Repeat all 32 assessment panels with 15 sources including the same five exposed stress cases, 3,840 new slots. The same task is presented after an extra user prefix and temperature .9 instead of .7 with independent draw 3 and a fresh process per source. One 768-token allowance. No trial replacement. Require 95% valid per source. This is conditional repeatability on the existing question bank under a combined shift. It cannot establish transfer to unseen questions or families.
+
+Compare the eight-answer verifier alone against the prespecified fusion on identical new queries. Report per-panel paired changes, known recall, abstention with the unchanged Pilot 8 similarity rule, and stress acceptance. No architecture search, threshold changes, confirmatory p-values or promotion. If verifier alone again exceeds fusion on raw and accepted-known accuracy, use it as the experimental desktop default. Otherwise retain fusion. Always display the uncalibrated warning and describe failures. Independent review required before any deployment.
