@@ -5,7 +5,9 @@ Adaptive Black-Box Identification of Large Language Models Using Behavioural Fin
 
 **Frontier program** • [Phase plan and decision gates](docs/frontier-plan.md) | [Candidate review queue](catalogue/frontier-review-2026-12-16.csv) | [First separate acquisition](reports/frontier-intake.md).
 
-**Latest milestone** • [Pilot 7 rejection and selection](reports/pilot7.md) | [Curves](reports/pilot7-curves.svg) | [Tables](reports/pilot7-tables.md) | [Frontier intake](reports/frontier-pilot7.md) | [Reproduce Pilot 7](docs/pilot7.md).
+**Research preview** • [Try MIRA locally](docs/pilot8.md) | [Pilot 8 results and limitations](reports/pilot8.md)
+
+Previous milestone • [Pilot 7 rejection and selection](reports/pilot7.md) | [Curves](reports/pilot7-curves.svg) | [Tables](reports/pilot7-tables.md) | [Frontier intake](reports/frontier-pilot7.md) | [Reproduce Pilot 7](docs/pilot7.md).
 
 Previous milestone • [Pilot 6 decision](reports/pilot6.md) | [Per-model recall](reports/pilot6-recall.svg) | [Tables](reports/pilot6-tables.md) | [Reproduce Pilot 6](docs/pilot6.md).
 

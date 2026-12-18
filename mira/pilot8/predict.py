@@ -37,7 +37,7 @@ class Identifier:
         q=np.array([[[*map(lambda t:IDENTITY.sub("[redacted]",t),answers),*([""]*(8-n))]]],dtype=object)
         with threadpool_limits(limits=1):
             z,match,_=infer(self.model,([self.panel],self.bank[None],q))[n]
-        order=np.argsort(-z["fusion"][0,0],kind="stable")
+        order=np.argsort(-z["full"][0,0],kind="stable")
         ranked=[LABELS[i] for i in order[:3]]
         ok=bool(match[0,0]>=self.cuts[n])
         return dict(panel=self.panel,answers=n,accepted=ok,nearest=ranked if ok else [],

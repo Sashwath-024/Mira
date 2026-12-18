@@ -1,6 +1,10 @@
-# MIRA status • 17 December 2026
+# MIRA status • 18 December 2026
 
-## Latest completed milestone • Pilot 7
+## Latest study • Pilot 8
+
+[Local research preview](docs/pilot8.md) and [study](reports/pilot8.md). Same-question verifier ranked 311/320 known episodes correctly, then 290/320 under a combined shift with 257 known accepts and 39/160 unfamiliar accepts. Completion and rejection failed. No promotion. No hosted generation, service costs, sealed access or unrestricted search.
+
+## Earlier milestone • Pilot 7
 
 [Pilot 7](reports/pilot7.md) completed 9,920 slots and 64 separate repair controls. Two of 70 groups failed completion. Six-question unknown false acceptance fell from 164/168 to 88/168. Known selective accuracy declined and coverage drifted. Neither question challenger passed. Best exploratory exact score 243/560 at eight adaptive questions. No promotion or autonomous optimization. Repeat scoring and independent review agree. Zero service spend and no sealed access.
 

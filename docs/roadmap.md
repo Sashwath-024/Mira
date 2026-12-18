@@ -1,5 +1,9 @@
 # Development roadmap
 
+## After Pilot 8
+
+Validate the [reference verifier](../reports/pilot8.md) on independent enrollments, dates and new task templates. Measure rejection on unexposed families and prior siblings separately. Require minimum known coverage by source. Test for mixed authorship. Keep the desktop prototype experimental and the frontier access requirements unchanged.
+
 ## Next decision after Pilot 7 • 17 December 2026
 
 The [rejection and question study](../reports/pilot7.md) exposed a large transfer failure. Freeze these results. Treat all three unknowns as exposed going forward. No unrestricted tuning.

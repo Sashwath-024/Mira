@@ -41,3 +41,5 @@ Dec 14, 2026. Original decisions 001–004 are preserved in the baseline Git his
 023. [Pilot 7](../reports/pilot7.md) failed the quality, coverage comparability and selective accuracy gates. Keep the pooled detector experimental. The sibling dominated the aggregate gain. Treat each assessed unknown as exposed in future work. Public benchmark labels remain unverified.
 
 024. Neither weak-pair nor portfolio ordering passed against conventional adaptation. Keep ordinary adaptive selection as a control. Test matched reference evidence and short-answer feature coverage before expanding architecture search.
+
+025. [Pilot 8](../reports/pilot8.md) supports same-question verification for the private research preview. The verifier exceeded fusion on original and shifted queries. Coverage and outlier risk prohibit deployment. Preserve both model paths for reproducibility.

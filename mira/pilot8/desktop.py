@@ -59,7 +59,7 @@ class App:
         button(controls,"Candidates",self.candidates).pack(side="left",padx=8)
         self.result=label(bar(6),"",12,ACCENT,True,wraplength=630)
         self.result.pack(anchor="w")
-        label(bar(7),"Uncalibrated ranking of ten local configurations. Other models can still receive a match. "
+        label(bar(7),"Uncalibrated ranking of ten local configurations. In a shifted trial 39 of 160 unfamiliar cases received a match. "
               "No answer files or network calls.",10,MUTED,wraplength=630).pack(anchor="w")
         self.show()
 
@@ -109,7 +109,7 @@ class App:
         n=len(answers)
         if n in (1,2,4,8):
             result=self.engine.identify(answers)
-            message="   ·   ".join(result["nearest"]) if result["accepted"] else "Insufficient similarity to known models"
+            message="   ".join(f"{i}. {name}" for i,name in enumerate(result["nearest"],1)) if result["accepted"] else "Insufficient similarity to known models"
             self.result.configure(text=f"After {n}   /   {message}")
         self.answers=answers
         self.answer.delete("1.0","end")
