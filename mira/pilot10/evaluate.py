@@ -111,7 +111,9 @@ def evaluate(q,cost,result):
         cut=cuts[name,n]
         take=(score>=cut)&(count>0)
         row=stats(pred,count,take)
-        row.update(cut=cut,stress=take[:,10:].sum(0).tolist(),tokens=float((cost*used)[:,:10].sum(2).mean()),
+        _,cv,cc,_=cal[name,n]
+        row.update(cut=cut,cal_accepted=int(((cv>=cut)&(cc>0)).sum()),cal_possible=bool((cc>0).sum()>=109),
+                   stress=take[:,10:].sum(0).tolist(),tokens=float((cost*used)[:,:10].sum(2).mean()),
                    empty=int((count==0).sum()))
         result["budgets"].setdefault(str(n),{})[name]=row
         decisions[f"{name}-{n}"]=dict(pred=pred.tolist(),accepted=take.tolist(),used=used.tolist(),count=count.tolist())
@@ -119,7 +121,8 @@ def evaluate(q,cost,result):
     d=np.array(x["panels"])-y["panels"]
     ci=np.quantile(d[np.random.default_rng(102943).integers(32,size=(10000,32))].mean(1)/10,[.025,.975])
     p=signflip(d)
-    gates=dict(quality=not result["failed"],gain=d.sum()>=16,positive=ci[0]>0,significant=p<.05,
+    gates=dict(quality=not result["failed"] and result["sessions"]==12,calibration=x["cal_possible"] and y["cal_possible"],
+        gain=d.sum()>=16,positive=ci[0]>0,significant=p<.05,
         protected=min(np.array(x["recall"])-y["recall"])>=-2/32,coverage=x["selective"]["accepted"]>=272,
         stress=sum(x["stress"])<=sum(y["stress"])+3,cost=x["tokens"]<=1.10*y["tokens"])
     result["primary"]=dict(delta=float(d.sum()/320),interval=ci.tolist(),p=p,panels=d.tolist(),

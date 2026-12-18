@@ -19,7 +19,16 @@ def final(raw):
     marker="<|channel|>final<|message|>"
     if raw.count(marker)!=1:
         return ""
-    t=raw.split(marker)[1].removesuffix("<|return|>").removesuffix("<|end|>")
+    prefix,body=raw.split(marker)
+    if prefix:
+        start="<|channel|>analysis<|message|>"
+        end="<|end|><|start|>assistant"
+        if not (prefix.startswith(start) and prefix.endswith(end)):
+            return ""
+        middle=prefix[len(start):-len(end)]
+        if "<|" in middle or "|>" in middle:
+            return ""
+    t=body.removesuffix("<|return|>").removesuffix("<|end|>")
     if "<|" in t or "|>" in t:
         return ""
     return t
@@ -32,7 +41,8 @@ def ask(call,messages,seed):
     t=time.time()
     r=call("completion",cfg)
     text=final(r["content"])
-    row=dict(chat=messages,rendered=rendered,settings=r["generation_settings"],text=text,
+    fields=("seed","n_predict","temperature","top_p","min_p","top_k","repeat_penalty","samplers")
+    row=dict(chat=messages,rendered=rendered,settings={k:r["generation_settings"][k] for k in fields},text=text,
         stop=r["stop_type"],overflow=r["truncated"],input=r["tokens_evaluated"],output=r["tokens_predicted"],
         seconds=time.time()-t,started=t)
     ok=valid(row,messages,seed,.7,CAP)
@@ -74,8 +84,12 @@ def main(smoke):
             ensure(props["build_info"]=="b13171-88405c1af" and props["chat_template"],"build")
             save(OSS/"identity.json",dict(source=SRC,build=props["build_info"],template=props["chat_template"]))
             if smoke:
+                ensure(not (OSS/"screen.json").exists(),"already passed")
+                previous=len(list(OSS.glob("probe-*.json")))
+                ensure(previous<=6,"screen budget")
                 stats=[]
                 for j in range(2):
+                    save(OSS/f"probe-{previous+j}.json",dict(seed=104003+j))
                     messages=[dict(role="user",content=f"Return only the integer result of {32+j} plus 10.")]
                     v,ok=ask(call,messages,104003+j)
                     stats.append(dict(ok=ok,correct=v["text"].strip()==str(42+j),tokens=v["output"],
@@ -84,7 +98,7 @@ def main(smoke):
                 if all(x["ok"] and x["correct"] for x in stats):
                     save(OSS/"screen.json",dict(passed=True,stats=stats))
                 else:
-                    save(OSS/"failed-screen.json",stats)
+                    save(OSS/f"failed-screen-{previous}.json",stats)
                 return
             session=uuid.uuid4().hex
             for p in todo:
