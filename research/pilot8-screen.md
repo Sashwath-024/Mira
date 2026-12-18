@@ -1,0 +1,5 @@
+# Pilot 8 engineering screen • 18 December 2026
+
+Use all 15 verified local configurations, one fresh process each. Cross two new problem forms (geometry and lists), instruction before versus after and first integer versus three-field array at fixed temperature .7 with matched seeds and one 768-token allowance. Eight matched number sets, 960 slots, shared dependency within sets. Tabulate completion, valid character length, token cost and frozen zero-vector fractions. More fields request more information. No inference about format alone, task diversity or transfer. This small engineering screen is separate from all classifier work.
+
+Require at least 61 of 64 nonempty EOS without overflow for each configuration before expansion. Any failed known configuration stops expansion for redesign. A failed legacy unknown remains recorded and is excluded before the next protocol. No retries for response quality. No optimization, service fees, remote inference, sealed access or changes to earlier experiments.
