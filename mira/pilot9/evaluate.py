@@ -8,7 +8,8 @@ from mira.pilot8.model import library,verified_index,infer,load,standard
 from mira.pilot8.evaluate import REPORT,stats,cutoff,signflip
 from mira.pilot2.assets import check
 from mira.pilot7.collect import weight,SIX,SHARDS
-from .collect import (OUT,ROOT,ALL,PS,design,direct,digest,file,save,ensure,key,chat,valid,CAP,STORE)
+from mira.pilot8.collect import digest
+from .collect import (OUT,ROOT,ALL,PS,design,direct,file,save,ensure,key,chat,valid,CAP,STORE)
 
 MASK=re.compile(IDENTITY.pattern+r"|\b(?:sailor2?|phi(?:-?3(?:\.5)?)?|microsoft|sea ai lab)\b",re.I)
 
@@ -61,11 +62,14 @@ def compare(base,new,row,quality):
         protected=min(b["by_source"])>=.65,correct=b["correct"]>=a["correct"]-6,
         operational=max(row["verifier"]["stress"])<=3)
     return dict(delta=float(diff.mean()),panels=d.tolist(),interval=ci.tolist(),p=p,
-                gates={k:bool(v) for k,v in tests.items()},passed=all(tests.values()))
+                gates={k:bool(v) for k,v in tests.items()},passed=all(tests.values()),
+                replication=all(v for k,v in tests.items() if k!="operational"))
 
 
 def run():
     r=file(REPORT)
+    prior=file(ROOT/"reports/pilot8-quality.json")
+    ensure(prior["sha256"]==r["dataset"] and prior["bank"]==r["bank"],"prior data drift")
     path=direct(ROOT/"runs"/next(iter(r["runs"]))/"model.npz")
     ensure(digest(path)==r["files"]["model.npz"],"model")
     with np.load(path,allow_pickle=False) as f:
