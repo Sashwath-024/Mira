@@ -7,6 +7,8 @@ Adaptive Black-Box Identification of Large Language Models Using Behavioural Fin
 
 **Research preview** • [Try MIRA locally](docs/pilot8.md) | [Pilot 8 results and limitations](reports/pilot8.md)
 
+**Optional second check** • [Pilot 9, training explained and frontier intake](reports/pilot9.md). Launch Start MIRA 9.cmd.
+
 Previous milestone • [Pilot 7 rejection and selection](reports/pilot7.md) | [Curves](reports/pilot7-curves.svg) | [Tables](reports/pilot7-tables.md) | [Frontier intake](reports/frontier-pilot7.md) | [Reproduce Pilot 7](docs/pilot7.md).
 
 Previous milestone • [Pilot 6 decision](reports/pilot6.md) | [Per-model recall](reports/pilot6-recall.svg) | [Tables](reports/pilot6-tables.md) | [Reproduce Pilot 6](docs/pilot6.md).

@@ -1,6 +1,10 @@
 # MIRA status • 18 December 2026
 
-## Latest study • Pilot 8
+## Latest study • Pilot 9
+
+[Pilot 9](reports/pilot9.md) completed. Verifier rejection reduced false accepts from 28 to 4 of 64, driven by Phi. Smol360 coverage missed the minimum. No promotion. Optional Start MIRA 9.cmd adds a second check. The original launcher remains unchanged. 450 public API trial records quarantined, no verified frontier deployment admitted.
+
+## Earlier study • Pilot 8
 
 [Local research preview](docs/pilot8.md) and [study](reports/pilot8.md). Same-question verifier ranked 311/320 known episodes correctly, then 290/320 under a combined shift with 257 known accepts and 39/160 unfamiliar accepts. Completion and rejection failed. No promotion. No hosted generation, service costs, sealed access or unrestricted search.
 
