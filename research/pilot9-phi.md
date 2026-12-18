@@ -1,0 +1,1 @@
+Phi-3.5 Mini failed Vulkan KV allocation before any generation. Reduce parallelism only on this model to two server slots with 2,048 tokens each. Keep all other settings, model, questions, seeds, role and stopping criteria identical. This is a runtime difference and limits attribution to the observed deployment. No other batches are replaced.
