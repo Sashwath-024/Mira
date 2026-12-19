@@ -1,0 +1,1 @@
+pyarrow==26.0.1 --hash=sha256:6cdad5f67a30bbcea54c3c2a27ea45bd5a170377bf45f80f4d7e3a726e8e3283
