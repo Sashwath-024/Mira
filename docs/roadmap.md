@@ -1,5 +1,9 @@
 # Development roadmap
 
+## After Pilot 11
+
+Two published datasets now support [external transfer tests](../reports/pilot11.md). Prioritize permissioned direct-provider evidence with returned model IDs and repeated same-prompt queries across different days and domains. Investigate short repeated answers and reserve unfamiliar families before setting thresholds. No new hosted snapshot has been independently verified.
+
 ## Pilot 10 progress • 19 December 2026
 
 The [first frontier cohort](frontier-plan.md) targets at least 12 snapshots over four or more families. Two new verified open-weight configurations have completed matched feasibility trials (2/12, 16.7% by candidate count). This is an acquisition measure. The original ten small controls do not count toward it. Neither new configuration certifies a hosted product or frontier performance. Hosted families with verified MIRA enrollment remain 0/2. [Pilot 10](../reports/pilot10.md) has no production approval.

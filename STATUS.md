@@ -1,6 +1,10 @@
 # MIRA status • 19 December 2026
 
-## Latest study • Pilot 10
+## Latest study • Pilot 11
+
+[Published response trials](reports/pilot11.md) on 44,000 records. Four-reply reported setting accuracy was 98.0% on words and 73.5% on questionnaires. Unfamiliar acceptance was 31/648 and 105/126 respectively. No new deployment verified or enrolled, no training or hosted inference. The [viewer](reports/pilot11.html) is separate from MIRA 10.
+
+## Earlier study • Pilot 10
 
 [Results](reports/pilot10.md) and [desktop guide](docs/pilot10.md). Four ranked questions improved on four shuffled on both days, but the repeat missed Coder1500 protection. Use eight for unfamiliar cases. The separate twelve-way lab includes local gpt-oss-20b and Qwen3.5-4B. It cannot reject unknowns. No hosted frontier snapshots verified, no fees or sealed access.
 

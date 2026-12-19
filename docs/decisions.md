@@ -47,3 +47,5 @@ Dec 14, 2026. Original decisions 001–004 are preserved in the baseline Git his
 026. [Pilot 9](../reports/pilot9.md) preserves the verifier and original launch path. Expose the second check only in a separate preview. Coverage and shifted replay prevent promotion. Both new holdouts are now exposed.
 
 027. [Pilot 10](../reports/pilot10.md) offers four ranked questions for a preview and eight for better rejection. Retain the shorter mode as experimental following the Coder1500 regression. Do not transfer a ten-candidate threshold to the larger bank. Qwen3.5 and gpt-oss labels refer only to the pinned local checkpoints.
+
+028. [Pilot 11](../reports/pilot11.md) supports external evaluation of reported response groups only. Keep the verifier frozen and the derived records separate. Questionnaire performance and absent serving evidence prevent a hosted product claim. Retain a simple cosine baseline.
