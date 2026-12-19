@@ -45,3 +45,5 @@ Dec 14, 2026. Original decisions 001–004 are preserved in the baseline Git his
 025. [Pilot 8](../reports/pilot8.md) supports same-question verification for the private research preview. The verifier exceeded fusion on original and shifted queries. Coverage and outlier risk prohibit deployment. Preserve both model paths for reproducibility.
 
 026. [Pilot 9](../reports/pilot9.md) preserves the verifier and original launch path. Expose the second check only in a separate preview. Coverage and shifted replay prevent promotion. Both new holdouts are now exposed.
+
+027. [Pilot 10](../reports/pilot10.md) offers four ranked questions for a preview and eight for better rejection. Retain the shorter mode as experimental following the Coder1500 regression. Do not transfer a ten-candidate threshold to the larger bank. Qwen3.5 and gpt-oss labels refer only to the pinned local checkpoints.

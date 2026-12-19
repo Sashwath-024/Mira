@@ -67,12 +67,13 @@ class App:
         self.text.delete("1.0","end")
         self.output.configure(text="Enter four replies to see the first ranking.")
         self.info.configure(text="EXPANDED LAB    /    12 local models including gpt-oss-20b and Qwen3.5-4B. Always picks a candidate, even for unknowns." if expanded else
-                            "TEN MODELS    /    Four for a preview. Use eight to check unfamiliar sources.")
+                            "TEN MODELS    /    Four replies missed over half the unfamiliar cases. Continue to eight before relying on a shortlist.")
         self.show()
 
     def candidates(self):
         if self.engine:
-            messagebox.showinfo("Local configurations","\n".join(self.engine.labels))
+            messagebox.showinfo("Local configurations","\n".join(self.engine.labels)+
+                ("\n\nOSS20B = OpenAI gpt-oss-20b (MXFP4)\nQwen35-4B = Qwen3.5-4B (Q4_K_M)" if self.engine.expanded else ""))
 
     def copy(self):
         if self.engine and len(self.answers)<len(self.engine.order):

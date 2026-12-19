@@ -52,7 +52,7 @@ There were 24 decisions per cell at eight slots, six at 32 and three at 64. At 6
 | 5 · Independent confirmation | Size a new collection from development variance. Freeze detector, label set, thresholds, costs and analysis. Custodian runs one evaluation on untouched groups, then a separately collected time-shift replication. | Independent review confirms provenance, uncertainty, controls and failure cases. If it fails, retire exposed data to development and obtain a fresh confirmation set. |
 | 6 · Rolling operation | Version the reference bank and supported model list. Check provider changes and drift, shadow-test additions, run the previous release as a regression control. | Ship only the scope that passes. Withdraw a stale version claim or return a broader label on drift. Keep a rollback artifact and a dated performance history. |
 
-**Current position.** Pilot 5 is the last completed experiment. Pilot 6 was locked at f19793c. On 16 December its downloads were partial and no fresh Pilot 6 response collection was present. Do not infer that a model is ready from a filename. The previous Coder7B unknown result remains historical. A later known-class test needs new records. This plan does not authorize spending, a remote job or a change to the sealed evaluation.
+**Historical position on 16 December.** Pilot 5 was the last completed experiment. Pilot 6 was locked at f19793c. See the [current roadmap](roadmap.md) for later results. This plan does not authorize spending, a remote job or a change to the sealed evaluation.
 
 ## 4. Build the frontier data asset
 

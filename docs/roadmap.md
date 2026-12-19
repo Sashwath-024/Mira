@@ -1,5 +1,11 @@
 # Development roadmap
 
+## Pilot 10 progress • 19 December 2026
+
+The [first frontier cohort](frontier-plan.md) targets at least 12 snapshots over four or more families. Two new verified open-weight configurations have completed matched feasibility trials (2/12, 16.7% by candidate count). This is an acquisition measure. The original ten small controls do not count toward it. Neither new configuration certifies a hosted product or frontier performance. Hosted families with verified MIRA enrollment remain 0/2. [Pilot 10](../reports/pilot10.md) has no production approval.
+
+Six proposed next rounds, subject to evidence and access, cover independent question banks, candidate-specific rejection, open-weight expansion, verified hosted access, cross-domain robustness, and independent confirmation. Access work runs concurrently. Repeated failures or unavailable rights can extend the schedule. Broader passive, mixed-author and ongoing release tracking remain separate goals. No defensible whole-project percentage or fixed finish date follows from ten completed studies.
+
 ## After Pilot 8
 
 Validate the [reference verifier](../reports/pilot8.md) on independent enrollments, dates and new task templates. Measure rejection on unexposed families and prior siblings separately. Require minimum known coverage by source. Test for mixed authorship. Keep the desktop prototype experimental and the frontier access requirements unchanged.

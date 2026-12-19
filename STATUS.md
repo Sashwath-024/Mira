@@ -1,6 +1,10 @@
-# MIRA status • 18 December 2026
+# MIRA status • 19 December 2026
 
-## Latest study • Pilot 9
+## Latest study • Pilot 10
+
+[Results](reports/pilot10.md) and [desktop guide](docs/pilot10.md). Four ranked questions improved on four shuffled on both days, but the repeat missed Coder1500 protection. Use eight for unfamiliar cases. The separate twelve-way lab includes local gpt-oss-20b and Qwen3.5-4B. It cannot reject unknowns. No hosted frontier snapshots verified, no fees or sealed access.
+
+## Earlier study • Pilot 9
 
 [Pilot 9](reports/pilot9.md) completed. Verifier rejection reduced false accepts from 28 to 4 of 64, driven by Phi. Smol360 coverage missed the minimum. No promotion. Optional Start MIRA 9.cmd adds a second check. The original launcher remains unchanged. 450 public API trial records quarantined, no verified frontier deployment admitted.
 
