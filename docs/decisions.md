@@ -51,3 +51,5 @@ Dec 14, 2026. Original decisions 001–004 are preserved in the baseline Git his
 028. [Pilot 11](../reports/pilot11.md) supports external evaluation of reported response groups only. Keep the verifier frozen and the derived records separate. Questionnaire performance and absent serving evidence prevent a hosted product claim. Retain a simple cosine baseline.
 
 029. [Pilot 12](../reports/pilot12.md) does not justify replacing the question order or adding the runner-up gap to rejection. Gemma is now exposed. Keep the manual app comparison outside enrollment and training.
+
+030. [One reply](../reports/single.md) failed the new-domain and unfamiliar-source requirements. Retain the character baseline for future comparisons. Keep the ensemble as a local research preview, suppress very short and low-scoring rankings and disclose unfamiliar acceptance. Do not adopt proximity rejection. Keep all previously assessed sources outside fresh confirmation.

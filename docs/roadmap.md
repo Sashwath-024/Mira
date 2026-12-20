@@ -1,5 +1,9 @@
 # Development roadmap
 
+## After the single-answer study
+
+Prioritize a second independent publisher with common prompts across current GPT, Claude and Gemini releases, documented routes and usable licenses. Reserve whole publishers, versions and task templates before fitting. Compare character features with the neural model on matched lengths, untouched natural prose, code and reasoning. Measure correct displayed answers at matched coverage, including unrelated and closely related unknowns. Require independent replication before changing the preview. [Evidence](../reports/single.md).
+
 ## After Pilot 12
 
 Repair the incomplete reference groups on disposable tasks. Compare evidence of absolute candidate fit with the failed gap rule under matched coverage. Require independent unknown families and disjoint anchor words. Keep direct hosted evidence conditional on authorized, verifiably free access. [Current findings](../reports/pilot12.md).

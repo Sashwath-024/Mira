@@ -1,6 +1,10 @@
 # MIRA status • 20 December 2026
 
-## Latest study • Pilot 12
+## One reply
+
+The [single-answer study](reports/single.md) trained on 14,300 public benchmark answers. The combination got 49.5% of individual new-domain answers right against four historical groups. Unknown detection failed. [Local preview](docs/single.md) only. The 12 earlier studies remain intact. No live hosted model enrollment.
+
+## Pilot 12
 
 [Local study](reports/pilot12.md) completed 4,896 calls. The two-reply gain was uncertain and four completion checks failed. Neither change advances. No live hosted access or spending. [MIRA 12](docs/pilot12.md) is an optional manual comparison, isolated from the local checkpoint preview.
 
