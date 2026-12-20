@@ -25,7 +25,7 @@ def measure(p,y,ok,cut):
                 correct_accepted=int((take&hit).sum()),selective=rate(hit[known&take]),
                 unknown=int((~known).sum()),false_accept=int(take[~known].sum()),
                 fa=rate(take[~known]),outside=[rate(take[y==i]) for i in (4,5)],
-                confusion=np.eye(4,dtype=int)[pred[known]].reshape(-1,4,4).sum(0).tolist()
+                confusion=np.eye(5,dtype=int)[np.where(ok[known],pred[known],4)].reshape(-1,4,5).sum(0).tolist()
                           if np.array_equal(y[known],np.tile(np.arange(4),known.sum()//4)) else None)
 
 
@@ -76,7 +76,9 @@ def main():
         for name in sorted(set(d[a])):
             groups[name]=a&(d==name)
         for name,subset in (("short",counts<=20),("medium",(counts>20)&(counts<200)),("long",counts>=200),
-                            ("no_exact",~exact),("no_near",~near),("no_mask",np.array(["[masked]" not in t for t in x]))):
+                            ("no_exact",~exact),("no_near",~near),("no_mask",np.array(["[masked]" not in t for t in x])),
+                            ("no_markers",np.array([not any(w in t.casefold() for w in
+                              ("[masked]","gpt","openai","claude","anthropic","qwen","grok","google","gemini","nano","mini","2024","2025")) for t in x]))):
             groups[role+"_"+name]=a&subset
     results={name:{method:measure(p[ids],y[ids],x[ids]!="",cuts[method]) for method,p in first.items()}
              for name,ids in groups.items()}
