@@ -1,7 +1,8 @@
 """Fixed, balanced source microbatches. No access to assessment outcomes."""
 from .gpu import setup,torch
 from .network import Model,batch,K
-from .data import rows,ensure,ROOT,REPORT,digest,save,direct
+from .data import rows,ensure,ROOT,REPORT,digest,save
+from mira.storage import direct
 import time,math,subprocess,platform,random
 
 
