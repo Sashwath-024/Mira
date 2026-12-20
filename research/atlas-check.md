@@ -1,0 +1,5 @@
+# Post-result diagnostic, no model selection
+
+After seeing the five-family results, separate neural contribution from formatting and fusion effects. Remove both neural feature blocks and refit the same logistic fusion on the same 800 validation replies, using centered full character and shape scores only. Recompute forced scores on each now-exposed group and a descriptive paired domain interval. This cannot replace the locked primary contrast. Freeze all original weights, score thresholds and input guards.
+
+Separately replay [Julien Mer's 93-question MIT benchmark](../reports/single-external-source.json) using the five-family system. All five reported GPT and Claude versions are represented by family only. Report per-source forced accuracy, family-balanced accuracy and coverage with selective accuracy after both checks and the 20-character guard. These cases were exposed in earlier studies. No training, model selection or threshold changes. Do not confuse this five-choice prediction with a forced two-choice comparison.
