@@ -60,7 +60,11 @@ def dataset():
     ensure((y[s=="fit"]<4).all(),"unseen leakage")
     receipt=dict(sources=hashes,counts=counts,splits=dict(Counter(s.tolist())),labels=LABELS,
                  manifest=hashlib.sha256(json.dumps(list(zip(keys,labels,splits))).encode()).hexdigest())
-    save(ROOT/"reports/single-data.json",receipt)
+    target=ROOT/"reports/single-data.json"
+    if target.exists():
+        ensure(file(target)==receipt,"paired source or split changed")
+    else:
+        save(target,receipt)
     return x,y,s,k,d
 
 

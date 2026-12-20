@@ -3,6 +3,26 @@ import unittest,importlib.util
 
 @unittest.skipUnless(importlib.util.find_spec("torch") and importlib.util.find_spec("sklearn"),"ML environment")
 class Passive(unittest.TestCase):
+    def test_display(self):
+        from unittest.mock import Mock
+        from mira.single.desktop import App
+        for t in ("  ","yes","<think>hidden</think>answer","a"*32769):
+            app=Mock()
+            app.text.get.return_value=t
+            App.compare(app)
+            app.result.configure.assert_called_once_with(text="")
+            app.classify.assert_not_called()
+            app.run.configure.assert_not_called()
+
+    def test_cut_ties(self):
+        from mira.single.models import thresholds
+        import numpy as np
+        a=np.tile([.5,.25,.25,0],(20,1))
+        a[0]=.25
+        cut=thresholds({"a":a})["a"]
+        self.assertEqual(cut,.5)
+        self.assertEqual(int((a.max(1)>=cut).sum()),19)
+
     def test_inputs(self):
         from mira.single.data import clean
         from mira.single.net import tensor
