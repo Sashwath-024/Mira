@@ -1,0 +1,3 @@
+# Replay alignment before comparing new outcomes
+
+The previous lab scored Julien Mer's 465 answers in original paired prompt order with batches of 16. The new run grouped answers by token length for efficiency across all data. This changed the old count to 62 correct from 61. The prior lab's domain result still replayed 1,184/1,500. Before examining any updated outcomes, restore the original Mer input order, padding and 16-row batch size for both systems. Use that replay as the main comparison, and disclose both orderings side by side. Preserve the first arrays. Check single-item inference on all discordant cases. No changes to training, scoring rule, thresholds or remaining data.
