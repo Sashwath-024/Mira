@@ -67,13 +67,26 @@ def prepare(run):
     v=predict(read_params(old),ts,ts)
     v["clipped"],v["raw"]=neural(run,"prior")
     with np.load(old/"fusion.npz",allow_pickle=False) as f:
-        before=probabilities(dict(f),v)["fusion"]
+        parent=dict(f)
+    mer=s=="mer"
+    original_prior=probabilities(parent,v)["fusion"][mer]
+    v["clipped"][mer],v["raw"][mer]=neural(run,"mer-prior")
+    before=probabilities(parent,v)["fusion"]
     prior_absolute=v["raw"].max(1)
     v={k:apply(k,params(run,k),ts) for k in LINEAR}
     v["clipped"],v["raw"]=neural(run,"updated")
     ids=s=="dev"
     p=stack(features(v)[ids],y[ids],pub[ids])
+    original_new=outputs(p,v)["combined"][mer]
+    v["clipped"][mer],v["raw"][mer]=neural(run,"mer-updated")
     probs=outputs(p,v)
+    sorted_path=run/"mer-sorted.npz"
+    if not sorted_path.exists():
+        np.savez_compressed(sorted_path,prior=original_prior,combined=original_new)
+    else:
+        with np.load(sorted_path,allow_pickle=False) as f:
+            np.testing.assert_array_equal(f["prior"],original_prior)
+            np.testing.assert_array_equal(f["combined"],original_new)
     cal=s=="cal"
     cuts={k:threshold(z[cal].max(1)) for k,z in probs.items()}
     cuts["absolute"]=threshold(v["raw"][cal].max(1))
