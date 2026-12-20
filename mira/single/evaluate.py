@@ -89,7 +89,7 @@ def main():
     a=results["domain_macro"]["ensemble"]
     primary["passed"]=bool(primary["delta"]>.05 and primary["interval"][0]>0 and a["accuracy"]>=.70 and
                            a["coverage"]>=.85 and a["fa"]<=.10)
-    np.savez_compressed(run/"decisions.npz",y=y,split=s,item=k,domain=d,length=counts,near=near,exact=exact,**first)
+    np.savez_compressed(run/"decisions.npz",y=y,split=s,item=k,domain=d,characters=counts,near=near,exact=exact,**first)
     report=dict(data=data,network=file(BASE/"network.json"),run=run.name,seed=SEED,version=platform.python_version(),
         git=subprocess.check_output(["git","rev-parse","HEAD"],cwd=ROOT,text=True).strip(),cost=0,
         files={n:digest(run/n) for n in ("decisions.npz","linear.npz")},cuts=cuts,results=results,primary=primary)
