@@ -33,6 +33,10 @@ def read():
                 a=json.loads(line)
                 seed,d,m,r=a["seed_id"],a["domain"],a["source"],a["role"]
                 stage=a["split"] if f=="id" else f
+                ensure(f!="id" or stage in ("train","val","test"),"ID split")
+                expected=("academic","comment","news","wiki") if f in ("id","version") else ("patent","stackexchange")
+                ensure(d in expected and r in (("train",) if f in ("id","domain") else
+                       ("test-1","test-2","test-3")),"domain or role")
                 ensure(f=="id" or a["split"]=="test","split")
                 ensure(models.setdefault(r+"/"+m,a["model"])==a["model"],"version")
                 block=grid[stage,d,seed]
