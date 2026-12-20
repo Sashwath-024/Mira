@@ -1,6 +1,6 @@
 """Source-conditioned causal language model and bounded ATLAS scoring."""
 import os
-os.environ.update(HF_HUB_OFFLINE="1",HF_HUB_DISABLE_TELEMETRY="1")
+os.environ.update(HF_HUB_OFFLINE="1",HF_HUB_DISABLE_TELEMETRY="1",USE_HUB_KERNELS="0")
 import torch
 from torch import nn
 from torch.nn import functional as F
