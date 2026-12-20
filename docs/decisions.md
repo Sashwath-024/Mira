@@ -53,3 +53,5 @@ Dec 14, 2026. Original decisions 001–004 are preserved in the baseline Git his
 029. [Pilot 12](../reports/pilot12.md) does not justify replacing the question order or adding the runner-up gap to rejection. Gemma is now exposed. Keep the manual app comparison outside enrollment and training.
 
 030. [One reply](../reports/single.md) failed the new-domain and unfamiliar-source requirements. Retain the character baseline for future comparisons. Keep the ensemble as a local research preview, suppress very short and low-scoring rankings and disclose unfamiliar acceptance. Do not adopt proximity rejection. Keep all previously assessed sources outside fresh confirmation.
+
+031. [MAABench comparison](../reports/maa.md) keeps the two external evaluation files isolated for noncommercial research. Preserve the pooled character baseline. The byte likelihood approximation failed, and the full neural ATLAS method remains untested. No method passed the rejection requirements.

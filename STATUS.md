@@ -1,5 +1,9 @@
 # MIRA status • 20 December 2026
 
+## External comparison
+
+[MAABench](reports/maa.md) supplied 51,315 private noncommercial evaluation examples. The pooled character model scored 62.51% on balanced GPT versus Claude under joint shift. It accepted most unfamiliar responses. No app changes or training on MAABench.
+
 ## One reply
 
 The [single-answer study](reports/single.md) trained on 14,300 public benchmark answers. The combination got 49.5% of individual new-domain answers right against four historical groups. Unknown detection failed. [Local preview](docs/single.md) only. The 12 earlier studies remain intact. No live hosted model enrollment.

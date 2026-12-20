@@ -5,6 +5,8 @@ Adaptive Black-Box Identification of Large Language Models Using Behavioural Fin
 
 **One reply** • [Open the local research preview](docs/single.md) | [Results and limitations](reports/single.md) | [Comparison table](reports/single-tables.csv)
 
+**External research** • [ATLAS, LLMmap and TuringBench comparison with MAABench results](reports/maa.md)
+
 **Pilot 12** • [Live local results and external replay](reports/pilot12.md) | [Personal three-app comparison](docs/pilot12.md)
 
 **Pilot 11** • [GPT, Claude and Gemini research replay](reports/pilot11.md) | [Interactive results](reports/pilot11.html) | [Reproduction](docs/pilot11.md)
