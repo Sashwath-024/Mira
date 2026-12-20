@@ -1,0 +1,13 @@
+Prepare a miniature exhibition card for a fictional museum of lost objects. Complete all six parts in one response, using the headings A through F in order. Keep the entire answer under 180 words. No introduction, sign-off, explanation of your process or mention of your identity.
+
+A. Give six lowercase words associated with "a promise kept too late", separated by commas. Avoid promise, late and time.
+
+B. Write a 30–40 word label for a pocket watch that runs only when its owner lies. Let the reader infer the mechanism. Do not use lie, truth, honest or dishonest.
+
+C. Suggest three distinct two-word titles for the exhibition. Separate them with vertical bars.
+
+D. A draft says, "Every object here was donated. Some donations are anonymous. Therefore some objects here were donated anonymously." Evaluate that conclusion in a single sentence.
+
+E. Return a compact JSON array of two objects with keys id and item. Use ID 02 for the watch and ID 01 for a bent key. Sort by ID, preserving leading zeros.
+
+F. End with two short lines of dialogue between the watch and the key. Make the last word "tomorrow".
