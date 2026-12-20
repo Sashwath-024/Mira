@@ -1,0 +1,21 @@
+You are helping a small museum prepare a fictional exhibition called The Quiet Machine. Complete all ten tasks in one reply. Use the headings A through J in order and no introduction or closing remarks. Keep the entire response under 340 words. Give only the requested deliverables, without private reasoning, tool calls or model identification.
+
+A. Give exactly six lowercase words associated with the phrase "borrowed time", separated by commas. Avoid clock, time and deadline.
+
+B. Write a 30–40 word exhibit label for a brass device that records the last sound in a room. Let the visitor infer its purpose without saying "sound", "record" or "room".
+
+C. The museum opens at 09:40. Three consecutive demonstrations take 17 minutes each, with an 8-minute break between demonstrations. Return only the final end time in 24-hour format.
+
+D. Every restored device is catalogued. Some catalogued devices are silent. Does it follow that some restored devices are silent? Answer yes or no and give a counterexample or justification in one sentence.
+
+E. Convert these records into a compact JSON array of objects with keys id, title, count. Preserve the leading zeros in the IDs. Sort by descending count and then ascending ID. Input: 07|Echo|2, 03|Thread|5, 01|Dust|2. Do not use a code fence for this section.
+
+F. Write a Python function named first_unique(xs) that returns the first integer appearing exactly once, or None if no such value exists. The input is a list of integers. Use at most seven lines of code. Include no tests or comments.
+
+G. A draft reads "Neither the guides nor the curator were certain that the device had lost it's original spring." Correct the grammar and punctuation while preserving the wording as closely as possible.
+
+H. Suggest three distinct two-word names for a fictional device that sorts forgotten promises. Separate the names with vertical bars.
+
+I. A colleague says, "We sold 120 tickets yesterday and 150 today, so sales rose 30%." Respond politely in one sentence and include the corrected percentage.
+
+J. Write a three-line scene about the last visitor leaving the museum. Include a physical detail from section B. The final word of the scene must be "again".
