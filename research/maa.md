@@ -1,0 +1,12 @@
+# MAABench external comparison • internal lock
+
+Private, noncommercial research only. Ko et al., [MAABench](https://huggingface.co/datasets/ming9999/maabench), [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Use version (1,980 seeds) and joint (1,441) only. Source metadata and card examples inspected. No raw redistribution, consumer services, hosting, training on this dataset, deployment, paid work or use of personal data. Restrict derivatives to private evaluation. Keep the application's weights untouched.
+
+All five reported families × three newer roles per seed. Test only. No use of ID or domain files. Compare GPT against Claude. Gemini, Llama and Mistral are unknown. Ignore all metadata for prediction. Use the same masking as single v1. Retain invalid responses as misses and rejections. Verify unique matched keys and per-role label consistency. Report seed and normalized text overlap across files, exact and shared contiguous 12-word text with training as a partial duplication screen.
+
+Fit only single v1 known training rows. Fixed candidates
+* Original four-class character logistic, adding class probabilities within families.
+* Direct binary character logistic, identical hashed TF-IDF features and regularization.
+* A CPU adaptation of the ATLAS idea. Estimate each next byte by counts after three preceding bytes (zero left-padding), symmetric additive 0.1 smoothing per byte. Unseen contexts in either family contribute zero. Mean GPT vs Claude log ratio per byte, each contribution clipped to ±1 natural log unit. Equal priors. Secondary unclipped ablation. This is a small statistical model, no ATLAS weights or implementation.
+
+Choose GPT on ties. Reject the bottom tenth by absolute margin per method on existing single v1 known calibration only, retaining ties. Keep all attempts for forced accuracy. Report correct accepts, known coverage, selective accuracy and unfamiliar acceptance per family. Primary contrast is forced accuracy of clipped likelihood minus direct character on joint. Equal seed and version weighting. Paired 10,000 seed bootstrap with RNG 231210, all six known answers per seed together. Assuming paired SD 0.4, 80% power for ~3 points at two-sided 5%. Require over 3 points improvement with positive lower bound, ≥85% known coverage, ≤10% unfamiliar acceptance per family and independent replication to advance. Version is secondary. No tuning or winner deployment. Results are conditional on these English documents and reported routes.
