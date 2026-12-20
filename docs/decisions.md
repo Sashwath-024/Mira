@@ -49,3 +49,5 @@ Dec 14, 2026. Original decisions 001–004 are preserved in the baseline Git his
 027. [Pilot 10](../reports/pilot10.md) offers four ranked questions for a preview and eight for better rejection. Retain the shorter mode as experimental following the Coder1500 regression. Do not transfer a ten-candidate threshold to the larger bank. Qwen3.5 and gpt-oss labels refer only to the pinned local checkpoints.
 
 028. [Pilot 11](../reports/pilot11.md) supports external evaluation of reported response groups only. Keep the verifier frozen and the derived records separate. Questionnaire performance and absent serving evidence prevent a hosted product claim. Retain a simple cosine baseline.
+
+029. [Pilot 12](../reports/pilot12.md) does not justify replacing the question order or adding the runner-up gap to rejection. Gemma is now exposed. Keep the manual app comparison outside enrollment and training.

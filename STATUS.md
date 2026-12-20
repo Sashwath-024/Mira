@@ -1,6 +1,10 @@
-# MIRA status • 19 December 2026
+# MIRA status • 20 December 2026
 
-## Latest study • Pilot 11
+## Latest study • Pilot 12
+
+[Local study](reports/pilot12.md) completed 4,896 calls. The two-reply gain was uncertain and four completion checks failed. Neither change advances. No live hosted access or spending. [MIRA 12](docs/pilot12.md) is an optional manual comparison, isolated from the local checkpoint preview.
+
+## Previous study • Pilot 11
 
 [Published response trials](reports/pilot11.md) on 44,000 records. Four-reply reported setting accuracy was 98.0% on words and 73.5% on questionnaires. Unfamiliar acceptance was 31/648 and 105/126 respectively. No new deployment verified or enrolled, no training or hosted inference. The [viewer](reports/pilot11.html) is separate from MIRA 10.
 

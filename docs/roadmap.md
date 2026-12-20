@@ -1,5 +1,9 @@
 # Development roadmap
 
+## After Pilot 12
+
+Repair the incomplete reference groups on disposable tasks. Compare evidence of absolute candidate fit with the failed gap rule under matched coverage. Require independent unknown families and disjoint anchor words. Keep direct hosted evidence conditional on authorized, verifiably free access. [Current findings](../reports/pilot12.md).
+
 ## After Pilot 11
 
 Two published datasets now support [external transfer tests](../reports/pilot11.md). Prioritize permissioned direct-provider evidence with returned model IDs and repeated same-prompt queries across different days and domains. Investigate short repeated answers and reserve unfamiliar families before setting thresholds. No new hosted snapshot has been independently verified.

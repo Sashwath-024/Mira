@@ -3,6 +3,8 @@
 
 Adaptive Black-Box Identification of Large Language Models Using Behavioural Fingerprinting
 
+**Pilot 12** • [Live local results and external replay](reports/pilot12.md) | [Personal three-app comparison](docs/pilot12.md)
+
 **Pilot 11** • [GPT, Claude and Gemini research replay](reports/pilot11.md) | [Interactive results](reports/pilot11.html) | [Reproduction](docs/pilot11.md)
 
 **Latest local preview** • [MIRA 10 guide](docs/pilot10.md) | [Four-question results and expanded lab](reports/pilot10.md) | [Progress](docs/roadmap.md)
