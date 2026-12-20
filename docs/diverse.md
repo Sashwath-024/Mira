@@ -3,7 +3,7 @@
 [Start the local research lab](../Start%20MIRA%20Diversity%20Lab.cmd) on this computer. It uses the updated classifiers and NVIDIA GPU. The original Family Lab and One Reply remain separate.
 
 1. Paste one nonprivate answer. Omit the user prompt, screenshots, speaker, model selector and hidden reasoning. Preserve visible formatting.
-2. Choose **Compare locally**. Loading the first reply can take a few seconds.
+2. Choose **Combined model** to use the neural and text features together. Choose **Word model only** for the independent wording and punctuation baseline. The first call can take several seconds. The word classifier ranked highest on two exposed comparisons, but it accepted 845/884 unfamiliar Qwen answers on the tutoring test. Do not choose whichever result looks more plausible after seeing the answer.
 3. A name indicates the strongest resemblance among GPT, Claude, Gemini, Mistral and Llama. It does not reveal a release, subscription, backend or human author. **Inconclusive** means at least one threshold failed. Unknown systems can still pass.
 4. Use **Clear** to remove the answer. The lab sends no requests and writes no answer history. The 20-character display guard uses visible masked text after trimming whitespace.
 
@@ -22,11 +22,14 @@ $run = (Get-Content -Raw reports/diverse.json | ConvertFrom-Json).run
 & $py -m mira.diverse.evaluate $run
 & $py -m mira.diverse.sensitivity
 & $py -m mira.diverse.tables
+& $py -m mira.diverse.order
+& $py -m mira.diverse.single
+& $py -m mira.diverse.word_check
 ```
 
 Evaluation replays accuracy and the clustered bootstrap from saved scores. The optional `mira.diverse.fusion` command with the same run name reconstructs text scores, the development combiner and calibration thresholds, and checks arrays for drift. The GPU inference command verifies and reuses existing completed chunks. A full fresh rebuild needs a separate copy with new run-specific paths, not a modification of any archived files.
 
-Build order under mira.diverse was intake, extra, data, train, linear, infer, fusion, evaluate, sensitivity and tables. The audit reads existing files independently. Use the [pinned parent environment](atlas.md) and the project’s verified PyArrow 26.0.1 reader. The order seed was 71291. The inherited GPU setup seeded PyTorch with 42. Original run metadata records only the order seed. All derivations remain private. Git contains no response text, original chat logs or model weights.
+Build order under mira.diverse was intake, extra, data, train, linear, infer, replay, fusion, evaluate, sensitivity, tables, order and single. Pass the run name to train-dependent commands linear, infer, replay, fusion and evaluate. The audit reads existing files independently. Use the [pinned parent environment](atlas.md) and the project’s verified PyArrow 26.0.1 reader. The order seed was 71291. The inherited GPU setup seeded PyTorch with 42. Original run metadata records only the order seed. All derivations remain private. Git contains no response text, original chat logs or model weights.
 
 ## Data credits and exclusions
 

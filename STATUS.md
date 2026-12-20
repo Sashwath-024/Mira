@@ -1,5 +1,9 @@
 # MIRA status • 20 December 2026
 
+## Cross-publisher study
+
+[Diversity Lab](docs/diverse.md) is a private, noncommercial comparison. The [study](reports/diverse.md) raised the five-choice Mer score from 61 to 147 of 465. Word evidence alone scored 205. Group-balanced tutoring accuracy rose 7.74 points. Unfamiliar-source acceptance, earlier-domain regression and short-answer failures prevent promotion. The previous labs remain intact.
+
 ## Neural family study
 
 [ATLAS-inspired network](reports/atlas.md) trained locally on 5,000 designated MAABench training examples. New-domain fusion 78.93% versus 76.27% character. The advancement gate failed. The five-family classifier got only 61/465 right on another publisher's GPT and Claude replies. Keep the [noncommercial lab](docs/atlas.md) isolated. Do not promote or replace existing applications.

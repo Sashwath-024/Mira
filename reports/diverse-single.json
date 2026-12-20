@@ -1,0 +1,1 @@
+{"combined": {"correct": 153, "correct_displayed": 58, "displayed": 93, "per_source": [43, 52, 25, 19, 14]}, "paired": {"gain": 0.19569892473118278, "interval": [0.1139784946236559, 0.27956989247311825], "n_groups": 93}, "prior": {"correct": 62, "correct_displayed": 5, "displayed": 111, "per_source": [29, 30, 1, 1, 1]}}

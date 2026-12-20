@@ -1,12 +1,28 @@
 """Run the fixed comparison on a pasted reply, in memory and on this machine."""
 import tkinter as tk
 from tkinter.scrolledtext import ScrolledText
-from pathlib import Path
 import threading,queue
-from .data import CAP,ROOT,clean,tokenizer,digest,ensure,file
+from .data import CAP,clean,tokenizer,digest,ensure,file
 
 
 NAMES=("GPT","Claude","Gemini","Mistral","Llama")
+
+
+class Word:
+    """Standalone control. Load the isolated runtime before any optional torch imports."""
+    def __init__(self):
+        from mira.atlas import gpu
+        from .fusion import folder,RESULT,params
+        a=file(RESULT)
+        run=folder(a["run"])
+        ensure(digest(run/"word.npz")==a["linear"]["word"]["sha"],"word model")
+        self.p=params(run,"word")
+        self.cut=a["cuts"]["word"]
+
+    def compare(self,t):
+        from .linear import apply,softmax
+        z=softmax(apply("word",self.p,[clean(t)])[0])
+        return int(z.argmax()),bool(z.max()>=self.cut)
 
 
 class Lab:
@@ -44,6 +60,7 @@ class App:
     def __init__(self,root):
         self.root=root
         self.model=None
+        self.word=None
         self.version=0
         self.events=queue.Queue()
         root.title("MIRA   /   Cross-publisher study")
@@ -67,12 +84,13 @@ class App:
             w=tk.Button(controls,text=t,command=fn,font=("Segoe UI",10,"bold"),bg="#125949",fg="white",bd=0,padx=16,pady=9)
             w.pack(side="left",padx=(0,10))
             return w
-        self.run=button("Compare locally",self.start)
+        self.run=button("Combined model",self.start)
+        self.control=button("Word model only",lambda:self.start(True))
         button("Clear",self.clear)
         self.status=line("Waiting for one reply",14,"#116753",True)
         self.detail=line("")
         self.note=line("",10)
-        line("A match can be wrong even when both checks pass. Human writing and other models can fit these families. Do not use this as proof of authorship or an exact model version.",10,"#88411a")
+        line("On a tutoring test, the word model accepted 95.6% of unfamiliar Qwen replies. The combined score accepted 76.0%. Neither model verifies identity. Never use results as proof of authorship.",10,"#88411a")
         self.text.bind("<<Modified>>",self.changed)
         root.after(100,self.poll)
 
@@ -93,7 +111,7 @@ class App:
         self.text.delete("1.0","end")
         self.reset()
 
-    def start(self):
+    def start(self,word_only=False):
         t=self.text.get("1.0","end-1c")
         self.text.edit_modified(False)
         self.reset()
@@ -101,12 +119,18 @@ class App:
             self.status.configure(text="Use 21–32,768 visible characters without hidden channels.")
             return
         self.run.configure(state="disabled")
+        self.control.configure(state="disabled")
         self.text.configure(state="disabled")
-        self.status.configure(text="Comparing on the local GPU…")
-        threading.Thread(target=self.worker,args=(self.version,t),daemon=True).start()
+        self.status.configure(text="Comparing word choices…" if word_only else "Comparing on the local GPU…")
+        threading.Thread(target=self.worker,args=(self.version,t,word_only),daemon=True).start()
 
-    def worker(self,version,t):
+    def worker(self,version,t,word_only):
         try:
+            if word_only:
+                if self.word is None:
+                    self.word=Word()
+                self.events.put((version,self.word.compare(t)))
+                return
             if self.model is None:
                 self.model=Lab()
             self.events.put((version,self.model.compare(t)))
@@ -117,10 +141,16 @@ class App:
         try:
             version,result=self.events.get_nowait()
             self.run.configure(state="normal")
+            self.control.configure(state="normal")
             self.text.configure(state="normal")
             if version==self.version:
                 if result is None:
                     self.status.configure(text="Could not verify or load local GPU files.")
+                elif len(result)==2:
+                    winner,passed=result
+                    self.status.configure(text="Word model · "+NAMES[winner] if passed else "Word model · inconclusive")
+                    self.detail.configure(text="This comparison uses words and punctuation only. It has no neural likelihood check.")
+                    self.note.configure(text="A different result from the combined model indicates disagreement.")
                 else:
                     (f,c,w,n),margin,fit,length=result
                     if margin and fit:

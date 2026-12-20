@@ -16,7 +16,8 @@ def build(a,sensitivity):
            "Every prediction chose among the same five families. Forced accuracy counts every known attempt, including failures. The main tutoring result averages versions within each family, families within each case, then cases within each problem group. Other tables show pooled counts unless marked balanced. Intervals resample whole groups or prompts.",""]
     for key,name in NAMES.items():
         group=a["groups"][key]
-        lines+=["## "+name,"",f"{group['attempts']:,} attempts including outside labels · {group['groups']:,} groups · {group['invalid']} unusable slots",""]
+        outside=group["attempts"]-group["methods"]["combined"]["known"]
+        lines+=["## "+name,"",f"{group['attempts']:,} attempts · {outside:,} outside the candidate list · {group['groups']:,} groups · {group['invalid']} unusable slots",""]
         if "paired" in group:
             b=group["paired"]
             l,r=b["interval"]
