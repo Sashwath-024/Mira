@@ -22,9 +22,10 @@ $run = (Get-Content -Raw reports/atlas.json | ConvertFrom-Json).run
 & $py -m mira.atlas.audit
 & $py -m mira.atlas.evaluate $run
 & $py -m mira.atlas.report
+& $py -m mira.atlas.check
 ```
 
-Evaluation rebuilds the validation-only combiner and thresholds from the archived scores and compares the result to the saved report. It does not retrain the backbone. For a slow full GPU prediction replay, run `& $py -m mira.atlas.infer $run`. The command compares arrays on this hardware. Reproduction across different GPUs or kernels may require a numerical tolerance.
+Evaluation rebuilds the validation-only combiner and thresholds from the archived scores and compares the result to the saved report. The check command repeats the separate publisher diagnostic on the GPU. For a slow full GPU prediction replay, run `& $py -m mira.atlas.infer $run`. The command compares arrays on this hardware. Reproduction across different GPUs or kernels may require a numerical tolerance.
 
 ## Rebuild notes
 

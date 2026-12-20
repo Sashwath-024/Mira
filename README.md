@@ -3,6 +3,8 @@
 
 Adaptive Black-Box Identification of Large Language Models Using Behavioural Fingerprinting
 
+**Five-family neural study** • [Results and cross-publisher failure](reports/atlas.md) | [Private noncommercial lab](docs/atlas.md) | [Comparison tables](reports/atlas-tables.md)
+
 **One reply** • [Open the local research preview](docs/single.md) | [Results and limitations](reports/single.md) | [Comparison table](reports/single-tables.csv)
 
 **External research** • [ATLAS, LLMmap and TuringBench comparison with MAABench results](reports/maa.md)

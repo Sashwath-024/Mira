@@ -78,7 +78,7 @@ class App:
         self.status=line("Waiting for an answer",14,"#006455",True)
         self.info=line("")
         self.note=line("",10)
-        line("The lab compares five families only. Unknown sources and human writing can resemble a match. Never treat the result as proof of authorship or an exact version.",10,"#864324")
+        line("Research only. On another publisher’s GPT and Claude replies, just 5 of 111 displayed choices were correct. A label cannot establish identity. MAABench by Ko et al. · CC BY-NC 4.0",10,"#864324")
         root.after(100,self.poll)
 
     def copy(self):

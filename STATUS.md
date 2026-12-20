@@ -1,5 +1,9 @@
 # MIRA status • 20 December 2026
 
+## Neural family study
+
+[ATLAS-inspired network](reports/atlas.md) trained locally on 5,000 designated MAABench training examples. New-domain fusion 78.93% versus 76.27% character. The advancement gate failed. The five-family classifier got only 61/465 right on another publisher's GPT and Claude replies. Keep the [noncommercial lab](docs/atlas.md) isolated. Do not promote or replace existing applications.
+
 ## External comparison
 
 [MAABench](reports/maa.md) supplied 51,315 private noncommercial evaluation examples. The pooled character model scored 62.51% on balanced GPT versus Claude under joint shift. It accepted most unfamiliar responses. No app changes or training on MAABench.
