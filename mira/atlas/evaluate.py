@@ -109,6 +109,9 @@ def main(name):
     for group in ("test","domain","version","joint","stress"):
         a=s==group
         stats[group]={m:metrics(z[a],y[a],d[a],ok[a],cuts[m],raw[a]>=cutoff) for m,z in p.items()}
+    visible=np.array([len(r[5].strip())>20 for r in data])
+    a=s=="stress"
+    display=metrics(p["fusion"][a],y[a],d[a],ok[a]&visible[a],cuts["fusion"],raw[a]>=cutoff)["both"]
     a=s=="domain"
     primary=compare({m:z[a] for m,z in p.items()},y[a],d[a],seed[a],ok[a])
     f=stats["domain"]["fusion"]["confidence"]
@@ -122,6 +125,7 @@ def main(name):
         for m,z in probabilities(dict(q),v).items():
             np.testing.assert_array_equal(p[m],z)
     out=dict(run=name,training=meta,primary=primary,cuts=cuts,absolute=cutoff,groups=stats,
+             stress_display=display,
              prompts=policy(v["full"],s,d,y),
              hashes={k:digest(run/k) for k in ("fusion.npz","features.npz","neural.npy","epoch3.safetensors")})
     if RESULT.exists():
