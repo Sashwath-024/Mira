@@ -1,5 +1,9 @@
 # MIRA status • 21 December 2026
 
+## Real coding session check
+
+[Version results](reports/visible.md) include 83 additional enrolled and 678 older-version replies. Both classifiers got 1/54 right in sessions without previously scored replies. No change to the default. [Storage and recovery](docs/storage.md) lists the pinned generators retired from the local cache.
+
 ## Single-response transfer
 
 [Development report](reports/transfer.md) covers 23 real coding replies across six logged versions and 500 additional staged training answers. The new model scored 17/200 on forms and 6/23 on coding replies. Session weighting reversed the apparent coding gain. Both new rejection approaches accepted more outsiders. Keep the existing lab unchanged. Fourteen versions still lack eligible real-work replies in this study.
