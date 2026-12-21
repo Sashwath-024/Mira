@@ -81,17 +81,23 @@ def main():
         print(k,b["revised"]["known"],b["revised"]["outside"],b["first_matched"]["outside"],flush=True)
     for k in ("share","extra","gata"):
         run(k,[(r[5],r[7]) for r in data if r[0]==k])
-    ids={r[3] for r in data}
-    keys={r[4] for r in data}
-    seen={token(r[7]) for r in data}
+    from mira.fresh.data import read
+    prior=read()
+    ids={r[3] for r in data}|{r[1] for r in prior}
+    keys={r[4] for r in data}|{r[2] for r in prior}
+    seen={token(r[7]) for r in data}|{token(mask(r[4])) for r in prior}
+    chosen=set()
     extra=[]
     import json
     for g,k,y,t in sorted(map(json.loads,checked("chatgpt").read_bytes().splitlines()),key=lambda r:h("more931"+r[0])):
         if g in ids or k in keys or token(mask(t)) in seen:continue
+        ids.add(g)
+        chosen.add(g)
         seen.add(token(mask(t)))
         keys.add(k)
         extra.append((0,mask(t)))
         if len(extra)==500:break
+    ensure(len(chosen)==500 and not chosen.intersection(r[1] for r in prior),"historical overlap")
     run("more_gpt",extra)
     prev=list(historical())
     for s in ("sensus","julis","alpaca"):
@@ -99,6 +105,10 @@ def main():
     source=list(rows())
     for m in OUT:
         run(m,[(family(label),t) for _,_,label,t,_ in source if label==m or label not in OUT])
-    save(RESULT,{**meta,"tests":tests})
+    if RESULT.exists():
+        ensure(all(meta["tests"][k]==v for k,v in tests.items() if k!="more_gpt"),"replay")
+    else:
+        save(RESULT,{**meta,"tests":tests})
+    save(ROOT/"reports/unified-extra.json",dict(groups=len(chosen),sha=h(str(sorted(chosen))),results=tests["more_gpt"]))
 if __name__=="__main__":
     with threadpool_limits(limits=1):main()
