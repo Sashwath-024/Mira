@@ -53,8 +53,8 @@ Two 3D assignments across 15 models gave 30 attempts. A parser correction exclud
 
 | Task | Known usable | Original hits | Full hits | Valid outside | Entropy false accepts, original / full |
 |---|---:|---:|---:|---:|---:|
-| Aircraft | 8/9 | 1 | 0 | 5/6 | 2 / 3 |
-| Locomotive | 6/9 | 1 | 0 | 4/6 | 1 / 2 |
+| Aircraft | 8/9 | 1 | 0 | 5/6 | 1 / 3 |
+| Locomotive | 6/9 | 1 | 0 | 4/6 | 2 / 2 |
 
 The entropy screen retained seven known replies originally with two correct, and eight with none correct after refitting. Both rejected every eligible GPT reply. Maximum-probability false accepts increased from three to six. These are two tasks, with the same clients for each family.
 
