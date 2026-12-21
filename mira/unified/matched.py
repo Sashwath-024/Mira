@@ -17,7 +17,7 @@ def clean(s):
     if re.search(r"@|api.?key|bearer |password|redacted|secret|[a-z0-9_-]{45}",s,re.I):return ""
     return pi.mask(re.sub(r"\b(?:inkling|hy4|miniMax|codex|anthropic|openai|google)\b","[masked]",s,flags=re.I))
 
-def codex(data):
+def codex(data,revised=False):
     ctx=set()
     starts=[]
     final=[]
@@ -32,7 +32,7 @@ def codex(data):
         if k=="session_meta":provider.add(a.get("model_provider"))
         if k=="turn_context":
             ctx.add((t,a.get("model")))
-            if final:return None
+            if final and not revised:return None
         if k=="token_usage_record":usage.append((i,t))
         if k=="event_msg":
             if a.get("type") in ("turn_aborted","error","retry","model_reroute","model_switch"):return None
@@ -43,6 +43,10 @@ def codex(data):
             b=a.get("content",[])
             if len(b)!=1 or b[0].get("type")!="output_text":return None
             final.append((i,b[0].get("text")))
+    if revised and len(ends)==1 and final:
+        last=ends[0][2]
+        if final[-1][1]!=last or sum(s==last for _,s in final)!=1:return None
+        final=final[-1:]
     if not (len(ctx)==len(final)==len(starts)==len(ends)==len(provider)==1 and usage):return None
     t,m=next(iter(ctx))
     j,s=final[0]
@@ -73,7 +77,7 @@ def assistant(data,client):
         if s:candidates.append((label,clean(s)))
     if len(labels)==len(candidates)==1:return candidates[0]
 
-def parse(item):
+def parse(item,revised=False):
     path,n,key=item
     try:
         b=get(HF+"datasets/"+SOURCE+"/resolve/"+REV+"/"+quote(path),n)
@@ -85,7 +89,9 @@ def parse(item):
         if client=="claude-code":name="claude-"+name
         expected=next(m for m in TARGETS+OUT if norm(m)==name)
         it=(json.loads(line) for line in b.splitlines() if line.strip())
-        r=codex(it) if client=="codex" else assistant(it,client)
+        if revised and client=="claude-code":
+            it=filter(lambda x:x.get("type")=="assistant",it)
+        r=codex(it,revised) if client=="codex" else assistant(it,client)
         if not r:return task,client,expected,"ambiguous",""
         if norm(r[0])!=name:return task,client,expected,"label",""
         return task,client,expected,"valid" if r[1] else "filtered",r[1]
@@ -108,7 +114,7 @@ def predict(ts):
     full[:,PAIR]=base[:,PAIR].sum(1,keepdims=True)*np.column_stack([1-q,q])
     return dict(original=base,full=full)
 
-def developer():
+def developer(revised=False):
     skip=set(file(ROOT/"reports/work935.json")["projects"])
     for tier in ("linked","collapsed"):skip.update(file(ROOT/"reports/linked937.json")[tier]["by"])
     seen=set()
@@ -118,14 +124,14 @@ def developer():
     for k,v,l,names,files in file(work.SURVEY):
         if k in skip or not re.search("neurips|repro",k,re.I):continue
         for path,n,key in files:
-            if key in seen or size+n>250000000:continue
-            if re.search("rollout|codex|openai",path,re.I) or any(m.startswith("gpt-") for m in names):
+            if key in seen or size+n>(550000000 if revised else 250000000):continue
+            if (revised and n>100000) or re.search("rollout|codex|openai",path,re.I) or any(m.startswith("gpt-") for m in names):
                 seen.add(key)
                 items.append([k,v,l,n,key,path])
                 size+=n
     def read(item):
         def project(data):
-            r=codex(data)
+            r=codex(data,revised)
             return Counter(),[r] if r and r[1] else []
         return work.download(item,project)
     by={}
@@ -137,17 +143,28 @@ def developer():
                 hashes.add(ex.token(s))
     return dict(files=len(items),sources=by,grid=h(json.dumps([r[:5] for r in items])))
 
-def main():
+def main(revised=False):
+    path=REPORT.with_name("matched938b.json") if revised else REPORT
     rows=hf("/"+SOURCE+"/tree/"+REV+"?recursive=true")
     items=[(r["path"],r["size"],r.get("lfs",r)["oid"]) for r in rows if r["path"].endswith(".jsonl")]
     ensure(len(items)==30 and sum(a[1] for a in items)<740000000 and all(0<n<85000000 and ".." not in k for k,n,d in items),"scope")
     records=[]
+    previous=[]
+    if revised:
+        first=file(REPORT)
+        ensure(first["grid"]==h(json.dumps(items)),"replay")
+        for item,row in zip(items,first["rows"]):
+            if row["status"]=="ambiguous" and row["client"]!="pi":continue
+            previous.append(row)
+        items=[a for a,b in zip(items,first["rows"]) if b["status"]=="ambiguous" and b["client"]!="pi"]
+        ensure(sum(a[1] for a in items)<400000000,"retry budget")
     with ThreadPoolExecutor(2) as pool:
-        for i,r in enumerate(pool.map(parse,items)):
+        for i,r in enumerate(pool.map(lambda x:parse(x,revised),items)):
             records.append(r)
             if i%5==0:print(i,Counter(x[3] for x in records),flush=True)
     ensure(all(r[2]!="invalid" for r in records),"schema")
-    result=dict(source=SOURCE,revision=REV,grid=h(json.dumps(items)),rows=[])
+    result=dict(source=SOURCE,revision=REV,grid=h(json.dumps(items)),rows=previous)
+    if revised:result["parent"]=digest(REPORT)
     scores=predict([r[-1] for r in records])
     meta=file(refit.REPORT)["pi"]
     for i,(t,c,m,status,s) in enumerate(records):
@@ -159,9 +176,11 @@ def main():
                               entropy=bool(xlogy(a,a).sum()>=meta[k]["entropy"]["cut"]))
         result["rows"].append(entry)
     print(Counter((x[1],x[3]) for x in records),flush=True)
-    result["developer"]=developer()
+    ensure(len(result["rows"])==30,"attempts")
+    result["developer"]=developer(revised)
     print(result["developer"])
-    if REPORT.exists():ensure(file(REPORT)==result,"replay")
-    else:save(REPORT,result)
+    if path.exists():ensure(file(path)==result,"replay")
+    else:save(path,result)
 if __name__=="__main__":
-    with threadpool_limits(1):work.guarded(main)
+    import sys
+    with threadpool_limits(1):work.guarded(lambda:main("--revised" in sys.argv))

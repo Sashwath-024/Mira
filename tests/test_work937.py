@@ -1,9 +1,17 @@
 import unittest
 import numpy as np
-from mira.unified import matched,refit,linked
+from mira.unified import matched,refit,linked,reported
 
 
 class LinkedTests(unittest.TestCase):
+    def test_session(self):
+        a=[dict(role="user",session="x",text="Hello"),dict(role="assistant",session="x",text="Hi")]
+        stats={"kept: user message":1,"kept: assistant message":1}
+        self.assertEqual(reported.project(a,"x",2,stats)[1],"Hi")
+        self.assertEqual(reported.project(a,"y",2,stats),"mapping")
+        self.assertEqual(reported.project(a,"x",2,{}),"counts")
+        self.assertEqual(reported.project(a[::-1],"x",2,stats),"ending")
+
     def test_join(self):
         meta=dict(model_response_id="same", provider_metadata_json='{"providerModelId":"gpt-6.2-sol"}')
         events=[dict(meta,message=dict(role="MESSAGE_ROLE_ASSISTANT",content=[dict(text="Done.")])),
@@ -34,6 +42,10 @@ class LinkedTests(unittest.TestCase):
         self.assertIsNone(matched.codex(d+[d[3]]))
         self.assertIsNone(matched.codex(d[:-2]+d[-1:]))
         self.assertIsNone(matched.codex(d[:3]+[dict(type="turn_context",payload=dict(turn_id="a",model="gpt-6-sol"))]+d[3:]))
+        interim=dict(type="response_item",payload=d[3]["payload"]|dict(content=[dict(type="output_text",text="Interim.")]))
+        self.assertEqual(matched.codex(d[:3]+[interim,d[2]]+d[3:],True),("gpt-6-luna","Done."))
+        self.assertIsNone(matched.codex(d[:3]+[d[3]]+d[3:],True))
+        self.assertIsNone(matched.codex(d[:3]+[dict(type="event_msg",payload=dict(type="retry"))]+d[3:],True))
 
     def test_ambiguous(self):
         r=dict(message=dict(role="assistant",model="claude-opus-5-5",stop_reason="end_turn",content="Done."))

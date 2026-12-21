@@ -1,5 +1,9 @@
 # MIRA status • 21 December 2026
 
+## Publisher transfer and comparable tasks
+
+[Results and coverage](reports/work937.md) include nine developer replies linked to GPT-6.2 Sol by client context. The new pair adjustment got 246/308 on a two-release refit holdout and 46/54 on the exposed Pi sample, below constant Fable there. It missed all 14 eligible target replies on two new controlled tasks and accepted more outsiders. Keep the original lab.
+
 ## Public research sessions
 
 [Research sessions and focused training](reports/work935.md) added 927 eligible research replies and an independent Fable training source. The exposed 54-reply check rose from 1 to 4 correct. One of 32 retained replies was right. Older-version false accepts depended heavily on the confidence score. Ten of twenty labels have some real-work coverage. No default change.
