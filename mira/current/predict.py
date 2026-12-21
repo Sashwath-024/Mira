@@ -3,6 +3,7 @@ from scipy.special import softmax
 from .exact import np,features,SEEDS,RUN,RESULT,file,digest,ensure,direct
 from .family import restore,restore_current,infer
 from .data import mask
+from .consensus import REPORT,decision,RESULT as FAMILY
 
 class Panel:
     def __init__(self,name):
@@ -39,6 +40,9 @@ class Detector:
     def __init__(self):
         self.models,_=restore()
         self.pars,self.cuts=restore_current()
+        info=file(REPORT)
+        ensure(info["sha"]==digest(FAMILY),"decision rule")
+        self.threshold=info["threshold"]
         self.panels={}
 
     def check(self,text,mode):
@@ -46,10 +50,10 @@ class Detector:
         if not t.strip():
             return "Use a visible answer of 1 to 32,768 characters."
         if mode=="family":
-            p,s=infer(self.models,self.pars,[t])["target"]
-            if s[0]<self.cuts["target"]["strict"]:
+            winner,s=decision(infer(self.models,self.pars,[t]))
+            if s[0]<self.threshold:
                 return "Inconclusive"
-            return "Closest family   /   "+("GPT","Claude","Gemini")[p[0].argmax()]
+            return "Closest family   /   "+("GPT","Claude","Gemini")[winner[0]]
         if mode not in self.panels:
             self.panels[mode]=Panel(mode)
         panel=self.panels[mode]

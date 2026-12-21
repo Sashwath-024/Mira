@@ -29,3 +29,11 @@ class Current(unittest.TestCase):
         self.assertEqual(len(set(FOUR+SIX)),9)
         self.assertEqual({family(m) for m in SIX},{0,1,2})
         self.assertEqual(family("kimi-k3"),3)
+
+    def test_conservative(self):
+        from mira.current.consensus import decision,np
+        a=np.array([[.87,.03,.02],[.92,.04,.02],[.45,.01,.02]])
+        b=np.array([[.96,.03,.01],[.03,.96,.01],[.95,.04,.01]])
+        y,z=decision({"prior":(a,None),"target":(b,None)})
+        np.testing.assert_allclose(z,[.87,-1.,.45])
+        self.assertEqual(y.tolist(),[0,1,0])

@@ -1,5 +1,9 @@
 # MIRA status • 21 December 2026
 
+## Frontier Lab
+
+[Results and local launcher](reports/current.md) cover 20 reported text-model labels and two separate forced panels spanning nine releases. The four-way ensemble got 63/96 on complete science blocks, 101/184 across all attempts. Conservative family decisions retained 157/731 historical chats and falsely accepted 131/600 Grok answers. No unrestricted identification or release recommendation. All prior labs remain separate.
+
 ## Shared conversation research
 
 [Conversation Lab](reports/fresh.md) is a separate local experiment. The corrected model scored 84.6% macro recall on shared chats, 81.7% after reformatting and 40.2% on tutoring. It accepted 456 of 600 Grok replies. Keep the earlier apps and sealed tests intact. No verified version detection or deployment recommendation.
