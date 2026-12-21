@@ -1,4 +1,8 @@
-# MIRA status • 20 December 2026
+# MIRA status • 21 December 2026
+
+## Shared conversation research
+
+[Conversation Lab](reports/fresh.md) is a separate local experiment. The corrected model scored 84.6% macro recall on shared chats, 81.7% after reformatting and 40.2% on tutoring. It accepted 456 of 600 Grok replies. Keep the earlier apps and sealed tests intact. No verified version detection or deployment recommendation.
 
 ## Cross-publisher study
 

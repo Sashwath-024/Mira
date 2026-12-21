@@ -6,8 +6,8 @@ from .data import rows,BASE,TRAIN,norm,h,clean,direct,staging
 from .evaluate import stats,TEST
 from .interviews import PATH
 
-REPORT=ROOT/"reports/fresh-transfer.json"
-WEIGHTS=RUN/"transfer.npz"
+REPORT=ROOT/"reports/fresh-balanced.json"
+WEIGHTS=RUN/"balanced.npz"
 
 def plain(t):
     return " ".join(re.sub(r"[*_#\x60>~]","",t).split())
@@ -56,7 +56,13 @@ def domains(data,old,s):
     a=[(r[0],r[3],r[4]) for r in data if r[0]==s]
     a.extend([("plain",y,plain(t)) for _,y,t in a])
     a.extend([(r[1],r[5],r[7]) for r in old if r[0]==s])
-    w=weights([j+str(y) for j,y,t in a])
+    w=np.zeros(len(a))
+    names=np.array([r[0] for r in a])
+    labels=np.array([r[1] for r in a])
+    ensure(len(np.unique(names))==4,"domains")
+    for name in np.unique(names):
+        idx=names==name
+        w[idx]=weights(labels[idx])/4
     return [r[2] for r in a],np.array([r[1] for r in a]),w
 
 def initial():
@@ -77,8 +83,8 @@ def restore():
 
 def train(data,old):
     models=initial()
-    tr=[[s,g,k,y,plain(t)] for s,g,k,y,t in data if s=="train"]
-    meta=fit("plain",tr)
+    meta=file(ROOT/"reports/fresh-transfer.json")["plain"]
+    ensure(digest(RUN/"plain.npz")==meta["sha"],"plain")
     with np.load(RUN/"plain.npz",allow_pickle=False) as p:
         models["plain"]=dict(p)
     ts,y,w=domains(data,old,"dev")
@@ -92,6 +98,12 @@ def train(data,old):
         ensure(digest(path)==manifest[k]["sha256"],"input")
         neg.extend(clean(r["output"]) for r in file(path) if h(norm(r["instruction"])) in keys)
     ensure(len(neg)==240,"background")
+    from .data import token
+    held={token(r[7]) for r in old if r[0]!="dev"}
+    held.update(token(r[4]) for r in data if r[0] not in ("train","dev","positive","negative"))
+    ensure(digest(PATH)==file(BASE/"interviews.json")["sha"],"interviews")
+    held.update(token(t) for t in PATH.read_text(encoding="utf8").splitlines())
+    neg=[t for t in neg if t and token(t) not in held]
     bg=inputs(models,neg)[1]
     models["gate"]=regress(np.vstack([b,bg]),np.r_[np.ones(len(b)),np.zeros(len(bg))],np.r_[.5*w,np.full(len(bg),.5/len(bg))])
     ts,y,w=domains(data,old,"cal")
@@ -102,7 +114,7 @@ def train(data,old):
     with staging(WEIGHTS) as tmp:
         with tmp.open("wb") as f:
             np.savez_compressed(f,**models["plain"],**{k+str(i):v for k in ("gate","stack") for i,v in enumerate(models[k])})
-    return models,dict(sha=digest(WEIGHTS),plain=meta,cuts=cuts,fit=digest(FIT))
+    return models,dict(sha=digest(WEIGHTS),plain=meta,cuts=cuts,fit=digest(FIT),negative_count=len(neg))
 
 def main():
     data=read()

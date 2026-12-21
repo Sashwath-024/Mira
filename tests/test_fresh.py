@@ -7,6 +7,19 @@ from mira.fresh.model import combine,softmax,np,cut,candidates
 from mira.fresh.evaluate import paired,stats
 
 class Chats(unittest.TestCase):
+    def test_domains(self):
+        from mira.fresh.transfer import domains
+        old=[["dev",name,"","","",i,"","text"] for name in ("alpaca","maa") for i in range(5)]
+        new=[["dev","","",i,"text"] for i in [0,0,1,2]]
+        _,_,w=domains(new,old,"dev")
+        np.testing.assert_allclose([x.sum() for x in np.split(w,[4,8,13])],[.25]*4)
+        self.assertAlmostEqual(w[0]+w[1],w[2])
+
+    def test_interviews(self):
+        from mira.fresh.interviews import followup
+        text="Assistant: opening\nUser: private\nAI: early\nUser: private\nAI: next\nUser: private"
+        self.assertEqual(followup(text),"next")
+
     def test_no_prompts(self):
         f=io.StringIO("platform,url,role,plain_text,detected_language_final\nclaude,url1,user,private,English\nclaude,url1,llm,someone@example.org,English\nclaude,url1,llm,Claude wrote one,English\nclaude,url1,llm,other,English\nclaude,url2,llm,no user,English\n")
         rows=list(project("claude",f,Counter()))
