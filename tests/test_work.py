@@ -2,9 +2,19 @@ import unittest
 import numpy as np
 from mira.unified.work import extract,release,visible
 from mira.unified.work_eval import groups,specialize,summary
+from mira.unified.pair import adapt,PAIR
 
 
 class ExternalWork(unittest.TestCase):
+    def test_pair(self):
+        p=np.full((2,20),.05)
+        z=adapt(p,np.array([1.,-1.]))
+        for r in z.values():
+            np.testing.assert_allclose(r.sum(1),1.)
+        self.assertGreater(z["likelihood"][0,PAIR[1]],z["likelihood"][0,PAIR[0]])
+        np.testing.assert_array_equal(np.delete(z["within"],PAIR,axis=1),np.delete(p,PAIR,axis=1))
+        np.testing.assert_allclose(z["within"][:,PAIR].sum(1),.1)
+
     def test_model(self):
         self.assertEqual(release("google/gemini-4-neon-high"),"gemini-4-neon")
         for n in ("openai/gemini-4-neon","gpt-6","openai/gpt-chat-latest","claude-sonnet-5-preview"):

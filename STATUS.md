@@ -1,5 +1,9 @@
 # MIRA status • 21 December 2026
 
+## Public research sessions
+
+[Research sessions and focused training](reports/work935.md) added 927 eligible research replies and an independent Fable training source. The exposed 54-reply check rose from 1 to 4 correct. One of 32 retained replies was right. Older-version false accepts depended heavily on the confidence score. Ten of twenty labels have some real-work coverage. No default change.
+
 ## Real coding session check
 
 [Version results](reports/visible.md) include 83 additional enrolled and 678 older-version replies. Both classifiers got 1/54 right in sessions without previously scored replies. No change to the default. [Storage and recovery](docs/storage.md) lists the pinned generators retired from the local cache.

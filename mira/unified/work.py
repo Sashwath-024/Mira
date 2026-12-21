@@ -3,14 +3,29 @@ from collections import Counter,defaultdict
 import sys,traceback,hashlib,re,json
 from urllib.parse import quote
 from concurrent.futures import ThreadPoolExecutor
-from .survey import BASE,HF,get
+from .survey import BASE,HF,get,hf
 from .visible import MARKER,OLDER,pi
 from .transfer import ROOT,ensure,save,file,digest,h,ex,TARGETS
 SURVEY=BASE/"survey.json"
 INDEX=ROOT/"reports/work935-index.json"
 PIN="e3f435866b64b9ee25a9ca188167d8ac6a14114e2e2e70b3f2566394a28a0c31"
 
+def replay_index():
+    """Recover paths from pinned trees if the local discovery cache was retired."""
+    ensure(digest(INDEX)=="f869c632067949e39dcbA906d06048a959fb4d044b922f6e0640c337f10529e3".lower(),"index")
+    items=file(INDEX)
+    def tree(pair):
+        k,v=pair
+        entries=hf("/"+k+"/tree/"+v+"?recursive=true")
+        return {(a.get("lfs",a)["oid"],a["size"]):a["path"] for a in entries
+                if a["path"].endswith(".jsonl") and ".." not in a["path"]}
+    pairs=sorted({(k,v) for k,v,*_ in items})
+    with ThreadPoolExecutor(4) as pool:
+        paths=dict(zip(pairs,pool.map(tree,pairs)))
+    return [[k,v,l,n,key,paths[k,v][key,n]] for k,v,l,n,key in items]
+
 def select():
+    if not SURVEY.exists():return replay_index()
     ensure(digest(SURVEY)==PIN,"survey")
     candidates=[]
     for k,v,lic,names,files in file(SURVEY):
