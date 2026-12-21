@@ -3,11 +3,11 @@ from .transfer import panels,NEW,ex,screen,Counter,threadpool_limits,OUT,np,ROOT
 from .rise import TASKS
 RESULT=ROOT/"reports/transfer-rejection.json"
 
-def gate(a,ts):
-    y=np.array([r.model not in OUT for r in a])
+def gate(a,ts,negatives=OUT):
+    y=np.array([r.model not in negatives for r in a])
     counts=Counter(r.model for r in a)
-    ensure(len(counts)==21,"classes")
-    w=np.array([len(a)/2/(19 if b else 2)/counts[r.model] for r,b in zip(a,y)])
+    ensure(len(counts)==19+len(negatives) and set(negatives)<=counts.keys(),"classes")
+    w=np.array([len(a)/2/(19 if b else len(negatives))/counts[r.model] for r,b in zip(a,y)])
     values=[]
     for k in ("word","char"):
         vec=ex.features(k)

@@ -1,5 +1,9 @@
 # MIRA status • 21 December 2026
 
+## Single-response transfer
+
+[Development report](reports/transfer.md) covers 23 real coding replies across six logged versions and 500 additional staged training answers. The new model scored 17/200 on forms and 6/23 on coding replies. Session weighting reversed the apparent coding gain. Both new rejection approaches accepted more outsiders. Keep the existing lab unchanged. Fourteen versions still lack eligible real-work replies in this study.
+
 ## Unified Lab
 
 [Results and application](reports/unified.md) include one forced 20-setting classifier and a separate family screen. The latter retained 483/731 historical known replies with 460 correct. Grok is now an enrolled negative. Rejection remains unreliable on new providers. Exact classification scored 5/200 across all 20 form labels. No release recommendation.

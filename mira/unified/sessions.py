@@ -28,7 +28,7 @@ def index(p):
         if f.endswith(".jsonl") and f!="manifest.jsonl" and 0<a["size"]<5000000:
             ensure("/" not in f and ".." not in f and "\\" not in f,"file")
             items.append((p,a.get("lfs",a)["oid"],base+quote(f),a["size"]))
-    return sorted(items,key=lambda x:h(x[1]))[:50]
+    return sorted(items,key=lambda x:h(x[1]))
 
 def answer(m):
     name=m.get("model")
@@ -65,14 +65,31 @@ def summarize(a,z,keep,f):
         session_mean=np.mean([np.mean(v,0) for v in sessions.values()],0).tolist(),
         accepted=int(keep.sum()),family_correct_accepted=int((keep&f).sum()))
 
-def main():
+def main(follow=False):
+    result_path=RESULT.with_name("transfer-later.json") if follow else RESULT
     train,_,_,counts=panels()
     seen={ex.token(r.text) for b in train.values() for r in b}
     audit=defaultdict(Counter)
     a=[]
     with ThreadPoolExecutor(4) as pool:
-        items=sum(pool.map(index,PINS),[])
+        panels_by_project=list(pool.map(index,PINS))
+        items=sum([b[:50] for b in panels_by_project],[])
         while sum(r[-1] for r in items)>350000000:items.pop()
+        if follow:
+            ensure(h(json.dumps(items))==file(RESULT)["grid"],"first snapshot")
+            used={r[1] for r in items}
+            names={r[2].split("/")[-1] for r in items}
+            later=[]
+            for r in sum(panels_by_project,[]):
+                name=r[2].split("/")[-1]
+                if r[1] not in used and name not in names and name.startswith(("2026-08","2026-09","2026-10")):
+                    later.append(r)
+                    names.add(name)
+                    used.add(r[1])
+            while sum(r[-1] for r in later)>300000000:later.pop()
+            for c,b in pool.map(read,items):
+                seen.update(ex.token(row[-1]) for row in b)
+            items=later
         print(len(items),sum(r[-1] for r in items),flush=True)
         for i,(c,b) in enumerate(pool.map(read,items)):
             for m in c:audit[m].update(c[m])
@@ -100,11 +117,11 @@ def main():
     result=dict(pins=PINS,grid=h(json.dumps(items)),files=len(items),filtering=audit,
         projects={p:Counter(r[2] for r in a if r[0]==p) for p in PINS},by=by,total=summarize(a,z,keep,f))
     print(result["total"],list(by))
-    if RESULT.exists():ensure(result==file(RESULT),"replay")
-    else:save(RESULT,result)
+    if result_path.exists():ensure(result==file(result_path),"replay")
+    else:save(result_path,result)
 if __name__=="__main__":
     try:
-        with threadpool_limits(1):main()
+        with threadpool_limits(1):main("--later" in sys.argv)
     except Exception as exc:
         print(type(exc).__name__,[tb.lineno for tb in __import__("traceback").extract_tb(exc.__traceback__)])
         sys.exit(1)

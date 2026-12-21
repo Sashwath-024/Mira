@@ -23,16 +23,19 @@ def grid():
         for m in PRO:
             f=g+"/"+m+"-run1.md"
             yield ["work",h(g),m,RAW+A+"/"+quote(f),fs[f]["size"],fs[f]["sha"]]
-    day="2026-10-24"
+    yield from outside_grid("2026-10-24",NEW,HOLD)
+
+def outside_grid(day,models,tasks):
     tree=file(BASE/(day+".tree"))
     pa,pq=arrow()
     b=direct(BASE/"runs.parquet").read_bytes()
     verify(b,"e27dec34b46fee494efdea5eea0719afa524b927")
     meta=pq.read_table(pa.BufferReader(b)).to_pylist()
-    keys={(t,k) for t,k,*_ in plan() if t in HOLD}
+    keys={(t,k) for t,k,*_ in plan() if t in tasks}
     for r in meta:
         t,m,i=r["benchmark"],r["configured_model"],r["test_id"]
-        if str(r["date"])!=day or m not in NEW or t not in HOLD:continue
+        if str(r["date"])!=day or m not in models or t not in tasks:continue
+        if t=="business_letters" and r["n_requests"]!=57:continue
         for f,(n,sha) in tree.items():
             prefix=i+"/request_"+i+"_"
             if f.startswith(prefix) and f.endswith(".json"):
@@ -46,7 +49,9 @@ def project(task,k,m,b):
         ensure(head.splitlines()[0].endswith(" — "+m+" — run 1") and "- model_id: "+chr(96)+m+chr(96) in head,"label")
         return [task,k,m.removesuffix("-medium"),mask(body.strip()) if "\n- exit_code: 0\n" in head else ""]
     a=json.loads(b)
-    ensure(a["model"]==m,"outside model")
+    # This RISE configuration appends the inference host to the model ID.
+    expected="thinkingmachines/Inkling-Small" if m=="thinkingmachines/Inkling-Small:deepinfra" else m
+    ensure(a["model"]==expected,"outside model")
     return [task,k,m,mask(a["text"]) if isinstance(a.get("text"),str) else ""]
 
 def fetch(batch):
