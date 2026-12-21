@@ -78,7 +78,7 @@ def design(train):
             masks.append([m in n for m in TARGETS])
     return ts,np.array(y),np.array(w),np.array(masks)
 
-def fit(train):
+def fit(train,art=ART):
     ts,y,w,mask=design(train)
     out={}
     stats={}
@@ -98,16 +98,16 @@ def fit(train):
         out[kind+"vocab"]=np.frombuffer(json.dumps(vec.get_feature_names_out().tolist()).encode(),dtype=np.uint8)
         stats[kind]=dict(iterations=int(res.nit),success=bool(res.success),dimensions=x.shape[1])
         print(kind,stats[kind],flush=True)
-    with staging(ART) as tmp:
+    with staging(art) as tmp:
         with tmp.open("wb") as f:np.savez_compressed(f,**out)
     return stats
 
 class Unified:
-    def __init__(self,meta=None):
+    def __init__(self,meta=None,art=ART):
         if meta is None:meta=file(REPORT)
-        ensure(digest(ART)==meta["sha"],"twenty weights")
+        ensure(digest(art)==meta["sha"],"twenty weights")
         self.parts={}
-        with np.load(ART,allow_pickle=False) as a:
+        with np.load(art,allow_pickle=False) as a:
             for k in ("word","char"):
                 vec=features(k).set_params(vocabulary=json.loads(a[k+"vocab"].tobytes()))
                 vec.fit(["initialization"])
