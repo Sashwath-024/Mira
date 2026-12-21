@@ -47,23 +47,23 @@ def intake(records,train):
     return ts,np.array(y),dict(counts=counts,files=[sum(i==j for i,k in files) for j in range(2)],
           source=SOURCE,revision=REV,grid=h(json.dumps([r[:5] for r in items])),projection=h(json.dumps([ts,y])))
 
-def fit(ts,y,test):
+def fit(ts,y,test,art=ART,weights=None):
     artifacts={}
     logits=[]
     for k in ("word","char"):
         vec=ex.features(k)
         x=vec.fit_transform(ts)
-        clf=LogisticRegression(alpha=.2,max_iter=400,class_weight="balanced").fit(x,y)
+        clf=LogisticRegression(alpha=.2,max_iter=400,class_weight="balanced" if weights is None else None).fit(x,y,sample_weight=weights)
         ensure(max(clf.n_iter_)<400,"fit")
         artifacts[k+"vocab"]=np.frombuffer(json.dumps(vec.get_feature_names_out().tolist()).encode(),dtype=np.uint8)
         artifacts[k+"idf"]=vec.idf_
         artifacts[k+"coef"]=clf.coef_[0]
         artifacts[k+"bias"]=clf.intercept_[0]
         logits.append(clf.decision_function(vec.transform(test)))
-    if not ART.exists():
-        with staging(ART) as path:
+    if not art.exists():
+        with staging(art) as path:
             with path.open("wb") as f:np.savez_compressed(f,**artifacts)
-    with np.load(direct(ART),allow_pickle=False) as a:
+    with np.load(direct(art),allow_pickle=False) as a:
         for k,v in artifacts.items():np.testing.assert_allclose(a[k],v)
     return np.mean(logits,axis=0)
 

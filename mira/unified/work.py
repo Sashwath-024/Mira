@@ -101,7 +101,7 @@ def extract(data):
         rows.append((kind,name,t))
     return counts,rows
 
-def download(item):
+def download(item,parser=extract):
     k,v,lic,n,key,p=item
     ensure(re.fullmatch(r"[\w.-]+/[\w.-]+",k) and re.fullmatch("[a-f0-9]{40}",v) and 0<n<=16000000 and ".." not in p,"scope")
     b=get(HF+"datasets/"+k+"/resolve/"+v+"/"+quote(p),n)
@@ -110,7 +110,7 @@ def download(item):
     else:pi.verify(b,key)
     try:
         data=[json.loads(l) for l in b.splitlines() if l.strip()]
-        return extract(data)
+        return parser(data)
     except (ValueError,AttributeError,TypeError,KeyError,RecursionError):
         return Counter(incompatible_file=1),[]
 
