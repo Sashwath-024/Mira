@@ -48,6 +48,22 @@ def project(k,stream,c):
         seen.add(url)
         yield [h(url),prompt,KEYS.index(k),t]
 
+def secondary(data):
+    from mira.diverse.extra import arrow
+    pa,pq=arrow()
+    ensure(hashlib.sha256(data).hexdigest()==SRC["reddgr"][1],"parquet")
+    for a in pq.read_table(pa.BufferReader(data),columns=["conversation_id","source","conversation","language"]).to_pylist():
+        if a["source"]!="chatgpt" or a["language"]!="en":
+            continue
+        prompt=""
+        for t in a["conversation"]:
+            v=t["content"] or ""
+            if t["role"]=="user":
+                prompt=h(re.sub(r"\W+"," ",norm(v)).strip()) if v.strip() else ""
+            elif t["role"]=="assistant" and prompt and visible(v):
+                yield [h(a["conversation_id"]),prompt,0,visible(v)]
+                break
+
 def fetch(k):
     n,sha=SRC[k]
     url=("reddgr/talking-to-chatbots-chats/resolve/e6871d79bbd54eb7d5b35e063a166e76dbb31803/data/train-00000-of-00001.parquet"
@@ -69,7 +85,10 @@ def fetch(k):
             if k=="reddgr":
                 data=raw.read()
                 ensure(hasher.hexdigest()==sha,"digest")
-                tmp.write_bytes(data)
+                with tmp.open('w',encoding='utf8') as out:
+                    for row in secondary(data):
+                        out.write(json.dumps(row,ensure_ascii=False)+'\n')
+                        c['eligible']+=1
             else:
                 with tmp.open("w",encoding="utf8") as out:
                     for a in project(k,io.TextIOWrapper(raw,encoding="utf-8-sig",newline=""),c):
