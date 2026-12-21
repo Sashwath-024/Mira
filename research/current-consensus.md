@@ -1,0 +1,5 @@
+# Conservative family decision, exploratory
+
+The first candidate regressed on Grok and essay false acceptance. Freeze one more rule before replay. The deployed research option requires the two three-family rankings to agree. Rank replies by the lower of two support scores, original five-class maximum over the three candidates and new three-class maximum, retaining the penalty for excluded labels. Require at least .70 in both, at least the pooled 70th percentile of known calibration scores and strictly above the 90th percentile of each calibration negative (Gemma, Mistral and Llama settings). The threshold targets selectivity. It supplies no general false acceptance guarantee.
+
+Report accepted, correct accepted, coverage and false accepts. Compare to the prior score at the same realized number of retained known answers on each replay by taking its top n known answers and measuring outside cases at that boundary. This is descriptive only, ties may change counts. Preserve the first runs. No deployment claim. Default UI to this conservative family option with explicit limits and two separate forced panels. No version claim outside those panels.
