@@ -1,5 +1,7 @@
 # MIRA status • 22 December 2026
 
+[Single-reply follow-up](reports/conditional954.md) kept 949 intact. Conditional training stayed at 14/200 on all-version forms. Both experimental screens accepted more outsiders. The public metadata scan located ten candidate partitions. Full reply verification remains pending.
+
 ## Expanded single-reply mode
 
 [Open Neural Lab](Start%20MIRA%20Neural%20Lab.cmd) and select **Expanded (949)** for the experimental comparison. [Controlled transfer](reports/team949.md) improved from 211 to 568 correct among 1,386 held coding turns. Only 14/200 all-version forms were correct. [Real project audit](reports/projects950.md) found more known replies retained but 144/500 older answers accepted versus 45/500. Session-only labels remain separate. Keep the original selected by default.
