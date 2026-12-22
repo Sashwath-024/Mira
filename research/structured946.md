@@ -1,0 +1,3 @@
+# Controlled development check 946
+
+Before scoring, freeze a secondary offline replay of 944 on 932 development forms (all 20), yes (matched requested and served fields), and two previously exposed RISE tasks with eight outsiders each. No new fitting, network, confidence cutoffs or selection. Exactly one answer per attempt, frozen 944 scores and 931 forced. Exclude any normalized prefix shared with 944 training or calibration from scoring, counting it as a miss. Report each task, eligible coverage, exact versions, families, matched prompt bootstrap, and rejection. Separate unseen providers by version. These are controlled tasks with source-reported identities, never counted as natural conversations. $0.
