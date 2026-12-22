@@ -58,6 +58,38 @@ class TeamTests(unittest.TestCase):
         self.assertFalse(read(dict(d,choices=[dict(c,message=dict(m,tool_calls=[{}]))])))
         self.assertFalse(read(dict(d,choices=[c,c])))
 
+    def test_delta_missing_label_is_not_evidence(self):
+        from mira.unified.delta951 import evidence
+        self.assertEqual(evidence("unknown"),"unknown")
+        self.assertEqual(evidence(None),"missing")
+        self.assertEqual(evidence("auto"),"unsupported")
+        self.assertEqual(evidence("gpt-6-luna"),"gpt-6-luna")
+
+    def test_missing_stop_proxy_is_separate(self):
+        from mira.unified.neon952 import project
+        m=dict(role="assistant",model="gemini-4-neon-high",content="Task complete.")
+        row=dict(type="message",message=m)
+        user=dict(type="message",message={"role":"user"})
+        self.assertEqual(project([row,user])[1],[("gemini-4-neon","Task complete.","next_user")])
+        self.assertEqual(project([row])[1][0][-1],"end")
+        self.assertFalse(project([row,dict(type="message",message={"role":"tool"})])[1])
+        self.assertFalse(project([dict(row,message=dict(m,toolCalls=[{}])),user])[1])
+
+    def test_anonymous_lookup_roundtrip(self):
+        from unittest.mock import patch
+        class Metadata:
+            def __init__(self,key):self.key=key
+            def read(self,**kwargs):return self
+            def to_pylist(self):return [{"id":self.key,"model":"sweagent-capi:gpt-6-luna"}]
+        files=[dict(path="agent_sessions/"+str(i),size=1,lfs=dict(oid=str(i))) for i in range(3)]
+        with (patch.object(ag,"tree",return_value=files),
+              patch.object(ag,"reader",side_effect=lambda a:Metadata(a["path"])),
+              patch.object(ag,"persist") as saved,patch.object(ag,"digest",return_value="a"),
+              patch.object(ag,"record"),patch.object(ag.np,"load") as loader,patch("builtins.print")):
+            loader.return_value.__enter__.return_value={"labels":[b"gpt-6-luna"]*3}
+            ag.metadata()
+            self.assertEqual(saved.call_args.kwargs["labels"].tolist(),[b"gpt-6-luna"]*3)
+
     def test_gate_scaling_uses_original_training(self):
         from mira.unified.neural_lab import Detector
         from mira.unified import fingerprint944 as net
