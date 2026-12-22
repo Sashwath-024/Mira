@@ -66,3 +66,21 @@ class NeuralFingerprintTests(unittest.TestCase):
             self.assertIsNone(net.query(" "))
             self.assertIsNone(net.query("x"*32769))
             fn.assert_not_called()
+
+    def test_screen_isolates_project_and_calibration(self):
+        from mira.unified.reject947 import partition
+        rows=np.array([["prior",project,key,"message",label,"token"] for project,key,label in
+                       [("a","01",net.TARGETS[1]),("b","00",net.TARGETS[2]),
+                        ("b","01","old"),("b","02",net.TARGETS[0]),("b","04","old")]])
+        fit,cal=partition(rows,"a")
+        self.assertEqual(fit.tolist(),[False,False,True,True,False])
+        self.assertEqual(cal.tolist(),[False,True,False,False,False])
+
+    def test_unseen_negative_denominator(self):
+        from mira.unified.reject947 import measure
+        rows=np.array([["held","p","a","message",m,"valid"] for m in (net.TARGETS[0],"old","new")])
+        r=measure(rows,np.zeros(3),{"screen":(np.array([1,.9,.1]),np.array([True,True,False]))},
+                  np.array([False,False,True]))
+        self.assertEqual(r["novel"],1)
+        self.assertEqual(r["screen"]["false_accepts"],1)
+        self.assertEqual(r["screen"]["novel_accepts"],0)
