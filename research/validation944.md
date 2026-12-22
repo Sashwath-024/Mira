@@ -1,0 +1,3 @@
+# Record validation before fitting 944
+
+Independent review flagged the risk of request-log copies and inconsistent path masking. Before fitting, replay only files contributing retained Claude message or linked records. Additional verification traffic capped at 1.2 GB plus retries, four workers. Require top-level assistant records for Claude Code and top-level message records with a consistent provider for Pi. Drop any previously retained Claude message lacking this evidence. For linked records require unchanged output under the common mask. Exclude unverified rows and unavailable files from modeling. Keep all original audit counts and report removals separately. Save a private boolean mask only. No changes based on accuracy.
