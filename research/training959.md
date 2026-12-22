@@ -1,0 +1,3 @@
+# 959 • targeted training extension
+
+Search public dataset descriptions by all 20 exact identifiers. Metadata only until checking source permissions. Prefer real tasks with per-answer version IDs, then clearly distinguished controlled tasks. No rewritten text, private data, Arena or test-only data. Verify license, hash, final response and exact label before training. Exclude prior projects, evaluation groups and duplicate masked prefixes. Keep only numeric features and aggregate public credits. Up to 700 MB plain data, four workers, $0 CPU. Precommit source-specific limits before use. Keep all 953–958 replies evaluation-only. No sealed data. No selection on their outcomes.
