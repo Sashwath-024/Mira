@@ -29,7 +29,7 @@ def main(neural=False):
          "The family screen can return GPT, Claude, Gemini or inconclusive. It can accept an unfamiliar model and cannot establish a release.",10)
     show=tk.BooleanVar(value=False)
     version=line("",14)
-    line("The network identified 70 of 106 known developer replies before screening, mostly Claude, and 11 of 200 forms. Ordinary chat remains unverified. Showing the forced guess bypasses rejection." if neural else
+    line("The original identified 70 of 106 developer replies and 11 of 200 forms. Expanded identified 73 and 14. It keeps more known replies but can accept more outsiders. Neither validates ordinary chat." if neural else
          "The optional 20-way classifier always guesses. It got just 5 of 200 forms right and can disagree with the family check. The family filter learned from Grok examples and can still accept unfamiliar models.",10,"#854620")
     value=""
     def reveal():
@@ -37,7 +37,8 @@ def main(neural=False):
     toggle=tk.Checkbutton(bar,text="Show 20-way guess",variable=show,command=reveal,bg=bg,fg="#194d46",font=("Segoe UI",11))
     toggle.pack(side="right")
     events=Queue()
-    engine=None
+    engines={}
+    expanded=tk.BooleanVar(value=False)
     def clear_result():
         nonlocal value
         value=""
@@ -49,16 +50,19 @@ def main(neural=False):
             if str(box.cget("state"))=="normal":
                 clear_result()
     box.bind("<<Modified>>",edit)
-    def worker(t):
-        nonlocal engine
+    if neural:
+        mode=tk.Checkbutton(bar,text="Expanded (949)",variable=expanded,command=clear_result,
+                            bg=bg,fg="#194d46",font=("Segoe UI",11))
+        mode.pack(side="right")
+    def worker(t,use_expanded):
         try:
             if neural:
                 from .neural_lab import Detector
             else:
                 from .predict import Detector
-            if engine is None:
-                engine=Detector()
-            events.put(engine.compare(t))
+            if use_expanded not in engines:
+                engines[use_expanded]=Detector(expanded=True) if use_expanded else Detector()
+            events.put(engines[use_expanded].compare(t))
         except Exception:
             events.put(("Could not verify or run the local models.",""))
     def poll():
@@ -68,7 +72,7 @@ def main(neural=False):
         except Empty:
             root.after(80,poll)
             return
-        for b in (go,erase,box):
+        for b in controls:
             b.configure(state="normal")
         result.configure(text=text)
         reveal()
@@ -79,9 +83,9 @@ def main(neural=False):
             result.configure(text="Use 1 to 32,768 visible characters.")
             return
         result.configure(text="Comparing locally…")
-        for b in (go,erase,box):
+        for b in controls:
             b.configure(state="disabled")
-        Thread(target=worker,args=(t,),daemon=True).start()
+        Thread(target=worker,args=(t,expanded.get()),daemon=True).start()
         poll()
     def button(label,command):
         b=tk.Button(bar,text=label,command=command,bg="#125949",fg="white",padx=18,pady=6)
@@ -89,6 +93,7 @@ def main(neural=False):
         return b
     go=button("Compare",start)
     erase=button("Clear",lambda:box.delete("1.0","end"))
+    controls=(go,erase,box,mode) if neural else (go,erase,box)
     root.mainloop()
 
 if __name__=="__main__":
