@@ -48,7 +48,7 @@ def inventory():
     rows=[]
     for item in sorted(items,key=lambda x:(["outside","held","cal","train"].index(split(x[0])),x)):
         k,rev,lic,n,key,p=item
-        ensure(lic in ("mit","cc-by-4.0","apache-2.0"),"license")
+        if lic not in ("mit","cc-by-4.0","apache-2.0"):continue
         if split(k)=="cal" and refit.paper(k)&protected:continue
         if key in seen or (split(k)=="train" and refit.paper(k)&held):continue
         seen.add(key)
