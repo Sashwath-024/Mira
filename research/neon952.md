@@ -1,0 +1,3 @@
+# Independent label and completion evidence
+
+Freeze an evaluation-only replay of the nine earlier 935 research files from projects contributing any GPT or Gemini messages. Under 18 MB. Require an explicit assistant model ID, single visible text, no tools or conflicting ID. Permit only a following user message or physical end of log as a proxy for a missing stop field. This does not prove a successful completion. Keep separate from 944 training and 949 API ledger counts. Deduplicate against all earlier features. Report known retention and exact hits for 944/947 versus 949. No fit or promotion. This is a previously exposed secondary check. Local only and $0.
