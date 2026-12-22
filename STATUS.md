@@ -1,6 +1,6 @@
 # MIRA status • 22 December 2026
 
-[Single-reply follow-up](reports/conditional954.md) kept 949 intact. Conditional training stayed at 14/200 on all-version forms. Both experimental screens accepted more outsiders. The public metadata scan located ten candidate partitions. Full reply verification remains pending.
+[Fresh reply tests](reports/transfer958.md) completed AgentLogs and added 74 target replies across eight versions plus 1,440 older controls. Improved Claude identification and rejection on AgentLogs did not transfer consistently. No exact hits on the new GPT or Gemini samples. [Earlier all-version forms](reports/conditional954.md) remain at 14/200. Keep installed choices unchanged.
 
 ## Expanded single-reply mode
 
