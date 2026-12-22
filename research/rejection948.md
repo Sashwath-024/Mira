@@ -1,0 +1,5 @@
+# Leave older versions completely out of the rejection fit
+
+The 947 project split left just four outside replies whose exact ID was absent from its training fold. Precommit two harder development tests before scoring. No change to model 944 or 947. Same local 945 features, nine held projects, no new collection. $0. Keep the same calibration positives and logistic screen settings.
+
+For each outside reply, exclude from that fold's negative fit (a) all copies of the same version, then (b) all older versions of its model family. In both cases remove the entire held project before fitting. Evaluate only same-family known positives in each such fold, with the same known positives repeated across version exclusions. Report matched fold counts, unknown-weighted false acceptance, macro by version and known retention and hits by family. Never use the true version to choose a screen at inference. This study measures transfer only. The original 947 fixed full fit remains the experimental offline screen. All data exposed.
