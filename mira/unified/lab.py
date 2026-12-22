@@ -4,9 +4,10 @@ from tkinter.scrolledtext import ScrolledText
 from queue import Queue,Empty
 from threading import Thread
 
-def main():
+def main(neural=False):
     root=tk.Tk()
-    root.title("MIRA   /   Unified Lab")
+    title="Neural Lab" if neural else "Unified Lab"
+    root.title("MIRA   /   "+title)
     root.geometry("820x715")
     root.minsize(715,660)
     bg="#f2f6f5"
@@ -16,7 +17,7 @@ def main():
             wraplength=640,font=("Segoe UI",size))
         w.pack(fill="x",padx=28,pady=5)
         return w
-    line("MIRA     /     UNIFIED LAB     •     PRIVATE RESEARCH",10)
+    line("MIRA     /     "+title.upper()+"     •     PRIVATE RESEARCH",10)
     line("Check one reply",21)
     line("Paste a nonprivate answer with its formatting. Leave out the question, speaker and model selector. Your reply stays on this computer and is never saved by the lab.")
     box=ScrolledText(root,wrap="word",height=8,font=("Segoe UI",11),relief="flat",padx=14,pady=10)
@@ -24,10 +25,12 @@ def main():
     bar=tk.Frame(root,bg=bg)
     bar.pack(fill="x",padx=28,pady=5)
     result=line("Waiting for a reply",16)
-    line("The family screen can return GPT, Claude, Gemini or inconclusive. It can accept an unfamiliar model and cannot establish a release.",10)
+    line("Experimental version estimate for coding replies. The screen can reject known replies and assign names to unfamiliar models. A result cannot prove authorship." if neural else
+         "The family screen can return GPT, Claude, Gemini or inconclusive. It can accept an unfamiliar model and cannot establish a release.",10)
     show=tk.BooleanVar(value=False)
     version=line("",14)
-    line("The optional 20-way classifier always guesses. It got just 5 of 200 forms right and can disagree with the family check. The family filter learned from Grok examples and can still accept unfamiliar models.",10,"#854620")
+    line("The network identified 70 of 106 known developer replies before screening, mostly Claude, and 11 of 200 forms. Ordinary chat remains unverified. Showing the forced guess bypasses rejection." if neural else
+         "The optional 20-way classifier always guesses. It got just 5 of 200 forms right and can disagree with the family check. The family filter learned from Grok examples and can still accept unfamiliar models.",10,"#854620")
     value=""
     def reveal():
         version.configure(text=("Forced guess   /   "+value) if show.get() and value else "")
@@ -49,7 +52,10 @@ def main():
     def worker(t):
         nonlocal engine
         try:
-            from .predict import Detector
+            if neural:
+                from .neural_lab import Detector
+            else:
+                from .predict import Detector
             if engine is None:
                 engine=Detector()
             events.put(engine.compare(t))
