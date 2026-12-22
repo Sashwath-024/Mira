@@ -1,5 +1,9 @@
 # MIRA status • 21 December 2026
 
+## Cross-setting replay
+
+[Weekly and unrelated-task results](reports/work940.md) show perfect separation of three configured agents within one environment. On two unrelated tasks, the mixture got 3/14 eligible replies right versus 2/14 for the original app. Both accepted 3/9 outsiders. No change to the default or independently verified chat coverage.
+
 ## Publisher transfer and comparable tasks
 
 [Results and coverage](reports/work937.md) include nine developer replies linked to GPT-6.2 Sol by client context. The new pair adjustment got 246/308 on a two-release refit holdout and 46/54 on the exposed Pi sample, below constant Fable there. It missed all 14 eligible target replies on two new controlled tasks and accepted more outsiders. Keep the original lab.
