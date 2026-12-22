@@ -1,4 +1,10 @@
-# MIRA status • 21 December 2026
+# MIRA status • 22 December 2026
+
+## Neural Lab
+
+[Offline research launcher](Start%20MIRA%20Neural%20Lab.cmd) · [Results](reports/neural944.md) · [Reproduction](docs/neural944.md)
+
+3,064 distinct work and outsider reply prefixes across 54 contributing repositories. The neural model got 70/106 known replies right on one developer's projects and 11/200 on all-version forms. A separate screen reduced older-version false accepts but retained only 240/478 known replies from other publishers. GPT and Gemini remain major gaps. No new verified consumer-chat coverage. Keep the original default.
 
 ## Single-reply reference comparison
 
