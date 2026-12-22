@@ -1,5 +1,9 @@
 # MIRA status • 21 December 2026
 
+## Single-reply reference comparison
+
+[Seven matched questions](reports/verification942.md) gave 27/63 versus 9/63 on nine versions across apps. [Another publisher](reports/transfer943.md) erased the advantage at 2/11 for all three restricted methods. Unknown rejection failed. Keep the existing default. No new verified consumer-chat versions.
+
 ## Cross-setting replay
 
 [Weekly and unrelated-task results](reports/work940.md) show perfect separation of three configured agents within one environment. On two unrelated tasks, the mixture got 3/14 eligible replies right versus 2/14 for the original app. Both accepted 3/9 outsiders. No change to the default or independently verified chat coverage.

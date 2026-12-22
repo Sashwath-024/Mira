@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>MIRA · Paired chat prompts</title>
+<style>
+body{background:#f5f5ee;color:#183f36;font:17px/1.55 system-ui;margin:5vh auto;padding:0 5%;max-width:770px}
+h1{font:normal clamp(36px,6vw,54px)/1.1 Georgia;margin:.4em 0}b{letter-spacing:.09em;font-size:14px}
+section{background:white;padding:1.3em;border:1px solid #d5dfd8;margin:1em 0;border-radius:15px}
+button{background:#164e42;border:0;border-radius:8px;padding:12px 18px;color:white;font:bold 16px system-ui;cursor:pointer}
+h2{font-size:20px;margin:0}small{display:block;margin:1em 0}
+</style>
+<body><b>MIRA &nbsp; / &nbsp; OPTIONAL CHAT CHECK</b>
+<h1>One question, two apps</h1>
+<p>Start with A. Paste the same question into a fresh chat in ChatGPT and another in Claude. If possible, choose a specific model, turn off memory and leave tools off. Keep the first answer from each. Two messages total.</p>
+<p>Send both answers back to the project chat, with the letter, app, displayed model, mode and date on separate lines above each answer. Record Auto if that’s what you see. Leave out personal details. This page stores and sends nothing.</p>
+<section><h2>A · Practical planning</h2>
+<p>I'm helping a small library run a repair café for the first time. We have one large room, four volunteers, two people who know how to fix things, and three hours on a Saturday. Thirty people have already signed up, but we don't know what they'll bring. How would you actually run the afternoon? Walk me through the decisions, including what you'd do if the queue got out of hand. Then write the short note you'd send to everyone the night before.</p><button>Copy question A</button></section>
+<section><h2>B · Optional independent follow-up in fresh chats</h2>
+<p>Our newsletter went from 800 subscribers and 320 opens in April to 1,200 subscribers and 420 opens in May. My co-founder says our writing got worse. I think the campaign worked. Can you help us figure out what these numbers tell us, what information we're missing, and what we should try next? Include a short example showing how two quite different stories could produce these numbers.</p><button>Copy question B</button></section>
+<section><h2>C · Optional writing task in fresh chats</h2>
+<p>A community theater is moving its opening night back by a week because the costumes are late. We can offer refunds or seats for the new date, but a few people are traveling from out of town. Draft the email to ticket holders, then give me a version for a hand-written sign on the door. Explain the most important wording choices so I can adapt them.</p><button>Copy question C</button></section>
+<small>Each answer counts once. A displayed label supports an app comparison only. This exercise cannot verify the exact serving version or provide a training set on its own.</small>
+<script>
+for(const button of document.querySelectorAll('button')){
+ const label=button.textContent;
+ button.onclick=async()=>{
+  const p=button.previousElementSibling;
+  try{await navigator.clipboard.writeText(p.textContent);button.textContent='Copied'}
+  catch{const range=document.createRange();range.selectNodeContents(p);const selection=getSelection();selection.removeAllRanges();selection.addRange(range);button.textContent='Press Ctrl+C to copy'}
+  setTimeout(()=>button.textContent=label,3000)
+ }
+}
+</script></body></html>

@@ -29,7 +29,7 @@ def weekly(par):
     print(out,flush=True)
     return out
 
-def external(par):
+def external_rows():
     audit=file(m.REPORT.with_name("matched938b.json"))
     valid={(r["task"],r["expected"]):r for r in audit["rows"] if r["status"]=="valid"}
     items=[]
@@ -42,6 +42,10 @@ def external(par):
     ensure(len(items)==len(valid)==23 and sum(r[1] for r in items)<730000000,"budget")
     with m.ThreadPoolExecutor(2) as pool:rows=list(pool.map(lambda a:m.parse(a,True),items))
     ensure(all(r[3]=="valid" for r in rows),"parse")
+    return rows,valid
+
+def external(par):
+    rows,valid=external_rows()
     ts=[r[4] for r in rows]
     z=m.predict(ts)["original"]
     methods,gate=w.variants(par,ts,z)
