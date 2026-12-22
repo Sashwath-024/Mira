@@ -31,7 +31,11 @@ def scale(x,p):
     z[:,NGRAM:]=np.clip((x[:,NGRAM:]-p["mean"])/p["sd"],-4,4)/np.sqrt(x.shape[1]-NGRAM)
     return z
 
-def train(x,y,w):
+def availability(y,panel):
+    masks={k:np.isin(np.arange(len(TARGETS)),y[panel==k]) for k in np.unique(panel)}
+    return torch.from_numpy(np.stack([masks[k] for k in panel]))
+
+def train(x,y,w,panel=None):
     ensure(set(y)==set(range(len(TARGETS))),"missing classes")
     p=dict(mean=x[:,NGRAM:].mean(0),sd=np.maximum(x[:,NGRAM:].std(0),.05))
     x=scale(x,p)
@@ -39,6 +43,7 @@ def train(x,y,w):
     ensure(max(linear.n_iter_)<500,"linear")
     p.update(linear=linear.coef_,bias=linear.intercept_)
     inputs=torch.from_numpy(x)
+    allowed=availability(y,panel) if panel is not None else None
     target=torch.as_tensor(y,dtype=torch.long)
     fam=torch.as_tensor(GROUP[y],dtype=torch.long)
     weights=torch.as_tensor(w,dtype=torch.float32)
@@ -50,6 +55,7 @@ def train(x,y,w):
             net.train()
             for ix in torch.randperm(len(y)).split(128):
                 ver,aux,_=net(inputs[ix])
+                if allowed is not None:ver=ver.masked_fill(~allowed[ix],-1e4)
                 loss=F.cross_entropy(ver,target[ix],reduction="none")
                 loss=loss+.3*F.cross_entropy(aux,fam[ix],reduction="none")
                 opt.zero_grad(set_to_none=True)
