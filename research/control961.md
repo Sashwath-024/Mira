@@ -1,0 +1,5 @@
+# 961 • older versions as additional negatives
+
+Exploratory follow-up after 960. Freeze a single conservative veto. Same pinned SpeechMap revision, ≤150 MB extra, three workers. Older training negatives only from GPT-5.5, GPT-5.6 Sol, Gemini 3.6/3.7/3.8 Flash, Opus 4.8 and Sonnet 4.6. Require matching requested and returned release, allowing exact eight-digit release date suffix or native Anthropic spelling, stop, same masks, 959 train prompts only, cap 650 per release, no collisions. Never use the four 959 outside versions or held Meta and Qwen in fitting. No sealed data, $0.
+
+Binary logistic 944 scaling alpha 1, 959 training positives versus older negatives, equal total per side and equal per version. Apply alongside the frozen 954 gate, never rescue a rejection. Fit veto threshold to retain ≥95% of previously accepted knowns in each calibration source using the most permissive threshold. Compare against 954 as well as retrospective 954 matched count. Keep 960 identities fixed. Report known retained and retained hits, outsiders by version and paired intervals. No claim of improvement for a coverage trade alone. Prior test results exposed. No deployment.
