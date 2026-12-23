@@ -15,3 +15,7 @@ Locked 23 December 2026, after study 967 and before collecting. Local computatio
 **Choice.** Lowest mean out-of-fold false acceptance over SpeechMap, BullshitBench, coding owners and Terminal-Bench.
 
 **Report.** Correct answers kept and lost, wrong names on known replies, and false acceptance, next to the 967 rule. Earlier tests are development evidence. `CONFIRM3` is scored once for both rules.
+
+## Amendment 1, before `CONFIRM3` is downloaded
+
+The locked cut gives Terminal-Bench an equal say, which 967 had already shown to loosen the filter. On calibration and earlier tests the chosen rule accepts more unlisted replies than 967. The choice stands and is scored as planned. So that a looser cut is not mistaken for a worse or better filter, two secondary comparisons of the 967 and 968 scores are added: area under the curve, and false acceptance when both keep 90% of known SpeechMap test replies. The same comparison on AgentLogs and BullshitBench is development evidence. Neither changes the choice.

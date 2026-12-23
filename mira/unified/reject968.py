@@ -59,7 +59,15 @@ def main():
         v=s5.test(data[k][0],Z[k],accept(k));v.pop("by",None);out["tests"][k]=v;print("test |",k,{a:b for a,b in v.items() if a in ("known","correct","kept","kept_correct") or a.startswith("accepted")})
     if confirm:
         from . import reject967 as r7
-        ok={"968":accept("confirm3"),"967":r7.rule(data)("confirm3")};m=data["confirm3"][0][:,4]
+        from sklearn.metrics import roc_auc_score
+        old=r7.rule(data);ok={"968":accept("confirm3"),"967":old("confirm3")};m=data["confirm3"][0][:,4]
         for n,a in ok.items():out["confirm"][n]=dict(accepted=[int(a.sum()),len(a)],by={str(b):[int(a[m==b].sum()),int((m==b).sum())] for b in sorted(set(m))});print("CONFIRM3",n,out["confirm"][n])
+        # Amendment 1: compare the scores themselves, free of where each cut fell.
+        out["separation"]={}
+        for n,f in (("968",lambda k:rj.score(full[best],X[k])),("967",lambda k:old(k,True))):
+            for name,(a,b) in {"confirm3":("SpeechMap","confirm3"),"bench":("bench","bench"),"AgentLogs":("AgentLogs","AgentLogs")}.items():
+                y=np.array([target(c)<K for c in data[a][0][:,4]]);z=np.array([target(c)>=K for c in data[b][0][:,4]]);u,v=f(a)[y],f(b)[z];cut=np.quantile(u,.1)
+                out["separation"][n+" "+name]=dict(auc=float(roc_auc_score(np.r_[np.ones(len(u)),np.zeros(len(v))],np.r_[u,v])),outside_at_90=float((v>=cut).mean()),n=[len(u),len(v)])
+                print("SEPARATION",n,name,out["separation"][n+" "+name])
     REPORT.write_text(json.dumps(out,indent=1),encoding="utf-8",newline="\n")
 if __name__=="__main__":main()

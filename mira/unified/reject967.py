@@ -60,5 +60,5 @@ def rule(data):
     for m in (kn,~kn):w[m]=rj.weights(src[m],rel[m])
     was=json.loads(REPORT.read_text(encoding="utf-8"));assert was["chosen"]=="both, trees"
     d=rj.fit("trees",np.stack([X[a[0]][a[1]] for a in rows]),kn,w);cut=was["calibration"]["both, trees"]["cut"]
-    return lambda k:rj.score(d,X[k])>=cut
+    return lambda k,raw=False:rj.score(d,X[k]) if raw else rj.score(d,X[k])>=cut
 if __name__=="__main__":main()
