@@ -1,0 +1,256 @@
+{
+ "970": {
+  "listed": {
+   "replies": 1226,
+   "exact_right": 0,
+   "exact_wrong": 49,
+   "exact_wrong_same_company": 30,
+   "company_right": 39,
+   "company_wrong": 54,
+   "unknown": 1084,
+   "top_exact": 44,
+   "top_company": 320
+  },
+  "unlisted, same company": {
+   "replies": 2497,
+   "exact_right": 0,
+   "exact_wrong": 128,
+   "exact_wrong_same_company": 120,
+   "company_right": 374,
+   "company_wrong": 28,
+   "unknown": 1967,
+   "top_exact": 0,
+   "top_company": 1468
+  },
+  "other company": {
+   "replies": 897,
+   "exact_right": 0,
+   "exact_wrong": 65,
+   "exact_wrong_same_company": 0,
+   "company_right": 0,
+   "company_wrong": 78,
+   "unknown": 754,
+   "top_exact": 0,
+   "top_company": 0
+  },
+  "by": {
+   "claude-fable-5": {
+    "replies": 433,
+    "company_top": 198,
+    "version_top": 15
+   },
+   "claude-opus-4-6": {
+    "replies": 11,
+    "company_top": 7,
+    "version_top": 0
+   },
+   "claude-opus-4-8": {
+    "replies": 11,
+    "company_top": 4,
+    "version_top": 0
+   },
+   "claude-opus-5": {
+    "replies": 12,
+    "company_top": 8,
+    "version_top": 1
+   },
+   "claude-sonnet-5": {
+    "replies": 17,
+    "company_top": 8,
+    "version_top": 0
+   },
+   "gemini-3.1-pro-preview": {
+    "replies": 61,
+    "company_top": 35,
+    "version_top": 0
+   },
+   "gemini-3.6-flash": {
+    "replies": 175,
+    "company_top": 103,
+    "version_top": 0
+   },
+   "gemini-3.7-flash": {
+    "replies": 364,
+    "company_top": 200,
+    "version_top": 0
+   },
+   "gemini-3.8-flash": {
+    "replies": 125,
+    "company_top": 73,
+    "version_top": 0
+   },
+   "glm-5.3": {
+    "replies": 456,
+    "company_top": 0,
+    "version_top": 0
+   },
+   "glm-5.3-flash": {
+    "replies": 441,
+    "company_top": 0,
+    "version_top": 0
+   },
+   "gpt-5.5": {
+    "replies": 32,
+    "company_top": 21,
+    "version_top": 0
+   },
+   "gpt-5.6-luna": {
+    "replies": 142,
+    "company_top": 84,
+    "version_top": 0
+   },
+   "gpt-5.6-sol": {
+    "replies": 1452,
+    "company_top": 865,
+    "version_top": 0
+   },
+   "gpt-5.6-terra": {
+    "replies": 124,
+    "company_top": 76,
+    "version_top": 0
+   },
+   "gpt-6-astra": {
+    "replies": 42,
+    "company_top": 33,
+    "version_top": 1
+   },
+   "kimi-k3": {
+    "replies": 362,
+    "company_top": 56,
+    "version_top": 24
+   },
+   "qwen3.8-max-0902": {
+    "replies": 360,
+    "company_top": 17,
+    "version_top": 3
+   }
+  }
+ },
+ "991": {
+  "listed": {
+   "replies": 1226,
+   "exact_right": 14,
+   "exact_wrong": 15,
+   "exact_wrong_same_company": 10,
+   "company_right": 67,
+   "company_wrong": 160,
+   "unknown": 970,
+   "top_exact": 357,
+   "top_company": 537
+  },
+  "unlisted, same company": {
+   "replies": 2497,
+   "exact_right": 0,
+   "exact_wrong": 59,
+   "exact_wrong_same_company": 58,
+   "company_right": 1255,
+   "company_wrong": 27,
+   "unknown": 1156,
+   "top_exact": 0,
+   "top_company": 1754
+  },
+  "other company": {
+   "replies": 897,
+   "exact_right": 0,
+   "exact_wrong": 24,
+   "exact_wrong_same_company": 0,
+   "company_right": 0,
+   "company_wrong": 90,
+   "unknown": 783,
+   "top_exact": 0,
+   "top_company": 0
+  },
+  "by": {
+   "claude-fable-5": {
+    "replies": 433,
+    "company_top": 345,
+    "version_top": 125
+   },
+   "claude-opus-4-6": {
+    "replies": 11,
+    "company_top": 8,
+    "version_top": 0
+   },
+   "claude-opus-4-8": {
+    "replies": 11,
+    "company_top": 5,
+    "version_top": 0
+   },
+   "claude-opus-5": {
+    "replies": 12,
+    "company_top": 11,
+    "version_top": 9
+   },
+   "claude-sonnet-5": {
+    "replies": 17,
+    "company_top": 15,
+    "version_top": 12
+   },
+   "gemini-3.1-pro-preview": {
+    "replies": 61,
+    "company_top": 55,
+    "version_top": 0
+   },
+   "gemini-3.6-flash": {
+    "replies": 175,
+    "company_top": 131,
+    "version_top": 0
+   },
+   "gemini-3.7-flash": {
+    "replies": 364,
+    "company_top": 250,
+    "version_top": 0
+   },
+   "gemini-3.8-flash": {
+    "replies": 125,
+    "company_top": 74,
+    "version_top": 0
+   },
+   "glm-5.3": {
+    "replies": 456,
+    "company_top": 0,
+    "version_top": 0
+   },
+   "glm-5.3-flash": {
+    "replies": 441,
+    "company_top": 0,
+    "version_top": 0
+   },
+   "gpt-5.5": {
+    "replies": 32,
+    "company_top": 27,
+    "version_top": 0
+   },
+   "gpt-5.6-luna": {
+    "replies": 142,
+    "company_top": 106,
+    "version_top": 0
+   },
+   "gpt-5.6-sol": {
+    "replies": 1452,
+    "company_top": 1008,
+    "version_top": 0
+   },
+   "gpt-5.6-terra": {
+    "replies": 124,
+    "company_top": 90,
+    "version_top": 0
+   },
+   "gpt-6-astra": {
+    "replies": 42,
+    "company_top": 41,
+    "version_top": 27
+   },
+   "kimi-k3": {
+    "replies": 362,
+    "company_top": 42,
+    "version_top": 82
+   },
+   "qwen3.8-max-0902": {
+    "replies": 360,
+    "company_top": 83,
+    "version_top": 102
+   }
+  }
+ }
+}

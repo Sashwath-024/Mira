@@ -1906,5 +1906,1693 @@
     }
    }
   }
+ },
+ "final": {
+  "970": {
+   "answers": {
+    "listed": {
+     "replies": 1704,
+     "exact_right": 0,
+     "exact_wrong": 67,
+     "exact_wrong_same_company": 41,
+     "company_right": 52,
+     "company_wrong": 81,
+     "unknown": 1504,
+     "top_exact": 64,
+     "top_company": 439
+    },
+    "unlisted, same company": {
+     "replies": 3143,
+     "exact_right": 0,
+     "exact_wrong": 157,
+     "exact_wrong_same_company": 145,
+     "company_right": 438,
+     "company_wrong": 38,
+     "unknown": 2510,
+     "top_exact": 0,
+     "top_company": 1810
+    },
+    "other company": {
+     "replies": 1313,
+     "exact_right": 0,
+     "exact_wrong": 93,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 120,
+     "unknown": 1100,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   },
+   "by": {
+    "claude-fable-5": {
+     "replies": 623,
+     "company_top": 286,
+     "company_interval": [
+      0.419,
+      0.499
+     ],
+     "version_top": 21,
+     "version_interval": [
+      0.021,
+      0.048
+     ],
+     "exact_right": 0,
+     "exact_wrong": 35,
+     "company_right": 29,
+     "company_wrong": 4,
+     "called": [
+      [
+       "Claude",
+       286
+      ],
+      [
+       "Kimi",
+       155
+      ],
+      [
+       "Gemini",
+       73
+      ]
+     ],
+     "versions": [
+      [
+       "claude-fable-5-1",
+       225
+      ],
+      [
+       "kimi-k3",
+       97
+      ],
+      [
+       "gemini-helium",
+       78
+      ]
+     ]
+    },
+    "claude-opus-4-6": {
+     "replies": 11,
+     "company_top": 7,
+     "company_interval": [
+      0.364,
+      0.909
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "company_right": 1,
+     "company_wrong": 0,
+     "called": [
+      [
+       "Claude",
+       7
+      ],
+      [
+       "GPT",
+       2
+      ],
+      [
+       "Kimi",
+       2
+      ]
+     ],
+     "versions": [
+      [
+       "claude-fable-5-1",
+       5
+      ],
+      [
+       "kimi-k3",
+       2
+      ],
+      [
+       "claude-opus-5",
+       2
+      ]
+     ]
+    },
+    "claude-opus-4-8": {
+     "replies": 11,
+     "company_top": 4,
+     "company_interval": [
+      0.091,
+      0.636
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "company_right": 1,
+     "company_wrong": 0,
+     "called": [
+      [
+       "Kimi",
+       4
+      ],
+      [
+       "Claude",
+       4
+      ],
+      [
+       "GPT",
+       2
+      ]
+     ],
+     "versions": [
+      [
+       "kimi-k3",
+       2
+      ],
+      [
+       "claude-fable-5-1",
+       2
+      ],
+      [
+       "claude-opus-5-5",
+       2
+      ]
+     ]
+    },
+    "claude-opus-5": {
+     "replies": 13,
+     "company_top": 8,
+     "company_interval": [
+      0.385,
+      0.846
+     ],
+     "version_top": 1,
+     "version_interval": [
+      0.0,
+      0.231
+     ],
+     "exact_right": 0,
+     "exact_wrong": 3,
+     "company_right": 1,
+     "company_wrong": 0,
+     "called": [
+      [
+       "Claude",
+       8
+      ],
+      [
+       "Kimi",
+       3
+      ],
+      [
+       "DeepSeek",
+       2
+      ]
+     ],
+     "versions": [
+      [
+       "claude-fable-5-1",
+       8
+      ],
+      [
+       "kimi-k3",
+       1
+      ],
+      [
+       "claude-opus-5-5",
+       1
+      ]
+     ]
+    },
+    "claude-sonnet-5": {
+     "replies": 28,
+     "company_top": 12,
+     "company_interval": [
+      0.25,
+      0.607
+     ],
+     "version_top": 1,
+     "version_interval": [
+      0.0,
+      0.107
+     ],
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "company_right": 0,
+     "company_wrong": 0,
+     "called": [
+      [
+       "Claude",
+       12
+      ],
+      [
+       "Kimi",
+       6
+      ],
+      [
+       "GPT",
+       4
+      ]
+     ],
+     "versions": [
+      [
+       "claude-fable-5",
+       6
+      ],
+      [
+       "claude-fable-5-1",
+       6
+      ],
+      [
+       "gemini-helium",
+       4
+      ]
+     ]
+    },
+    "gemini-3.1-pro-preview": {
+     "replies": 76,
+     "company_top": 42,
+     "company_interval": [
+      0.434,
+      0.658
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "company_right": 11,
+     "company_wrong": 0,
+     "called": [
+      [
+       "Gemini",
+       42
+      ],
+      [
+       "DeepSeek",
+       13
+      ],
+      [
+       "Claude",
+       9
+      ]
+     ],
+     "versions": [
+      [
+       "gemini-4-argon",
+       43
+      ],
+      [
+       "gemini-helium",
+       14
+      ],
+      [
+       "gemini-4-carbon",
+       8
+      ]
+     ]
+    },
+    "gemini-3.6-flash": {
+     "replies": 253,
+     "company_top": 145,
+     "company_interval": [
+      0.514,
+      0.636
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 2,
+     "company_right": 37,
+     "company_wrong": 0,
+     "called": [
+      [
+       "Gemini",
+       145
+      ],
+      [
+       "GPT",
+       37
+      ],
+      [
+       "DeepSeek",
+       27
+      ]
+     ],
+     "versions": [
+      [
+       "gemini-helium",
+       93
+      ],
+      [
+       "gemini-4-argon",
+       73
+      ],
+      [
+       "gemini-4-carbon",
+       32
+      ]
+     ]
+    },
+    "gemini-3.7-flash": {
+     "replies": 460,
+     "company_top": 253,
+     "company_interval": [
+      0.506,
+      0.592
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 7,
+     "company_right": 73,
+     "company_wrong": 2,
+     "called": [
+      [
+       "Gemini",
+       253
+      ],
+      [
+       "GPT",
+       81
+      ],
+      [
+       "Claude",
+       55
+      ]
+     ],
+     "versions": [
+      [
+       "gemini-helium",
+       198
+      ],
+      [
+       "gemini-4-argon",
+       75
+      ],
+      [
+       "gemini-4-carbon",
+       65
+      ]
+     ]
+    },
+    "gemini-3.8-flash": {
+     "replies": 162,
+     "company_top": 94,
+     "company_interval": [
+      0.512,
+      0.658
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 7,
+     "company_right": 24,
+     "company_wrong": 0,
+     "called": [
+      [
+       "Gemini",
+       94
+      ],
+      [
+       "Kimi",
+       27
+      ],
+      [
+       "GPT",
+       18
+      ]
+     ],
+     "versions": [
+      [
+       "gemini-helium",
+       92
+      ],
+      [
+       "gemini-4-carbon",
+       25
+      ],
+      [
+       "gemini-4-argon",
+       23
+      ]
+     ]
+    },
+    "glm-5.3": {
+     "replies": 668,
+     "company_top": 0,
+     "company_interval": [
+      0.0,
+      0.0
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 49,
+     "company_right": 0,
+     "company_wrong": 64,
+     "called": [
+      [
+       "Claude",
+       353
+      ],
+      [
+       "Kimi",
+       158
+      ],
+      [
+       "Gemini",
+       64
+      ]
+     ],
+     "versions": [
+      [
+       "claude-fable-5-1",
+       270
+      ],
+      [
+       "kimi-k3",
+       113
+      ],
+      [
+       "claude-sonnet-5-6",
+       62
+      ]
+     ]
+    },
+    "glm-5.3-flash": {
+     "replies": 645,
+     "company_top": 0,
+     "company_interval": [
+      0.0,
+      0.0
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 44,
+     "company_right": 0,
+     "company_wrong": 56,
+     "called": [
+      [
+       "Claude",
+       361
+      ],
+      [
+       "Kimi",
+       138
+      ],
+      [
+       "Gemini",
+       59
+      ]
+     ],
+     "versions": [
+      [
+       "claude-fable-5-1",
+       204
+      ],
+      [
+       "kimi-k3",
+       110
+      ],
+      [
+       "gemini-helium",
+       74
+      ]
+     ]
+    },
+    "gpt-5.5": {
+     "replies": 36,
+     "company_top": 24,
+     "company_interval": [
+      0.486,
+      0.842
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "company_right": 5,
+     "company_wrong": 3,
+     "called": [
+      [
+       "GPT",
+       24
+      ],
+      [
+       "Claude",
+       6
+      ],
+      [
+       "DeepSeek",
+       5
+      ]
+     ],
+     "versions": [
+      [
+       "gpt-6-luna",
+       10
+      ],
+      [
+       "qwen3.8-max-0902",
+       5
+      ],
+      [
+       "deepseek-v4.1-flash",
+       5
+      ]
+     ]
+    },
+    "gpt-5.6-luna": {
+     "replies": 174,
+     "company_top": 100,
+     "company_interval": [
+      0.5,
+      0.649
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 8,
+     "company_right": 26,
+     "company_wrong": 2,
+     "called": [
+      [
+       "GPT",
+       100
+      ],
+      [
+       "Claude",
+       32
+      ],
+      [
+       "DeepSeek",
+       20
+      ]
+     ],
+     "versions": [
+      [
+       "gpt-6-luna",
+       57
+      ],
+      [
+       "qwen3.8-max-0902",
+       18
+      ],
+      [
+       "gpt-6-sol",
+       17
+      ]
+     ]
+    },
+    "gpt-5.6-sol": {
+     "replies": 1808,
+     "company_top": 1047,
+     "company_interval": [
+      0.553,
+      0.604
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 124,
+     "company_right": 235,
+     "company_wrong": 30,
+     "called": [
+      [
+       "GPT",
+       1047
+      ],
+      [
+       "Claude",
+       407
+      ],
+      [
+       "DeepSeek",
+       133
+      ]
+     ],
+     "versions": [
+      [
+       "gpt-6-luna",
+       574
+      ],
+      [
+       "gemini-helium",
+       208
+      ],
+      [
+       "gpt-6-sol",
+       201
+      ]
+     ]
+    },
+    "gpt-5.6-terra": {
+     "replies": 152,
+     "company_top": 94,
+     "company_interval": [
+      0.521,
+      0.711
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 9,
+     "company_right": 25,
+     "company_wrong": 1,
+     "called": [
+      [
+       "GPT",
+       94
+      ],
+      [
+       "Claude",
+       28
+      ],
+      [
+       "DeepSeek",
+       10
+      ]
+     ],
+     "versions": [
+      [
+       "gpt-6-luna",
+       37
+      ],
+      [
+       "qwen3.8-max-0902",
+       20
+      ],
+      [
+       "gemini-helium",
+       17
+      ]
+     ]
+    },
+    "gpt-6-astra": {
+     "replies": 48,
+     "company_top": 38,
+     "company_interval": [
+      0.64,
+      0.917
+     ],
+     "version_top": 1,
+     "version_interval": [
+      0.0,
+      0.064
+     ],
+     "exact_right": 0,
+     "exact_wrong": 4,
+     "company_right": 22,
+     "company_wrong": 0,
+     "called": [
+      [
+       "GPT",
+       38
+      ],
+      [
+       "DeepSeek",
+       4
+      ],
+      [
+       "Kimi",
+       3
+      ]
+     ],
+     "versions": [
+      [
+       "gpt-6-luna",
+       9
+      ],
+      [
+       "gpt-6.1-terra",
+       9
+      ],
+      [
+       "gpt-6.2-astra",
+       9
+      ]
+     ]
+    },
+    "kimi-k3": {
+     "replies": 457,
+     "company_top": 70,
+     "company_interval": [
+      0.12,
+      0.188
+     ],
+     "version_top": 35,
+     "version_interval": [
+      0.055,
+      0.103
+     ],
+     "exact_right": 0,
+     "exact_wrong": 16,
+     "company_right": 0,
+     "company_wrong": 34,
+     "called": [
+      [
+       "Claude",
+       164
+      ],
+      [
+       "GPT",
+       123
+      ],
+      [
+       "Kimi",
+       70
+      ]
+     ],
+     "versions": [
+      [
+       "gemini-helium",
+       78
+      ],
+      [
+       "gpt-6-luna",
+       78
+      ],
+      [
+       "claude-fable-5-1",
+       72
+      ]
+     ]
+    },
+    "qwen3.8-max-0902": {
+     "replies": 535,
+     "company_top": 25,
+     "company_interval": [
+      0.03,
+      0.065
+     ],
+     "version_top": 5,
+     "version_interval": [
+      0.002,
+      0.017
+     ],
+     "exact_right": 0,
+     "exact_wrong": 9,
+     "company_right": 0,
+     "company_wrong": 43,
+     "called": [
+      [
+       "Gemini",
+       142
+      ],
+      [
+       "GPT",
+       123
+      ],
+      [
+       "Claude",
+       115
+      ]
+     ],
+     "versions": [
+      [
+       "gemini-helium",
+       198
+      ],
+      [
+       "gemini-4-argon",
+       73
+      ],
+      [
+       "claude-fable-5-1",
+       37
+      ]
+     ]
+    }
+   }
+  },
+  "991": {
+   "answers": {
+    "listed": {
+     "replies": 1704,
+     "exact_right": 15,
+     "exact_wrong": 19,
+     "exact_wrong_same_company": 12,
+     "company_right": 94,
+     "company_wrong": 207,
+     "unknown": 1369,
+     "top_exact": 502,
+     "top_company": 767
+    },
+    "unlisted, same company": {
+     "replies": 3143,
+     "exact_right": 0,
+     "exact_wrong": 74,
+     "exact_wrong_same_company": 73,
+     "company_right": 1554,
+     "company_wrong": 33,
+     "unknown": 1482,
+     "top_exact": 0,
+     "top_company": 2181
+    },
+    "other company": {
+     "replies": 1313,
+     "exact_right": 0,
+     "exact_wrong": 35,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 149,
+     "unknown": 1129,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   },
+   "by": {
+    "claude-fable-5": {
+     "replies": 623,
+     "company_top": 492,
+     "company_interval": [
+      0.757,
+      0.822
+     ],
+     "version_top": 175,
+     "version_interval": [
+      0.246,
+      0.316
+     ],
+     "exact_right": 0,
+     "exact_wrong": 11,
+     "company_right": 56,
+     "company_wrong": 8,
+     "called": [
+      [
+       "Claude",
+       492
+      ],
+      [
+       "Qwen",
+       52
+      ],
+      [
+       "Kimi",
+       41
+      ]
+     ],
+     "versions": [
+      [
+       "claude-fable-5",
+       175
+      ],
+      [
+       "claude-opus-5",
+       174
+      ],
+      [
+       "claude-sonnet-5",
+       115
+      ]
+     ]
+    },
+    "claude-opus-4-6": {
+     "replies": 11,
+     "company_top": 8,
+     "company_interval": [
+      0.455,
+      1.0
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "company_right": 0,
+     "company_wrong": 0,
+     "called": [
+      [
+       "Claude",
+       8
+      ],
+      [
+       "Kimi",
+       2
+      ],
+      [
+       "GPT",
+       1
+      ]
+     ],
+     "versions": [
+      [
+       "claude-opus-5",
+       4
+      ],
+      [
+       "kimi-k3",
+       4
+      ],
+      [
+       "claude-fable-5-1",
+       2
+      ]
+     ]
+    },
+    "claude-opus-4-8": {
+     "replies": 11,
+     "company_top": 5,
+     "company_interval": [
+      0.182,
+      0.727
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "company_right": 0,
+     "company_wrong": 0,
+     "called": [
+      [
+       "Claude",
+       5
+      ],
+      [
+       "Kimi",
+       3
+      ],
+      [
+       "GPT",
+       2
+      ]
+     ],
+     "versions": [
+      [
+       "kimi-k3",
+       5
+      ],
+      [
+       "claude-opus-5",
+       2
+      ],
+      [
+       "claude-opus-5-5",
+       2
+      ]
+     ]
+    },
+    "claude-opus-5": {
+     "replies": 13,
+     "company_top": 12,
+     "company_interval": [
+      0.769,
+      1.0
+     ],
+     "version_top": 10,
+     "version_interval": [
+      0.538,
+      1.0
+     ],
+     "exact_right": 2,
+     "exact_wrong": 1,
+     "company_right": 2,
+     "company_wrong": 0,
+     "called": [
+      [
+       "Claude",
+       12
+      ],
+      [
+       "DeepSeek",
+       1
+      ]
+     ],
+     "versions": [
+      [
+       "claude-opus-5",
+       10
+      ],
+      [
+       "kimi-k3",
+       2
+      ],
+      [
+       "claude-fable-5-1",
+       1
+      ]
+     ]
+    },
+    "claude-sonnet-5": {
+     "replies": 28,
+     "company_top": 23,
+     "company_interval": [
+      0.679,
+      0.964
+     ],
+     "version_top": 17,
+     "version_interval": [
+      0.428,
+      0.786
+     ],
+     "exact_right": 3,
+     "exact_wrong": 0,
+     "company_right": 4,
+     "company_wrong": 0,
+     "called": [
+      [
+       "Claude",
+       23
+      ],
+      [
+       "Kimi",
+       3
+      ],
+      [
+       "Qwen",
+       1
+      ]
+     ],
+     "versions": [
+      [
+       "claude-sonnet-5",
+       17
+      ],
+      [
+       "claude-fable-5",
+       6
+      ],
+      [
+       "kimi-k3",
+       4
+      ]
+     ]
+    },
+    "gemini-3.1-pro-preview": {
+     "replies": 76,
+     "company_top": 67,
+     "company_interval": [
+      0.803,
+      0.947
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "company_right": 51,
+     "company_wrong": 1,
+     "called": [
+      [
+       "Gemini",
+       67
+      ],
+      [
+       "Kimi",
+       3
+      ],
+      [
+       "Claude",
+       3
+      ]
+     ],
+     "versions": [
+      [
+       "kimi-k3",
+       26
+      ],
+      [
+       "gemini-4-argon",
+       21
+      ],
+      [
+       "gpt-6-astra",
+       12
+      ]
+     ]
+    },
+    "gemini-3.6-flash": {
+     "replies": 253,
+     "company_top": 187,
+     "company_interval": [
+      0.684,
+      0.791
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "company_right": 146,
+     "company_wrong": 10,
+     "called": [
+      [
+       "Gemini",
+       187
+      ],
+      [
+       "Qwen",
+       24
+      ],
+      [
+       "Claude",
+       19
+      ]
+     ],
+     "versions": [
+      [
+       "kimi-k3",
+       62
+      ],
+      [
+       "qwen3.8-max-0902",
+       58
+      ],
+      [
+       "gpt-6-astra",
+       55
+      ]
+     ]
+    },
+    "gemini-3.7-flash": {
+     "replies": 460,
+     "company_top": 317,
+     "company_interval": [
+      0.646,
+      0.732
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "company_right": 205,
+     "company_wrong": 14,
+     "called": [
+      [
+       "Gemini",
+       317
+      ],
+      [
+       "GPT",
+       48
+      ],
+      [
+       "Qwen",
+       42
+      ]
+     ],
+     "versions": [
+      [
+       "kimi-k3",
+       147
+      ],
+      [
+       "qwen3.8-max-0902",
+       95
+      ],
+      [
+       "gpt-6-astra",
+       71
+      ]
+     ]
+    },
+    "gemini-3.8-flash": {
+     "replies": 162,
+     "company_top": 98,
+     "company_interval": [
+      0.531,
+      0.675
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "company_right": 55,
+     "company_wrong": 3,
+     "called": [
+      [
+       "Gemini",
+       98
+      ],
+      [
+       "Claude",
+       28
+      ],
+      [
+       "Kimi",
+       18
+      ]
+     ],
+     "versions": [
+      [
+       "kimi-k3",
+       70
+      ],
+      [
+       "gpt-6-astra",
+       20
+      ],
+      [
+       "claude-sonnet-5",
+       17
+      ]
+     ]
+    },
+    "glm-5.3": {
+     "replies": 668,
+     "company_top": 0,
+     "company_interval": [
+      0.0,
+      0.0
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 22,
+     "company_right": 0,
+     "company_wrong": 79,
+     "called": [
+      [
+       "Claude",
+       560
+      ],
+      [
+       "Qwen",
+       46
+      ],
+      [
+       "Kimi",
+       36
+      ]
+     ],
+     "versions": [
+      [
+       "claude-opus-5",
+       285
+      ],
+      [
+       "claude-fable-5",
+       128
+      ],
+      [
+       "kimi-k3",
+       98
+      ]
+     ]
+    },
+    "glm-5.3-flash": {
+     "replies": 645,
+     "company_top": 0,
+     "company_interval": [
+      0.0,
+      0.0
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 13,
+     "company_right": 0,
+     "company_wrong": 70,
+     "called": [
+      [
+       "Claude",
+       494
+      ],
+      [
+       "Qwen",
+       59
+      ],
+      [
+       "Kimi",
+       50
+      ]
+     ],
+     "versions": [
+      [
+       "claude-opus-5",
+       210
+      ],
+      [
+       "claude-fable-5",
+       131
+      ],
+      [
+       "kimi-k3",
+       120
+      ]
+     ]
+    },
+    "gpt-5.5": {
+     "replies": 36,
+     "company_top": 28,
+     "company_interval": [
+      0.618,
+      0.919
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 1,
+     "company_right": 13,
+     "company_wrong": 0,
+     "called": [
+      [
+       "GPT",
+       28
+      ],
+      [
+       "Qwen",
+       8
+      ]
+     ],
+     "versions": [
+      [
+       "qwen3.8-max-0902",
+       18
+      ],
+      [
+       "gpt-6-astra",
+       6
+      ],
+      [
+       "deepseek-v4.1-flash",
+       5
+      ]
+     ]
+    },
+    "gpt-5.6-luna": {
+     "replies": 174,
+     "company_top": 123,
+     "company_interval": [
+      0.628,
+      0.789
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 7,
+     "company_right": 80,
+     "company_wrong": 0,
+     "called": [
+      [
+       "GPT",
+       123
+      ],
+      [
+       "Qwen",
+       46
+      ],
+      [
+       "Claude",
+       2
+      ]
+     ],
+     "versions": [
+      [
+       "gpt-6-astra",
+       77
+      ],
+      [
+       "qwen3.8-max-0902",
+       58
+      ],
+      [
+       "kimi-k3",
+       16
+      ]
+     ]
+    },
+    "gpt-5.6-sol": {
+     "replies": 1808,
+     "company_top": 1247,
+     "company_interval": [
+      0.666,
+      0.712
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 64,
+     "company_right": 934,
+     "company_wrong": 4,
+     "called": [
+      [
+       "GPT",
+       1247
+      ],
+      [
+       "Qwen",
+       487
+      ],
+      [
+       "Kimi",
+       41
+      ]
+     ],
+     "versions": [
+      [
+       "gpt-6-astra",
+       955
+      ],
+      [
+       "qwen3.8-max-0902",
+       541
+      ],
+      [
+       "kimi-k3",
+       140
+      ]
+     ]
+    },
+    "gpt-5.6-terra": {
+     "replies": 152,
+     "company_top": 101,
+     "company_interval": [
+      0.574,
+      0.763
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 2,
+     "company_right": 70,
+     "company_wrong": 1,
+     "called": [
+      [
+       "GPT",
+       101
+      ],
+      [
+       "Qwen",
+       46
+      ],
+      [
+       "Kimi",
+       4
+      ]
+     ],
+     "versions": [
+      [
+       "qwen3.8-max-0902",
+       59
+      ],
+      [
+       "gpt-6-astra",
+       54
+      ],
+      [
+       "kimi-k3",
+       15
+      ]
+     ]
+    },
+    "gpt-6-astra": {
+     "replies": 48,
+     "company_top": 47,
+     "company_interval": [
+      0.932,
+      1.0
+     ],
+     "version_top": 31,
+     "version_interval": [
+      0.481,
+      0.812
+     ],
+     "exact_right": 10,
+     "exact_wrong": 0,
+     "company_right": 31,
+     "company_wrong": 0,
+     "called": [
+      [
+       "GPT",
+       47
+      ],
+      [
+       "Claude",
+       1
+      ]
+     ],
+     "versions": [
+      [
+       "gpt-6-astra",
+       31
+      ],
+      [
+       "gpt-6.1-terra",
+       6
+      ],
+      [
+       "gpt-6.2-astra",
+       5
+      ]
+     ]
+    },
+    "kimi-k3": {
+     "replies": 457,
+     "company_top": 55,
+     "company_interval": [
+      0.092,
+      0.151
+     ],
+     "version_top": 104,
+     "version_interval": [
+      0.193,
+      0.269
+     ],
+     "exact_right": 0,
+     "exact_wrong": 2,
+     "company_right": 0,
+     "company_wrong": 66,
+     "called": [
+      [
+       "Claude",
+       189
+      ],
+      [
+       "Qwen",
+       121
+      ],
+      [
+       "GPT",
+       85
+      ]
+     ],
+     "versions": [
+      [
+       "qwen3.8-max-0902",
+       110
+      ],
+      [
+       "kimi-k3",
+       104
+      ],
+      [
+       "claude-fable-5",
+       86
+      ]
+     ]
+    },
+    "qwen3.8-max-0902": {
+     "replies": 535,
+     "company_top": 138,
+     "company_interval": [
+      0.222,
+      0.298
+     ],
+     "version_top": 165,
+     "version_interval": [
+      0.271,
+      0.345
+     ],
+     "exact_right": 0,
+     "exact_wrong": 5,
+     "company_right": 1,
+     "company_wrong": 133,
+     "called": [
+      [
+       "Gemini",
+       151
+      ],
+      [
+       "Qwen",
+       138
+      ],
+      [
+       "Claude",
+       115
+      ]
+     ],
+     "versions": [
+      [
+       "qwen3.8-max-0902",
+       165
+      ],
+      [
+       "gpt-6-astra",
+       124
+      ],
+      [
+       "kimi-k3",
+       96
+      ]
+     ]
+    }
+   }
+  }
  }
 }
