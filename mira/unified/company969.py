@@ -7,7 +7,7 @@ from .train962 import r,torch,F,DEV,NG,HELD
 from .collect969 import company
 CODE="--code" in sys.argv;ART=t.ex.RUN/"company969.npz";ART970=t.ex.RUN/"company970.npz";SEEDS=(969,970,971)
 
-def training(skip=()):
+def training(skip=(),detail=False):
     """The training replies of 966 and 968 with (company, source) in place of versions."""
     out=[];ids,keep,x=bank962.read();ok=np.flatnonzero(keep&(ids[:,1]=="train")&np.isin(ids[:,0],["known","neg_train"]));out.append(("speech",ids[ok,4],x[ok]))
     ids,keep,x=bank962.read("makers");ok=np.flatnonzero(keep&(ids[:,0]=="makertrain"));out.append(("speech",ids[ok,4],x[ok]))
@@ -27,6 +27,7 @@ def training(skip=()):
         ids,x=raw("train");out+=[(str(s),ids[ids[:,3]==s,4],x[ids[:,3]==s]) for s in sorted(set(ids[:,3]))]
     out=[a for a in out if a[0] not in skip]
     y=np.concatenate([[company(m) for m in a[1]] for a in out]);rel=np.concatenate([a[1].astype(str) for a in out]);src=np.concatenate([np.full(len(a[1]),a[0]) for a in out])
+    if detail:return [a[2] for a in out],y,None,rel,src
     # Companies weigh equally, then sources within a company, then releases within a source.
     n=Counter(zip(y,src,rel));rs=Counter((a,b) for a,b,_ in n);w=np.zeros(len(y));share={(a,b):min(1.,sum(v for k,v in n.items() if k[:2]==(a,b))/200) for a,b in rs};tot=Counter()
     for (a,_),v in share.items():tot[a]+=v
