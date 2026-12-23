@@ -1,5 +1,7 @@
 # MIRA status • 23 December 2026
 
+[Writer or coding app](reports/study990.md). Study 990 compared 15 ways to stop the company network learning the coding app. None gained more than 0.8 points on held-out sources, so its final test was cancelled unopened. 970 stays the candidate. Next: everyday paragraphs from an open pool.
+
 [Kimi, Qwen and DeepSeek](reports/study972.md). Study 972 added a company encoder and did not help. On two publishers scored once, the company guess was right for 111 of 734 replies from these three, against 114 for 970, with more wrong company answers. 970 stays the research candidate. No app change. Next: training sources where several companies share one harness.
 
 [Several replies](reports/study971.md). Study 971 read 1, 2, 4 and 8 messages of one coding session together, with nothing trained. The version gained 4 to 11 points and stayed at 17% to 37%. With eight messages the company was right for every GPT, Claude and Gemini session, and almost never for Kimi, Qwen and DeepSeek. No app change. Next: repair the company answer for those three.
