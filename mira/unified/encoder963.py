@@ -1,5 +1,6 @@
 """Fine-tune a cased Apache-2.0 encoder on masked replies. Random passages in training, three windows at test."""
-import gzip,json,random,sys,time
+import gzip,json,os,random,sys,time
+os.environ["USE_HUB_KERNELS"]="NO"  # Never fetch or run model code from the hub.
 from collections import Counter
 import numpy as np
 from . import roster962 as ro
