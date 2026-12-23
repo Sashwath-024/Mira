@@ -67,3 +67,5 @@ Dec 14, 2026. Original decisions 001–004 are preserved in the baseline Git his
 036. The [coding study](../reports/study965.md) becomes the research candidate for coding text. The 963 mix stays ahead on SpeechMap. Neither replaces the installed default, because AgentLogs accuracy is below 954 and the final publishers barely beat it. The 964 filter fit wrongly included held releases, now corrected in its report. Held releases must be filtered by role in every future calibration set.
 
 037. The [agent benchmark study](../reports/study966.md) makes the 966 mix the leading research classifier. It matches or beats 954 on every independent source rescored so far. Its filter accepts far more older models than 965 and 954 did, so it stays out of the installed default until the filter is rebuilt.
+
+038. The [967 filter](../reports/study967.md) goes with the 966 classifier as the research candidate. It fails on new makers, naming 30% of replies from ten fresh releases, so there is still no change to the installed default. The ten releases are now exposed.
