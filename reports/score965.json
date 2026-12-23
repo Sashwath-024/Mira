@@ -613,6 +613,42 @@
      4,
      12
     ]
+   },
+   "trace final": {
+    "known": 141,
+    "correct": 72,
+    "family": 91,
+    "kept": 125,
+    "kept_correct": 72,
+    "constant": 77,
+    "owners": 4,
+    "owner_mean": 0.5291666666666667,
+    "interval": [
+     0.1,
+     0.958
+    ],
+    "by": {
+     "gpt-6.2-astra": [
+      0,
+      10
+     ],
+     "gpt-6.3-astra": [
+      0,
+      49
+     ],
+     "claude-opus-5-5": [
+      71,
+      77
+     ],
+     "gemini-4-neon": [
+      1,
+      5
+     ]
+    },
+    "accepted outside": [
+     3,
+     3
+    ]
    }
   },
   "chosen": {
@@ -1152,6 +1188,42 @@
     "accepted outside": [
      0,
      12
+    ]
+   },
+   "trace final": {
+    "known": 141,
+    "correct": 81,
+    "family": 102,
+    "kept": 121,
+    "kept_correct": 81,
+    "constant": 77,
+    "owners": 4,
+    "owner_mean": 0.7465277777777778,
+    "interval": [
+     0.25,
+     1.0
+    ],
+    "by": {
+     "gpt-6.2-astra": [
+      0,
+      10
+     ],
+     "gpt-6.3-astra": [
+      0,
+      49
+     ],
+     "claude-opus-5-5": [
+      76,
+      77
+     ],
+     "gemini-4-neon": [
+      5,
+      5
+     ]
+    },
+    "accepted outside": [
+     3,
+     3
     ]
    }
   }

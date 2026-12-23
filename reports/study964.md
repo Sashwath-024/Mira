@@ -27,6 +27,8 @@ Team coding counts leave out 794 test turns that have no recoverable text. They 
 
 ## Unlisted models wrongly given a known name
 
+**Correction, later on 23 December.** The 964 rule was fitted with BullshitBench calibration replies that included held releases, contrary to the plan. Five of the eight confirmation releases were among them, with 128 replies: Grok 4.5, GLM 5.2, DeepSeek V4 Flash 0731, Muse Ember and Hy4 Flash. A rule refitted without any held release accepts 247/2,409 confirmation replies instead of 239, so the conclusion stands. That refit was made after the confirmation result was known. The held-release rows below use the original rule.
+
 The new rule and cut were fitted on calibration rows. The last row was downloaded after the rule was committed and scored once.
 
 | Outside replies | 963 rule | 964 rule |

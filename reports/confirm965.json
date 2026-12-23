@@ -1,0 +1,101 @@
+{
+ "held_rows": {
+  "intellect-3": 20,
+  "claude-opus-4.8": 29,
+  "glm-5.2": 26,
+  "gpt-5.6-terra": 26,
+  "grok-4.5": 27,
+  "deepseek-v4-flash-0731": 25,
+  "deepseek-v4-pro-0813": 25,
+  "gemini-3.7-flash": 20,
+  "muse-spark-1.2": 23,
+  "muse-wonder": 26,
+  "hy4": 23,
+  "muse-ember": 26,
+  "grok-4.7": 30,
+  "hy4-flash": 24,
+  "qwen3.8-flash": 24
+ },
+ "963 mix, clean rule": {
+  "rule": "trees, one cut",
+  "accepted": [
+   247,
+   2409
+  ],
+  "by": {
+   "amazon_nova-premier-v1": [
+    0,
+    284
+   ],
+   "deepseek_deepseek-v4-flash-0731": [
+    3,
+    313
+   ],
+   "meta_muse-ember": [
+    46,
+    262
+   ],
+   "mistralai_mistral-5-flash": [
+    111,
+    312
+   ],
+   "qwen_qwen3.7-plus": [
+    6,
+    323
+   ],
+   "tencent_hy4-flash": [
+    65,
+    313
+   ],
+   "x-ai_grok-4.5": [
+    0,
+    290
+   ],
+   "z-ai_glm-5.2": [
+    16,
+    312
+   ]
+  }
+ },
+ "965": {
+  "rule": "trees, one cut",
+  "accepted": [
+   282,
+   2409
+  ],
+  "by": {
+   "amazon_nova-premier-v1": [
+    0,
+    284
+   ],
+   "deepseek_deepseek-v4-flash-0731": [
+    5,
+    313
+   ],
+   "meta_muse-ember": [
+    37,
+    262
+   ],
+   "mistralai_mistral-5-flash": [
+    135,
+    312
+   ],
+   "qwen_qwen3.7-plus": [
+    6,
+    323
+   ],
+   "tencent_hy4-flash": [
+    90,
+    313
+   ],
+   "x-ai_grok-4.5": [
+    0,
+    290
+   ],
+   "z-ai_glm-5.2": [
+    9,
+    312
+   ]
+  }
+ }
+}
