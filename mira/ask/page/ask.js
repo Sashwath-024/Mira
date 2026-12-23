@@ -1,4 +1,4 @@
-// Browser copy of pool977.features and decide977. Checked against Python by tests/test_ask977.py.
+// Browser copy of pool977.features and decide978. Checked against Python by tests/test_ask978.py.
 (function(root){
 const TOP=355;
 const company=m=>m.match(/[a-z]+/)[0];
@@ -32,10 +32,16 @@ function features(a){
   for(const h of [a.slice(0,Math.floor(n/2)),a.slice(Math.floor(n/2))])out.push(...share(count(h.map(v=>Math.floor((v-1)/5)),71)));
   return out;
 }
-function score(lists,model){
-  const total=model.bias.map(()=>0);
-  for(const a of lists)features(a.slice(0,300)).concat(1).forEach((f,i)=>{const w=model.weights[i]||model.bias;for(let j=0;j<total.length;j++)total[j]+=f*w[j]/lists.length});
+function linear(rows,{weights,bias}){
+  const total=bias.map(()=>0);
+  for(const r of rows)r.concat(1).forEach((f,i)=>{const w=weights[i]||bias;for(let j=0;j<total.length;j++)total[j]+=f*w[j]/rows.length});
   return total;
+}
+// Scores for every model, and for the versions of each company among themselves.
+function score(lists,model){
+  const rows=lists.map(a=>features(a.slice(0,300))),within={};
+  for(const c in model.within)within[c]=linear(rows,model.within[c]);
+  return{all:linear(rows,model),within};
 }
 // How far the scores sit on model i's side of its closest rival, less how oddly they are spread.
 function typical(s,table,i,rival,spread){
@@ -44,7 +50,7 @@ function typical(s,table,i,rival,spread){
   const along=lu/uu;let odd=0;s.forEach((_,j)=>{if(j!==i)odd+=(lead[j]-along*usual[j])**2});
   return least-spread*Math.sqrt((odd/n)/(uu/n));
 }
-function answer(s,model,lists){
+function answer({all:s,within},model,lists){
   const {models,table,rule}=model,cut=model.cuts[lists],listed=new Set(model.listed),co=models.map(company);
   const top=ok=>s.reduce((b,v,j)=>ok(j)&&(b<0||v>s[b])?j:b,-1),made=j=>co[j]==="random";
   const lead=s[top(made)]-s[top(j=>!made(j))];
@@ -53,7 +59,8 @@ function answer(s,model,lists){
     const i=top(j=>listed.has(models[j])),f=top(j=>!made(j));
     const close=s.map((_,j)=>j).filter(j=>listed.has(models[j])&&(j===i||s[i]-s[j]<rule.gap||s[i]-s[j]<rule.ratio*(table[i][i]-table[i][j]))).sort((a,b)=>s[b]-s[a]);
     if(typical(s,table,i,j=>!listed.has(models[j]),rule.spread)>=cut.name&&new Set(close.map(j=>co[j])).size===1){
-      if(close.length<=rule.most)return{kind:close.length===1?"exact":"short list",names:close.map(j=>models[j])};
+      const z=within[co[i]],best=Math.max(...z),names=z.map((_,j)=>j).filter(j=>best-z[j]<cut.gap).sort((a,b)=>z[b]-z[a]).map(j=>model.within[co[i]].models[j]);
+      if(names.length<=rule.most)return{kind:names.length===1?"exact":"short list",names};
       return{kind:"company",names:[co[i]]};
     }
     if(model.listed.some(m=>company(m)===co[f])&&typical(s,table,f,j=>co[j]!==co[f],rule.spread)>=cut.company)return{kind:"company",names:[co[f]]};

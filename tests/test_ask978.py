@@ -1,9 +1,9 @@
-"""Study 977: the browser copy must give the same answers as Python."""
+"""Study 978: the browser copy must give the same answers as Python."""
 import json,re,shutil,subprocess,unittest
 from collections import Counter
 from pathlib import Path
 import numpy as np
-from mira.ask import decide977 as d,screen973 as q
+from mira.ask import decide978 as d,screen973 as q
 from mira.ask.pool977 import features
 
 PAGE=Path(d.__file__).parent/"page"

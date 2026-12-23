@@ -1,6 +1,6 @@
 # Study 977: more lists and more measurements per list
 
-Candidate built from the 975 rules. It is on the browser page. It has no locked test of its own, because every free list found so far is used up.
+Candidate built from the 975 rules. It was on the browser page until [978](study978.md). It has no locked test of its own, because every free list found so far is used up.
 
 ## What changed
 

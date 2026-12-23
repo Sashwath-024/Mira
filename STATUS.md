@@ -1,6 +1,8 @@
 # MIRA status • 23 December 2026
 
-[Ask mode, third version](reports/study977.md). Study 977 adds 1,302 lists and 318 measurements to the 975 rules and is now on the browser page. Cross-validated with three replies, the right version or short list came out in 90% of cases (87% before) and unknown in 5.5%. No locked test yet, because every free list is used. On eight real chats it named Gemini Helium, Claude Opus 5.6 and GPT-6.3 Astra (three replies together). Kimi still comes out as unknown. No app change. Next: Kimi chat lists, then one locked test on new chats.
+[Ask mode, fourth version](reports/study978.md). Study 978 adds a comparison inside the chosen company to tell look-alike versions apart. In practice runs with three replies the exact version came out in 83% of cases (73% under 977), wrong names 0.8% (0.4%). Gemini rose from 30% to 56%. It is on the browser page. No locked test yet. Kimi is unchanged.
+
+[Ask mode, third version](reports/study977.md). Study 977 adds 1,302 lists and 318 measurements to the 975 rules and was on the browser page until 978. Cross-validated with three replies, the right version or short list came out in 90% of cases (87% before) and unknown in 5.5%. No locked test yet, because every free list is used. On eight real chats it named Gemini Helium, Claude Opus 5.6 and GPT-6.3 Astra (three replies together). Kimi still comes out as unknown. No app change. Next: Kimi chat lists, then one locked test on new chats.
 
 [Second check of 975](reports/study976.md). Study 976 scored the unchanged 975 rules once on more unused lists. Three replies gave the right version or short list for 32 of 36 GPT groups at high thinking and 16 of 16 DeepSeek groups, none wrong. None of 297 lists from unlisted models got a version name; 11 got a wrong company.
 
