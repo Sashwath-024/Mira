@@ -1,0 +1,1373 @@
+{
+ "calibration": {
+  "965 mix 0.65": {
+   "speech cal": 0.7361152806964876,
+   "bench cal": 0.6519083969465649,
+   "team cal": 0.7543316831683168,
+   "trace cal": 0.6613983294930875,
+   "lhtb cal": 0.16671975436744502
+  },
+  "hash 966": {
+   "speech cal": 0.6646652656859802,
+   "bench cal": 0.583206106870229,
+   "team cal": 0.5606435643564357,
+   "trace cal": 0.6484735023041475,
+   "lhtb cal": 0.2835610971754903
+  },
+  "encoder 966": {
+   "speech cal": 0.7093965776043231,
+   "bench cal": 0.6473282442748092,
+   "team cal": 0.7091584158415841,
+   "trace cal": 0.6814876152073732,
+   "lhtb cal": 0.31721731047724605
+  },
+  "966 mix 0.35": {
+   "speech cal": 0.7093965776043231,
+   "bench cal": 0.6427480916030535,
+   "team cal": 0.6633663366336634,
+   "trace cal": 0.6922523041474654,
+   "lhtb cal": 0.34720904336013536
+  },
+  "966 mix 0.5": {
+   "speech cal": 0.7184028820174122,
+   "bench cal": 0.6473282442748092,
+   "team cal": 0.7054455445544554,
+   "trace cal": 0.7003168202764977,
+   "lhtb cal": 0.3414577631727649
+  },
+  "966 mix 0.65": {
+   "speech cal": 0.7247072951065746,
+   "bench cal": 0.6702290076335878,
+   "team cal": 0.7339108910891089,
+   "trace cal": 0.7164458525345623,
+   "lhtb cal": 0.33989841926648223
+  }
+ },
+ "chosen": "966 mix 0.65",
+ "rules": {
+  "965": {
+   "system": "965 mix 0.65",
+   "rule": "trees, one cut",
+   "calibration": {
+    "cut": 0.2769717591205142,
+    "known": {
+     "speech cal": 0.881717202041429,
+     "bench cal": 0.917557251908397,
+     "team cal": 0.8780940594059405,
+     "trace cal": 0.9240506329113924
+    },
+    "outside": {
+     "speech cal": 0.1861889121530536,
+     "bench cal": 0.05422698722407594,
+     "trace cal": 0.20185185185185184
+    }
+   }
+  },
+  "chosen": {
+   "system": "966 mix 0.65",
+   "rule": "trees, one cut",
+   "calibration": {
+    "cut": -0.5748433328452696,
+    "known": {
+     "speech cal": 0.9372560792554788,
+     "bench cal": 0.9496183206106871,
+     "team cal": 0.9616336633663366,
+     "trace cal": 0.9240506329113924,
+     "lhtb cal": 0.7279620853080568
+    },
+    "outside": {
+     "speech cal": 0.5367525920792986,
+     "bench cal": 0.10462234783750292,
+     "trace cal": 0.30555555555555547,
+     "lhtb cal": 0.545596951092069
+    }
+   }
+  }
+ },
+ "tests": {
+  "965": {
+   "SpeechMap": {
+    "known": 9799,
+    "correct": 7361,
+    "family": 9386,
+    "kept": 8617,
+    "kept_correct": 6469,
+    "constant": 324,
+    "by": {
+     "gpt-6-astra": [
+      171,
+      315
+     ],
+     "gpt-6-luna": [
+      295,
+      316
+     ],
+     "gpt-6-sol": [
+      300,
+      324
+     ],
+     "gpt-6.1-sol": [
+      163,
+      314
+     ],
+     "gpt-6.1-terra": [
+      206,
+      320
+     ],
+     "gpt-6.2-astra": [
+      284,
+      312
+     ],
+     "gpt-6.2-sol": [
+      264,
+      314
+     ],
+     "gpt-6.3-astra": [
+      314,
+      314
+     ],
+     "claude-sonnet-5": [
+      316,
+      323
+     ],
+     "claude-fable-5": [
+      191,
+      312
+     ],
+     "claude-opus-5": [
+      242,
+      306
+     ],
+     "claude-fable-5-1": [
+      236,
+      267
+     ],
+     "claude-opus-5-5": [
+      107,
+      283
+     ],
+     "claude-sonnet-5-5": [
+      227,
+      302
+     ],
+     "claude-haiku-5-5": [
+      283,
+      311
+     ],
+     "claude-fable-5-2": [
+      163,
+      295
+     ],
+     "claude-opus-5-6": [
+      300,
+      303
+     ],
+     "claude-sonnet-5-6": [
+      286,
+      304
+     ],
+     "gemini-4-argon": [
+      290,
+      304
+     ],
+     "gemini-4-carbon": [
+      151,
+      300
+     ],
+     "gemini-4-hydrogen": [
+      13,
+      307
+     ],
+     "gemini-4-neon": [
+      6,
+      309
+     ],
+     "gemini-helium": [
+      295,
+      306
+     ],
+     "kimi-k3.1-pro": [
+      301,
+      308
+     ],
+     "kimi-k3": [
+      265,
+      310
+     ],
+     "kimi-k2.6": [
+      320,
+      323
+     ],
+     "qwen4-35b-a3b": [
+      267,
+      301
+     ],
+     "qwen4-max": [
+      197,
+      284
+     ],
+     "qwen3.8-max-0902": [
+      282,
+      291
+     ],
+     "deepseek-v4.1-flash": [
+      203,
+      313
+     ],
+     "deepseek-v4.1-flash-1017": [
+      168,
+      304
+     ],
+     "deepseek-v4.1-flash-1214": [
+      255,
+      304
+     ]
+    },
+    "balanced": 0.7500097284775186
+   },
+   "new families": {
+    "accepted family": [
+     434,
+     1326
+    ]
+   },
+   "new siblings": {
+    "accepted sibling": [
+     377,
+     2151
+    ]
+   },
+   "bench": {
+    "known": 1492,
+    "correct": 996,
+    "family": 1371,
+    "kept": 1368,
+    "kept_correct": 915,
+    "constant": 68,
+    "by": {
+     "gpt-6-astra": [
+      34,
+      63
+     ],
+     "gpt-6-luna": [
+      57,
+      67
+     ],
+     "gpt-6-sol": [
+      41,
+      68
+     ],
+     "gpt-6.1-sol": [
+      20,
+      64
+     ],
+     "gpt-6.1-terra": [
+      38,
+      66
+     ],
+     "gpt-6.2-astra": [
+      40,
+      67
+     ],
+     "gpt-6.2-sol": [
+      43,
+      67
+     ],
+     "gpt-6.3-astra": [
+      54,
+      54
+     ],
+     "claude-sonnet-5": [
+      55,
+      58
+     ],
+     "claude-fable-5": [
+      7,
+      41
+     ],
+     "claude-opus-5": [
+      56,
+      60
+     ],
+     "claude-fable-5-1": [
+      45,
+      59
+     ],
+     "claude-opus-5-5": [
+      33,
+      49
+     ],
+     "claude-sonnet-5-5": [
+      41,
+      54
+     ],
+     "claude-haiku-5-5": [
+      40,
+      62
+     ],
+     "claude-fable-5-2": [
+      34,
+      59
+     ],
+     "gemini-4-argon": [
+      56,
+      62
+     ],
+     "gemini-4-carbon": [
+      39,
+      60
+     ],
+     "gemini-4-hydrogen": [
+      36,
+      61
+     ],
+     "gemini-4-neon": [
+      30,
+      64
+     ],
+     "kimi-k3.1-pro": [
+      31,
+      58
+     ],
+     "kimi-k3": [
+      35,
+      64
+     ],
+     "kimi-k2.6": [
+      46,
+      50
+     ],
+     "qwen4-max": [
+      32,
+      60
+     ],
+     "deepseek-v4.1-flash": [
+      53,
+      55
+     ]
+    },
+    "accepted held": [
+     234,
+     792
+    ],
+    "accepted outside": [
+     288,
+     4511
+    ],
+    "balanced": 0.668004584723547
+   },
+   "team": {
+    "known": 1196,
+    "correct": 894,
+    "family": 969,
+    "kept": 1119,
+    "kept_correct": 860,
+    "constant": 297,
+    "by": {
+     "gpt-6-astra": [
+      88,
+      180
+     ],
+     "gpt-6.2-astra": [
+      153,
+      297
+     ],
+     "claude-opus-5-5": [
+      180,
+      190
+     ],
+     "gemini-4-neon": [
+      192,
+      209
+     ],
+     "kimi-k3.1-pro": [
+      220,
+      259
+     ],
+     "qwen4-max": [
+      61,
+      61
+     ]
+    },
+    "accepted test": [
+     86,
+     110
+    ],
+    "balanced": 0.7865816602658707
+   },
+   "AgentLogs": {
+    "known": 33,
+    "correct": 3,
+    "family": 12,
+    "kept": 9,
+    "kept_correct": 2,
+    "constant": 19,
+    "by": {
+     "claude-sonnet-5": [
+      3,
+      14
+     ],
+     "claude-opus-5": [
+      0,
+      19
+     ]
+    },
+    "accepted project": [
+     104,
+     1440
+    ],
+    "balanced": 0.10714285714285714
+   },
+   "research": {
+    "known": 26,
+    "correct": 23,
+    "family": 26,
+    "kept": 26,
+    "kept_correct": 23,
+    "constant": 17,
+    "by": {
+     "claude-opus-5-5": [
+      16,
+      17
+     ],
+     "claude-fable-5-2": [
+      7,
+      9
+     ]
+    },
+    "balanced": 0.8594771241830066
+   },
+   "neon and controls": {
+    "known": 5,
+    "correct": 4,
+    "family": 5,
+    "kept": 5,
+    "kept_correct": 4,
+    "constant": 3,
+    "by": {
+     "claude-sonnet-5-5": [
+      1,
+      1
+     ],
+     "claude-haiku-5-5": [
+      0,
+      1
+     ],
+     "gemini-4-neon": [
+      3,
+      3
+     ]
+    },
+    "balanced": 0.6666666666666666
+   },
+   "sol": {
+    "known": 10,
+    "correct": 5,
+    "family": 8,
+    "kept": 8,
+    "kept_correct": 5,
+    "constant": 10,
+    "by": {
+     "gpt-6.1-sol": [
+      5,
+      10
+     ]
+    },
+    "balanced": 0.5
+   },
+   "yale": {
+    "known": 4098,
+    "correct": 1154,
+    "family": 1583,
+    "kept": 1698,
+    "kept_correct": 524,
+    "constant": 1031,
+    "by": {
+     "gpt-6-astra": [
+      39,
+      1025
+     ],
+     "gpt-6-luna": [
+      157,
+      1028
+     ],
+     "gpt-6-sol": [
+      0,
+      1014
+     ],
+     "deepseek-v4.1-flash": [
+      958,
+      1031
+     ]
+    },
+    "accepted test": [
+     187,
+     1017
+    ],
+    "balanced": 0.2799918680623551
+   },
+   "forms": {
+    "known": 200,
+    "correct": 13,
+    "family": 67,
+    "kept": 171,
+    "kept_correct": 11,
+    "constant": 10,
+    "by": {
+     "gpt-6-astra": [
+      3,
+      10
+     ],
+     "gpt-6-luna": [
+      0,
+      10
+     ],
+     "gpt-6-sol": [
+      0,
+      10
+     ],
+     "gpt-6.1-sol": [
+      0,
+      10
+     ],
+     "gpt-6.1-terra": [
+      0,
+      10
+     ],
+     "gpt-6.2-astra": [
+      0,
+      10
+     ],
+     "gpt-6.2-sol": [
+      0,
+      10
+     ],
+     "gpt-6.3-astra": [
+      0,
+      10
+     ],
+     "claude-sonnet-5": [
+      0,
+      10
+     ],
+     "claude-fable-5": [
+      0,
+      10
+     ],
+     "claude-opus-5": [
+      0,
+      10
+     ],
+     "claude-fable-5-1": [
+      0,
+      10
+     ],
+     "claude-opus-5-5": [
+      7,
+      10
+     ],
+     "claude-sonnet-5-5": [
+      0,
+      10
+     ],
+     "claude-haiku-5-5": [
+      0,
+      10
+     ],
+     "claude-fable-5-2": [
+      0,
+      10
+     ],
+     "gemini-4-argon": [
+      3,
+      10
+     ],
+     "gemini-4-carbon": [
+      0,
+      10
+     ],
+     "gemini-4-hydrogen": [
+      0,
+      10
+     ],
+     "gemini-4-neon": [
+      0,
+      10
+     ]
+    },
+    "balanced": 0.065
+   },
+   "trace test": {
+    "known": 197,
+    "correct": 98,
+    "family": 139,
+    "kept": 175,
+    "kept_correct": 97,
+    "constant": 87,
+    "owners": 4,
+    "owner_mean": 0.3188061783641324,
+    "interval": [
+     0.01,
+     0.642
+    ],
+    "by": {
+     "claude-opus-5-5": [
+      73,
+      87
+     ],
+     "gemini-4-hydrogen": [
+      2,
+      37
+     ],
+     "gemini-4-neon": [
+      22,
+      22
+     ],
+     "kimi-k3": [
+      1,
+      51
+     ]
+    },
+    "accepted outside": [
+     0,
+     12
+    ],
+    "balanced": 0.4781855892403559
+   },
+   "trace final": {
+    "known": 141,
+    "correct": 81,
+    "family": 102,
+    "kept": 121,
+    "kept_correct": 81,
+    "constant": 77,
+    "owners": 4,
+    "owner_mean": 0.7465277777777778,
+    "interval": [
+     0.25,
+     1.0
+    ],
+    "by": {
+     "gpt-6.2-astra": [
+      0,
+      10
+     ],
+     "gpt-6.3-astra": [
+      0,
+      49
+     ],
+     "claude-opus-5-5": [
+      76,
+      77
+     ],
+     "gemini-4-neon": [
+      5,
+      5
+     ]
+    },
+    "accepted outside": [
+     3,
+     3
+    ],
+    "balanced": 0.4967532467532467
+   },
+   "lhtb cal": {
+    "known": 1055,
+    "correct": 141,
+    "family": 557,
+    "kept": 458,
+    "kept_correct": 67,
+    "constant": 343,
+    "owners": 93,
+    "owner_mean": 0.12480324410272,
+    "interval": [
+     0.099,
+     0.152
+    ],
+    "by": {
+     "gpt-6-astra": [
+      43,
+      195
+     ],
+     "claude-sonnet-5": [
+      40,
+      132
+     ],
+     "claude-fable-5": [
+      53,
+      117
+     ],
+     "claude-opus-5": [
+      3,
+      343
+     ],
+     "kimi-k3": [
+      2,
+      133
+     ],
+     "kimi-k2.6": [
+      0,
+      135
+     ]
+    },
+    "accepted held": [
+     142,
+     464
+    ],
+    "accepted outside": [
+     539,
+     2343
+    ],
+    "balanced": 0.16671975436744502
+   },
+   "held coding": {
+    "accepted held": [
+     98,
+     637
+    ]
+   }
+  },
+  "chosen": {
+   "SpeechMap": {
+    "known": 9799,
+    "correct": 7235,
+    "family": 9321,
+    "kept": 9250,
+    "kept_correct": 6844,
+    "constant": 324,
+    "by": {
+     "gpt-6-astra": [
+      131,
+      315
+     ],
+     "gpt-6-luna": [
+      300,
+      316
+     ],
+     "gpt-6-sol": [
+      282,
+      324
+     ],
+     "gpt-6.1-sol": [
+      190,
+      314
+     ],
+     "gpt-6.1-terra": [
+      220,
+      320
+     ],
+     "gpt-6.2-astra": [
+      280,
+      312
+     ],
+     "gpt-6.2-sol": [
+      260,
+      314
+     ],
+     "gpt-6.3-astra": [
+      314,
+      314
+     ],
+     "claude-sonnet-5": [
+      313,
+      323
+     ],
+     "claude-fable-5": [
+      165,
+      312
+     ],
+     "claude-opus-5": [
+      215,
+      306
+     ],
+     "claude-fable-5-1": [
+      232,
+      267
+     ],
+     "claude-opus-5-5": [
+      126,
+      283
+     ],
+     "claude-sonnet-5-5": [
+      236,
+      302
+     ],
+     "claude-haiku-5-5": [
+      279,
+      311
+     ],
+     "claude-fable-5-2": [
+      162,
+      295
+     ],
+     "claude-opus-5-6": [
+      301,
+      303
+     ],
+     "claude-sonnet-5-6": [
+      284,
+      304
+     ],
+     "gemini-4-argon": [
+      282,
+      304
+     ],
+     "gemini-4-carbon": [
+      156,
+      300
+     ],
+     "gemini-4-hydrogen": [
+      16,
+      307
+     ],
+     "gemini-4-neon": [
+      9,
+      309
+     ],
+     "gemini-helium": [
+      294,
+      306
+     ],
+     "kimi-k3.1-pro": [
+      299,
+      308
+     ],
+     "kimi-k3": [
+      266,
+      310
+     ],
+     "kimi-k2.6": [
+      317,
+      323
+     ],
+     "qwen4-35b-a3b": [
+      258,
+      301
+     ],
+     "qwen4-max": [
+      191,
+      284
+     ],
+     "qwen3.8-max-0902": [
+      282,
+      291
+     ],
+     "deepseek-v4.1-flash": [
+      212,
+      313
+     ],
+     "deepseek-v4.1-flash-1017": [
+      74,
+      304
+     ],
+     "deepseek-v4.1-flash-1214": [
+      289,
+      304
+     ]
+    },
+    "balanced": 0.7373034347978644
+   },
+   "new families": {
+    "accepted family": [
+     655,
+     1326
+    ]
+   },
+   "new siblings": {
+    "accepted sibling": [
+     732,
+     2151
+    ]
+   },
+   "bench": {
+    "known": 1492,
+    "correct": 999,
+    "family": 1365,
+    "kept": 1419,
+    "kept_correct": 952,
+    "constant": 68,
+    "by": {
+     "gpt-6-astra": [
+      40,
+      63
+     ],
+     "gpt-6-luna": [
+      57,
+      67
+     ],
+     "gpt-6-sol": [
+      46,
+      68
+     ],
+     "gpt-6.1-sol": [
+      17,
+      64
+     ],
+     "gpt-6.1-terra": [
+      35,
+      66
+     ],
+     "gpt-6.2-astra": [
+      44,
+      67
+     ],
+     "gpt-6.2-sol": [
+      40,
+      67
+     ],
+     "gpt-6.3-astra": [
+      54,
+      54
+     ],
+     "claude-sonnet-5": [
+      56,
+      58
+     ],
+     "claude-fable-5": [
+      9,
+      41
+     ],
+     "claude-opus-5": [
+      53,
+      60
+     ],
+     "claude-fable-5-1": [
+      44,
+      59
+     ],
+     "claude-opus-5-5": [
+      34,
+      49
+     ],
+     "claude-sonnet-5-5": [
+      38,
+      54
+     ],
+     "claude-haiku-5-5": [
+      44,
+      62
+     ],
+     "claude-fable-5-2": [
+      31,
+      59
+     ],
+     "gemini-4-argon": [
+      53,
+      62
+     ],
+     "gemini-4-carbon": [
+      41,
+      60
+     ],
+     "gemini-4-hydrogen": [
+      41,
+      61
+     ],
+     "gemini-4-neon": [
+      27,
+      64
+     ],
+     "kimi-k3.1-pro": [
+      27,
+      58
+     ],
+     "kimi-k3": [
+      36,
+      64
+     ],
+     "kimi-k2.6": [
+      46,
+      50
+     ],
+     "qwen4-max": [
+      32,
+      60
+     ],
+     "deepseek-v4.1-flash": [
+      54,
+      55
+     ]
+    },
+    "accepted held": [
+     317,
+     792
+    ],
+    "accepted outside": [
+     624,
+     4511
+    ],
+    "balanced": 0.6701580678829332
+   },
+   "team": {
+    "known": 1196,
+    "correct": 851,
+    "family": 942,
+    "kept": 1161,
+    "kept_correct": 835,
+    "constant": 297,
+    "by": {
+     "gpt-6-astra": [
+      100,
+      180
+     ],
+     "gpt-6.2-astra": [
+      189,
+      297
+     ],
+     "claude-opus-5-5": [
+      165,
+      190
+     ],
+     "gemini-4-neon": [
+      165,
+      209
+     ],
+     "kimi-k3.1-pro": [
+      174,
+      259
+     ],
+     "qwen4-max": [
+      58,
+      61
+     ]
+    },
+    "accepted test": [
+     97,
+     110
+    ],
+    "balanced": 0.7454080454511861
+   },
+   "AgentLogs": {
+    "known": 33,
+    "correct": 18,
+    "family": 31,
+    "kept": 32,
+    "kept_correct": 17,
+    "constant": 19,
+    "by": {
+     "claude-sonnet-5": [
+      9,
+      14
+     ],
+     "claude-opus-5": [
+      9,
+      19
+     ]
+    },
+    "accepted project": [
+     727,
+     1440
+    ],
+    "balanced": 0.5582706766917294
+   },
+   "research": {
+    "known": 26,
+    "correct": 24,
+    "family": 26,
+    "kept": 26,
+    "kept_correct": 24,
+    "constant": 17,
+    "by": {
+     "claude-opus-5-5": [
+      17,
+      17
+     ],
+     "claude-fable-5-2": [
+      7,
+      9
+     ]
+    },
+    "balanced": 0.8888888888888888
+   },
+   "neon and controls": {
+    "known": 5,
+    "correct": 4,
+    "family": 5,
+    "kept": 5,
+    "kept_correct": 4,
+    "constant": 3,
+    "by": {
+     "claude-sonnet-5-5": [
+      1,
+      1
+     ],
+     "claude-haiku-5-5": [
+      0,
+      1
+     ],
+     "gemini-4-neon": [
+      3,
+      3
+     ]
+    },
+    "balanced": 0.6666666666666666
+   },
+   "sol": {
+    "known": 10,
+    "correct": 5,
+    "family": 7,
+    "kept": 10,
+    "kept_correct": 5,
+    "constant": 10,
+    "by": {
+     "gpt-6.1-sol": [
+      5,
+      10
+     ]
+    },
+    "balanced": 0.5
+   },
+   "yale": {
+    "known": 4098,
+    "correct": 1147,
+    "family": 1761,
+    "kept": 711,
+    "kept_correct": 259,
+    "constant": 1031,
+    "by": {
+     "gpt-6-astra": [
+      97,
+      1025
+     ],
+     "gpt-6-luna": [
+      284,
+      1028
+     ],
+     "gpt-6-sol": [
+      0,
+      1014
+     ],
+     "deepseek-v4.1-flash": [
+      766,
+      1031
+     ]
+    },
+    "accepted test": [
+     90,
+     1017
+    ],
+    "balanced": 0.27846668250542383
+   },
+   "forms": {
+    "known": 200,
+    "correct": 15,
+    "family": 100,
+    "kept": 104,
+    "kept_correct": 11,
+    "constant": 10,
+    "by": {
+     "gpt-6-astra": [
+      3,
+      10
+     ],
+     "gpt-6-luna": [
+      0,
+      10
+     ],
+     "gpt-6-sol": [
+      0,
+      10
+     ],
+     "gpt-6.1-sol": [
+      0,
+      10
+     ],
+     "gpt-6.1-terra": [
+      0,
+      10
+     ],
+     "gpt-6.2-astra": [
+      3,
+      10
+     ],
+     "gpt-6.2-sol": [
+      0,
+      10
+     ],
+     "gpt-6.3-astra": [
+      0,
+      10
+     ],
+     "claude-sonnet-5": [
+      0,
+      10
+     ],
+     "claude-fable-5": [
+      0,
+      10
+     ],
+     "claude-opus-5": [
+      0,
+      10
+     ],
+     "claude-fable-5-1": [
+      0,
+      10
+     ],
+     "claude-opus-5-5": [
+      3,
+      10
+     ],
+     "claude-sonnet-5-5": [
+      0,
+      10
+     ],
+     "claude-haiku-5-5": [
+      0,
+      10
+     ],
+     "claude-fable-5-2": [
+      0,
+      10
+     ],
+     "gemini-4-argon": [
+      6,
+      10
+     ],
+     "gemini-4-carbon": [
+      0,
+      10
+     ],
+     "gemini-4-hydrogen": [
+      0,
+      10
+     ],
+     "gemini-4-neon": [
+      0,
+      10
+     ]
+    },
+    "balanced": 0.075
+   },
+   "trace test": {
+    "known": 197,
+    "correct": 102,
+    "family": 140,
+    "kept": 195,
+    "kept_correct": 101,
+    "constant": 87,
+    "owners": 4,
+    "owner_mean": 0.3291037739494694,
+    "interval": [
+     0.01,
+     0.685
+    ],
+    "by": {
+     "claude-opus-5-5": [
+      78,
+      87
+     ],
+     "gemini-4-hydrogen": [
+      2,
+      37
+     ],
+     "gemini-4-neon": [
+      21,
+      22
+     ],
+     "kimi-k3": [
+      1,
+      51
+     ]
+    },
+    "accepted outside": [
+     3,
+     12
+    ],
+    "balanced": 0.4811897689686736
+   },
+   "trace final": {
+    "known": 141,
+    "correct": 82,
+    "family": 116,
+    "kept": 139,
+    "kept_correct": 82,
+    "constant": 77,
+    "owners": 4,
+    "owner_mean": 0.75,
+    "interval": [
+     0.25,
+     1.0
+    ],
+    "by": {
+     "gpt-6.2-astra": [
+      0,
+      10
+     ],
+     "gpt-6.3-astra": [
+      0,
+      49
+     ],
+     "claude-opus-5-5": [
+      77,
+      77
+     ],
+     "gemini-4-neon": [
+      5,
+      5
+     ]
+    },
+    "accepted outside": [
+     2,
+     3
+    ],
+    "balanced": 0.5
+   },
+   "lhtb cal": {
+    "known": 1055,
+    "correct": 326,
+    "family": 534,
+    "kept": 791,
+    "kept_correct": 223,
+    "constant": 343,
+    "owners": 93,
+    "owner_mean": 0.28850791080886523,
+    "interval": [
+     0.245,
+     0.332
+    ],
+    "by": {
+     "gpt-6-astra": [
+      60,
+      195
+     ],
+     "claude-sonnet-5": [
+      87,
+      132
+     ],
+     "claude-fable-5": [
+      22,
+      117
+     ],
+     "claude-opus-5": [
+      62,
+      343
+     ],
+     "kimi-k3": [
+      1,
+      133
+     ],
+     "kimi-k2.6": [
+      94,
+      135
+     ]
+    },
+    "accepted held": [
+     301,
+     464
+    ],
+    "accepted outside": [
+     1126,
+     2343
+    ],
+    "balanced": 0.33989841926648223
+   },
+   "held coding": {
+    "accepted held": [
+     418,
+     637
+    ]
+   }
+  }
+ }
+}
