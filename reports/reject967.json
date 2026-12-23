@@ -1,0 +1,272 @@
+{
+ "calibration": {
+  "966, logistic": {
+   "cut": -0.3989226277368877,
+   "known": {
+    "speech cal": 0.9264485139597718,
+    "bench cal": 0.9099236641221374,
+    "team cal": 0.8397277227722773,
+    "trace cal": 0.9240506329113924,
+    "lhtb cal": 0.5800947867298578
+   },
+   "outside": {
+    "speech cal": 0.421669843419892,
+    "bench cal": 0.08019426207385087,
+    "trace cal": 0.19920634920634914,
+    "lhtb cal": 0.48430781928011296
+   }
+  },
+  "966, trees": {
+   "cut": -0.05324630165184825,
+   "known": {
+    "speech cal": 0.9000300210147103,
+    "bench cal": 0.9282442748091603,
+    "team cal": 0.8985148514851485,
+    "trace cal": 0.8734177215189873,
+    "lhtb cal": 0.5317535545023697
+   },
+   "outside": {
+    "speech cal": 0.232025940954156,
+    "bench cal": 0.07019114013298582,
+    "trace cal": 0.08518518518518516,
+    "lhtb cal": 0.36238298860616475
+   }
+  },
+  "965, logistic": {
+   "cut": -0.3268365909428154,
+   "known": {
+    "speech cal": 0.9315520864605223,
+    "bench cal": 0.9129770992366413,
+    "team cal": 0.8193069306930693,
+    "trace cal": 0.9367088607594937,
+    "lhtb cal": 0.5725118483412323
+   },
+   "outside": {
+    "speech cal": 0.3171807847125565,
+    "bench cal": 0.06325844004889657,
+    "trace cal": 0.19537037037037028,
+    "lhtb cal": 0.3241786954893537
+   }
+  },
+  "965, trees": {
+   "cut": -0.0747161969959321,
+   "known": {
+    "speech cal": 0.90303212248574,
+    "bench cal": 0.9190839694656489,
+    "team cal": 0.8793316831683168,
+    "trace cal": 0.8987341772151899,
+    "lhtb cal": 0.5402843601895735
+   },
+   "outside": {
+    "speech cal": 0.21371514034165467,
+    "bench cal": 0.06551210958358608,
+    "trace cal": 0.23796296296296288,
+    "lhtb cal": 0.29074523295310634
+   }
+  },
+  "both, logistic": {
+   "cut": -0.30398341923030403,
+   "known": {
+    "speech cal": 0.9153407385169618,
+    "bench cal": 0.9053435114503817,
+    "team cal": 0.8558168316831684,
+    "trace cal": 0.9240506329113924,
+    "lhtb cal": 0.628436018957346
+   },
+   "outside": {
+    "speech cal": 0.30520804858792167,
+    "bench cal": 0.0629562198972272,
+    "trace cal": 0.19920634920634914,
+    "lhtb cal": 0.40599279786422554
+   }
+  },
+  "both, trees": {
+   "cut": 0.0750226345485966,
+   "known": {
+    "speech cal": 0.8862203542479736,
+    "bench cal": 0.9236641221374046,
+    "team cal": 0.8793316831683168,
+    "trace cal": 0.9113924050632911,
+    "lhtb cal": 0.5175355450236967
+   },
+   "outside": {
+    "speech cal": 0.18792362127466383,
+    "bench cal": 0.05933811667086304,
+    "trace cal": 0.19074074074074066,
+    "lhtb cal": 0.2852635442156744
+   }
+  }
+ },
+ "chosen": "both, trees",
+ "tests": {
+  "SpeechMap": {
+   "known": 9799,
+   "correct": 7235,
+   "family": 9321,
+   "kept": 8704,
+   "kept_correct": 6479,
+   "constant": 324
+  },
+  "new families": {
+   "accepted family": [
+    465,
+    1326
+   ]
+  },
+  "new siblings": {
+   "accepted sibling": [
+    401,
+    2151
+   ]
+  },
+  "bench": {
+   "known": 1492,
+   "correct": 999,
+   "family": 1365,
+   "kept": 1390,
+   "kept_correct": 936,
+   "constant": 68,
+   "accepted held": [
+    248,
+    792
+   ],
+   "accepted outside": [
+    331,
+    4511
+   ]
+  },
+  "team": {
+   "known": 1196,
+   "correct": 851,
+   "family": 942,
+   "kept": 1136,
+   "kept_correct": 820,
+   "constant": 297,
+   "accepted test": [
+    83,
+    110
+   ]
+  },
+  "AgentLogs": {
+   "known": 33,
+   "correct": 18,
+   "family": 31,
+   "kept": 14,
+   "kept_correct": 5,
+   "constant": 19,
+   "accepted project": [
+    148,
+    1440
+   ]
+  },
+  "research": {
+   "known": 26,
+   "correct": 24,
+   "family": 26,
+   "kept": 26,
+   "kept_correct": 24,
+   "constant": 17
+  },
+  "neon and controls": {
+   "known": 5,
+   "correct": 4,
+   "family": 5,
+   "kept": 5,
+   "kept_correct": 4,
+   "constant": 3
+  },
+  "sol": {
+   "known": 10,
+   "correct": 5,
+   "family": 7,
+   "kept": 8,
+   "kept_correct": 5,
+   "constant": 10
+  },
+  "yale": {
+   "known": 4098,
+   "correct": 1147,
+   "family": 1761,
+   "kept": 1582,
+   "kept_correct": 523,
+   "constant": 1031,
+   "accepted test": [
+    174,
+    1017
+   ]
+  },
+  "forms": {
+   "known": 200,
+   "correct": 15,
+   "family": 100,
+   "kept": 180,
+   "kept_correct": 14,
+   "constant": 10
+  },
+  "trace test": {
+   "known": 197,
+   "correct": 102,
+   "family": 140,
+   "kept": 178,
+   "kept_correct": 100,
+   "constant": 87,
+   "owners": 4,
+   "owner_mean": 0.3291037739494694,
+   "interval": [
+    0.01,
+    0.685
+   ],
+   "accepted outside": [
+    0,
+    12
+   ]
+  },
+  "trace final": {
+   "known": 141,
+   "correct": 82,
+   "family": 116,
+   "kept": 125,
+   "kept_correct": 82,
+   "constant": 77,
+   "owners": 4,
+   "owner_mean": 0.75,
+   "interval": [
+    0.25,
+    1.0
+   ],
+   "accepted outside": [
+    2,
+    3
+   ]
+  },
+  "held coding": {
+   "accepted held": [
+    170,
+    637
+   ]
+  },
+  "pareto": {
+   "known": 60,
+   "correct": 33,
+   "family": 58,
+   "kept": 60,
+   "kept_correct": 33,
+   "constant": 9,
+   "owners": 9,
+   "owner_mean": 0.5332889332889332,
+   "interval": [
+    0.373,
+    0.703
+   ],
+   "accepted held": [
+    11,
+    11
+   ],
+   "accepted outside": [
+    2,
+    10
+   ]
+  }
+ },
+ "confirm": {}
+}
