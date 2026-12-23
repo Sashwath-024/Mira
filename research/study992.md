@@ -15,3 +15,12 @@ Locked 24 December 2026, before fitting. Local computation, $0. Only a 120-step 
 **Also reported.** Kimi against Claude, Kimi and Qwen recall by source, all three answers, and outsiders.
 
 **Limits known now.** Everyday development is still short essays. DeepSeek has no everyday development source here besides SpeechMap and BullshitBench.
+
+## Added at 3:30, before training finished or any 992 score existed
+
+Two sealed sets were downloaded. Only columns, label counts and answer lengths were looked at.
+
+1. **Essay final.** `validation_vault_2700.csv` from `jamesweatherhead/name-that-llm-18-model-verified-corpus` v2 (Kaggle, CC BY-NC-SA 4.0, SHA-256 `9b18c228…`): 150 prompts, each answered by 18 models. The author asks that it never be used for training or tuning. Opened only if the bar above is met. Texts found in the pool, and prompt groups with an answer in training, are left out.
+2. **App final.** `responses.csv` from `alinik/movie-questions-seven-ai-assistants` (Hugging Face, revision `21b3ae13`, SHA-256 `c66ed243…`): 271 film questions put to the free ChatGPT, Claude, Gemini, DeepSeek, Grok, Perplexity and Google AI Mode apps between 28 November and 17 December 2026. The answers are subject to each app's terms, so they are used for testing only, never for training, calibration or choices, and are not redistributed. It is opened once after the choice is committed, whether or not the bar is met, because MIRA has had almost no test on real apps. 970, 991 and the 992 choice are scored side by side.
+
+For the apps, company counts for ChatGPT, Claude, Gemini and DeepSeek. The page showed `Sonnet 5.5` for Claude and `4 Hydrogen` for Gemini, so the version counts there too. Grok and Perplexity are outsiders, although Perplexity may run other companies' models. Google AI Mode is reported on its own. Refusals are left out. Intervals are over questions. All questions are about film and all answers could use web search, so this is a narrow slice of app use.
