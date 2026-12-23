@@ -75,3 +75,5 @@ Dec 14, 2026. Original decisions 001–004 are preserved in the baseline Git his
 040. The [three-answer rule](../reports/study969.md) becomes the research candidate for giving answers, on top of the 966 version classifier. It halves wrong versions on new coding text, but its exact answers are right only 54% of the time there and it names a listed company too often for outsiders. It stays out of the installed default. ProgramBench Pro and `CONFIRM4` are now exposed.
 
 041. The [970 answers](../reports/study970.md) replace 969 as the research candidate because they halve wrong versions on new coding text. More single coding replies did not improve version accuracy, so do not repeat that step without a new idea. Embodied First Exam is exposed, and its authors ask that it never be used for training.
+
+042. MIRA must work from one reply. Extra replies from the same chat stay optional and are added only after the unknown filter is tested with them, because [study 971](../reports/study971.md) found a modest version gain. Report company results per company, since averages hid the failure on Kimi, Qwen and DeepSeek.

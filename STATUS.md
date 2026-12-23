@@ -1,5 +1,7 @@
 # MIRA status • 23 December 2026
 
+[Several replies](reports/study971.md). Study 971 read 1, 2, 4 and 8 messages of one coding session together, with nothing trained. The version gained 4 to 11 points and stayed at 17% to 37%. With eight messages the company was right for every GPT, Claude and Gemini session, and almost never for Kimi, Qwen and DeepSeek. No app change. Next: repair the company answer for those three.
+
 [More coding](reports/study970.md). Study 970 added 6,431 coding replies. On a robot-control coding benchmark scored once, the version was right for 207 of 1,322 before filtering, no better than 969 and below a constant guess of 366. Wrong versions given fell from 404 to 204 and right company-only answers rose from 271 to 443. No app change. Next: several messages from one session read together.
 
 [Three answers](reports/study969.md). Study 969 answers with a version, a company or unknown. On a coding benchmark scored once, wrong versions fell from 505 to 247 of 1,587 and right versions from 389 to 291, with 274 right company-only answers. The version classifier gets only 30% there before filtering. No app change. Next: more coding by GPT-6 Luna, Kimi and DeepSeek, and a new final source.
