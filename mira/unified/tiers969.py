@@ -34,9 +34,9 @@ def outcome(ids,version,comp,ex,cm):
             company_right=int((m&cm&(comp==c)).sum()),company_wrong=int((m&cm&(comp!=c)).sum()),unknown=int((m&~ex&~cm).sum()),top_exact=int((m&(version==y)).sum()),top_company=int((m&(comp==c)).sum()))
     return out
 
-def system(data,cals=CALS,tag="966",mix=.65,art=co.ART,by_source=False):
+def system(data,cals=CALS,tag="966",mix=.65,art=co.ART,by_source=False,net=None):
     """Fit the three answers on calibration sources. With by_source, each source is scored by models that never saw it."""
-    L={t:s5.logits(data,t) for t in ("965",tag)};Z={k:s5.norm(mix*L[tag][1][k]+(1-mix)*L[tag][0][k]) for k in data};net=co.predict(data,art)
+    L={t:s5.logits(data,t) for t in ("965",tag)};Z={k:s5.norm(mix*L[tag][1][k]+(1-mix)*L[tag][0][k]) for k in data};forced=net is not None;net=net or co.predict(data,art)
     one={t:{k:rj.summary(L[t][0][k],L[t][1][k],data[k][2]) for k in data} for t in L}
     mass={k:np.stack([np.logaddexp.reduce(Z[k][:,:K][:,FAM[:K]==f],1) for f in range(6)],1) for k in data};n6=lambda a:a-np.logaddexp.reduce(a,1,keepdims=True)
     C={"version mix":{k:n6(mass[k]) for k in data},"company network":{k:n6(net[k][:,:6]) for k in data}};C["average"]={k:n6(.5*C["version mix"][k]+.5*C["company network"][k]) for k in data}
@@ -48,7 +48,7 @@ def system(data,cals=CALS,tag="966",mix=.65,art=co.ART,by_source=False):
             for p in [p for a,p in parts if a==s]:_,c,g=truth(data[p][0]);m=(c<6)&(data[p][0][:,0]!="held");h.append((z[p].argmax(1)==c)[m]);w.append(g[m])
             h,w=np.concatenate(h),np.concatenate(w);acc[n][s]=float(np.mean([h[w==j].mean() for j in set(w)]))
         print("company",n,{a:round(b,3) for a,b in acc[n].items()},round(np.mean(list(acc[n].values())),4))
-    use=max(acc,key=lambda n:np.mean(list(acc[n].values())));print("company source",use);D=C[use]
+    use="company network" if forced else max(acc,key=lambda n:np.mean(list(acc[n].values())));print("company source",use);D=C[use]
     X={k:np.c_[one[tag][k][:,:-2],one["965"][k],net[k],np.sort(D[k],1)[:,-1],D[k].max(1)-np.sort(D[k],1)[:,-2],(D[k].argmax(1)==FAM[Z[k][:,:K].argmax(1)]).astype(float)] for k in data}
     V={k:Z[k][:,:K].argmax(1) for k in data};G={k:D[k].argmax(1) for k in data}
     src=[];rel=[];grp=[];fold=[];ex=[];cm=[];x=[]

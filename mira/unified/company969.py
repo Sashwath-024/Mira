@@ -7,7 +7,7 @@ from .train962 import r,torch,F,DEV,NG,HELD
 from .collect969 import company
 CODE="--code" in sys.argv;ART=t.ex.RUN/"company969.npz";ART970=t.ex.RUN/"company970.npz";SEEDS=(969,970,971)
 
-def training():
+def training(skip=()):
     """The training replies of 966 and 968 with (company, source) in place of versions."""
     out=[];ids,keep,x=bank962.read();ok=np.flatnonzero(keep&(ids[:,1]=="train")&np.isin(ids[:,0],["known","neg_train"]));out.append(("speech",ids[ok,4],x[ok]))
     ids,keep,x=bank962.read("makers");ok=np.flatnonzero(keep&(ids[:,0]=="makertrain"));out.append(("speech",ids[ok,4],x[ok]))
@@ -25,6 +25,7 @@ def training():
     if CODE:
         from .bank970 import raw
         ids,x=raw("train");out+=[(str(s),ids[ids[:,3]==s,4],x[ids[:,3]==s]) for s in sorted(set(ids[:,3]))]
+    out=[a for a in out if a[0] not in skip]
     y=np.concatenate([[company(m) for m in a[1]] for a in out]);rel=np.concatenate([a[1].astype(str) for a in out]);src=np.concatenate([np.full(len(a[1]),a[0]) for a in out])
     # Companies weigh equally, then sources within a company, then releases within a source.
     n=Counter(zip(y,src,rel));rs=Counter((a,b) for a,b,_ in n);w=np.zeros(len(y));share={(a,b):min(1.,sum(v for k,v in n.items() if k[:2]==(a,b))/200) for a,b in rs};tot=Counter()
@@ -32,8 +33,8 @@ def training():
     w=np.array([share[a,b]/tot[a]/rs[a,b]/n[a,b,c] for a,b,c in zip(y,src,rel)])
     return [a[2] for a in out],y,np.minimum(w/w.mean(),20).astype(np.float32)
 
-def main():
-    blocks,y,w=training();X=torch.empty((len(y),blocks[0].shape[1]),dtype=torch.float16,device=DEV);i=0
+def main(skip=(),art=None):
+    blocks,y,w=training(skip);X=torch.empty((len(y),blocks[0].shape[1]),dtype=torch.float16,device=DEV);i=0
     while blocks:
         b=np.asarray(blocks.pop(0),np.float16)
         for j in range(0,len(b),8192):X[i+j:i+j+len(b[j:j+8192])]=torch.from_numpy(b[j:j+8192]).to(DEV)
@@ -48,7 +49,7 @@ def main():
                 loss=(F.cross_entropy(m(t.prep(X[ix],mean,sd))[1],Y[ix],reduction="none",label_smoothing=.03)*W[ix]).mean();opt.zero_grad(set_to_none=True);loss.backward()
                 torch.nn.utils.clip_grad_norm_(m.parameters(),2.);opt.step();sch.step();tot+=float(loss)*len(ix)
         print("seed",seed,"loss",round(tot/len(y),3),flush=True);p.update({f"{seed}.{k}":v.cpu().numpy() for k,v in m.state_dict().items()})
-    np.savez_compressed(ART970 if CODE else ART,**p)
+    np.savez_compressed(art or (ART970 if CODE else ART),**p)
 
 def predict(sets,art=ART):
     """Mean log probability over six companies and other, per set."""
