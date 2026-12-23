@@ -31,3 +31,7 @@ MAKER_CAL=("stepfun/step-5","stepfun/step-3.7-flash","thinkingmachines/inkling-2
  "microsoft/phi-4","allenai/olmo-3.1-32b-think","nousresearch/hermes-4-405b")
 CONFIRM3=("inception/mercury-3","meituan/longcat-2.0","reflection/beam-1.0-501b-a23b","motif-technologies/motif-3","kt/midm-k-3.0-pro","upstage/solar-mini-4-5",
  "ibm-granite/granite-4.2-8b","liquid/lfm-2.5-24b-a2b","ricursiveai/ripple-65b-preview")
+# Study 969, downloaded only after its rule is frozen. The first ten are older or smaller releases of listed companies.
+CONFIRM4=("openai/gpt-4.5-preview","openai/o1","anthropic/claude-3-opus-20240229","google/gemini-2.5-flash-lite","google/gemini-1.5-pro-002","moonshotai/kimi-linear-48b-a3b-instruct",
+ "qwen/qwen3-next-80b-a3b-instruct","qwen/qwen3.5-122b-a10b","deepseek/deepseek-v3.1-terminus","deepseek/deepseek-r1-0528",
+ "rekaai/reka-flash-3","compactifai/quasar-438b","arcee-ai/trinity-mini","amazon/nova-2-lite-v1","thudm/glm-4-32b-0414")
