@@ -1,6 +1,6 @@
-// Browser copy of screen973.features and decide.answer. Checked against Python by tests/test_ask974.py.
+// Browser copy of screen973.features and decide975. Checked against Python by tests/test_ask975.py.
 (function(root){
-const TOP=355,TWIN={"gpt-6.1-sol":"gpt-6-astra"};
+const TOP=355;
 const company=m=>m.match(/[a-z]+/)[0];
 function numbers(text){
   let best=[],run=[];
@@ -26,23 +26,31 @@ function features(a){
 function score(lists,model){
   const total=model.bias.map(()=>0);
   for(const a of lists)features(a.slice(0,300)).concat(1).forEach((f,i)=>{const w=model.weights[i]||model.bias;for(let j=0;j<total.length;j++)total[j]+=f*w[j]/lists.length});
-  const out={};model.models.forEach((m,j)=>{m=TWIN[m]||m;out[m]=Math.max(out[m]??-1e9,total[j])});return out;
+  return total;
 }
-const median=v=>{v=[...v].sort((a,b)=>a-b);const n=v.length;return(v[n-1>>1]+v[n>>1])/2};
-function lag1(a){
-  const x=a.slice(0,-1),y=a.slice(1),n=x.length,mx=x.reduce((p,q)=>p+q,0)/n,my=y.reduce((p,q)=>p+q,0)/n;let xy=0,xx=0,yy=0;
-  for(let i=0;i<n;i++){xy+=(x[i]-mx)*(y[i]-my);xx+=(x[i]-mx)**2;yy+=(y[i]-my)**2}
-  return xy/Math.sqrt(xx*yy);
+// How far the scores sit on model i's side of its closest rival, less how oddly they are spread.
+function typical(s,table,i,rival,spread){
+  let lu=0,uu=0,least=Infinity,n=0;const usual=table[i].map(v=>table[i][i]-v),lead=s.map(v=>s[i]-v);
+  s.forEach((_,j)=>{if(j===i)return;n++;lu+=lead[j]*usual[j];uu+=usual[j]**2;if(rival(j))least=Math.min(least,lead[j]/usual[j])});
+  const along=lu/uu;let odd=0;s.forEach((_,j)=>{if(j!==i)odd+=(lead[j]-along*usual[j])**2});
+  return least-spread*Math.sqrt((odd/n)/(uu/n));
 }
-// True when the lists look like a random number generator.
-function machine(lists){const r=median(lists.map(a=>1-new Set(a).size/a.length));return median(lists.map(lag1))>-.17&&(r>=.27||r<=.005)}
-function answer(s,cut,listed){
-  const names=Object.keys(s).sort((a,b)=>s[b]-s[a]),ours=names.filter(m=>listed.has(m)),other=names.find(m=>!listed.has(m));
-  const first=company(names[0]),rival=names.find(m=>company(m)!==first),close=ours.filter(m=>s[m]>=s[ours[0]]-cut.gap);
-  if(s[ours[0]]-s[other]>=cut.margin&&new Set(close.map(company)).size===1&&close.length<=3)return{kind:close.length===1?"exact":"short list",names:close};
-  if(ours.some(m=>company(m)===first)&&s[names[0]]-s[rival]>=cut.rival)return{kind:"company",names:[first]};
+function answer(s,model,lists){
+  const {models,table,rule}=model,cut=model.cuts[lists],listed=new Set(model.listed),co=models.map(company);
+  const top=ok=>s.reduce((b,v,j)=>ok(j)&&(b<0||v>s[b])?j:b,-1),made=j=>co[j]==="random";
+  const lead=s[top(made)]-s[top(j=>!made(j))];
+  if(lead>=rule.random)return{kind:"random",names:[]};
+  if(lead<0){
+    const i=top(j=>listed.has(models[j])),f=top(j=>!made(j));
+    const close=s.map((_,j)=>j).filter(j=>listed.has(models[j])&&(j===i||s[i]-s[j]<rule.gap||s[i]-s[j]<rule.ratio*(table[i][i]-table[i][j]))).sort((a,b)=>s[b]-s[a]);
+    if(typical(s,table,i,j=>!listed.has(models[j]),rule.spread)>=cut.name&&new Set(close.map(j=>co[j])).size===1){
+      if(close.length<=rule.most)return{kind:close.length===1?"exact":"short list",names:close.map(j=>models[j])};
+      return{kind:"company",names:[co[i]]};
+    }
+    if(model.listed.some(m=>company(m)===co[f])&&typical(s,table,f,j=>co[j]!==co[f],rule.spread)>=cut.company)return{kind:"company",names:[co[f]]};
+  }
   return{kind:"unknown",names:[]};
 }
-const api={numbers,features,score,answer,company,machine};
+const api={numbers,features,score,answer,company};
 if(typeof module!=="undefined")module.exports=api;else root.Ask=api;
 })(typeof self!=="undefined"?self:this);

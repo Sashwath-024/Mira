@@ -1,5 +1,7 @@
 # MIRA status • 23 December 2026
 
+[Ask mode, second version](reports/study975.md). Study 975 added about 1,700 free lists and new answer rules. On reserved GPT and Claude lists scored once, three replies gave the right version or short list for 184 of 187 groups, against 105 for 974, with 1 unknown and none wrong. 180 of 187 without that source in training. Gemini, Kimi, Qwen and DeepSeek had no fresh lists to test. Kimi chats still come out as unknown. The browser page uses the new rules. No app change. Next: Kimi chat lists and a fresh test on real chats.
+
 [Ask mode](reports/study974.md). Study 974 answers with an exact version, a short list, a company or unknown. On 136 three-list groups from listed models, scored once, it gave 100 right answers, 36 unknown and none wrong. Unlisted models were wrongly named in 19 of 263. API replies only. Kimi chats with thinking come out as unknown. A browser page is in `mira/ask/page`. No app change. Next: Kimi chat lists and a fresh test on real chats.
 
 [Asking a fixed question](reports/study973.md). Feasibility check 973 scored lists of about 300 numbers from public API replies. Three lists gave the exact version for 613 of 681 groups and the company for 680, with GPT-6 Astra and GPT-6.1 Sol joined. Unlisted models were wrongly named in 3%. Chat apps are untested. No app change. Next: a few lists from real chat apps.

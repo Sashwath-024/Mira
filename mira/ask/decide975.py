@@ -2,6 +2,7 @@
 
     python -m mira.ask.decide975 tune  pool.npz     choose and store the cut-offs (cross-validated)
     python -m mira.ask.decide975 build pool.npz     fit on every development list
+    python -m mira.ask.decide975 page               write the browser copy's data
     python -m mira.ask.decide975 name  lists.txt    one list per line
 
 Changes from decide.py: the shared effect of thinking harder is ignored, computer-made lists are classes of
@@ -99,6 +100,11 @@ def save(path,keep,out):
     out.write_text(json.dumps(dict(source="Dubias reference data (MIT, 567fb2bf8c38) and ModelTrace (MIT, 9dfc8ae9e6a1)",models=names.tolist(),bias=np.round(b,4).tolist(),
         weights=np.round(W,3).tolist(),table=np.round(table,2).tolist()),separators=(",",":")));print(out.stat().st_size,"bytes",len(names),"models")
 
+def page():
+    """Everything the browser copy needs in one file."""
+    cuts={k:dict(name=c["name"],company=c["company"]) for k,c in json.loads(CUTS.read_text()).items()}
+    (HERE/"page/model.json").write_text(json.dumps(dict(json.loads(MODEL.read_text()),cuts=cuts,listed=sorted(LISTED),rule=dict(gap=GAP,ratio=RATIO,spread=SPREAD,random=RANDOM,most=MOST)),separators=(",",":")))
+
 def score(p,lists):
     return measure(np.array(p["models"]),(np.array([q.features(a) for a in lists])@np.array(p["weights"])+p["bias"]).mean(0),np.array(p["table"]))
 
@@ -110,5 +116,6 @@ def name(texts):
 if __name__=="__main__":
     if sys.argv[1]=="tune":tune(sys.argv[2])
     elif sys.argv[1]=="build":save(sys.argv[2],["ref","old","held","res","mt","syn"],MODEL)
+    elif sys.argv[1]=="page":page()
     else:
         with open(sys.argv[2],encoding="utf-8") as f:print(*name([l for l in f if l.strip() and l[0]!="#"]))
