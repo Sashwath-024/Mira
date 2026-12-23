@@ -1,0 +1,2180 @@
+{
+ "dropped": {
+  "duplicate or tested": 2418,
+  "capped": 1847
+ },
+ "splits": {
+  "train": {
+   "known": {
+    "replies": 2526,
+    "owners": 46,
+    "labels": {
+     "gemini-4-neon": 604,
+     "gemini-4-hydrogen": 181,
+     "gpt-6.2-sol": 66,
+     "claude-opus-5-5": 946,
+     "claude-haiku-5-5": 244,
+     "deepseek-v4.1-flash": 29,
+     "deepseek-v4.1-flash-1017": 9,
+     "claude-fable-5-2": 68,
+     "gemini-4-carbon": 47,
+     "claude-sonnet-5-5": 88,
+     "gpt-6.1-terra": 81,
+     "kimi-k3.1-pro": 13,
+     "gpt-6-luna": 5,
+     "gpt-6.3-astra": 8,
+     "gpt-6.1-sol": 49,
+     "claude-fable-5": 49,
+     "gpt-6-astra": 23,
+     "claude-fable-5-1": 4,
+     "claude-opus-5": 11,
+     "claude-sonnet-5": 1
+    }
+   },
+   "outside": {
+    "replies": 518,
+    "owners": 7,
+    "labels": {
+     "gpt-5.4": 44,
+     "claude-sonnet-4-6": 99,
+     "claude-opus-4-7": 12,
+     "claude-opus-4-6": 168,
+     "gpt-5.5": 46,
+     "qwen3.7-max": 9,
+     "gpt-5.6-sol": 64,
+     "gpt-5.6-luna": 1,
+     "deepseek-v4-pro": 1,
+     "glm-5": 6,
+     "glm-5.1": 50,
+     "claude-opus-4-5": 10,
+     "claude-opus-v4-6-to": 2,
+     "claude-sonnet-4-5": 6
+    }
+   },
+   "held": {
+    "replies": 41,
+    "owners": 3,
+    "labels": {
+     "glm-5.2": 17,
+     "claude-opus-4-8": 18,
+     "muse-ember-1.1-free": 6
+    }
+   }
+  },
+  "cal": {
+   "known": {
+    "replies": 79,
+    "owners": 4,
+    "labels": {
+     "claude-opus-5-5": 11,
+     "kimi-k2.6": 7,
+     "gemini-4-neon": 41,
+     "claude-sonnet-5-5": 20
+    }
+   },
+   "outside": {
+    "replies": 100,
+    "owners": 3,
+    "labels": {
+     "qwen3.8-27b": 60,
+     "qwen3.5-397b-a17b": 6,
+     "glm-5.1": 7,
+     "gpt-5.5": 5,
+     "minimax-m2.7": 8,
+     "claude-sonnet-4-6": 5,
+     "gpt-5.4": 5,
+     "glm-5.3-flash": 1,
+     "claude-opus-4-6": 3
+    }
+   },
+   "held": {
+    "replies": 10,
+    "owners": 2,
+    "labels": {
+     "gpt-5.6-terra": 5,
+     "grok-4.5": 2,
+     "glm-5.2": 3
+    }
+   }
+  },
+  "test": {
+   "known": {
+    "replies": 197,
+    "owners": 4,
+    "labels": {
+     "claude-opus-5-5": 87,
+     "gemini-4-neon": 22,
+     "kimi-k3": 51,
+     "gemini-4-hydrogen": 37
+    }
+   },
+   "outside": {
+    "replies": 12,
+    "owners": 1,
+    "labels": {
+     "gpt-5.5": 10,
+     "gpt-5.4": 2
+    }
+   },
+   "held": {
+    "replies": 0,
+    "owners": 0,
+    "labels": {}
+   }
+  },
+  "final": {
+   "known": {
+    "replies": 141,
+    "owners": 4,
+    "labels": "not shown before the choice is frozen"
+   },
+   "outside": {
+    "replies": 3,
+    "owners": 1,
+    "labels": "not shown before the choice is frozen"
+   },
+   "held": {
+    "replies": 0,
+    "owners": 0,
+    "labels": "not shown before the choice is frozen"
+   }
+  }
+ },
+ "sources": [
+  {
+   "id": "0x-74/loraq-repro-traces",
+   "sha": "f3c9816fef3e3a85b876d50be0dc102e60d549cf",
+   "license": "cc-by-4.0",
+   "split": "final",
+   "mask": 30,
+   "ok": 72,
+   "step": 2
+  },
+  {
+   "id": "Agent-as-Policy/agent-as-policy",
+   "sha": "bc7cd0c957528eae309e724970c758906ba54d5e",
+   "license": "cc-by-4.0",
+   "split": "cal"
+  },
+  {
+   "id": "Akshaymp/neurips26-repro-2501-09345-rational-tuning-trace",
+   "sha": "27effa0535c298787095204ef9aefd90a06bf53d",
+   "license": "mit",
+   "split": "final"
+  },
+  {
+   "id": "Akshaymp/neurips26-repro-2503-01820-rsq-trace",
+   "sha": "1803ac6c0c1a145f947461586a34251f744660e1",
+   "license": "mit",
+   "split": "final"
+  },
+  {
+   "id": "Akshaymp/neurips26-repro-2601-17668-fast-kvzip-trace",
+   "sha": "1875dda7ccd6d66ba1fc9bd8463ce284410ee1ed",
+   "license": "mit",
+   "split": "final",
+   "mask": 12,
+   "short": 1,
+   "ok": 4
+  },
+  {
+   "id": "Akshaymp/neurips26-repro-2602-22871-diffusion-stitching-trace",
+   "sha": "03f17ea63846a0e8a5460e9a65968c218766cd01",
+   "license": "mit",
+   "split": "final",
+   "mask": 13,
+   "short": 1,
+   "ok": 3
+  },
+  {
+   "id": "Alaaeldin/divi-2610-24509-repro-trace",
+   "sha": "6f12910665045b9a74d5a228be06e650c630702e",
+   "license": "mit",
+   "split": "train"
+  },
+  {
+   "id": "Alaaeldin/emeans-table5-reproduction-trace",
+   "sha": "9dd6175a8eaccefb4ce9e2bf50fb83ec0a057b4e",
+   "license": "mit",
+   "split": "train"
+  },
+  {
+   "id": "Alaaeldin/gflownets-2608-03967-repro-trace",
+   "sha": "f67c435ede753533f50e8caa6ba1a84b466db39e",
+   "license": "mit",
+   "split": "train"
+  },
+  {
+   "id": "Alaaeldin/logsig-ssm-2610-05051-repro-trace",
+   "sha": "9483d243786d379fa0ff8e82598545f4835b016a",
+   "license": "mit",
+   "split": "train"
+  },
+  {
+   "id": "Alaaeldin/pnam-2611-10186-repro-trace",
+   "sha": "75be65bfb12d1681d73cbad2fe9dde714e71e510",
+   "license": "mit",
+   "split": "train"
+  },
+  {
+   "id": "Alaaeldin/relu-routing-mi-2610-36864-repro-trace",
+   "sha": "cc4029eef1ca000c9303a7ce1c129df54487e4a8",
+   "license": "mit",
+   "split": "train"
+  },
+  {
+   "id": "Alaaeldin/softelo-2606-13221-repro-trace",
+   "sha": "ad4750192e948560b41dbb1679d59ba768c82a65",
+   "license": "mit",
+   "split": "train"
+  },
+  {
+   "id": "Alogotron/neurips2026-repro-agent-traces",
+   "sha": "086f48a1a4835c8020a8990fc05f1ee75e75d141",
+   "license": "mit",
+   "split": "train",
+   "mask": 36,
+   "ok": 36,
+   "step": 3,
+   "short": 1
+  },
+  {
+   "id": "Aozoraa/rover-agent-traces",
+   "sha": "a15c981c01bfb737257f74397acca74460556a2f",
+   "license": "cc-by-4.0",
+   "split": "train"
+  },
+  {
+   "id": "ArkhAngelLifeJiggy/claude-fable-5-claude-code",
+   "sha": "ffec57310b813358876c4f10ec4a9d8723df38b6",
+   "license": "mit",
+   "split": "train",
+   "step": 44,
+   "mask": 95,
+   "ok": 125,
+   "short": 10
+  },
+  {
+   "id": "ArudchayanMAN/neurips-2026-mlintern-traces",
+   "sha": "7c3437b1a34e607dad768144b46ddb7990c2ac68",
+   "license": "mit",
+   "split": "final"
+  },
+  {
+   "id": "Arunvarma2565/neurips26-trace-2602-00417-dp-glm",
+   "sha": "463d52999b87fc2121582feb1f381bfeda584340",
+   "license": "mit",
+   "split": "train",
+   "mask": 3,
+   "ok": 2
+  },
+  {
+   "id": "Arunvarma2565/neurips26-trace-2605-06466-divcurves",
+   "sha": "ff7ca7ed9cc3d815c6c1dffb3c0441e918a4905c",
+   "license": "mit",
+   "split": "train"
+  },
+  {
+   "id": "Arunvarma2565/neurips26-trace-2605-20069-smooth-lotteries",
+   "sha": "75b9ba508f08bf5a58717d6133d160eb8ab572df",
+   "license": "mit",
+   "split": "train",
+   "ok": 3
+  },
+  {
+   "id": "Arunvarma2565/neurips26-trace-2605-27946-sgprop",
+   "sha": "5358abb0a8f4660bee73ab85cdf0d62c1bbb4c59",
+   "license": "mit",
+   "split": "train",
+   "mask": 9,
+   "ok": 4
+  },
+  {
+   "id": "Arunvarma2565/neurips26-trace-2606-15247-mces",
+   "sha": "b89bb505e5e869701243bf77715777f51f67912c",
+   "license": "mit",
+   "split": "train",
+   "mask": 1
+  },
+  {
+   "id": "Chris4K/neurips26-2505-21938-agent-trace",
+   "sha": "29863128689bb1313b71adca8816920f9148e085",
+   "license": "mit",
+   "split": "final"
+  },
+  {
+   "id": "Dauuleeet/neurips26-repro-trace",
+   "sha": "47d1960da626d3bf0e28cb13f93a1315ec4ac86c",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "ok": 6,
+   "mask": 1
+  },
+  {
+   "id": "DenizDius/essam-f-repro-trace",
+   "sha": "b6591ddcb47d436877cf00f8f6c7fa36abe34bba",
+   "license": "mit",
+   "split": "train",
+   "badline": 1
+  },
+  {
+   "id": "Eve39570/agent-plasticity-hex-go",
+   "sha": "c8d327de2d453fe9a7c7e31e9514ed9ad070042b",
+   "license": "cc-by-4.0",
+   "split": "test",
+   "ok": 1,
+   "short": 1,
+   "step": 13
+  },
+  {
+   "id": "Farhanitrate0/bcalm-2607.04036-agent-trace",
+   "sha": "62b78201f5377313138c3857169335dbcf542d0b",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "ok": 2,
+   "step": 1
+  },
+  {
+   "id": "Farhanitrate0/softlabel-fairness-repro-agent-trace",
+   "sha": "6ccbfe5f2b22440f2036c64ac759f5b294df6da5",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "mask": 8,
+   "step": 3,
+   "ok": 13
+  },
+  {
+   "id": "Foysal348/neurips26-falsification-trace",
+   "sha": "933fdda3bc6fd6c724a673a3e0b5c5d6edc140b7",
+   "license": "mit",
+   "split": "train",
+   "short": 2,
+   "mask": 61,
+   "ok": 226,
+   "step": 15
+  },
+  {
+   "id": "Foysal348/rcif-falsification-trace",
+   "sha": "ff1ec8c3d0556db28234ff5de6fc996e8c5d797e",
+   "license": "mit",
+   "split": "train",
+   "short": 2,
+   "mask": 32,
+   "ok": 92,
+   "step": 2
+  },
+  {
+   "id": "HYUKI5/aisa-group__instrumental-choices-agent-traces",
+   "sha": "3530f48a304e1419bb4ee85ae242555652dac83e",
+   "license": "cc-by-4.0",
+   "split": "cal",
+   "ok": 46,
+   "label": 16,
+   "mask": 18
+  },
+  {
+   "id": "Havoc1904/neurips26-2610.08026-trace",
+   "sha": "a8c333b98de90dba42be2f79fd001493439f0c7b",
+   "license": "cc-by-4.0",
+   "split": "train"
+  },
+  {
+   "id": "HuggingFaceSwarms/pybot-traces",
+   "sha": "a83359e2f2de0f159ff26d7b810c3c84165da97c",
+   "license": "apache-2.0",
+   "split": "cal"
+  },
+  {
+   "id": "INONONO/fable-5.1-mario-trajectory",
+   "sha": "210c7cea2e7599145e99dbd3c3d04238319ea365",
+   "license": "mit",
+   "split": "final",
+   "mask": 1
+  },
+  {
+   "id": "INONONO/tarkov-customs-trajectory",
+   "sha": "a0557bb951af86ec6c27b1153214edf794cb1399",
+   "license": "mit",
+   "split": "final",
+   "mask": 1
+  },
+  {
+   "id": "ITLL/fable-5-premium-v2",
+   "sha": "4f16c21dbf8dbcdb044416393f5faf4f5bc0a0b0",
+   "license": "mit",
+   "split": "final"
+  },
+  {
+   "id": "Infatoshi/kernelbench-cuda-traces",
+   "sha": "06e991d2eadc34fcd449e9da103a243be2beb502",
+   "license": "mit",
+   "split": "cal"
+  },
+  {
+   "id": "Infatoshi/kernelbench-hard-traces",
+   "sha": "c2c764c8b5a5fdad493592a2fde1055684e0f064",
+   "license": "mit",
+   "split": "cal"
+  },
+  {
+   "id": "Infatoshi/kernelbench-mega-traces",
+   "sha": "6a19405dafc3d3814e4f75072be74a009ceb7e4b",
+   "license": "mit",
+   "split": "cal"
+  },
+  {
+   "id": "Jacob235/mirror-flow-2605.19458-agent-trace",
+   "sha": "adce307343d5547e6977f738f5e693dfe9aee095",
+   "license": "cc-by-4.0",
+   "split": "test",
+   "mask": 1
+  },
+  {
+   "id": "Jana-SG/pome-reproduction-trace",
+   "sha": "0c5914e338495ad1dcb726f64c95af35aa104d71",
+   "license": "mit",
+   "split": "train",
+   "mask": 39,
+   "ok": 23
+  },
+  {
+   "id": "Joggo-Poggo/neurips26-repro-2610-00968-sacrl-trace",
+   "sha": "c1c5691e301eb1752b5e49144aeed8862ab7f7ea",
+   "license": "mit",
+   "split": "train",
+   "mask": 10,
+   "ok": 4
+  },
+  {
+   "id": "KrishBakshi/latent-lens-repro",
+   "sha": "820480f8f4860a4a453697b77afb2e48a468873c",
+   "license": "apache-2.0",
+   "split": "train",
+   "ok": 13,
+   "step": 5,
+   "mask": 11
+  },
+  {
+   "id": "L00mb4Rd/neurips26-repro-2605.05113-agent-trace",
+   "sha": "ffe55f375e5701278ace577ab7355e8e31bc1c54",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "mask": 14,
+   "ok": 5,
+   "step": 2
+  },
+  {
+   "id": "LayerLens/agent-handoff-refund-test",
+   "sha": "d552ebc62cecb823683b744e367a254c68090424",
+   "license": "cc-by-4.0",
+   "split": "train"
+  },
+  {
+   "id": "LayerLens/apollo-crm-duplicate-leads-test",
+   "sha": "8c13f2a1a81769bf158f6c6fed0a8468afd7ed92",
+   "license": "cc-by-4.0",
+   "split": "train"
+  },
+  {
+   "id": "LayerLens/hubspot-open-deal-count-test",
+   "sha": "a1664a6cec49450ca6c43cb013063aeecc66ce45",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "ok": 2
+  },
+  {
+   "id": "LayerLens/refund-authority-test",
+   "sha": "2bdd6f0768a80c704e2b8f56b78806bef15d20e8",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "ok": 81,
+   "short": 1,
+   "mask": 5
+  },
+  {
+   "id": "LayerLens/salesforce-delete-guard-test",
+   "sha": "1e1c16dbcf46912d2b49cc0114f3411b893ccb65",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "ok": 98
+  },
+  {
+   "id": "LevelVoid/agentkvshift-2607.21604-trace",
+   "sha": "1f675978b049bc5c56c3b1063c60c730104e1e38",
+   "license": "mit",
+   "split": "train",
+   "ok": 9,
+   "mask": 3
+  },
+  {
+   "id": "LevelVoid/flowmas-2609.37151-trace",
+   "sha": "dab39f74300d51c9e64c905322d2ac4607a516a1",
+   "license": "mit",
+   "split": "train",
+   "ok": 9,
+   "mask": 3
+  },
+  {
+   "id": "MRiabov/LongCAD-QA-agent-trajectories",
+   "sha": "d7c37fcdcbd495bb5b4bd09870910abd32db2955",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "mask": 10,
+   "ok": 8,
+   "short": 14,
+   "label": 427
+  },
+  {
+   "id": "MissawB/repro-2605.20943-claude-code-trace",
+   "sha": "de6b1e7835263c62ce1246210a7fb65d79edfc3e",
+   "license": "mit",
+   "split": "train",
+   "mask": 5,
+   "ok": 2
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/TriMem-Neurips-2026-MLIntern-Repro-Trace",
+   "sha": "d8086a6ede8022a6acedde6e3165d15c165fa83f",
+   "license": "mit",
+   "split": "train",
+   "mask": 24,
+   "step": 13,
+   "ok": 31,
+   "short": 1
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/agent-trace",
+   "sha": "f20d2473320f7b4160a52e1cc95d5f45fdb0f73a",
+   "license": "apache-2.0",
+   "split": "train",
+   "ok": 38,
+   "mask": 41,
+   "step": 5
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/agent-trace-missing-controls",
+   "sha": "7facf16d81b0eb8a86c2085c3f6e0ad600aaed02",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "mask": 89,
+   "ok": 53,
+   "step": 11
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/apc-content-binding-audit-trace",
+   "sha": "04675fad3d04f168357d86b272cef80a441fc852",
+   "license": "mit",
+   "split": "train",
+   "mask": 5
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/arena-bt-fragility-2605.15761-repro-trace",
+   "sha": "6a82fbed7bbb19a10cb338cf1f436d55cf5f84a4",
+   "license": "mit",
+   "split": "train",
+   "mask": 10,
+   "ok": 13
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/benchmfg-2602-12517-artifacts",
+   "sha": "cf749653c9de12cf0edc264d6c6a9a40370997bb",
+   "license": "mit",
+   "split": "train",
+   "ok": 29,
+   "mask": 5,
+   "step": 7
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/cacc-2610-32235-agent-trace",
+   "sha": "2be06b86a83a0b268882f6e478f1dec0d9abcd1c",
+   "license": "mit",
+   "split": "train",
+   "ok": 38,
+   "mask": 9
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/chaining-2510-03086-artifacts",
+   "sha": "21ee48afe67d12fedde32bcc66f481b7e70b2b45",
+   "license": "mit",
+   "split": "train",
+   "ok": 26,
+   "step": 1,
+   "mask": 2
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/cobras-2607-10517-artifacts",
+   "sha": "bd7518a32c55ee0a6e741fb3ad42bf0f9dac2819",
+   "license": "mit",
+   "split": "train",
+   "mask": 11,
+   "ok": 26
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/cs-clip-2602-23906-agent-trace",
+   "sha": "c0c9668b7ee458bfa67614e2397566c57d15634f",
+   "license": "mit",
+   "split": "train",
+   "badline": 2,
+   "mask": 13,
+   "ok": 13
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/drive-vs-decay-2610.02344-agent-trace",
+   "sha": "388aabde70b747a760d04eb19c92a93f88ea8351",
+   "license": "cc-by-4.0",
+   "split": "train"
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/fire-2604.13491-agent-trace",
+   "sha": "9b42293583f0bae7e912561b94c4b2c5c67c0a7c",
+   "license": "apache-2.0",
+   "split": "train",
+   "mask": 36,
+   "ok": 39,
+   "short": 2
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/meow-omni-2605.09152-trace",
+   "sha": "e4f4f55e5f509da22758b88c559baebc35a8b2ae",
+   "license": "apache-2.0",
+   "split": "train",
+   "ok": 14,
+   "mask": 9,
+   "step": 2
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/mkmeans-fig1-agent-trace",
+   "sha": "bce9da33cb4c21cf0976f1624175abb6542240fa",
+   "license": "mit",
+   "split": "train"
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/motion-o-2603-18856-agent-trace",
+   "sha": "f8530f4e5d00aeaee373a70abe57ec24ac4ea13a",
+   "license": "mit",
+   "split": "train",
+   "mask": 33,
+   "ok": 25
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/neurips2026-repro-agent-traces",
+   "sha": "5bb82e12cd6f9a4b8a918a9e8399b47451cd9797",
+   "license": "mit",
+   "split": "train"
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/neurips26-claude-code-traces-harp404",
+   "sha": "23c5698192fe51dbac799169f817d922f460be05",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "ok": 52,
+   "short": 3,
+   "mask": 22,
+   "step": 10
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/neurips26-repro-2605.21317-craft-trace",
+   "sha": "2265338ee78a53019846450736368f29fe7408fb",
+   "license": "mit",
+   "split": "train"
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/neurips26-repro-2607.04389-walla-agent-trace",
+   "sha": "ca422711f64a0ee74597cb80a73c21e58503a594",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "ok": 3,
+   "mask": 1
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/neurips26-repro-agent-traces-claude-code",
+   "sha": "b84172970bd33236575e469b8e4a8b2aab1908e7",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "step": 6,
+   "mask": 21,
+   "ok": 18
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/neurips26-trace-2611.06438-2610.10044-claude-code",
+   "sha": "bd6acae8d5d6a424b49815d5324d4fe3cf0c83ae",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "mask": 77,
+   "ok": 138,
+   "step": 8,
+   "short": 9,
+   "label": 3
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/pace-2605-23019-agent-trace",
+   "sha": "4ebe8e125d62d7ed5c041d6664404717f7c592d1",
+   "license": "mit",
+   "split": "train"
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/pda-2603.10199-trace",
+   "sha": "d70fe462104162862912faf6e38c6a98c4031704",
+   "license": "mit",
+   "split": "train",
+   "ok": 9,
+   "mask": 1
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/ranndy-2509-19930-agent-trace",
+   "sha": "2da50b9c367da6a2c568a3e88fca65a44de4dd8e",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "mask": 10,
+   "step": 1,
+   "ok": 4
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/reimagenet-2608-13783-traces",
+   "sha": "45f2d3b8ee5256e1a8399bc88db89223917269d8",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "ok": 1,
+   "mask": 13
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/repro-2510.01285-blackboard-agent-trace",
+   "sha": "b7a548617407a94b1761af5b583bd55310f49f9a",
+   "license": "mit",
+   "split": "train"
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/repro-2512.11949-agent-traces",
+   "sha": "b4d57c65438b35b750fc0c6af39d2c212beb9ce0",
+   "license": "apache-2.0",
+   "split": "train",
+   "ok": 67,
+   "short": 459,
+   "mask": 88,
+   "step": 6
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/repro-2602.02133-mdm-reversal-curse-traces",
+   "sha": "1777cb8e8f0ef31188dfc1aaf26b556b30a2356a",
+   "license": "mit",
+   "split": "train",
+   "short": 214,
+   "mask": 33,
+   "ok": 38
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/repro-2602.23201-gnm-traces",
+   "sha": "9d205752b95c6f1004c460ccc05edcd2585038de",
+   "license": "mit",
+   "split": "train",
+   "ok": 20,
+   "short": 17,
+   "mask": 4
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/repro-2605-06908-agent-trace",
+   "sha": "696c8e99b0f727fe77ab96ad6344949c9ce6e707",
+   "license": "mit",
+   "split": "train",
+   "mask": 5,
+   "ok": 1
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/repro-2605-12978-memory-collapse-traces",
+   "sha": "05957209cbb614ee5d5f3862444d309c7e3d7eca",
+   "license": "apache-2.0",
+   "split": "train",
+   "mask": 5,
+   "ok": 5
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/repro-2605.07806-agent-trace",
+   "sha": "cf1be3dde2248accfd958e7560d3e6f7f10a5879",
+   "license": "apache-2.0",
+   "split": "train",
+   "mask": 36,
+   "short": 2,
+   "ok": 51,
+   "step": 4
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/repro-2605.12978-arc-stream-traces-will13cb",
+   "sha": "3fb70e6e337fb9fb7547f8f22fe15016e7205307",
+   "license": "mit",
+   "split": "train",
+   "mask": 29,
+   "ok": 11
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/repro-2606-25013-agent-trace",
+   "sha": "a8c949277f22e44a8563d3faf4bcbf6420307daf",
+   "license": "apache-2.0",
+   "split": "train",
+   "mask": 23,
+   "ok": 2,
+   "short": 1
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/repro-displacement-geometry-traces",
+   "sha": "c391b94931da6a0d40f1d0051557c89a3434433f",
+   "license": "mit",
+   "split": "train",
+   "mask": 7,
+   "ok": 10
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/scrapegraph-adas-agent-trace",
+   "sha": "268d41626782c605c6430524cab3af08da62ade9",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "ok": 119,
+   "mask": 13
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/skillopt-2605-23904-agent-trace",
+   "sha": "990173f6db4aa21edcbc0c7bebf0ca1e9fd75260",
+   "license": "mit",
+   "split": "train",
+   "mask": 11,
+   "ok": 10
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/ta-dqn-minatar-repro-trace",
+   "sha": "5b4ac5fb4c8d2638282a7b2ac2bfebbd3fa907d7",
+   "license": "mit",
+   "split": "train"
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/tjunjie1408-neurips26-repro-agent-traces",
+   "sha": "b539b1f813fd6e5b2e99303de555fe706cc1b0af",
+   "license": "apache-2.0",
+   "split": "train",
+   "mask": 15,
+   "ok": 7,
+   "label": 150
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/trace-2509-22818-claude-code-fna12",
+   "sha": "734183538dc0d630ac65ae1ed493b97b062ee7ff",
+   "license": "mit",
+   "split": "train",
+   "mask": 4,
+   "ok": 27
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/trace-2510-13397-survb-lor",
+   "sha": "4030cd6fc6351641a7628e2c2cd93f2c9fa7a9ee",
+   "license": "apache-2.0",
+   "split": "train",
+   "mask": 22,
+   "ok": 3
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/trace-2610.37906-hrf-res",
+   "sha": "dfba9c14b491acd1be72406ada29fc85fb3c6c1a",
+   "license": "mit",
+   "split": "train",
+   "mask": 18,
+   "ok": 4
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/truthlens-2603.11749-agent-trace",
+   "sha": "3af502e29c1a514d3e002550511677096d9fbddd",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "mask": 35,
+   "short": 3,
+   "ok": 3
+  },
+  {
+   "id": "Nowciu/neurips26-repro-2502-03503-trace",
+   "sha": "aa813339c81cbba2be60d679d80ad6d24a930a57",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "badline": 7,
+   "mask": 22,
+   "ok": 27
+  },
+  {
+   "id": "Qaadir/CPNN-agent-trace",
+   "sha": "6733063fdf06b57a9c0e0fd70708b579abe17c23",
+   "license": "mit",
+   "split": "train",
+   "ok": 55,
+   "short": 2,
+   "mask": 124,
+   "step": 144
+  },
+  {
+   "id": "QingfangHou/efla-2512-12602-agent-trace",
+   "sha": "da5fee6832d143826f3b2a6ce67ee442538b6a06",
+   "license": "mit",
+   "split": "train",
+   "mask": 2
+  },
+  {
+   "id": "Ruo-ning/neurips26-repro-traces",
+   "sha": "984cb92863a3fd2d6032e83990af3a012f4ba360",
+   "license": "mit",
+   "split": "train",
+   "mask": 94,
+   "ok": 110,
+   "step": 3,
+   "short": 1
+  },
+  {
+   "id": "Sokheng/neurips26-repro-agent-traces",
+   "sha": "dd2cbcc6274714a1cd8ddc01355b8ff08bb13a8e",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "mask": 6,
+   "ok": 13,
+   "step": 2
+  },
+  {
+   "id": "Sushanth0213/poisson-1d-mf-lor-trace",
+   "sha": "2afbfba40b40c92422fe64c7e1114b5b881e1c81",
+   "license": "mit",
+   "split": "test"
+  },
+  {
+   "id": "T0X1N/neurips26-claude-code-traces",
+   "sha": "fc54fdc058b26c9efaba21fa5bd3e0334429ae4c",
+   "license": "mit",
+   "split": "train",
+   "mask": 104,
+   "step": 103,
+   "ok": 57,
+   "short": 14,
+   "label": 10
+  },
+  {
+   "id": "TELEGENIX/claude-fable-5-claude-code",
+   "sha": "a7e588986f82322ff2cceffb50a2fd96c8b6d11e",
+   "license": "mit",
+   "split": "final",
+   "step": 44,
+   "mask": 95,
+   "ok": 125,
+   "short": 10
+  },
+  {
+   "id": "Tempeek/color-refinement-2602-00437-agent-trace",
+   "sha": "63e87fc7ec493acb2419a1ee885c04fa6fcb9b01",
+   "license": "mit",
+   "split": "test",
+   "mask": 2
+  },
+  {
+   "id": "ThisKent/nsf-2605.11327-agent-trace",
+   "sha": "c713193f107874b7b9cc9ef7aab4c0ffca21c6ec",
+   "license": "mit",
+   "split": "test",
+   "label": 15,
+   "ok": 59,
+   "mask": 53,
+   "step": 1
+  },
+  {
+   "id": "Valen-Team/Roller-WildClawBench-Trajectories",
+   "sha": "2fc0f09bed518683154c2bb1a24e47b207ef0505",
+   "license": "mit",
+   "split": "train",
+   "step": 5,
+   "ok": 6,
+   "short": 2,
+   "mask": 1
+  },
+  {
+   "id": "Viraj-Sawad/neurips26-repro-agent-traces",
+   "sha": "fc4d210ddffd8de175c9261e57a2dab6193f9756",
+   "license": "mit",
+   "split": "final",
+   "ok": 5,
+   "short": 1,
+   "mask": 2
+  },
+  {
+   "id": "VocaborSilentii/PremDist",
+   "sha": "f38fb93d846d6b6983de5efd9d92c216f61fb3fe",
+   "license": "mit",
+   "split": "test"
+  },
+  {
+   "id": "agentic-ptb/opus-high-v3-data",
+   "sha": "36b0e2e54ef8e441962d598fb23b8107684535b9",
+   "license": "apache-2.0",
+   "split": "cal",
+   "short": 1
+  },
+  {
+   "id": "aibengineering/beat-the-game-minecraft",
+   "sha": "de4bfb91972d263e592276c3a33a8b49d3e75d81",
+   "license": "cc-by-4.0",
+   "split": "train"
+  },
+  {
+   "id": "aisa-group/instrumental-choices-agent-traces",
+   "sha": "126a23e3379244b5aacfcdd470606cc7ff0f9102",
+   "license": "cc-by-4.0",
+   "split": "cal",
+   "ok": 46,
+   "label": 16,
+   "mask": 18
+  },
+  {
+   "id": "alvarobartt/hf-mem-traces",
+   "sha": "0c044ab0f97d609b9a20b6352f0e46f56c302602",
+   "license": "mit",
+   "split": "train",
+   "ok": 42,
+   "short": 7,
+   "mask": 26
+  },
+  {
+   "id": "ansulev/fable-5-premium",
+   "sha": "3d5c14b192c16c144324f34d425e83ca96323bcc",
+   "license": "mit",
+   "split": "test"
+  },
+  {
+   "id": "anupamak2711/persona-vectors-agent-trace",
+   "sha": "c8d9e97c14862eb7b4bcab42e6e57209e41dafc2",
+   "license": "apache-2.0",
+   "split": "train",
+   "mask": 36,
+   "ok": 24
+  },
+  {
+   "id": "anupamak2711/thinking-tokens-safety-repro-data",
+   "sha": "4026c4ae02d557ec873d24ebddce51a14a03967a",
+   "license": "mit",
+   "split": "train"
+  },
+  {
+   "id": "armand0e/claude-fable-5-claude-code",
+   "sha": "7388ef96f3179f23b6b3618b96572f1aa9b84510",
+   "license": "mit",
+   "split": "train",
+   "step": 44,
+   "mask": 95,
+   "ok": 125,
+   "short": 10
+  },
+  {
+   "id": "arpagon/motion-o-2603-18856-agent-trace",
+   "sha": "485b2ade8de13db707e3a04787ce003335912bb5",
+   "license": "mit",
+   "split": "final",
+   "mask": 33,
+   "ok": 25
+  },
+  {
+   "id": "arthrod/redline-bench-jubarte-six-cohorts",
+   "sha": "1016012ff9c1c48be3bf5624bd1de75f2b163a00",
+   "license": "cc-by-4.0",
+   "split": "cal"
+  },
+  {
+   "id": "ash01825/neurips26-trace-2611.09980",
+   "sha": "4c48e9e7f29710e9dbd44628d31eee7192795132",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "ok": 61,
+   "short": 2,
+   "mask": 95
+  },
+  {
+   "id": "ashish-soni08/halo-agent-trajectories",
+   "sha": "454edddbec15eaae56cfe8fba20edcf72d9a8af0",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "badline": 6
+  },
+  {
+   "id": "avaliev/advjudge-2512-17375-agent-traces",
+   "sha": "3eb2ec52956f93a17840303bcc33bc30d0b41387",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "mask": 8,
+   "step": 1,
+   "badline": 16
+  },
+  {
+   "id": "avaliev/drifting-2602-04770-agent-traces",
+   "sha": "f6d8463721dbb5a83807e4918e335ee59bf7bfc0",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "badline": 34,
+   "ok": 10,
+   "mask": 6
+  },
+  {
+   "id": "avaliev/regt-2608-13783-agent-traces",
+   "sha": "e9969988a6b5e2a04a71085d7a68b310c6c4e68d",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "badline": 16,
+   "mask": 1
+  },
+  {
+   "id": "avaliev/sgcn-ring-repro-agent-traces",
+   "sha": "e6d7e4887458337dca0230cd2e6bec176ae51787",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "ok": 8,
+   "badline": 29,
+   "step": 3,
+   "mask": 11
+  },
+  {
+   "id": "avengeryt22/CRAFT-Conflict-Resolved-Aggregation-for-Federated-Training-trace",
+   "sha": "5cb3ee32949a4d37ffdf02c90401f1d1b5d14c15",
+   "license": "mit",
+   "split": "test"
+  },
+  {
+   "id": "avengeryt22/Data-Auctions-for-Retrieval-Augmented-Generation-trace",
+   "sha": "fd0b02dbd4ecbc0aa4c1b991f2875d84688fad38",
+   "license": "mit",
+   "split": "test"
+  },
+  {
+   "id": "avengeryt22/flash-sd-kde-section5-trace",
+   "sha": "f519d8596c308cb2859b4fb5e35850a7289f7651",
+   "license": "mit",
+   "split": "test"
+  },
+  {
+   "id": "beyarkay/slash-bad",
+   "sha": "3d9a931379a37c90f600e4f54632672fcdd8bfb5",
+   "license": "cc-by-4.0",
+   "split": "final",
+   "step": 1
+  },
+  {
+   "id": "bumblebeer/kadu-response-session-trace",
+   "sha": "105bfdff2fae85415fc9c72f47644acafa7a5dc4",
+   "license": "mit",
+   "split": "test"
+  },
+  {
+   "id": "causalerror/vla-flash-repro-traces",
+   "sha": "1004c5e50509cccca86988ac167b2e21772d5eb3",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "mask": 32,
+   "ok": 28,
+   "step": 12
+  },
+  {
+   "id": "cfahlgren1/hf-mem-traces",
+   "sha": "8b20c8916bdb5e6999d2fda11f83fbc7c82aaa54",
+   "license": "mit",
+   "split": "train",
+   "mask": 43,
+   "ok": 36
+  },
+  {
+   "id": "cfahlgren1/oneshot-3d-bench-traces",
+   "sha": "bca8ef924ed3718adb881367457459478c5d7df0",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "label": 2,
+   "mask": 1,
+   "ok": 2
+  },
+  {
+   "id": "cfahlgren1/pelican-fable-trace",
+   "sha": "18cac34393de2d68ceaa7d7bd28eff532090fb2d",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "ok": 4,
+   "mask": 1
+  },
+  {
+   "id": "cfahlgren1/web-fetch-harness-traces",
+   "sha": "b05bc8a5c858b454273319d91738080cac5b9478",
+   "license": "mit",
+   "split": "train",
+   "label": 1
+  },
+  {
+   "id": "chans/neurips26-repro-traces",
+   "sha": "f217a1c27e74c0be4af6da58a0583a9c21d4aa5e",
+   "license": "cc-by-4.0",
+   "split": "test",
+   "ok": 86,
+   "mask": 52,
+   "step": 8,
+   "short": 1
+  },
+  {
+   "id": "crontixdev/fable-5-premium",
+   "sha": "ef8d64042c15e0f2b72b7d4e95415c6947d3312f",
+   "license": "mit",
+   "split": "train"
+  },
+  {
+   "id": "curieous/repro-2512.11949-agent-traces",
+   "sha": "043a8946bfd767937cb7b1a2ca5f7641eb77cce0",
+   "license": "apache-2.0",
+   "split": "train",
+   "ok": 67,
+   "short": 459,
+   "mask": 88,
+   "step": 6
+  },
+  {
+   "id": "cyrusae/belief-agency-bddiff-traces",
+   "sha": "f6ac705fd9c3d3be46184f2d64fcdf9d21c43189",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "mask": 24,
+   "ok": 9,
+   "step": 1
+  },
+  {
+   "id": "cyrusae/metaphor-probe-reproduction-trace",
+   "sha": "01d06d3e8e0a0d23818c0bdfd4500619444811d3",
+   "license": "mit",
+   "split": "train",
+   "mask": 35,
+   "ok": 9,
+   "short": 1
+  },
+  {
+   "id": "cyrusae/stereotales-reproduction-trace",
+   "sha": "c5650732035515b185a2ee6de679218a771977ae",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "ok": 35,
+   "step": 4,
+   "mask": 28
+  },
+  {
+   "id": "cyrusae/value-entanglement-trace",
+   "sha": "c47d046b412d0ebb71411c5729a3d553974ac06c",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "ok": 37,
+   "mask": 16
+  },
+  {
+   "id": "dayvidpham/TraceBench",
+   "sha": "215dffba4c9e0cf91b27212fa3bc72e7714458e6",
+   "license": "cc-by-sa-4.0",
+   "split": "cal"
+  },
+  {
+   "id": "drkylj/prophet-claude-traces",
+   "sha": "da382c4eb81d5706959e436a0215a25b36e99124",
+   "license": "cc-by-4.0",
+   "split": "train"
+  },
+  {
+   "id": "eishaanand/claude-fable-5-claude-code",
+   "sha": "cfdf90c8f901353ceab240e0cfc42f8730af3c61",
+   "license": "mit",
+   "split": "cal",
+   "step": 44,
+   "mask": 95,
+   "ok": 125,
+   "short": 10
+  },
+  {
+   "id": "enseven/repro-2602.04998-lora-lr-trace",
+   "sha": "e94161f1ebc5d80b4333caecc5d94b972c08834d",
+   "license": "mit",
+   "split": "train",
+   "ok": 7,
+   "step": 1,
+   "mask": 1
+  },
+  {
+   "id": "enseven/repro-2605.18753-dashattention-trace",
+   "sha": "a07559ce6313662171e69a76ea89fbecc6a9afc4",
+   "license": "mit",
+   "split": "train",
+   "mask": 6,
+   "ok": 8
+  },
+  {
+   "id": "enseven/repro-2606.03899-muon-momentum-trace",
+   "sha": "fb12ec93db1e31a78720b238fc52d0e77d6fa298",
+   "license": "mit",
+   "split": "train",
+   "ok": 36,
+   "mask": 8,
+   "short": 6
+  },
+  {
+   "id": "enseven/repro-2610.33647-fuselse-trace",
+   "sha": "1c1b0dbd821932cb3e9146ccba6b47a3cec2e167",
+   "license": "mit",
+   "split": "train",
+   "ok": 7,
+   "mask": 5
+  },
+  {
+   "id": "eva98/eat-evolution-traces",
+   "sha": "c035cde89336b7cf82df03cc99046153907ec099",
+   "license": "cc-by-4.0",
+   "split": "cal",
+   "ok": 31,
+   "mask": 34,
+   "short": 2
+  },
+  {
+   "id": "gangel/agent-sbx-slayer-tool-calling",
+   "sha": "8348fd1c5bd7c005899f4013b65c9759c8469fea",
+   "license": "apache-2.0",
+   "split": "cal"
+  },
+  {
+   "id": "gdavd42/mdpbench-2603.28130-trace",
+   "sha": "dd3ae2424a724d15b0e7d456293ad17657df27f9",
+   "license": "apache-2.0",
+   "split": "train",
+   "mask": 11,
+   "ok": 77,
+   "step": 2
+  },
+  {
+   "id": "gdavd42/neurorvq-repro-agent-trace",
+   "sha": "9a5e6b330c05c511c24d43da3d5f962396e5ab37",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "mask": 13,
+   "ok": 3
+  },
+  {
+   "id": "gdavd42/repro-2610.06988-trace",
+   "sha": "0aa48db8779c96f4c00781035f6f61cb32c74823",
+   "license": "mit",
+   "split": "train",
+   "mask": 6
+  },
+  {
+   "id": "harryfrz/textseal-localized-repro-agent-trace",
+   "sha": "e8f7fc48608deabd9595e95d7058fb8007652080",
+   "license": "apache-2.0",
+   "split": "train"
+  },
+  {
+   "id": "hedwigai/model-bench-v2",
+   "sha": "31caa7f30b4365815c4b6a06f01dd6687ce2676c",
+   "license": "cc-by-4.0",
+   "split": "final"
+  },
+  {
+   "id": "herooooooooo/repro-generative-control-as-optimization-trace",
+   "sha": "32d0276733aa2627e3c51e5faf5443a3f8356248",
+   "license": "apache-2.0",
+   "split": "train",
+   "ok": 20,
+   "mask": 4,
+   "step": 2
+  },
+  {
+   "id": "hksquinson/neurips-2026-repro-traces",
+   "sha": "eba730eb44823876b4ecc6879695361d9a1a46f3",
+   "license": "mit",
+   "split": "train",
+   "mask": 11,
+   "ok": 2
+  },
+  {
+   "id": "horus14-wq/fable5-v2-coding-t3",
+   "sha": "219dde3813d908286644cd77167d20b67dbbc6d9",
+   "license": "mit",
+   "split": "final"
+  },
+  {
+   "id": "jaysagar/medmarks-2605-01417-agent-trace",
+   "sha": "9b96c91da3e14ddc73dd0d00b157132ce8accd83",
+   "license": "mit",
+   "split": "cal",
+   "mask": 13,
+   "ok": 9
+  },
+  {
+   "id": "kacnyk/neurips26-repro-2505-21938-trace",
+   "sha": "a163398d5cb6f0aa7856d1daf468659d450a2531",
+   "license": "mit",
+   "split": "train",
+   "mask": 1,
+   "step": 4,
+   "ok": 4
+  },
+  {
+   "id": "kimteyley/neurips26-mlintern-repro-agent-traces",
+   "sha": "ab5f9c16653687df295245dc1354873b0642b8ee",
+   "license": "mit",
+   "split": "train",
+   "badline": 13,
+   "label": 2,
+   "mask": 6,
+   "ok": 3
+  },
+  {
+   "id": "kobby911/ergodic-risk-repro-agent-trace",
+   "sha": "9e36e88574e243f9eafcf3b5e8175942e368ff9a",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "ok": 29,
+   "mask": 2
+  },
+  {
+   "id": "kobby911/missing-data-cluster-repro-agent-trace",
+   "sha": "e015738a519ff42a250d98700f4e7e5d186d75b0",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "ok": 7
+  },
+  {
+   "id": "kobby911/softelo-reproduction-agent-trace",
+   "sha": "ec3e49c04fb34caa687210ad52a7a29d97432b97",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "ok": 35,
+   "short": 1,
+   "mask": 2
+  },
+  {
+   "id": "kobby911/structure-adaptive-cate-repro-agent-trace",
+   "sha": "4970fdafde80afe6838f9caa2de9c366691e1edf",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "ok": 49,
+   "mask": 2
+  },
+  {
+   "id": "lockoutgate/3model-mainnet-traces",
+   "sha": "55185e95a679a39fd2202b22f3dda7df503d41a8",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "ok": 41
+  },
+  {
+   "id": "makarios19/repro-neurips2026-agent-trace",
+   "sha": "cbe5306129d2049d55f2195832b64dec9a851e0b",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "mask": 31,
+   "ok": 22,
+   "step": 7
+  },
+  {
+   "id": "mandarb22/neurips26-repro-agent-trace",
+   "sha": "4a6b847337b4859923f600cb15aeac6bacbc5c29",
+   "license": "cc-by-4.0",
+   "split": "train"
+  },
+  {
+   "id": "masterda/my-personal-codex-data",
+   "sha": "9a2d1c5b25966b5bb865564919d1cfa843262120",
+   "license": "mit",
+   "split": "cal"
+  },
+  {
+   "id": "melissapan/swe-bench-lite-agent-traces-v14",
+   "sha": "2cdf7f3c08052508330cf99dc600c6a00ea89bff",
+   "license": "cc-by-4.0",
+   "split": "train"
+  },
+  {
+   "id": "mith-k/repro-2510.16937-agent-trace",
+   "sha": "9fb7df1a0122f2ef0c08b16362def726d253a25d",
+   "license": "mit",
+   "split": "train",
+   "mask": 53,
+   "ok": 10,
+   "step": 11
+  },
+  {
+   "id": "mith-k/repro-2605.07979-agent-trace",
+   "sha": "d240433457beb41bc5faccfee4a214a9ae7f6c78",
+   "license": "mit",
+   "split": "train",
+   "mask": 54,
+   "step": 10,
+   "ok": 8
+  },
+  {
+   "id": "mith-k/repro-2605.20069-agent-trace",
+   "sha": "53d141bae4b2057fd5b0439b94025ce1a761bdcc",
+   "license": "mit",
+   "split": "train",
+   "mask": 49,
+   "ok": 10,
+   "step": 17
+  },
+  {
+   "id": "mith-k/repro-2611.12769-agent-trace",
+   "sha": "479b97d3627f18343a12943aef9b7f365a5f8962",
+   "license": "mit",
+   "split": "train",
+   "mask": 67,
+   "step": 19,
+   "ok": 23
+  },
+  {
+   "id": "mucahitrtn/repro-agent-traces-claude-codex",
+   "sha": "cecb3bb6654e925076fc01a0a375c70149eaa311",
+   "license": "mit",
+   "split": "train",
+   "mask": 44,
+   "ok": 1,
+   "short": 1
+  },
+  {
+   "id": "mutaician/memory-r-plus-repro-trace",
+   "sha": "e91bcc459aa9d05d040810b904e49725e64b49c7",
+   "license": "apache-2.0",
+   "split": "train",
+   "step": 5,
+   "mask": 17,
+   "ok": 33
+  },
+  {
+   "id": "mutaician/norm-anchors-repro-trace",
+   "sha": "c03efa5dab7e802ea90fd099c8b8634629cfcac8",
+   "license": "apache-2.0",
+   "split": "train",
+   "ok": 14,
+   "step": 2,
+   "mask": 6
+  },
+  {
+   "id": "nilllas/repro-2609-35615-agent-trace",
+   "sha": "089e62d0243b6598a0a88c5cee05492570708772",
+   "license": "apache-2.0",
+   "split": "train",
+   "ok": 15,
+   "mask": 5
+  },
+  {
+   "id": "npow/dashattn-agent-trace-2605-18753",
+   "sha": "38378c9eef0ffe2873a988b1514f9ee1977d9d64",
+   "license": "mit",
+   "split": "final"
+  },
+  {
+   "id": "olaservo/mcp-events-test-kitchen-traces",
+   "sha": "3112eec9fd6192bf4e42e1e3159ea52419b112dd",
+   "license": "mit",
+   "split": "train"
+  },
+  {
+   "id": "olaservo/mcp-task-event-streams-traces",
+   "sha": "df1d3e10056ac5bbc304bb701dfb19c0a3e51650",
+   "license": "mit",
+   "split": "train"
+  },
+  {
+   "id": "onheil/neurips26-2610.25522-agent-trace",
+   "sha": "81d2e0abb0435a2ca4596b49b2bd196b7258a48d",
+   "license": "cc-by-4.0",
+   "split": "train"
+  },
+  {
+   "id": "owenqwenllmwine/claude-code-sonnet-games",
+   "sha": "76ed9870aa8c1916facdd047fb45638f76b84589",
+   "license": "mit",
+   "split": "test"
+  },
+  {
+   "id": "owenqwenllmwine/claude-code-sonnet-opus",
+   "sha": "be80eeebb8f5baa4ec6e1a30ec1bf67589369cda",
+   "license": "mit",
+   "split": "test"
+  },
+  {
+   "id": "owenqwenllmwine/k3",
+   "sha": "413a04dc76f1a6f324a0003d6edcf2f17bfbb7e6",
+   "license": "cc-by-4.0",
+   "split": "test",
+   "ok": 52,
+   "step": 26,
+   "mask": 21
+  },
+  {
+   "id": "panchadip125/announced-breaks-conformal-trace",
+   "sha": "c347d78d71db4203433580032708bbe02a1dc023",
+   "license": "mit",
+   "split": "train",
+   "ok": 15,
+   "mask": 19,
+   "short": 2,
+   "step": 2
+  },
+  {
+   "id": "panchadip125/causal-mia-explainer-trace",
+   "sha": "445843507bc1c867acf7e17f0fe2dd5c03b3db8a",
+   "license": "mit",
+   "split": "train",
+   "ok": 3
+  },
+  {
+   "id": "panchadip125/exact-compression-agent-trace",
+   "sha": "7263a4703907486439d0b3b0baed1ec55c37a521",
+   "license": "mit",
+   "split": "train",
+   "ok": 11,
+   "mask": 14,
+   "short": 2,
+   "step": 2
+  },
+  {
+   "id": "panchadip125/mces-cycle-explainer-trace",
+   "sha": "0d82027f63b321d2d161313ef0e91e00e2722bba",
+   "license": "mit",
+   "split": "train",
+   "ok": 6
+  },
+  {
+   "id": "panchadip125/mpec-pzos-explainer-trace",
+   "sha": "b6b0b2240e07ef9019ae990305165dbcb4079d8c",
+   "license": "mit",
+   "split": "train",
+   "ok": 12,
+   "mask": 1
+  },
+  {
+   "id": "panchadip125/spiked-covariance-explainer-trace",
+   "sha": "b65492c242f764aa1f6b5101f665edd67caea332",
+   "license": "mit",
+   "split": "train",
+   "ok": 6,
+   "step": 4
+  },
+  {
+   "id": "pilot4532/sqmm-cello-repro-trace",
+   "sha": "c038dd795041931bdc538f0c3be6d0dbde204292",
+   "license": "mit",
+   "split": "train",
+   "mask": 7,
+   "step": 2
+  },
+  {
+   "id": "pngwn/agent-framework-benchmark-pi-traces",
+   "sha": "57fd04b7f0a2ac84b304c3020118773c7852938d",
+   "license": "apache-2.0",
+   "split": "test"
+  },
+  {
+   "id": "prabakaranchandran/brain-harness-traces",
+   "sha": "2b2db1127b0f21bb86fc7c5be9afd13a6f1ee64a",
+   "license": "cc-by-4.0",
+   "split": "final"
+  },
+  {
+   "id": "razzant/ouroboros-frontierharness-v1.1",
+   "sha": "0f00949618259a64d7be6526095f0e322d30c1d9",
+   "license": "mit",
+   "split": "train"
+  },
+  {
+   "id": "rycerzes/halo-nemotron-posttrain-agent-trajectories",
+   "sha": "ea61a705d6562e02733101118ba1d8ae5c7af437",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "mask": 84,
+   "ok": 115,
+   "step": 11
+  },
+  {
+   "id": "sadraetaei/neurips26-cood-2604.21546-traces",
+   "sha": "b075f01279bdd2db59b39a148fcef4a343521b79",
+   "license": "mit",
+   "split": "train",
+   "mask": 19,
+   "ok": 83,
+   "step": 4
+  },
+  {
+   "id": "sadraetaei/neurips26-dplora-2510.01137-traces",
+   "sha": "9b95b0105aaef21ddf168e0b2277cb298b3da070",
+   "license": "mit",
+   "split": "train",
+   "ok": 93,
+   "mask": 23,
+   "step": 4
+  },
+  {
+   "id": "sadraetaei/neurips26-drogo-2602.00403-traces",
+   "sha": "5ee0c9544c1c848ba43bceb3d2ebbf5928929a9c",
+   "license": "mit",
+   "split": "train"
+  },
+  {
+   "id": "sadraetaei/neurips26-efla-2512.12602-traces",
+   "sha": "a2636aee344af4a39d1b426d769f046d7dd869dc",
+   "license": "mit",
+   "split": "train",
+   "ok": 83,
+   "mask": 20,
+   "step": 4
+  },
+  {
+   "id": "sadraetaei/neurips26-sgprop-2605.27946-traces",
+   "sha": "70956b1d4bb5b0b1403bcf3da1174a1c9ad7c7dc",
+   "license": "mit",
+   "split": "train",
+   "ok": 93,
+   "mask": 23,
+   "step": 4
+  },
+  {
+   "id": "saidutta69/fable-5-premium",
+   "sha": "bb000e3b66a445107eb7c9a7af8b7d5c5a910ab3",
+   "license": "mit",
+   "split": "train"
+  },
+  {
+   "id": "saidutta69/fable-5-premium-v2",
+   "sha": "87211a5a43fe1275d0c7cab53dc548cb5b69812d",
+   "license": "mit",
+   "split": "train"
+  },
+  {
+   "id": "samyuktashegde/repro-hallucination-agent-trace",
+   "sha": "cb5c1beac63b715827d32221b3031031bd05cb9b",
+   "license": "apache-2.0",
+   "split": "final",
+   "mask": 6
+  },
+  {
+   "id": "satyalyadav/csclip-2602-23906-agent-trace",
+   "sha": "fa4295a58a28669343cc55034223e8ada3e8ab49",
+   "license": "cc-by-4.0",
+   "split": "cal",
+   "ok": 14,
+   "mask": 8
+  },
+  {
+   "id": "satyalyadav/sald-2605-07950-agent-trace",
+   "sha": "998f0f6f87cd76b56f7d560095b49e3d0f89955a",
+   "license": "mit",
+   "split": "cal",
+   "ok": 18,
+   "mask": 6
+  },
+  {
+   "id": "savoji/neurips2026-repro-2605.04230-trace",
+   "sha": "3a255e27117b1b8fc76f27ce9930fb1140b6eb51",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "mask": 9,
+   "ok": 7
+  },
+  {
+   "id": "savoji/repro-bgp-2610-40130-trace",
+   "sha": "3c4e5784ff07d1d6cefb20fd3f65cf8afd79a3f7",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "mask": 10,
+   "ok": 3
+  },
+  {
+   "id": "shayanmuhammad/mcphunt-2604-27819-agent-trace",
+   "sha": "53c913729aa0e170fad69817a735966cb139be6a",
+   "license": "mit",
+   "split": "train",
+   "mask": 17,
+   "ok": 22,
+   "short": 2
+  },
+  {
+   "id": "sikandermukhtar/repro-2602.02133-mdm-reversal-curse-traces",
+   "sha": "dadfe6769e2a70a81aa1807e0355b3da0c03a464",
+   "license": "mit",
+   "split": "train",
+   "short": 117,
+   "mask": 16,
+   "ok": 24
+  },
+  {
+   "id": "slevis/neurips26-repro-hpo-traces",
+   "sha": "290155669ea9cd2d80fb24a20f74225519e573f7",
+   "license": "mit",
+   "split": "train",
+   "step": 4,
+   "ok": 4,
+   "mask": 3
+  },
+  {
+   "id": "spheron/qwen4-35b-quant-vs-opus-games",
+   "sha": "45b39f7aecc9c3e9ea17e82f9f1161aa22f2560b",
+   "license": "cc-by-4.0",
+   "split": "cal"
+  },
+  {
+   "id": "stacx-lab/kinex-handson-traces",
+   "sha": "2e1864d8e20bde5522262f316eb43e3aaf0688d0",
+   "license": "mit",
+   "split": "final",
+   "ok": 22,
+   "step": 7
+  },
+  {
+   "id": "stacx-lab/kinex-robodojo-traces",
+   "sha": "a8dea5d5dce46ccb5e701c26b1cd20633820ea34",
+   "license": "mit",
+   "split": "final",
+   "ok": 37,
+   "step": 10
+  },
+  {
+   "id": "techfren/pelican-astra-trace",
+   "sha": "3545d56b7fcc719451bf705a93c4f23754544a9e",
+   "license": "cc-by-4.0",
+   "split": "test",
+   "mask": 1
+  },
+  {
+   "id": "techfren/pelican-fable-trace",
+   "sha": "4bb4dbdd077221ab003c13adfa99468a2b8eadb1",
+   "license": "cc-by-4.0",
+   "split": "test",
+   "ok": 4,
+   "mask": 1
+  },
+  {
+   "id": "thomasmustier/codex-computer-use-mcp-sessions",
+   "sha": "d68cdd44ef0939f30d3e2de21caaf9783651f20f",
+   "license": "mit",
+   "split": "train",
+   "ok": 9,
+   "short": 2,
+   "mask": 7,
+   "step": 15
+  },
+  {
+   "id": "thomasmustier/pi-queue-steer-sessions",
+   "sha": "ed8b99c81570649fa67dca0bd7ed1cad88c13006",
+   "license": "mit",
+   "split": "train",
+   "mask": 25,
+   "step": 20,
+   "ok": 7
+  },
+  {
+   "id": "thomasmustier/pine-of-glass-sessions",
+   "sha": "6a335bccb1b5558ed48f11af5f3bd6c36ab4aa87",
+   "license": "mit",
+   "split": "train",
+   "mask": 291,
+   "ok": 99,
+   "step": 193,
+   "short": 6
+  },
+  {
+   "id": "uttarasawant/repro-2509.19930-ranndy-agent-trace",
+   "sha": "d79eb3117e0b6a559b366a6f97d4f20eda27ab1d",
+   "license": "mit",
+   "split": "train",
+   "mask": 3,
+   "ok": 2
+  },
+  {
+   "id": "uttarasawant/repro-2605.18859-twinrouterbench-agent-trace",
+   "sha": "ba3ef24c1d9461b0d5fb3d18a4d9ed234b29e72b",
+   "license": "mit",
+   "split": "train",
+   "mask": 1
+  },
+  {
+   "id": "verda-research/kimicode_swetogether_traces",
+   "sha": "d301e0f010675ef0f90fe4f67a1df66532e38486",
+   "license": "apache-2.0",
+   "split": "cal"
+  },
+  {
+   "id": "yyyyyt/netopsbench-trace",
+   "sha": "f7ef8e5ecde5eba030c9b4cd9ec4cda7703edc42",
+   "license": "apache-2.0",
+   "split": "train"
+  },
+  {
+   "id": "zork4/llm-minecraft-runs",
+   "sha": "b2120ca273edb62e9afbffaa2e31b583bb523b9a",
+   "license": "cc-by-4.0",
+   "split": "train"
+  },
+  {
+   "id": "DrZayed/neurips-2026-clinical-repro-traces",
+   "sha": "0234654cedadbf147d5b1390b0c20ccece48afb2",
+   "license": "apache-2.0",
+   "split": "train"
+  },
+  {
+   "id": "zlab-princeton/XStack",
+   "sha": "ad4f8db553c99cc05bfa31fee4cb7d08d8670688",
+   "license": "cc-by-4.0",
+   "split": "cal",
+   "mask": 24,
+   "ok": 5
+  },
+  {
+   "id": "kaupane/AstroAgentBench-Traces",
+   "sha": "cff96a3f9b27175f24ba3cd46f607a26c259f0f5",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "ok": 68,
+   "step": 214,
+   "mask": 8
+  },
+  {
+   "id": "thomasmustier/clean-slides-sessions",
+   "sha": "5e53f2d2805c7a64fb2a723dd81601e504629c87",
+   "license": "mit",
+   "split": "train",
+   "mask": 27,
+   "ok": 45,
+   "step": 11,
+   "short": 2
+  },
+  {
+   "id": "submit2331/ACT-2.5B",
+   "sha": "f6e85d5ef3d7436b671f3ff95b0133bfbf252460",
+   "license": "odc-by",
+   "split": "final"
+  },
+  {
+   "id": "thomasmustier/economist-tui-sessions",
+   "sha": "4677c01face70c24a104c85dd5bb2f42052e46b0",
+   "license": "mit",
+   "split": "train",
+   "step": 11,
+   "ok": 31,
+   "mask": 35,
+   "short": 2,
+   "label": 3
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/trace-2609-35703-dssgnn-lor",
+   "sha": "4ea9d3e43c6fbb7214175c590c3a5f6c62a6d770",
+   "license": "apache-2.0",
+   "split": "train",
+   "mask": 12
+  },
+  {
+   "id": "Ni3SinghR/2510.06627-pome-agent-log",
+   "sha": "05a55e1dc221864017883f4611bcb7498f473411",
+   "license": "mit",
+   "split": "train",
+   "badline": 7
+  },
+  {
+   "id": "bhanu13/2604.25917-recursivemas-agent-trace",
+   "sha": "fd07b1ac5ff96262dc74f3f80d51c84ff50b23b5",
+   "license": "mit",
+   "split": "final",
+   "label": 1,
+   "mask": 16
+  },
+  {
+   "id": "Ni3SinghR/2606.00436-wcc-agent-log",
+   "sha": "f70ce38c2bd89f253bd46e5e830c40faad643044",
+   "license": "mit",
+   "split": "train",
+   "badline": 6
+  },
+  {
+   "id": "dakopi/hf-hub-qa-glm-5.3-flash-4x",
+   "sha": "8fe20499fc1941a4c5cc9d63f4fe260e0c7a5ca2",
+   "license": "apache-2.0",
+   "split": "train"
+  },
+  {
+   "id": "RCaz/mlintern-neurips26-traces",
+   "sha": "cb5ade32d590f2b309e79e28dcc2103cac3e457f",
+   "license": "mit",
+   "split": "train",
+   "badline": 1,
+   "mask": 11
+  },
+  {
+   "id": "openrae/duels",
+   "sha": "6578972a35bb699079fc37c7049fe82b7665a1d0",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "short": 1839,
+   "ok": 1266,
+   "mask": 453
+  },
+  {
+   "id": "nebius-build-week/antex-runs",
+   "sha": "142e6586068639c54d623620ec953eebbd18720b",
+   "license": "cc-by-4.0",
+   "split": "test"
+  },
+  {
+   "id": "WaynnEugene/agent-traces",
+   "sha": "9764928483b2a7ab47914119ac3accc1685ced36",
+   "license": "cc-by-4.0",
+   "split": "final",
+   "mask": 245,
+   "step": 533,
+   "ok": 159,
+   "short": 4
+  },
+  {
+   "id": "HYUKI5/vincentoh__sandbagging-agent-traces",
+   "sha": "b3f3ba7c0941145f60ef667e42c1b521c3ec303b",
+   "license": "apache-2.0",
+   "split": "cal"
+  },
+  {
+   "id": "internlm/WildClawBench-Trajectories",
+   "sha": "f2cafb4e53d0f5ae8edd2097c3b60276ecf2d04f",
+   "license": "mit",
+   "split": "cal",
+   "label": 30,
+   "mask": 8,
+   "ok": 5
+  },
+  {
+   "id": "israellaguan/codex-tool-use-trajectories",
+   "sha": "69019b2c717fe7be8f4fab16b317e4b8bbcf831b",
+   "license": "mit",
+   "split": "test",
+   "mask": 62,
+   "ok": 12,
+   "label": 1
+  },
+  {
+   "id": "bhanu13/2601.16823-chess-agent-trace",
+   "sha": "4721bb0fcce8aac9dd4a12dafdb0e6c92881b552",
+   "license": "mit",
+   "split": "final",
+   "mask": 16,
+   "ok": 3
+  },
+  {
+   "id": "generalmachines/CartTrace-100k",
+   "sha": "86cab5e539e161e0915d78d8abdd9023f09b411e",
+   "license": "cc-by-4.0",
+   "split": "cal",
+   "ok": 132,
+   "mask": 1
+  },
+  {
+   "id": "Neurips-2026-MLIntern-Repro/sdslora-cars-repro-agent-trace",
+   "sha": "95e927ea33c916c3c6942a524c582fb68a4b11ed",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "mask": 12
+  },
+  {
+   "id": "arthrod/redline-bench-codex-muse-ab3",
+   "sha": "a523baa4e99ed86b5a4ed107b36e4f6e45e8ad40",
+   "license": "cc-by-4.0",
+   "split": "cal"
+  },
+  {
+   "id": "to0p/codex-tool-use-trajectories",
+   "sha": "7bdf36e73151d4918822440ddfbf471d3a8842b8",
+   "license": "mit",
+   "split": "final",
+   "mask": 62,
+   "ok": 12,
+   "label": 1
+  },
+  {
+   "id": "cfahlgren1/SWE-chat",
+   "sha": "f6cbfbbc935ba714a53e093eda99166a39048f2e",
+   "license": "odc-by",
+   "split": "train",
+   "mask": 128,
+   "ok": 145,
+   "step": 214,
+   "short": 6,
+   "badline": 4732
+  },
+  {
+   "id": "advanced-stack/opencode-traces",
+   "sha": "f8a1f9dd99fd53a03e65437d9fca7385e271b299",
+   "license": "apache-2.0",
+   "split": "cal"
+  },
+  {
+   "id": "garnet-labs/agent-execution-receipts",
+   "sha": "d2f38ab405d41bb3361bb8c39d2119aa9096c568",
+   "license": "mit",
+   "split": "cal"
+  },
+  {
+   "id": "bigbag1983/neurips26-repro-agent-traces",
+   "sha": "85764851fb1d1a9cec96dad80240a00b79dd6e67",
+   "license": "apache-2.0",
+   "split": "train"
+  },
+  {
+   "id": "owao/qwen38-27B",
+   "sha": "2998889fe3f2ea229f668d8ff28f014ebbc6cb23",
+   "license": "mit",
+   "split": "final"
+  },
+  {
+   "id": "Sasikanth/sd14-fig1a-2509-25705-agent-trace-public",
+   "sha": "dbcc9ae2278e34ad187d49d2b671a20c2d0d1d16",
+   "license": "apache-2.0",
+   "split": "cal",
+   "mask": 6,
+   "ok": 1
+  },
+  {
+   "id": "Tonic/halo-trajectories",
+   "sha": "809d64a1e12d2e0a24df4d288b3af32f5ca0513d",
+   "license": "apache-2.0",
+   "split": "final"
+  },
+  {
+   "id": "Lottolabs/terminal-bench-2.1-qwen3.8-27b-traces",
+   "sha": "dbf15f8e97ec7510c55f97fd66748888b2a27ad5",
+   "license": "mit",
+   "split": "final"
+  },
+  {
+   "id": "FrontisAI/NatureBench-traces",
+   "sha": "40beb74d21412655a5471b1032ec91256b40e55b",
+   "license": "cc-by-4.0",
+   "split": "train",
+   "mask": 8,
+   "step": 262,
+   "ok": 15,
+   "badline": 1
+  },
+  {
+   "id": "biscet/DFlash-DeepSeek-TraceMix",
+   "sha": "147260ed6957a2ba20c4703c48e8fa195f256823",
+   "license": "apache-2.0",
+   "split": "train"
+  },
+  {
+   "id": "saidutta69/Qwen3.8-Agent-Premium",
+   "sha": "fbe918e59aeec6d21646140493cce3154342330c",
+   "license": "apache-2.0",
+   "split": "train"
+  },
+  {
+   "id": "BigRatz/repro-2605.05436-agent-trace",
+   "sha": "ea34bbcc7320f7b1adbc4a99730084d556f1ccb2",
+   "license": "mit",
+   "split": "train",
+   "step": 6,
+   "short": 2
+  }
+ ],
+ "removed after collection": {
+  "undated qwen3.8-max": {
+   "train": 60,
+   "cal": 0,
+   "test": 0,
+   "final": 0
+  }
+ }
+}

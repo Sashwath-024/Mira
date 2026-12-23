@@ -19,6 +19,7 @@ def name(m):
     m=re.sub(r"-20\d{6}$","",m);m=re.sub(r"(?:-tiered)?-(?:minimal|low|medium|high|xhigh|max-reasoning)$","",m)
     if m.startswith("claude"):m=m.replace(".","-")
     if m in ro.KNOWN:return m
+    if m=="qwen3.8-max":return  # undated, so it could be the listed 0902 release
     if OTHER.match(m) and not re.search(r"latest|preview|custom|distill|lora|gguf|fast|alpha",m):return m
 
 def split(owner,used=()):
@@ -64,7 +65,7 @@ def session(rows):
             if "stopReason" in m:
                 if m.get("provider") in PROVIDER:
                     if m["stopReason"]=="stop":yield "pi",who,blocks(m.get("content"))
-                    elif m["stopReason"]=="toolUse":yield "step",who,spoken(m.get("content"))
+                    elif m["stopReason"]=="toolUse" and spoken(m.get("content")):yield "step",who,spoken(m["content"])
             elif who and not m.get("toolCalls"):yield "generic",who,blocks(m.get("content"))
         elif k=="PLANNER_RESPONSE" and r.get("source")=="MODEL" and r.get("status")=="DONE" and isinstance(r.get("content"),str) and "content" not in (r.get("truncated_fields") or ()):
             if not r.get("tool_calls"):yield "antigravity",r.get("model"),r["content"]
@@ -78,7 +79,7 @@ def session(rows):
                 yield "codex",model,last;last=None
     for m,c,stop in claude.values():
         if stop=="end_turn":yield "claude-code",m,blocks(c)
-        elif stop=="tool_use":yield "step",m,spoken(c)
+        elif stop=="tool_use" and spoken(c):yield "step",m,spoken(c)
 
 def get(url,limit):
     for k in range(5):
@@ -105,7 +106,6 @@ def one(job):
             except (ValueError,RecursionError):c["badline"]+=1
     for kind,m,t in session(rows):
         n=name(m)
-        if kind=="step" and not t:continue
         if not n:c["label"]+=1;continue
         if not t or len(t)<40:c["short"]+=1;continue
         t=src.matched.clean(EXTRA.sub("[masked]",t)) if not work.pi.BAD.search(t) else ""
