@@ -1,0 +1,31 @@
+{
+ "counts": {
+  "runs": 752,
+  "duplicate": 4,
+  "short or masked": 12
+ },
+ "replies": {
+  "android/claude-code claude-opus-5-5": 40,
+  "android/claude-code kimi-k3.1-pro": 9,
+  "android/claude-code qwen3.8-max-undated": 57,
+  "android/codex gpt-6-astra": 36,
+  "android/codex gpt-6.1-sol": 62,
+  "roller/claude-code deepseek-v4.1-flash-1017": 59,
+  "roller/claude-code glm-5.3-flash": 58,
+  "roller/claude-code kimi-k3": 57,
+  "roller/claude-code kimi-k3.1-pro": 57,
+  "roller/codex deepseek-v4.1-flash-1017": 84,
+  "roller/codex glm-5.3-flash": 54,
+  "roller/codex kimi-k3": 54,
+  "roller/codex kimi-k3.1-pro": 40,
+  "roller/deepseek deepseek-v4.1-flash-1017": 56,
+  "roller/deepseek glm-5.3-flash": 69,
+  "roller/deepseek kimi-k3": 58,
+  "roller/deepseek kimi-k3.1-pro": 57,
+  "roller/opencode deepseek-v4.1-flash-1017": 43,
+  "roller/opencode glm-5.3-flash": 56,
+  "roller/opencode kimi-k3": 51,
+  "roller/opencode kimi-k3.1-pro": 52
+ },
+ "mostly_chinese": 0.246
+}
