@@ -49,4 +49,16 @@ def main():
         for n,f in accept.items():
             ok=f("confirm2");out["confirm"][n]=dict(accepted=[int(ok.sum()),len(ok)],by={str(a):[int(ok[m==a].sum()),int((m==a).sum())] for a in sorted(set(m))});print("CONFIRM2",n,out["confirm"][n])
     REPORT.write_text(json.dumps(out,indent=1),encoding="utf-8",newline="\n")
+def rule(data):
+    """The frozen 967 rule: boosted trees on both summaries, refitted from the same rows and seed."""
+    L={t:s5.logits(data,t) for t in ("965","966")};one={t:{k:rj.summary(L[t][0][k],L[t][1][k],data[k][2]) for k in data} for t in L};X={k:np.c_[one["966"][k][:,:-2],one["965"][k]] for k in data}
+    rows=[]
+    for k in s6.CALS:
+        for part in ([k,"speech cal none"] if k=="speech cal" else [k]):
+            i=data[part][0];rows+=[(part,j,target(i[j,4])<K,k,i[j,4]) for j in range(len(i)) if (target(i[j,4])<K or k!="team cal") and i[j,0]!="held"]
+    src,rel=(np.array([a[i] for a in rows]) for i in (3,4));kn=np.array([a[2] for a in rows]);w=np.zeros(len(rows))
+    for m in (kn,~kn):w[m]=rj.weights(src[m],rel[m])
+    was=json.loads(REPORT.read_text(encoding="utf-8"));assert was["chosen"]=="both, trees"
+    d=rj.fit("trees",np.stack([X[a[0]][a[1]] for a in rows]),kn,w);cut=was["calibration"]["both, trees"]["cut"]
+    return lambda k:rj.score(d,X[k])>=cut
 if __name__=="__main__":main()

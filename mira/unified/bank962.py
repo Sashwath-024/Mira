@@ -34,7 +34,8 @@ def one(path):
     return ids,x
 
 def main(which="bank"):
-    paths=sorted(p for p in OUT.glob("*.jsonl.gz") if (p.name.split("_")[0] if p.name.startswith("confirm") else "bank")==which)
+    kind=lambda n:"makers" if n.startswith("maker") else n.split("_")[0] if n.startswith("confirm") else "bank"
+    paths=sorted(p for p in OUT.glob("*.jsonl.gz") if kind(p.name)==which)
     ids=[];spots=[];n=0
     raw=OUT/(which+"962.f16")
     with Pool(6) as pool,raw.open("wb") as f:
@@ -51,4 +52,4 @@ def read(which="bank"):
     """Memory-mapped features. Rows marked not keep must be ignored."""
     with np.load(OUT/(which+"962.npz"),allow_pickle=False) as a:ids,keep=a["ids"],a["keep"]
     return ids,keep,np.memmap(OUT/(which+"962.f16"),dtype=np.float16,mode="r").reshape(len(ids),-1)
-if __name__=="__main__":main("confirm2" if "--confirm2" in sys.argv else "confirm" if "--confirm" in sys.argv else "bank")
+if __name__=="__main__":main("makers" if "--makers" in sys.argv else "confirm3" if "--confirm3" in sys.argv else "confirm2" if "--confirm2" in sys.argv else "confirm" if "--confirm" in sys.argv else "bank")

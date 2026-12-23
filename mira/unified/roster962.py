@@ -21,3 +21,13 @@ CONFIRM=("meta/muse-ember","tencent/hy4-flash","amazon/nova-premier-v1","mistral
 # Study 967, downloaded only after its rule is frozen.
 CONFIRM2=("stepfun/step-5","xiaomi/mimo-v2.6-pro","thinkingmachines/inkling-2-small","inclusionai/ling-3.2-flash","minimax/minimax-m4",
  "bytedance-seed/seed-2-1-turbo","qwen/qwen3.7-flash","meta/muse-spark-1.3","baidu/ernie-5.5-flash-preview","nvidia/nemotron-3.5-super-vl")
+# Study 968. Cal makers are absent from the training list. CONFIRM3 makers appear nowhere else.
+MAKER_TRAIN=("xiaomi/mimo-v2.6-pro","xiaomi/mimo-v2.5-pro","xiaomi/mimo-v2-flash","baidu/ernie-5.5-flash-preview","baidu/ernie-4.5-300b-a47b","bytedance-seed/seed-2-1-turbo",
+ "bytedance-seed/seed-2.0-mini","minimax/minimax-m4","minimax/minimax-m3.1-flash","minimax/minimax-m3","nvidia/nemotron-3.5-super-vl","nvidia/nemotron-3-ultra-550b-a55b",
+ "qwen/qwen3.7-flash","qwen/qwen3.6-plus","qwen/qwen3.5-397b-a17b","arcee-ai/trinity-large-preview","poolside/laguna-m.1","mistralai/mistral-medium-3.5-2604","mistralai/mistral-small-2603",
+ "google/gemini-3.5-flash","google/gemini-3.1-pro-preview","google/gemma-4-26b-a4b-it","openai/gpt-5.4","openai/gpt-5.4-mini","openai/gpt-5.3-chat","anthropic/claude-opus-4.7",
+ "anthropic/claude-haiku-4.5","x-ai/grok-4.20-beta","z-ai/glm-5.3","z-ai/glm-5-turbo","moonshotai/kimi-k2-0905","deepseek/deepseek-v3.1")
+MAKER_CAL=("stepfun/step-5","stepfun/step-3.7-flash","thinkingmachines/inkling-2-small","thinkingmachines/inkling-64k","inclusionai/ling-3.2-flash","inclusionai/ling-3.0-flash",
+ "microsoft/phi-4","allenai/olmo-3.1-32b-think","nousresearch/hermes-4-405b")
+CONFIRM3=("inception/mercury-3","meituan/longcat-2.0","reflection/beam-1.0-501b-a23b","motif-technologies/motif-3","kt/midm-k-3.0-pro","upstage/solar-mini-4-5",
+ "ibm-granite/granite-4.2-8b","liquid/lfm-2.5-24b-a2b","ricursiveai/ripple-65b-preview")
