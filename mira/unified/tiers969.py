@@ -4,7 +4,7 @@ import numpy as np
 from . import score966 as s6,score965 as s5,reject964 as rj,reject967 as r7,reject968 as r8,bank969,company969 as co
 from .train962 import K,FAM,ROOT,target
 from .collect969 import company
-REPORT=ROOT/"reports/tiers969.json";CALS=(*s6.CALS,"nebcal","tau");CUTS=[s for s in CALS if s!="lhtb cal"];AIM=.8
+REPORT=ROOT/"reports/tiers969.json";CALS=(*s6.CALS,"nebcal","tau");AIM=.8
 GROUP=("listed","unlisted, same company","other company")
 
 def truth(ids):
@@ -34,23 +34,22 @@ def outcome(ids,version,comp,ex,cm):
             company_right=int((m&cm&(comp==c)).sum()),company_wrong=int((m&cm&(comp!=c)).sum()),unknown=int((m&~ex&~cm).sum()),top_exact=int((m&(version==y)).sum()),top_company=int((m&(comp==c)).sum()))
     return out
 
-def main():
-    final="--final" in sys.argv;data=s6.sets(True);data["maker cal"]=r8.extra("makers","makercal");data.update(bank969.read("cal"))
-    if final:data.update(bank969.read("final"));data["confirm4"]=r8.extra("confirm4","confirm4")
-    L={t:s5.logits(data,t) for t in ("965","966")};Z={k:s5.norm(.65*L["966"][1][k]+.35*L["966"][0][k]) for k in data};net=co.predict(data)
+def system(data,cals=CALS,tag="966",mix=.65,art=co.ART,by_source=False):
+    """Fit the three answers on calibration sources. With by_source, each source is scored by models that never saw it."""
+    L={t:s5.logits(data,t) for t in ("965",tag)};Z={k:s5.norm(mix*L[tag][1][k]+(1-mix)*L[tag][0][k]) for k in data};net=co.predict(data,art)
     one={t:{k:rj.summary(L[t][0][k],L[t][1][k],data[k][2]) for k in data} for t in L}
     mass={k:np.stack([np.logaddexp.reduce(Z[k][:,:K][:,FAM[:K]==f],1) for f in range(6)],1) for k in data};n6=lambda a:a-np.logaddexp.reduce(a,1,keepdims=True)
     C={"version mix":{k:n6(mass[k]) for k in data},"company network":{k:n6(net[k][:,:6]) for k in data}};C["average"]={k:n6(.5*C["version mix"][k]+.5*C["company network"][k]) for k in data}
-    parts=[(s,p) for s in CALS for p in ([s,"speech cal none","maker cal"] if s=="speech cal" else [s])];acc={}
+    parts=[(s,p) for s in cals for p in ([s,"speech cal none","maker cal"] if s=="speech cal" else [s])];acc={}
     for n,z in C.items():
         acc[n]={}
-        for s in CALS:
+        for s in cals:
             h=[];w=[]
             for p in [p for a,p in parts if a==s]:_,c,g=truth(data[p][0]);m=(c<6)&(data[p][0][:,0]!="held");h.append((z[p].argmax(1)==c)[m]);w.append(g[m])
             h,w=np.concatenate(h),np.concatenate(w);acc[n][s]=float(np.mean([h[w==j].mean() for j in set(w)]))
         print("company",n,{a:round(b,3) for a,b in acc[n].items()},round(np.mean(list(acc[n].values())),4))
     use=max(acc,key=lambda n:np.mean(list(acc[n].values())));print("company source",use);D=C[use]
-    X={k:np.c_[one["966"][k][:,:-2],one["965"][k],net[k],np.sort(D[k],1)[:,-1],D[k].max(1)-np.sort(D[k],1)[:,-2],(D[k].argmax(1)==FAM[Z[k][:,:K].argmax(1)]).astype(float)] for k in data}
+    X={k:np.c_[one[tag][k][:,:-2],one["965"][k],net[k],np.sort(D[k],1)[:,-1],D[k].max(1)-np.sort(D[k],1)[:,-2],(D[k].argmax(1)==FAM[Z[k][:,:K].argmax(1)]).astype(float)] for k in data}
     V={k:Z[k][:,:K].argmax(1) for k in data};G={k:D[k].argmax(1) for k in data}
     src=[];rel=[];grp=[];fold=[];ex=[];cm=[];x=[]
     for s,p in parts:
@@ -59,26 +58,32 @@ def main():
     src,rel,grp,key,ex,cm,x=np.array(src),np.array(rel),np.array(grp),np.array(fold),np.array(ex),np.array(cm),np.vstack(x);w=weigh(src,grp,rel);f=np.zeros(len(src),int);rng=np.random.default_rng(969)
     for j in range(3):
         u=sorted(set(key[grp==j]));d=dict(zip(u,rng.permutation(len(u))%5));f[grp==j]=[d[a] for a in key[grp==j]]
+    if by_source:f=np.array([cals.index(a) for a in src])
     oof={};full={}
     for n,t in (("exact",ex),("company",cm)):
         o=np.zeros(len(t))
-        for j in range(5):o[f==j]=rj.score(rj.fit("trees",x[f!=j],t[f!=j],w[f!=j]),x[f==j])
+        for j in range(f.max()+1):o[f==j]=rj.score(rj.fit("trees",x[f!=j],t[f!=j],w[f!=j]),x[f==j])
         oof[n]=o;full[n]=rj.fit("trees",x,t,w)
-    m=np.isin(src,CUTS);a=lowest(oof["exact"][m],ex[m],w[m],AIM);left=m&(oof["exact"]<a);b=lowest(oof["company"][left],cm[left],w[left],AIM);print("cuts",a,b)
+    m=src!="lhtb cal";a=lowest(oof["exact"][m],ex[m],w[m],AIM);left=m&(oof["exact"]<a);b=lowest(oof["company"][left],cm[left],w[left],AIM);print("cuts",a,b)
     shown={}
-    for s in CALS:
+    for s in cals:
         shown[s]={}
         for j,n in enumerate(GROUP):
             q=(src==s)&(grp==j)
             if q.any():
                 e=oof["exact"]>=a;k=~e&(oof["company"]>=b);v=lambda z:round(float((w*z)[q].sum()/w[q].sum()),3);shown[s][n]=dict(exact_right=v(e&ex),exact_wrong=v(e&~ex),company_right=v(k&cm),company_wrong=v(k&~cm),unknown=v(~e&~k))
         print("cal",s,shown[s])
-    out=dict(company=acc,source=use,cuts=[a,b],calibration=shown,tests={},baseline={})
+    return dict(company=acc,source=use,cuts=[a,b],calibration=shown,version=V,top=G,exact=lambda k:rj.score(full["exact"],X[k])>=a,maker=lambda k:rj.score(full["company"],X[k])>=b,Z=Z)
+
+def main():
+    final="--final" in sys.argv;data=s6.sets(True);data["maker cal"]=r8.extra("makers","makercal");data.update(bank969.read("cal"))
+    if final:data.update(bank969.read("final"));data["confirm4"]=r8.extra("confirm4","confirm4")
+    r=system(data);use,(a,b),V,G=r["source"],r["cuts"],r["version"],r["top"];out={k:r[k] for k in ("company","source","cuts","calibration")}|dict(tests={},baseline={})
     if final:was=json.loads(REPORT.read_text(encoding="utf-8"));assert was["source"]==use and np.allclose(was["cuts"],[a,b],atol=1e-6),"choice changed since freeze"
     old=r7.rule(data);none=lambda k:np.zeros(len(V[k]),bool)
     for k in data:
         if "cal" in k or k in CALS:continue
-        e=rj.score(full["exact"],X[k])>=a;c=rj.score(full["company"],X[k])>=b
+        e=r["exact"](k);c=r["maker"](k)
         out["tests"][k]=outcome(data[k][0],V[k],G[k],e,c);out["baseline"][k]=outcome(data[k][0],V[k],FAM[V[k]],old(k),none(k))
         print("test |",k);[print("   969",n,v,"\n   967",n,out["baseline"][k][n]) for n,v in out["tests"][k].items()]
         if k=="program":

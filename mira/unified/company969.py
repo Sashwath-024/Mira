@@ -1,10 +1,11 @@
 """Seven-way company network on hashed features. Unlisted releases teach their own company."""
 from collections import Counter
+import sys
 import numpy as np
 from . import train962 as t,bank962
 from .train962 import r,torch,F,DEV,NG,HELD
 from .collect969 import company
-ART=t.ex.RUN/"company969.npz";SEEDS=(969,970,971)
+CODE="--code" in sys.argv;ART=t.ex.RUN/"company969.npz";ART970=t.ex.RUN/"company970.npz";SEEDS=(969,970,971)
 
 def training():
     """The training replies of 966 and 968 with (company, source) in place of versions."""
@@ -21,6 +22,9 @@ def training():
     ids,x=five();ok=(ids[:,1]=="train")&(ids[:,0]!="held");out.append(("trace",ids[ok,4],x[ok]))
     ids,x=six()
     for s in ("nebius","dogma"):ok=(ids[:,3]==s)&(ids[:,1]=="train")&(ids[:,0]!="held");out.append((s,ids[ok,4],x[ok]))
+    if CODE:
+        from .bank970 import raw
+        ids,x=raw("train");out+=[(str(s),ids[ids[:,3]==s,4],x[ids[:,3]==s]) for s in sorted(set(ids[:,3]))]
     y=np.concatenate([[company(m) for m in a[1]] for a in out]);rel=np.concatenate([a[1].astype(str) for a in out]);src=np.concatenate([np.full(len(a[1]),a[0]) for a in out])
     # Companies weigh equally, then sources within a company, then releases within a source.
     n=Counter(zip(y,src,rel));rs=Counter((a,b) for a,b,_ in n);w=np.zeros(len(y));share={(a,b):min(1.,sum(v for k,v in n.items() if k[:2]==(a,b))/200) for a,b in rs};tot=Counter()
@@ -44,11 +48,11 @@ def main():
                 loss=(F.cross_entropy(m(t.prep(X[ix],mean,sd))[1],Y[ix],reduction="none",label_smoothing=.03)*W[ix]).mean();opt.zero_grad(set_to_none=True);loss.backward()
                 torch.nn.utils.clip_grad_norm_(m.parameters(),2.);opt.step();sch.step();tot+=float(loss)*len(ix)
         print("seed",seed,"loss",round(tot/len(y),3),flush=True);p.update({f"{seed}.{k}":v.cpu().numpy() for k,v in m.state_dict().items()})
-    np.savez_compressed(ART,**p)
+    np.savez_compressed(ART970 if CODE else ART,**p)
 
-def predict(sets):
+def predict(sets,art=ART):
     """Mean log probability over six companies and other, per set."""
-    with np.load(ART,allow_pickle=False) as a:p=dict(a)
+    with np.load(art,allow_pickle=False) as a:p=dict(a)
     mean,sd=(torch.from_numpy(p[k]).to(DEV) for k in ("mean","sd"));out={k:0 for k in sets}
     for s in SEEDS:
         m=t.Net(NG+len(p["mean"]));m.load_state_dict({k.split(".",1)[1]:torch.from_numpy(v) for k,v in p.items() if k.startswith(f"{s}.")});m.to(DEV).eval()

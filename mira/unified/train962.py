@@ -8,8 +8,8 @@ torch=net.torch;nn=torch.nn;F=nn.functional
 DEV="cuda" if torch.cuda.is_available() else "cpu"
 K=len(ro.KNOWN);NG=net.NGRAM
 FAM=np.array([*ro.FAMILY,len(ro.FAMILIES)])
-MAKERS="--makers" in sys.argv;AGENTS=MAKERS or "--agents" in sys.argv;TRACE=AGENTS or "--trace" in sys.argv;BENCH=TRACE or "--bench" in sys.argv
-ART=ex.RUN/("model968.npz" if MAKERS else "model966.npz" if AGENTS else "model965.npz" if TRACE else "model963.npz" if BENCH else "model962.npz")
+MAKERS="--makers" in sys.argv;CODE="--code" in sys.argv;AGENTS=MAKERS or CODE or "--agents" in sys.argv;TRACE=AGENTS or "--trace" in sys.argv;BENCH=TRACE or "--bench" in sys.argv
+ART=ex.RUN/("model970.npz" if CODE else "model968.npz" if MAKERS else "model966.npz" if AGENTS else "model965.npz" if TRACE else "model963.npz" if BENCH else "model962.npz")
 HELD=("meta/","amazon/","tencent/","prime-intellect/")
 
 def target(label):
@@ -57,6 +57,10 @@ def extra():
         ids,x=agents()
         for s in ("nebius","dogma"):
             m=(ids[:,3]==s)&(ids[:,1]=="train")&(ids[:,0]!="held");out.append((s,np.array([target(a) for a in ids[m,4]],dtype=int),x[m]))
+    if CODE:
+        from .bank970 import raw
+        ids,x=raw("train")
+        for s in sorted(set(ids[:,3])):m=ids[:,3]==s;out.append((str(s),np.array([target(a) for a in ids[m,4]],dtype=int),x[m]))
     if MAKERS:
         # Each added release counts as its own source inside the none class, as in 962.
         ids,keep,x=bank962.read("makers")
