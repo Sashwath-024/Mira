@@ -1,0 +1,474 @@
+{
+ "calibration": {
+  "963 rule, one cut": {
+   "cut": 0.629366617260998,
+   "known": {
+    "speech": 0.9927949564695286,
+    "bench": 0.9511450381679389,
+    "team": 0.7561881188118812
+   },
+   "outside": {
+    "speech": 0.5046480337632392,
+    "bench": 0.1475889280849526
+   }
+  },
+  "963 rule, varying cut": {
+   "cut": -0.010306781078016636,
+   "known": {
+    "speech": 0.9207445211648154,
+    "bench": 0.8900763358778626,
+    "team": 0.8892326732673267
+   },
+   "outside": {
+    "speech": 0.2199530117800969,
+    "bench": 0.11775967976845202
+   }
+  },
+  "logistic, one cut": {
+   "cut": -0.031233540243508596,
+   "known": {
+    "speech": 0.8688081657160012,
+    "bench": 0.9068702290076336,
+    "team": 0.9245049504950495
+   },
+   "outside": {
+    "speech": 0.2176962983594284,
+    "bench": 0.11627285422575329
+   }
+  },
+  "logistic, varying cut": {
+   "cut": 0.014325461421388352,
+   "known": {
+    "speech": 0.8970279195436806,
+    "bench": 0.9083969465648855,
+    "team": 0.8948019801980198
+   },
+   "outside": {
+    "speech": 0.2329305567171045,
+    "bench": 0.11565184848183654
+   }
+  },
+  "trees, one cut": {
+   "cut": 0.2431549332466489,
+   "known": {
+    "speech": 0.8772140498348844,
+    "bench": 0.8687022900763359,
+    "team": 0.9542079207920792
+   },
+   "outside": {
+    "speech": 0.1874273154979162,
+    "bench": 0.08195804230656141
+   }
+  },
+  "trees, varying cut": {
+   "cut": 0.002932006443218449,
+   "known": {
+    "speech": 0.9018312818973281,
+    "bench": 0.8702290076335878,
+    "team": 0.9282178217821783
+   },
+   "outside": {
+    "speech": 0.20059126389129497,
+    "bench": 0.07830708379588325
+   }
+  }
+ },
+ "lines": {
+  "963 rule": [
+   1.6876156172546872,
+   0.520943780217696,
+   -2.547672477999632
+  ],
+  "logistic": [
+   -0.20539010756841358,
+   -0.157385885842566,
+   0.9480350358191963
+  ],
+  "trees": [
+   0.26683013287342494,
+   -0.2811988415842255,
+   0.8031125048054167
+  ]
+ },
+ "chosen": "trees, one cut",
+ "tests": {
+  "963 rule, one cut": {
+   "SpeechMap": {
+    "known": 9799,
+    "correct": 7787,
+    "interval": [
+     0.7864,
+     0.8025
+    ],
+    "family": 9424,
+    "kept": 9726,
+    "kept_correct": 7743,
+    "shared": 6148,
+    "shared_correct": 4619,
+    "shared_954": null,
+    "shared_960": null
+   },
+   "new families": {
+    "known": 0,
+    "correct": 0,
+    "interval": null,
+    "family": 0,
+    "kept": 0,
+    "kept_correct": 0,
+    "shared": 0,
+    "shared_correct": 0,
+    "shared_954": null,
+    "shared_960": null,
+    "accepted_family": [
+     1157,
+     1326
+    ]
+   },
+   "new siblings": {
+    "known": 0,
+    "correct": 0,
+    "interval": null,
+    "family": 0,
+    "kept": 0,
+    "kept_correct": 0,
+    "shared": 0,
+    "shared_correct": 0,
+    "shared_954": null,
+    "shared_960": null,
+    "accepted_sibling": [
+     1208,
+     2151
+    ]
+   },
+   "bench": {
+    "known": 1492,
+    "correct": 969,
+    "interval": [
+     0.6206,
+     0.6764
+    ],
+    "family": 1359,
+    "kept": 1430,
+    "kept_correct": 933,
+    "shared": 1205,
+    "shared_correct": 784,
+    "shared_954": null,
+    "shared_960": null,
+    "accepted_held": [
+     387,
+     792
+    ],
+    "accepted_outside": [
+     549,
+     4511
+    ]
+   },
+   "team": {
+    "known": 1196,
+    "correct": 740,
+    "interval": [
+     0.583,
+     0.6542
+    ],
+    "family": 768,
+    "kept": 1075,
+    "kept_correct": 690,
+    "shared": 876,
+    "shared_correct": 481,
+    "shared_954": null,
+    "shared_960": null,
+    "accepted_test": [
+     84,
+     110
+    ]
+   },
+   "AgentLogs": {
+    "known": 33,
+    "correct": 5,
+    "interval": [
+     0.0294,
+     0.3
+    ],
+    "family": 27,
+    "kept": 11,
+    "kept_correct": 2,
+    "shared": 33,
+    "shared_correct": 5,
+    "shared_954": null,
+    "shared_960": null,
+    "accepted_project": [
+     45,
+     1440
+    ]
+   },
+   "research": {
+    "known": 26,
+    "correct": 18,
+    "interval": [
+     0.2759,
+     1.0
+    ],
+    "family": 26,
+    "kept": 26,
+    "kept_correct": 18,
+    "shared": 26,
+    "shared_correct": 18,
+    "shared_954": null,
+    "shared_960": null
+   },
+   "neon and controls": {
+    "known": 5,
+    "correct": 1,
+    "interval": [
+     0.0,
+     1.0
+    ],
+    "family": 5,
+    "kept": 2,
+    "kept_correct": 1,
+    "shared": 5,
+    "shared_correct": 1,
+    "shared_954": null,
+    "shared_960": null
+   },
+   "sol": {
+    "known": 10,
+    "correct": 0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "family": 3,
+    "kept": 3,
+    "kept_correct": 0,
+    "shared": 10,
+    "shared_correct": 0,
+    "shared_954": null,
+    "shared_960": null
+   },
+   "yale": {
+    "known": 4098,
+    "correct": 1103,
+    "interval": [
+     0.2621,
+     0.2768
+    ],
+    "family": 1615,
+    "kept": 3147,
+    "kept_correct": 813,
+    "shared": 3067,
+    "shared_correct": 191,
+    "shared_954": null,
+    "shared_960": null,
+    "accepted_test": [
+     501,
+     1017
+    ]
+   },
+   "forms": {
+    "known": 200,
+    "correct": 26,
+    "interval": [
+     0.095,
+     0.16
+    ],
+    "family": 110,
+    "kept": 200,
+    "kept_correct": 26,
+    "shared": 200,
+    "shared_correct": 26,
+    "shared_954": null,
+    "shared_960": null
+   }
+  },
+  "trees, one cut": {
+   "SpeechMap": {
+    "known": 9799,
+    "correct": 7787,
+    "interval": [
+     0.7864,
+     0.8025
+    ],
+    "family": 9424,
+    "kept": 8607,
+    "kept_correct": 6850,
+    "shared": 6148,
+    "shared_correct": 4619,
+    "shared_954": null,
+    "shared_960": null
+   },
+   "new families": {
+    "known": 0,
+    "correct": 0,
+    "interval": null,
+    "family": 0,
+    "kept": 0,
+    "kept_correct": 0,
+    "shared": 0,
+    "shared_correct": 0,
+    "shared_954": null,
+    "shared_960": null,
+    "accepted_family": [
+     358,
+     1326
+    ]
+   },
+   "new siblings": {
+    "known": 0,
+    "correct": 0,
+    "interval": null,
+    "family": 0,
+    "kept": 0,
+    "kept_correct": 0,
+    "shared": 0,
+    "shared_correct": 0,
+    "shared_954": null,
+    "shared_960": null,
+    "accepted_sibling": [
+     345,
+     2151
+    ]
+   },
+   "bench": {
+    "known": 1492,
+    "correct": 969,
+    "interval": [
+     0.6206,
+     0.6764
+    ],
+    "family": 1359,
+    "kept": 1355,
+    "kept_correct": 886,
+    "shared": 1205,
+    "shared_correct": 784,
+    "shared_954": null,
+    "shared_960": null,
+    "accepted_held": [
+     247,
+     792
+    ],
+    "accepted_outside": [
+     362,
+     4511
+    ]
+   },
+   "team": {
+    "known": 1196,
+    "correct": 740,
+    "interval": [
+     0.583,
+     0.6542
+    ],
+    "family": 768,
+    "kept": 1171,
+    "kept_correct": 730,
+    "shared": 876,
+    "shared_correct": 481,
+    "shared_954": null,
+    "shared_960": null,
+    "accepted_test": [
+     105,
+     110
+    ]
+   },
+   "AgentLogs": {
+    "known": 33,
+    "correct": 5,
+    "interval": [
+     0.0294,
+     0.3
+    ],
+    "family": 27,
+    "kept": 26,
+    "kept_correct": 4,
+    "shared": 33,
+    "shared_correct": 5,
+    "shared_954": null,
+    "shared_960": null,
+    "accepted_project": [
+     860,
+     1440
+    ]
+   },
+   "research": {
+    "known": 26,
+    "correct": 18,
+    "interval": [
+     0.2759,
+     1.0
+    ],
+    "family": 26,
+    "kept": 26,
+    "kept_correct": 18,
+    "shared": 26,
+    "shared_correct": 18,
+    "shared_954": null,
+    "shared_960": null
+   },
+   "neon and controls": {
+    "known": 5,
+    "correct": 1,
+    "interval": [
+     0.0,
+     1.0
+    ],
+    "family": 5,
+    "kept": 2,
+    "kept_correct": 1,
+    "shared": 5,
+    "shared_correct": 1,
+    "shared_954": null,
+    "shared_960": null
+   },
+   "sol": {
+    "known": 10,
+    "correct": 0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "family": 3,
+    "kept": 10,
+    "kept_correct": 0,
+    "shared": 10,
+    "shared_correct": 0,
+    "shared_954": null,
+    "shared_960": null
+   },
+   "yale": {
+    "known": 4098,
+    "correct": 1103,
+    "interval": [
+     0.2621,
+     0.2768
+    ],
+    "family": 1615,
+    "kept": 3873,
+    "kept_correct": 1040,
+    "shared": 3067,
+    "shared_correct": 191,
+    "shared_954": null,
+    "shared_960": null,
+    "accepted_test": [
+     589,
+     1017
+    ]
+   },
+   "forms": {
+    "known": 200,
+    "correct": 26,
+    "interval": [
+     0.095,
+     0.16
+    ],
+    "family": 110,
+    "kept": 198,
+    "kept_correct": 26,
+    "shared": 200,
+    "shared_correct": 26,
+    "shared_954": null,
+    "shared_960": null
+   }
+  }
+ }
+}
