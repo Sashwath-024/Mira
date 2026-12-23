@@ -1,5 +1,9 @@
 # MIRA status • 23 December 2026
 
+[Ask mode, third version](reports/study977.md). Study 977 adds 1,302 lists and 318 measurements to the 975 rules and is now on the browser page. Cross-validated with three replies, the right version or short list came out in 90% of cases (87% before) and unknown in 5.5%. No locked test yet, because every free list is used. On eight real chats it named Gemini Helium, Claude Opus 5.6 and GPT-6.3 Astra (three replies together). Kimi still comes out as unknown. No app change. Next: Kimi chat lists, then one locked test on new chats.
+
+[Second check of 975](reports/study976.md). Study 976 scored the unchanged 975 rules once on more unused lists. Three replies gave the right version or short list for 32 of 36 GPT groups at high thinking and 16 of 16 DeepSeek groups, none wrong. None of 297 lists from unlisted models got a version name; 11 got a wrong company.
+
 [Ask mode, second version](reports/study975.md). Study 975 added about 1,700 free lists and new answer rules. On reserved GPT and Claude lists scored once, three replies gave the right version or short list for 184 of 187 groups, against 105 for 974, with 1 unknown and none wrong. 180 of 187 without that source in training. Gemini, Kimi, Qwen and DeepSeek had no fresh lists to test. Kimi chats still come out as unknown. The browser page uses the new rules. No app change. Next: Kimi chat lists and a fresh test on real chats.
 
 [Ask mode](reports/study974.md). Study 974 answers with an exact version, a short list, a company or unknown. On 136 three-list groups from listed models, scored once, it gave 100 right answers, 36 unknown and none wrong. Unlisted models were wrongly named in 19 of 263. API replies only. Kimi chats with thinking come out as unknown. A browser page is in `mira/ask/page`. No app change. Next: Kimi chat lists and a fresh test on real chats.

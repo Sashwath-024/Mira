@@ -1,4 +1,4 @@
-// Browser copy of screen973.features and decide975. Checked against Python by tests/test_ask975.py.
+// Browser copy of pool977.features and decide977. Checked against Python by tests/test_ask977.py.
 (function(root){
 const TOP=355;
 const company=m=>m.match(/[a-z]+/)[0];
@@ -21,7 +21,16 @@ function features(a){
   const edge=[0,1,10,20,40,60,90,120,160,220,356],step=a.slice(1).map((v,i)=>Math.abs(v-a[i]));
   out.push(...share(count(step.map(s=>edge.findIndex((e,i)=>s<edge[i+1])),10)));
   for(let k=1;k<9;k++){let s=0;for(let i=0;i<n-k;i++)s+=z[i]*z[i+k];out.push(s/(n-k)/variance)}
-  out.push(new Set(a).size/n);return out;
+  out.push(new Set(a).size/n);
+  const start=Array(36).fill(0);start[Math.floor((a[0]-1)/10)]=.5;out.push(...start);
+  out.push(...share(count(a.slice(0,12).map(v=>Math.floor((v-1)*24/TOP)),24)));
+  out.push(...share(count(a.slice(1).map((v,i)=>Math.min(31,Math.floor((v-a[i]+TOP)*32/(2*TOP)))),32)));
+  out.push(...share(count(b8.slice(2).map((v,i)=>b8[i]*8+v),64)));
+  const hist=(v,e)=>share(count(v.map(x=>e.findIndex((_,i)=>x<e[i+1]||i===e.length-2)),e.length-1)),seen={},times={},again=[],near=[];
+  a.forEach((v,i)=>{if(v in seen)again.push(i-seen[v]);seen[v]=i;times[v]=(times[v]||0)+1;if(i>=20){let m=TOP;for(let j=0;j<i;j++)m=Math.min(m,Math.abs(a[j]-v));near.push(m)}});
+  out.push(...hist(again,[0,20,40,80,120,160,200,400]),...count(Object.values(times).map(t=>Math.min(t,5)-1),5).map(v=>v/n*3),...hist(near,[0,1,2,3,4,5,7,10,400]));
+  for(const h of [a.slice(0,Math.floor(n/2)),a.slice(Math.floor(n/2))])out.push(...share(count(h.map(v=>Math.floor((v-1)/5)),71)));
+  return out;
 }
 function score(lists,model){
   const total=model.bias.map(()=>0);

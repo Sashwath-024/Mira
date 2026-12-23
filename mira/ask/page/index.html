@@ -38,9 +38,10 @@ canvas{width:100%;height:190px;display:block;background:var(--soft);border-radiu
 <section id="more" hidden><h2>The numbers it picked</h2><p>Each dot is one number, in the order it was given. Higher dots are bigger numbers.</p><canvas id="plot"></canvas>
 <h2 style="margin-top:26px">Closest matches</h2><p>Longer bars mean a closer match. This is not a percentage.</p><div id="rows"></div></section>
 <section><h2>How far to trust it</h2>
-<p>In a one-time test on GPT and Claude replies it had never seen, MIRA got three replies each time. It named the right version, or a short list holding it, for 184 of 187 groups and gave no wrong name. Without having learned from other replies of that source, it managed 180. Most of those groups came from GPT-6 Astra and GPT-6.1 Sol. Gemini, Kimi, Qwen and DeepSeek were not in this test.</p>
+<p>In practice runs across all the AIs on its list, three replies gave the right version, or a short list holding it, about 90 times in 100. About 6 in 100 came out as unknown, and fewer than 1 in 100 got a wrong name. One reply gave the right version or short list about 77 times in 100. Kimi is the weakest: most Kimi replies come out as unknown.</p>
+<p>The version before this one also passed a one-time test on GPT and Claude replies it had never seen: 184 of 187 right, none wrong. This version hasn't had its own one-time test yet.</p>
 <p>AIs that are not on its list can still get a wrong name now and then, most often an older version from the same company. Real chat apps can differ from these tests, and the first two Kimi chats tried came out as unknown.</p>
-<p>Your lists stay in this browser. The number patterns come from <a href="https://github.com/Ikaleio/dubias" style="color:inherit">Dubias</a> and <a href="https://github.com/xqy2006/ModelTrace" style="color:inherit">ModelTrace</a>, both shared under the MIT licence.</p></section>
+<p>Your lists stay in this browser. The number patterns come from <a href="https://github.com/Ikaleio/dubias" style="color:inherit">Dubias</a>, <a href="https://github.com/xqy2006/ModelTrace" style="color:inherit">ModelTrace</a> and <a href="https://github.com/kiss-kedaya/chanshui" style="color:inherit">Chanshui</a>, all shared under the MIT licence.</p></section>
 <script src="ask.js"></script>
 <script>{
 const $=i=>document.getElementById(i),ids=[1,2,3];let model,shown=[];
