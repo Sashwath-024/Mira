@@ -47,6 +47,102 @@
      0.22394789579158317
     ]
    }
+  },
+  "encoder": {
+   "exact": [
+    0.7709396577604323,
+    0.6732824427480916,
+    0.21967821782178218
+   ],
+   "rejection": {
+    "none class": [
+     0.7204680442810059,
+     0.7606779661016949,
+     0.07765531062124248
+    ],
+    "max probability": [
+     -1.294061541557312,
+     0.9322033898305084,
+     0.6497995991983968
+    ],
+    "top versus none": [
+     -0.9062500596046448,
+     0.808135593220339,
+     0.09418837675350701
+    ]
+   }
+  },
+  "both 0.35": {
+   "exact": [
+    0.763134193935755,
+    0.650381679389313,
+    0.5501237623762376
+   ],
+   "rejection": {
+    "none class": [
+     0.6214545369148254,
+     0.45152542372881355,
+     0.14178356713426854
+    ],
+    "max probability": [
+     -1.156074047088623,
+     0.8637288135593221,
+     0.6958917835671342
+    ],
+    "top versus none": [
+     -1.0776405334472656,
+     0.5240677966101694,
+     0.1628256513026052
+    ]
+   }
+  },
+  "both 0.5": {
+   "exact": [
+    0.7781447012909036,
+    0.6717557251908397,
+    0.5340346534653465
+   ],
+   "rejection": {
+    "none class": [
+     0.6294792890548706,
+     0.5322033898305085,
+     0.12174348697394789
+    ],
+    "max probability": [
+     -1.2191836833953857,
+     0.8976271186440677,
+     0.6908817635270541
+    ],
+    "top versus none": [
+     -1.1323943138122559,
+     0.6013559322033898,
+     0.13927855711422846
+    ]
+   }
+  },
+  "both 0.65": {
+   "exact": [
+    0.784449114380066,
+    0.6824427480916031,
+    0.47586633663366334
+   ],
+   "rejection": {
+    "none class": [
+     0.6553378701210022,
+     0.6142372881355932,
+     0.10370741482965933
+    ],
+    "max probability": [
+     -1.267899990081787,
+     0.9172881355932203,
+     0.6843687374749499
+    ],
+    "top versus none": [
+     -1.050748348236084,
+     0.6833898305084746,
+     0.12124248496993988
+    ]
+   }
   }
  },
  "tests": {
@@ -1578,8 +1674,8 @@
     "kept_correct": 6977,
     "shared": 6148,
     "shared_correct": 4127,
-    "shared_954": 1070,
-    "shared_960": 3393,
+    "shared_954": null,
+    "shared_960": null,
     "by": {
      "gpt-6-astra": [
       43,
@@ -2073,8 +2169,8 @@
     "kept_correct": 844,
     "shared": 1205,
     "shared_correct": 691,
-    "shared_954": 270,
-    "shared_960": 447,
+    "shared_954": null,
+    "shared_960": null,
     "accepted_held": [
      480,
      792
@@ -2444,8 +2540,8 @@
     "kept_correct": 739,
     "shared": 876,
     "shared_correct": 523,
-    "shared_954": 472,
-    "shared_960": 459,
+    "shared_954": null,
+    "shared_960": null,
     "accepted_test": [
      97,
      110
@@ -2549,8 +2645,8 @@
     "kept_correct": 1,
     "shared": 33,
     "shared_correct": 6,
-    "shared_954": 10,
-    "shared_960": 15,
+    "shared_954": null,
+    "shared_960": null,
     "accepted_project": [
      81,
      1440
@@ -2598,8 +2694,8 @@
     "kept_correct": 17,
     "shared": 26,
     "shared_correct": 17,
-    "shared_954": 15,
-    "shared_960": 15,
+    "shared_954": null,
+    "shared_960": null,
     "by": {
      "claude-opus-5-5": [
       16,
@@ -2643,8 +2739,8 @@
     "kept_correct": 1,
     "shared": 5,
     "shared_correct": 1,
-    "shared_954": 0,
-    "shared_960": 0,
+    "shared_954": null,
+    "shared_960": null,
     "by": {
      "claude-sonnet-5-5": [
       1,
@@ -2694,8 +2790,8 @@
     "kept_correct": 0,
     "shared": 10,
     "shared_correct": 0,
-    "shared_954": 0,
-    "shared_960": 3,
+    "shared_954": null,
+    "shared_960": null,
     "by": {
      "gpt-6.1-sol": [
       0,
@@ -2725,8 +2821,8 @@
     "kept_correct": 793,
     "shared": 3067,
     "shared_correct": 219,
-    "shared_954": 16,
-    "shared_960": 37,
+    "shared_954": null,
+    "shared_960": null,
     "accepted_test": [
      736,
      1017
@@ -2802,8 +2898,8 @@
     "kept_correct": 19,
     "shared": 200,
     "shared_correct": 19,
-    "shared_954": 14,
-    "shared_960": 14,
+    "shared_954": null,
+    "shared_960": null,
     "by": {
      "gpt-6-astra": [
       10,
@@ -3071,10 +3167,3048 @@
      ]
     }
    }
+  },
+  "encoder": {
+   "SpeechMap": {
+    "known": 9799,
+    "correct": 7675,
+    "interval": [
+     0.7762,
+     0.7906
+    ],
+    "family": 9347,
+    "kept": 9757,
+    "kept_correct": 7648,
+    "shared": 6148,
+    "shared_correct": 4597,
+    "shared_954": null,
+    "shared_960": null,
+    "by": {
+     "gpt-6-astra": [
+      175,
+      315,
+      [
+       [
+        "gpt-6-astra",
+        175
+       ],
+       [
+        "gpt-6.1-sol",
+        130
+       ]
+      ]
+     ],
+     "gpt-6-luna": [
+      298,
+      316,
+      [
+       [
+        "gpt-6-luna",
+        298
+       ],
+       [
+        "gpt-6.1-terra",
+        9
+       ]
+      ]
+     ],
+     "gpt-6-sol": [
+      264,
+      324,
+      [
+       [
+        "gpt-6-sol",
+        264
+       ],
+       [
+        "gpt-6-luna",
+        25
+       ]
+      ]
+     ],
+     "gpt-6.1-sol": [
+      166,
+      314,
+      [
+       [
+        "gpt-6.1-sol",
+        166
+       ],
+       [
+        "gpt-6-astra",
+        132
+       ]
+      ]
+     ],
+     "gpt-6.1-terra": [
+      251,
+      320,
+      [
+       [
+        "gpt-6.1-terra",
+        251
+       ],
+       [
+        "gpt-6-sol",
+        38
+       ]
+      ]
+     ],
+     "gpt-6.2-astra": [
+      280,
+      312,
+      [
+       [
+        "gpt-6.2-astra",
+        280
+       ],
+       [
+        "gpt-6.2-sol",
+        26
+       ]
+      ]
+     ],
+     "gpt-6.2-sol": [
+      278,
+      314,
+      [
+       [
+        "gpt-6.2-sol",
+        278
+       ],
+       [
+        "gpt-6.2-astra",
+        30
+       ]
+      ]
+     ],
+     "gpt-6.3-astra": [
+      314,
+      314,
+      [
+       [
+        "gpt-6.3-astra",
+        314
+       ]
+      ]
+     ],
+     "claude-sonnet-5": [
+      300,
+      323,
+      [
+       [
+        "claude-sonnet-5",
+        300
+       ],
+       [
+        "claude-fable-5",
+        13
+       ]
+      ]
+     ],
+     "claude-fable-5": [
+      233,
+      312,
+      [
+       [
+        "claude-fable-5",
+        233
+       ],
+       [
+        "kimi-k3",
+        42
+       ]
+      ]
+     ],
+     "claude-opus-5": [
+      240,
+      306,
+      [
+       [
+        "claude-opus-5",
+        240
+       ],
+       [
+        "qwen4-35b-a3b",
+        20
+       ]
+      ]
+     ],
+     "claude-fable-5-1": [
+      203,
+      267,
+      [
+       [
+        "claude-fable-5-1",
+        203
+       ],
+       [
+        "claude-fable-5",
+        12
+       ]
+      ]
+     ],
+     "claude-opus-5-5": [
+      217,
+      283,
+      [
+       [
+        "claude-opus-5-5",
+        217
+       ],
+       [
+        "claude-sonnet-5-5",
+        26
+       ]
+      ]
+     ],
+     "claude-sonnet-5-5": [
+      253,
+      302,
+      [
+       [
+        "claude-sonnet-5-5",
+        253
+       ],
+       [
+        "claude-opus-5-6",
+        18
+       ]
+      ]
+     ],
+     "claude-haiku-5-5": [
+      277,
+      311,
+      [
+       [
+        "claude-haiku-5-5",
+        277
+       ],
+       [
+        "claude-sonnet-5-5",
+        14
+       ]
+      ]
+     ],
+     "claude-fable-5-2": [
+      197,
+      295,
+      [
+       [
+        "claude-fable-5-2",
+        197
+       ],
+       [
+        "claude-opus-5-6",
+        56
+       ]
+      ]
+     ],
+     "claude-opus-5-6": [
+      292,
+      303,
+      [
+       [
+        "claude-opus-5-6",
+        292
+       ],
+       [
+        "claude-sonnet-5-5",
+        4
+       ]
+      ]
+     ],
+     "claude-sonnet-5-6": [
+      283,
+      304,
+      [
+       [
+        "claude-sonnet-5-6",
+        283
+       ],
+       [
+        "claude-opus-5-6",
+        19
+       ]
+      ]
+     ],
+     "gemini-4-argon": [
+      268,
+      304,
+      [
+       [
+        "gemini-4-argon",
+        268
+       ],
+       [
+        "gemini-4-carbon",
+        23
+       ]
+      ]
+     ],
+     "gemini-4-carbon": [
+      184,
+      300,
+      [
+       [
+        "gemini-4-carbon",
+        184
+       ],
+       [
+        "gemini-4-argon",
+        49
+       ]
+      ]
+     ],
+     "gemini-4-hydrogen": [
+      89,
+      307,
+      [
+       [
+        "gemini-helium",
+        113
+       ],
+       [
+        "gemini-4-hydrogen",
+        89
+       ]
+      ]
+     ],
+     "gemini-4-neon": [
+      110,
+      309,
+      [
+       [
+        "gemini-4-neon",
+        110
+       ],
+       [
+        "gemini-helium",
+        89
+       ]
+      ]
+     ],
+     "gemini-helium": [
+      278,
+      306,
+      [
+       [
+        "gemini-helium",
+        278
+       ],
+       [
+        "gemini-4-neon",
+        10
+       ]
+      ]
+     ],
+     "kimi-k3.1-pro": [
+      296,
+      308,
+      [
+       [
+        "kimi-k3.1-pro",
+        296
+       ],
+       [
+        "gpt-6.1-terra",
+        3
+       ]
+      ]
+     ],
+     "kimi-k3": [
+      213,
+      310,
+      [
+       [
+        "kimi-k3",
+        213
+       ],
+       [
+        "claude-fable-5",
+        48
+       ]
+      ]
+     ],
+     "kimi-k2.6": [
+      312,
+      323,
+      [
+       [
+        "kimi-k2.6",
+        312
+       ],
+       [
+        "claude-fable-5",
+        6
+       ]
+      ]
+     ],
+     "qwen4-35b-a3b": [
+      237,
+      301,
+      [
+       [
+        "qwen4-35b-a3b",
+        237
+       ],
+       [
+        "qwen4-max",
+        18
+       ]
+      ]
+     ],
+     "qwen4-max": [
+      208,
+      284,
+      [
+       [
+        "qwen4-max",
+        208
+       ],
+       [
+        "qwen4-35b-a3b",
+        47
+       ]
+      ]
+     ],
+     "qwen3.8-max-0902": [
+      282,
+      291,
+      [
+       [
+        "qwen3.8-max-0902",
+        282
+       ],
+       [
+        "qwen4-35b-a3b",
+        4
+       ]
+      ]
+     ],
+     "deepseek-v4.1-flash": [
+      248,
+      313,
+      [
+       [
+        "deepseek-v4.1-flash",
+        248
+       ],
+       [
+        "qwen4-35b-a3b",
+        19
+       ]
+      ]
+     ],
+     "deepseek-v4.1-flash-1017": [
+      225,
+      304,
+      [
+       [
+        "deepseek-v4.1-flash-1017",
+        225
+       ],
+       [
+        "deepseek-v4.1-flash-1214",
+        73
+       ]
+      ]
+     ],
+     "deepseek-v4.1-flash-1214": [
+      204,
+      304,
+      [
+       [
+        "deepseek-v4.1-flash-1214",
+        204
+       ],
+       [
+        "deepseek-v4.1-flash-1017",
+        92
+       ]
+      ]
+     ]
+    }
+   },
+   "new families": {
+    "known": 0,
+    "correct": 0,
+    "interval": null,
+    "family": 0,
+    "kept": 0,
+    "kept_correct": 0,
+    "shared": 0,
+    "shared_correct": 0,
+    "shared_954": null,
+    "shared_960": null,
+    "accepted_family": [
+     1254,
+     1326
+    ],
+    "by": {}
+   },
+   "new siblings": {
+    "known": 0,
+    "correct": 0,
+    "interval": null,
+    "family": 0,
+    "kept": 0,
+    "kept_correct": 0,
+    "shared": 0,
+    "shared_correct": 0,
+    "shared_954": null,
+    "shared_960": null,
+    "accepted_sibling": [
+     1739,
+     2151
+    ],
+    "by": {}
+   },
+   "bench": {
+    "known": 1492,
+    "correct": 989,
+    "interval": [
+     0.636,
+     0.6905
+    ],
+    "family": 1364,
+    "kept": 1360,
+    "kept_correct": 896,
+    "shared": 1205,
+    "shared_correct": 799,
+    "shared_954": null,
+    "shared_960": null,
+    "accepted_held": [
+     272,
+     792
+    ],
+    "accepted_outside": [
+     350,
+     4511
+    ],
+    "by": {
+     "gpt-6-astra": [
+      47,
+      63,
+      [
+       [
+        "gpt-6-astra",
+        47
+       ],
+       [
+        "gpt-6.1-sol",
+        14
+       ]
+      ]
+     ],
+     "gpt-6-luna": [
+      53,
+      67,
+      [
+       [
+        "gpt-6-luna",
+        53
+       ],
+       [
+        "gpt-6-sol",
+        8
+       ]
+      ]
+     ],
+     "gpt-6-sol": [
+      47,
+      68,
+      [
+       [
+        "gpt-6-sol",
+        47
+       ],
+       [
+        "gpt-6-luna",
+        9
+       ]
+      ]
+     ],
+     "gpt-6.1-sol": [
+      16,
+      64,
+      [
+       [
+        "gpt-6-astra",
+        41
+       ],
+       [
+        "gpt-6.1-sol",
+        16
+       ]
+      ]
+     ],
+     "gpt-6.1-terra": [
+      39,
+      66,
+      [
+       [
+        "gpt-6.1-terra",
+        39
+       ],
+       [
+        "gpt-6-sol",
+        12
+       ]
+      ]
+     ],
+     "gpt-6.2-astra": [
+      33,
+      67,
+      [
+       [
+        "gpt-6.2-astra",
+        33
+       ],
+       [
+        "gpt-6.2-sol",
+        23
+       ]
+      ]
+     ],
+     "gpt-6.2-sol": [
+      45,
+      67,
+      [
+       [
+        "gpt-6.2-sol",
+        45
+       ],
+       [
+        "gpt-6.2-astra",
+        12
+       ]
+      ]
+     ],
+     "gpt-6.3-astra": [
+      54,
+      54,
+      [
+       [
+        "gpt-6.3-astra",
+        54
+       ]
+      ]
+     ],
+     "claude-sonnet-5": [
+      54,
+      58,
+      [
+       [
+        "claude-sonnet-5",
+        54
+       ],
+       [
+        "claude-fable-5",
+        2
+       ]
+      ]
+     ],
+     "claude-fable-5": [
+      14,
+      41,
+      [
+       [
+        "claude-fable-5",
+        14
+       ],
+       [
+        "kimi-k3",
+        13
+       ]
+      ]
+     ],
+     "claude-opus-5": [
+      56,
+      60,
+      [
+       [
+        "claude-opus-5",
+        56
+       ],
+       [
+        "claude-fable-5-1",
+        2
+       ]
+      ]
+     ],
+     "claude-fable-5-1": [
+      41,
+      59,
+      [
+       [
+        "claude-fable-5-1",
+        41
+       ],
+       [
+        "claude-opus-5",
+        9
+       ]
+      ]
+     ],
+     "claude-opus-5-5": [
+      39,
+      49,
+      [
+       [
+        "claude-opus-5-5",
+        39
+       ],
+       [
+        "claude-sonnet-5-5",
+        5
+       ]
+      ]
+     ],
+     "claude-sonnet-5-5": [
+      28,
+      54,
+      [
+       [
+        "claude-sonnet-5-5",
+        28
+       ],
+       [
+        "claude-opus-5-5",
+        15
+       ]
+      ]
+     ],
+     "claude-haiku-5-5": [
+      36,
+      62,
+      [
+       [
+        "claude-haiku-5-5",
+        36
+       ],
+       [
+        "claude-opus-5-5",
+        10
+       ]
+      ]
+     ],
+     "claude-fable-5-2": [
+      28,
+      59,
+      [
+       [
+        "claude-fable-5-2",
+        28
+       ],
+       [
+        "claude-haiku-5-5",
+        16
+       ]
+      ]
+     ],
+     "gemini-4-argon": [
+      48,
+      62,
+      [
+       [
+        "gemini-4-argon",
+        48
+       ],
+       [
+        "gemini-4-carbon",
+        13
+       ]
+      ]
+     ],
+     "gemini-4-carbon": [
+      40,
+      60,
+      [
+       [
+        "gemini-4-carbon",
+        40
+       ],
+       [
+        "gemini-4-argon",
+        12
+       ]
+      ]
+     ],
+     "gemini-4-hydrogen": [
+      43,
+      61,
+      [
+       [
+        "gemini-4-hydrogen",
+        43
+       ],
+       [
+        "gemini-4-neon",
+        14
+       ]
+      ]
+     ],
+     "gemini-4-neon": [
+      38,
+      64,
+      [
+       [
+        "gemini-4-neon",
+        38
+       ],
+       [
+        "gemini-4-hydrogen",
+        16
+       ]
+      ]
+     ],
+     "kimi-k3.1-pro": [
+      27,
+      58,
+      [
+       [
+        "kimi-k3.1-pro",
+        27
+       ],
+       [
+        "gpt-6-astra",
+        6
+       ]
+      ]
+     ],
+     "kimi-k3": [
+      44,
+      64,
+      [
+       [
+        "kimi-k3",
+        44
+       ],
+       [
+        "claude-opus-5",
+        10
+       ]
+      ]
+     ],
+     "kimi-k2.6": [
+      40,
+      50,
+      [
+       [
+        "kimi-k2.6",
+        40
+       ],
+       [
+        "claude-opus-5-5",
+        2
+       ]
+      ]
+     ],
+     "qwen4-max": [
+      25,
+      60,
+      [
+       [
+        "qwen4-max",
+        25
+       ],
+       [
+        "claude-opus-5",
+        25
+       ]
+      ]
+     ],
+     "deepseek-v4.1-flash": [
+      54,
+      55,
+      [
+       [
+        "deepseek-v4.1-flash",
+        54
+       ],
+       [
+        "kimi-k3.1-pro",
+        1
+       ]
+      ]
+     ]
+    }
+   },
+   "team": {
+    "known": 1196,
+    "correct": 306,
+    "interval": [
+     0.2256,
+     0.2851
+    ],
+    "family": 519,
+    "kept": 900,
+    "kept_correct": 276,
+    "shared": 876,
+    "shared_correct": 221,
+    "shared_954": null,
+    "shared_960": null,
+    "accepted_test": [
+     55,
+     110
+    ],
+    "by": {
+     "gpt-6-astra": [
+      15,
+      180,
+      [
+       [
+        "kimi-k3.1-pro",
+        53
+       ],
+       [
+        "deepseek-v4.1-flash",
+        51
+       ]
+      ]
+     ],
+     "gpt-6.2-astra": [
+      119,
+      297,
+      [
+       [
+        "gpt-6.2-astra",
+        119
+       ],
+       [
+        "qwen4-max",
+        54
+       ]
+      ]
+     ],
+     "claude-opus-5-5": [
+      87,
+      190,
+      [
+       [
+        "claude-opus-5-5",
+        87
+       ],
+       [
+        "claude-sonnet-5-5",
+        63
+       ]
+      ]
+     ],
+     "gemini-4-neon": [
+      0,
+      209,
+      [
+       [
+        "kimi-k3",
+        122
+       ],
+       [
+        "gemini-4-hydrogen",
+        40
+       ]
+      ]
+     ],
+     "kimi-k3.1-pro": [
+      68,
+      259,
+      [
+       [
+        "deepseek-v4.1-flash",
+        75
+       ],
+       [
+        "kimi-k3.1-pro",
+        68
+       ]
+      ]
+     ],
+     "qwen4-max": [
+      17,
+      61,
+      [
+       [
+        "kimi-k3",
+        42
+       ],
+       [
+        "qwen4-max",
+        17
+       ]
+      ]
+     ]
+    }
+   },
+   "AgentLogs": {
+    "known": 33,
+    "correct": 3,
+    "interval": [
+     0.0,
+     0.2
+    ],
+    "family": 9,
+    "kept": 26,
+    "kept_correct": 3,
+    "shared": 33,
+    "shared_correct": 3,
+    "shared_954": null,
+    "shared_960": null,
+    "accepted_project": [
+     185,
+     1440
+    ],
+    "by": {
+     "claude-sonnet-5": [
+      3,
+      14,
+      [
+       [
+        "kimi-k3",
+        7
+       ],
+       [
+        "claude-sonnet-5",
+        3
+       ]
+      ]
+     ],
+     "claude-opus-5": [
+      0,
+      19,
+      [
+       [
+        "kimi-k3",
+        13
+       ],
+       [
+        "claude-fable-5-1",
+        5
+       ]
+      ]
+     ]
+    }
+   },
+   "research": {
+    "known": 26,
+    "correct": 6,
+    "interval": [
+     0.0,
+     0.3103
+    ],
+    "family": 24,
+    "kept": 26,
+    "kept_correct": 6,
+    "shared": 26,
+    "shared_correct": 6,
+    "shared_954": null,
+    "shared_960": null,
+    "by": {
+     "claude-opus-5-5": [
+      3,
+      17,
+      [
+       [
+        "claude-haiku-5-5",
+        9
+       ],
+       [
+        "claude-opus-5-5",
+        3
+       ]
+      ]
+     ],
+     "claude-fable-5-2": [
+      3,
+      9,
+      [
+       [
+        "claude-sonnet-5-6",
+        3
+       ],
+       [
+        "claude-fable-5-2",
+        3
+       ]
+      ]
+     ]
+    }
+   },
+   "neon and controls": {
+    "known": 5,
+    "correct": 0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "family": 4,
+    "kept": 3,
+    "kept_correct": 0,
+    "shared": 5,
+    "shared_correct": 0,
+    "shared_954": null,
+    "shared_960": null,
+    "by": {
+     "claude-sonnet-5-5": [
+      0,
+      1,
+      [
+       [
+        "claude-haiku-5-5",
+        1
+       ]
+      ]
+     ],
+     "claude-haiku-5-5": [
+      0,
+      1,
+      [
+       [
+        "claude-sonnet-5-5",
+        1
+       ]
+      ]
+     ],
+     "gemini-4-neon": [
+      0,
+      3,
+      [
+       [
+        "gemini-4-hydrogen",
+        2
+       ],
+       [
+        "kimi-k2.6",
+        1
+       ]
+      ]
+     ]
+    }
+   },
+   "sol": {
+    "known": 10,
+    "correct": 0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "family": 9,
+    "kept": 8,
+    "kept_correct": 0,
+    "shared": 10,
+    "shared_correct": 0,
+    "shared_954": null,
+    "shared_960": null,
+    "by": {
+     "gpt-6.1-sol": [
+      0,
+      10,
+      [
+       [
+        "gpt-6.3-astra",
+        6
+       ],
+       [
+        "gpt-6-sol",
+        2
+       ]
+      ]
+     ]
+    }
+   },
+   "yale": {
+    "known": 4098,
+    "correct": 1034,
+    "interval": [
+     0.2455,
+     0.2587
+    ],
+    "family": 1947,
+    "kept": 1988,
+    "kept_correct": 388,
+    "shared": 3067,
+    "shared_correct": 124,
+    "shared_954": null,
+    "shared_960": null,
+    "accepted_test": [
+     270,
+     1017
+    ],
+    "by": {
+     "gpt-6-astra": [
+      5,
+      1025,
+      [
+       [
+        "deepseek-v4.1-flash",
+        630
+       ],
+       [
+        "gpt-6.3-astra",
+        229
+       ]
+      ]
+     ],
+     "gpt-6-luna": [
+      119,
+      1028,
+      [
+       [
+        "deepseek-v4.1-flash",
+        646
+       ],
+       [
+        "gpt-6.2-sol",
+        137
+       ]
+      ]
+     ],
+     "gpt-6-sol": [
+      0,
+      1014,
+      [
+       [
+        "deepseek-v4.1-flash",
+        646
+       ],
+       [
+        "gpt-6.3-astra",
+        191
+       ]
+      ]
+     ],
+     "deepseek-v4.1-flash": [
+      910,
+      1031,
+      [
+       [
+        "deepseek-v4.1-flash",
+        910
+       ],
+       [
+        "gpt-6.2-sol",
+        43
+       ]
+      ]
+     ]
+    }
+   },
+   "forms": {
+    "known": 200,
+    "correct": 2,
+    "interval": [
+     0.0,
+     0.025
+    ],
+    "family": 7,
+    "kept": 153,
+    "kept_correct": 1,
+    "shared": 200,
+    "shared_correct": 2,
+    "shared_954": null,
+    "shared_960": null,
+    "by": {
+     "gpt-6-astra": [
+      0,
+      10,
+      [
+       [
+        "qwen4-max",
+        9
+       ],
+       [
+        "deepseek-v4.1-flash",
+        1
+       ]
+      ]
+     ],
+     "gpt-6-luna": [
+      0,
+      10,
+      [
+       [
+        "qwen4-max",
+        9
+       ],
+       [
+        "deepseek-v4.1-flash",
+        1
+       ]
+      ]
+     ],
+     "gpt-6-sol": [
+      0,
+      10,
+      [
+       [
+        "qwen4-max",
+        9
+       ],
+       [
+        "deepseek-v4.1-flash",
+        1
+       ]
+      ]
+     ],
+     "gpt-6.1-sol": [
+      0,
+      10,
+      [
+       [
+        "qwen4-max",
+        9
+       ],
+       [
+        "deepseek-v4.1-flash",
+        1
+       ]
+      ]
+     ],
+     "gpt-6.1-terra": [
+      0,
+      10,
+      [
+       [
+        "qwen4-max",
+        7
+       ],
+       [
+        "gpt-6.3-astra",
+        2
+       ]
+      ]
+     ],
+     "gpt-6.2-astra": [
+      0,
+      10,
+      [
+       [
+        "qwen4-max",
+        8
+       ],
+       [
+        "deepseek-v4.1-flash",
+        2
+       ]
+      ]
+     ],
+     "gpt-6.2-sol": [
+      0,
+      10,
+      [
+       [
+        "qwen4-max",
+        9
+       ],
+       [
+        "deepseek-v4.1-flash",
+        1
+       ]
+      ]
+     ],
+     "gpt-6.3-astra": [
+      0,
+      10,
+      [
+       [
+        "qwen4-max",
+        8
+       ],
+       [
+        "deepseek-v4.1-flash",
+        2
+       ]
+      ]
+     ],
+     "claude-sonnet-5": [
+      0,
+      10,
+      [
+       [
+        "qwen4-max",
+        9
+       ],
+       [
+        "claude-fable-5-2",
+        1
+       ]
+      ]
+     ],
+     "claude-fable-5": [
+      0,
+      10,
+      [
+       [
+        "qwen4-max",
+        9
+       ],
+       [
+        "gpt-6.2-sol",
+        1
+       ]
+      ]
+     ],
+     "claude-opus-5": [
+      0,
+      10,
+      [
+       [
+        "qwen4-max",
+        9
+       ],
+       [
+        "deepseek-v4.1-flash",
+        1
+       ]
+      ]
+     ],
+     "claude-fable-5-1": [
+      0,
+      10,
+      [
+       [
+        "qwen4-max",
+        8
+       ],
+       [
+        "deepseek-v4.1-flash",
+        1
+       ]
+      ]
+     ],
+     "claude-opus-5-5": [
+      0,
+      10,
+      [
+       [
+        "qwen4-max",
+        9
+       ],
+       [
+        "claude-fable-5-2",
+        1
+       ]
+      ]
+     ],
+     "claude-sonnet-5-5": [
+      0,
+      10,
+      [
+       [
+        "qwen4-max",
+        9
+       ],
+       [
+        "gpt-6.2-sol",
+        1
+       ]
+      ]
+     ],
+     "claude-haiku-5-5": [
+      0,
+      10,
+      [
+       [
+        "qwen4-max",
+        9
+       ],
+       [
+        "deepseek-v4.1-flash",
+        1
+       ]
+      ]
+     ],
+     "claude-fable-5-2": [
+      2,
+      10,
+      [
+       [
+        "qwen4-max",
+        6
+       ],
+       [
+        "deepseek-v4.1-flash",
+        2
+       ]
+      ]
+     ],
+     "gemini-4-argon": [
+      0,
+      10,
+      [
+       [
+        "qwen4-max",
+        9
+       ],
+       [
+        "gpt-6.2-sol",
+        1
+       ]
+      ]
+     ],
+     "gemini-4-carbon": [
+      0,
+      10,
+      [
+       [
+        "qwen4-max",
+        7
+       ],
+       [
+        "claude-fable-5-2",
+        1
+       ]
+      ]
+     ],
+     "gemini-4-hydrogen": [
+      0,
+      10,
+      [
+       [
+        "qwen4-max",
+        9
+       ],
+       [
+        "claude-fable-5-2",
+        1
+       ]
+      ]
+     ],
+     "gemini-4-neon": [
+      0,
+      10,
+      [
+       [
+        "qwen4-max",
+        8
+       ],
+       [
+        "claude-fable-5-2",
+        1
+       ]
+      ]
+     ]
+    }
+   }
+  },
+  "both 0.5": {
+   "SpeechMap": {
+    "known": 9799,
+    "correct": 7787,
+    "interval": [
+     0.7864,
+     0.8025
+    ],
+    "family": 9424,
+    "kept": 9726,
+    "kept_correct": 7743,
+    "shared": 6148,
+    "shared_correct": 4619,
+    "shared_954": 1070,
+    "shared_960": 3393,
+    "by": {
+     "gpt-6-astra": [
+      89,
+      315,
+      [
+       [
+        "gpt-6.1-sol",
+        214
+       ],
+       [
+        "gpt-6-astra",
+        89
+       ]
+      ]
+     ],
+     "gpt-6-luna": [
+      296,
+      316,
+      [
+       [
+        "gpt-6-luna",
+        296
+       ],
+       [
+        "gpt-6.1-terra",
+        10
+       ]
+      ]
+     ],
+     "gpt-6-sol": [
+      268,
+      324,
+      [
+       [
+        "gpt-6-sol",
+        268
+       ],
+       [
+        "gpt-6.1-terra",
+        23
+       ]
+      ]
+     ],
+     "gpt-6.1-sol": [
+      238,
+      314,
+      [
+       [
+        "gpt-6.1-sol",
+        238
+       ],
+       [
+        "gpt-6-astra",
+        61
+       ]
+      ]
+     ],
+     "gpt-6.1-terra": [
+      267,
+      320,
+      [
+       [
+        "gpt-6.1-terra",
+        267
+       ],
+       [
+        "gpt-6-sol",
+        27
+       ]
+      ]
+     ],
+     "gpt-6.2-astra": [
+      270,
+      312,
+      [
+       [
+        "gpt-6.2-astra",
+        270
+       ],
+       [
+        "gpt-6.2-sol",
+        39
+       ]
+      ]
+     ],
+     "gpt-6.2-sol": [
+      286,
+      314,
+      [
+       [
+        "gpt-6.2-sol",
+        286
+       ],
+       [
+        "gpt-6.2-astra",
+        21
+       ]
+      ]
+     ],
+     "gpt-6.3-astra": [
+      314,
+      314,
+      [
+       [
+        "gpt-6.3-astra",
+        314
+       ]
+      ]
+     ],
+     "claude-sonnet-5": [
+      308,
+      323,
+      [
+       [
+        "claude-sonnet-5",
+        308
+       ],
+       [
+        "claude-fable-5",
+        8
+       ]
+      ]
+     ],
+     "claude-fable-5": [
+      238,
+      312,
+      [
+       [
+        "claude-fable-5",
+        238
+       ],
+       [
+        "kimi-k3",
+        51
+       ]
+      ]
+     ],
+     "claude-opus-5": [
+      252,
+      306,
+      [
+       [
+        "claude-opus-5",
+        252
+       ],
+       [
+        "qwen4-max",
+        19
+       ]
+      ]
+     ],
+     "claude-fable-5-1": [
+      225,
+      267,
+      [
+       [
+        "claude-fable-5-1",
+        225
+       ],
+       [
+        "kimi-k3",
+        13
+       ]
+      ]
+     ],
+     "claude-opus-5-5": [
+      217,
+      283,
+      [
+       [
+        "claude-opus-5-5",
+        217
+       ],
+       [
+        "claude-sonnet-5-5",
+        32
+       ]
+      ]
+     ],
+     "claude-sonnet-5-5": [
+      254,
+      302,
+      [
+       [
+        "claude-sonnet-5-5",
+        254
+       ],
+       [
+        "claude-opus-5-6",
+        15
+       ]
+      ]
+     ],
+     "claude-haiku-5-5": [
+      281,
+      311,
+      [
+       [
+        "claude-haiku-5-5",
+        281
+       ],
+       [
+        "claude-sonnet-5-5",
+        16
+       ]
+      ]
+     ],
+     "claude-fable-5-2": [
+      205,
+      295,
+      [
+       [
+        "claude-fable-5-2",
+        205
+       ],
+       [
+        "claude-opus-5-6",
+        50
+       ]
+      ]
+     ],
+     "claude-opus-5-6": [
+      297,
+      303,
+      [
+       [
+        "claude-opus-5-6",
+        297
+       ],
+       [
+        "claude-sonnet-5-6",
+        4
+       ]
+      ]
+     ],
+     "claude-sonnet-5-6": [
+      287,
+      304,
+      [
+       [
+        "claude-sonnet-5-6",
+        287
+       ],
+       [
+        "claude-opus-5-6",
+        14
+       ]
+      ]
+     ],
+     "gemini-4-argon": [
+      273,
+      304,
+      [
+       [
+        "gemini-4-argon",
+        273
+       ],
+       [
+        "gemini-4-carbon",
+        21
+       ]
+      ]
+     ],
+     "gemini-4-carbon": [
+      204,
+      300,
+      [
+       [
+        "gemini-4-carbon",
+        204
+       ],
+       [
+        "gemini-4-argon",
+        49
+       ]
+      ]
+     ],
+     "gemini-4-hydrogen": [
+      53,
+      307,
+      [
+       [
+        "gemini-helium",
+        151
+       ],
+       [
+        "gemini-4-hydrogen",
+        53
+       ]
+      ]
+     ],
+     "gemini-4-neon": [
+      81,
+      309,
+      [
+       [
+        "gemini-helium",
+        133
+       ],
+       [
+        "gemini-4-neon",
+        81
+       ]
+      ]
+     ],
+     "gemini-helium": [
+      294,
+      306,
+      [
+       [
+        "gemini-helium",
+        294
+       ],
+       [
+        "gemini-4-carbon",
+        5
+       ]
+      ]
+     ],
+     "kimi-k3.1-pro": [
+      303,
+      308,
+      [
+       [
+        "kimi-k3.1-pro",
+        303
+       ],
+       [
+        "gpt-6.1-sol",
+        3
+       ]
+      ]
+     ],
+     "kimi-k3": [
+      253,
+      310,
+      [
+       [
+        "kimi-k3",
+        253
+       ],
+       [
+        "claude-fable-5",
+        35
+       ]
+      ]
+     ],
+     "kimi-k2.6": [
+      320,
+      323,
+      [
+       [
+        "kimi-k2.6",
+        320
+       ],
+       [
+        "gemini-4-argon",
+        1
+       ]
+      ]
+     ],
+     "qwen4-35b-a3b": [
+      254,
+      301,
+      [
+       [
+        "qwen4-35b-a3b",
+        254
+       ],
+       [
+        "qwen4-max",
+        14
+       ]
+      ]
+     ],
+     "qwen4-max": [
+      207,
+      284,
+      [
+       [
+        "qwen4-max",
+        207
+       ],
+       [
+        "qwen4-35b-a3b",
+        40
+       ]
+      ]
+     ],
+     "qwen3.8-max-0902": [
+      282,
+      291,
+      [
+       [
+        "qwen3.8-max-0902",
+        282
+       ],
+       [
+        "qwen4-35b-a3b",
+        3
+       ]
+      ]
+     ],
+     "deepseek-v4.1-flash": [
+      242,
+      313,
+      [
+       [
+        "deepseek-v4.1-flash",
+        242
+       ],
+       [
+        "qwen4-35b-a3b",
+        16
+       ]
+      ]
+     ],
+     "deepseek-v4.1-flash-1017": [
+      222,
+      304,
+      [
+       [
+        "deepseek-v4.1-flash-1017",
+        222
+       ],
+       [
+        "deepseek-v4.1-flash-1214",
+        79
+       ]
+      ]
+     ],
+     "deepseek-v4.1-flash-1214": [
+      207,
+      304,
+      [
+       [
+        "deepseek-v4.1-flash-1214",
+        207
+       ],
+       [
+        "deepseek-v4.1-flash-1017",
+        93
+       ]
+      ]
+     ]
+    }
+   },
+   "new families": {
+    "known": 0,
+    "correct": 0,
+    "interval": null,
+    "family": 0,
+    "kept": 0,
+    "kept_correct": 0,
+    "shared": 0,
+    "shared_correct": 0,
+    "shared_954": null,
+    "shared_960": null,
+    "accepted_family": [
+     1157,
+     1326
+    ],
+    "by": {}
+   },
+   "new siblings": {
+    "known": 0,
+    "correct": 0,
+    "interval": null,
+    "family": 0,
+    "kept": 0,
+    "kept_correct": 0,
+    "shared": 0,
+    "shared_correct": 0,
+    "shared_954": null,
+    "shared_960": null,
+    "accepted_sibling": [
+     1207,
+     2151
+    ],
+    "by": {}
+   },
+   "bench": {
+    "known": 1492,
+    "correct": 969,
+    "interval": [
+     0.6206,
+     0.6764
+    ],
+    "family": 1359,
+    "kept": 1430,
+    "kept_correct": 933,
+    "shared": 1205,
+    "shared_correct": 784,
+    "shared_954": 270,
+    "shared_960": 447,
+    "accepted_held": [
+     387,
+     792
+    ],
+    "accepted_outside": [
+     549,
+     4511
+    ],
+    "by": {
+     "gpt-6-astra": [
+      46,
+      63,
+      [
+       [
+        "gpt-6-astra",
+        46
+       ],
+       [
+        "gpt-6.1-sol",
+        12
+       ]
+      ]
+     ],
+     "gpt-6-luna": [
+      55,
+      67,
+      [
+       [
+        "gpt-6-luna",
+        55
+       ],
+       [
+        "gpt-6-sol",
+        8
+       ]
+      ]
+     ],
+     "gpt-6-sol": [
+      48,
+      68,
+      [
+       [
+        "gpt-6-sol",
+        48
+       ],
+       [
+        "gpt-6-luna",
+        11
+       ]
+      ]
+     ],
+     "gpt-6.1-sol": [
+      12,
+      64,
+      [
+       [
+        "gpt-6-astra",
+        47
+       ],
+       [
+        "gpt-6.1-sol",
+        12
+       ]
+      ]
+     ],
+     "gpt-6.1-terra": [
+      27,
+      66,
+      [
+       [
+        "gpt-6.1-terra",
+        27
+       ],
+       [
+        "gpt-6-luna",
+        17
+       ]
+      ]
+     ],
+     "gpt-6.2-astra": [
+      35,
+      67,
+      [
+       [
+        "gpt-6.2-astra",
+        35
+       ],
+       [
+        "gpt-6.2-sol",
+        24
+       ]
+      ]
+     ],
+     "gpt-6.2-sol": [
+      47,
+      67,
+      [
+       [
+        "gpt-6.2-sol",
+        47
+       ],
+       [
+        "gpt-6.2-astra",
+        13
+       ]
+      ]
+     ],
+     "gpt-6.3-astra": [
+      54,
+      54,
+      [
+       [
+        "gpt-6.3-astra",
+        54
+       ]
+      ]
+     ],
+     "claude-sonnet-5": [
+      55,
+      58,
+      [
+       [
+        "claude-sonnet-5",
+        55
+       ],
+       [
+        "claude-fable-5-1",
+        2
+       ]
+      ]
+     ],
+     "claude-fable-5": [
+      6,
+      41,
+      [
+       [
+        "kimi-k3",
+        18
+       ],
+       [
+        "claude-fable-5-1",
+        7
+       ]
+      ]
+     ],
+     "claude-opus-5": [
+      54,
+      60,
+      [
+       [
+        "claude-opus-5",
+        54
+       ],
+       [
+        "qwen4-max",
+        3
+       ]
+      ]
+     ],
+     "claude-fable-5-1": [
+      41,
+      59,
+      [
+       [
+        "claude-fable-5-1",
+        41
+       ],
+       [
+        "claude-opus-5",
+        8
+       ]
+      ]
+     ],
+     "claude-opus-5-5": [
+      37,
+      49,
+      [
+       [
+        "claude-opus-5-5",
+        37
+       ],
+       [
+        "claude-sonnet-5-5",
+        8
+       ]
+      ]
+     ],
+     "claude-sonnet-5-5": [
+      32,
+      54,
+      [
+       [
+        "claude-sonnet-5-5",
+        32
+       ],
+       [
+        "claude-opus-5-5",
+        19
+       ]
+      ]
+     ],
+     "claude-haiku-5-5": [
+      41,
+      62,
+      [
+       [
+        "claude-haiku-5-5",
+        41
+       ],
+       [
+        "claude-opus-5-5",
+        15
+       ]
+      ]
+     ],
+     "claude-fable-5-2": [
+      28,
+      59,
+      [
+       [
+        "claude-fable-5-2",
+        28
+       ],
+       [
+        "claude-opus-5-5",
+        16
+       ]
+      ]
+     ],
+     "gemini-4-argon": [
+      49,
+      62,
+      [
+       [
+        "gemini-4-argon",
+        49
+       ],
+       [
+        "gemini-4-carbon",
+        13
+       ]
+      ]
+     ],
+     "gemini-4-carbon": [
+      47,
+      60,
+      [
+       [
+        "gemini-4-carbon",
+        47
+       ],
+       [
+        "gemini-4-argon",
+        10
+       ]
+      ]
+     ],
+     "gemini-4-hydrogen": [
+      42,
+      61,
+      [
+       [
+        "gemini-4-hydrogen",
+        42
+       ],
+       [
+        "gemini-4-neon",
+        9
+       ]
+      ]
+     ],
+     "gemini-4-neon": [
+      28,
+      64,
+      [
+       [
+        "gemini-4-neon",
+        28
+       ],
+       [
+        "gemini-4-hydrogen",
+        17
+       ]
+      ]
+     ],
+     "kimi-k3.1-pro": [
+      27,
+      58,
+      [
+       [
+        "kimi-k3.1-pro",
+        27
+       ],
+       [
+        "gpt-6-astra",
+        10
+       ]
+      ]
+     ],
+     "kimi-k3": [
+      38,
+      64,
+      [
+       [
+        "kimi-k3",
+        38
+       ],
+       [
+        "claude-opus-5",
+        10
+       ]
+      ]
+     ],
+     "kimi-k2.6": [
+      42,
+      50,
+      [
+       [
+        "kimi-k2.6",
+        42
+       ],
+       [
+        "gemini-4-argon",
+        1
+       ]
+      ]
+     ],
+     "qwen4-max": [
+      23,
+      60,
+      [
+       [
+        "claude-opus-5",
+        27
+       ],
+       [
+        "qwen4-max",
+        23
+       ]
+      ]
+     ],
+     "deepseek-v4.1-flash": [
+      55,
+      55,
+      [
+       [
+        "deepseek-v4.1-flash",
+        55
+       ]
+      ]
+     ]
+    }
+   },
+   "team": {
+    "known": 1196,
+    "correct": 740,
+    "interval": [
+     0.583,
+     0.6542
+    ],
+    "family": 768,
+    "kept": 1075,
+    "kept_correct": 690,
+    "shared": 876,
+    "shared_correct": 481,
+    "shared_954": 472,
+    "shared_960": 459,
+    "accepted_test": [
+     84,
+     110
+    ],
+    "by": {
+     "gpt-6-astra": [
+      54,
+      180,
+      [
+       [
+        "kimi-k3.1-pro",
+        83
+       ],
+       [
+        "gpt-6-astra",
+        54
+       ]
+      ]
+     ],
+     "gpt-6.2-astra": [
+      157,
+      297,
+      [
+       [
+        "gpt-6.2-astra",
+        157
+       ],
+       [
+        "qwen4-max",
+        73
+       ]
+      ]
+     ],
+     "claude-opus-5-5": [
+      188,
+      190,
+      [
+       [
+        "claude-opus-5-5",
+        188
+       ],
+       [
+        "claude-sonnet-5-5",
+        1
+       ]
+      ]
+     ],
+     "gemini-4-neon": [
+      82,
+      209,
+      [
+       [
+        "gemini-4-neon",
+        82
+       ],
+       [
+        "claude-fable-5",
+        80
+       ]
+      ]
+     ],
+     "kimi-k3.1-pro": [
+      206,
+      259,
+      [
+       [
+        "kimi-k3.1-pro",
+        206
+       ],
+       [
+        "gpt-6.2-astra",
+        14
+       ]
+      ]
+     ],
+     "qwen4-max": [
+      53,
+      61,
+      [
+       [
+        "qwen4-max",
+        53
+       ],
+       [
+        "claude-fable-5",
+        6
+       ]
+      ]
+     ]
+    }
+   },
+   "AgentLogs": {
+    "known": 33,
+    "correct": 5,
+    "interval": [
+     0.0294,
+     0.3
+    ],
+    "family": 27,
+    "kept": 11,
+    "kept_correct": 2,
+    "shared": 33,
+    "shared_correct": 5,
+    "shared_954": 10,
+    "shared_960": 15,
+    "accepted_project": [
+     45,
+     1440
+    ],
+    "by": {
+     "claude-sonnet-5": [
+      5,
+      14,
+      [
+       [
+        "claude-fable-5",
+        6
+       ],
+       [
+        "claude-sonnet-5",
+        5
+       ]
+      ]
+     ],
+     "claude-opus-5": [
+      0,
+      19,
+      [
+       [
+        "claude-fable-5",
+        11
+       ],
+       [
+        "claude-fable-5-1",
+        3
+       ]
+      ]
+     ]
+    }
+   },
+   "research": {
+    "known": 26,
+    "correct": 18,
+    "interval": [
+     0.2759,
+     1.0
+    ],
+    "family": 26,
+    "kept": 26,
+    "kept_correct": 18,
+    "shared": 26,
+    "shared_correct": 18,
+    "shared_954": 15,
+    "shared_960": 15,
+    "by": {
+     "claude-opus-5-5": [
+      16,
+      17,
+      [
+       [
+        "claude-opus-5-5",
+        16
+       ],
+       [
+        "claude-sonnet-5-5",
+        1
+       ]
+      ]
+     ],
+     "claude-fable-5-2": [
+      2,
+      9,
+      [
+       [
+        "claude-opus-5-5",
+        5
+       ],
+       [
+        "claude-sonnet-5-5",
+        2
+       ]
+      ]
+     ]
+    }
+   },
+   "neon and controls": {
+    "known": 5,
+    "correct": 1,
+    "interval": [
+     0.0,
+     1.0
+    ],
+    "family": 5,
+    "kept": 2,
+    "kept_correct": 1,
+    "shared": 5,
+    "shared_correct": 1,
+    "shared_954": 0,
+    "shared_960": 0,
+    "by": {
+     "claude-sonnet-5-5": [
+      1,
+      1,
+      [
+       [
+        "claude-sonnet-5-5",
+        1
+       ]
+      ]
+     ],
+     "claude-haiku-5-5": [
+      0,
+      1,
+      [
+       [
+        "claude-sonnet-5-5",
+        1
+       ]
+      ]
+     ],
+     "gemini-4-neon": [
+      0,
+      3,
+      [
+       [
+        "gemini-4-carbon",
+        2
+       ],
+       [
+        "gemini-4-hydrogen",
+        1
+       ]
+      ]
+     ]
+    }
+   },
+   "sol": {
+    "known": 10,
+    "correct": 0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "family": 3,
+    "kept": 3,
+    "kept_correct": 0,
+    "shared": 10,
+    "shared_correct": 0,
+    "shared_954": 0,
+    "shared_960": 3,
+    "by": {
+     "gpt-6.1-sol": [
+      0,
+      10,
+      [
+       [
+        "kimi-k3.1-pro",
+        7
+       ],
+       [
+        "gpt-6.3-astra",
+        1
+       ]
+      ]
+     ]
+    }
+   },
+   "yale": {
+    "known": 4098,
+    "correct": 1103,
+    "interval": [
+     0.2621,
+     0.2768
+    ],
+    "family": 1616,
+    "kept": 3147,
+    "kept_correct": 813,
+    "shared": 3067,
+    "shared_correct": 191,
+    "shared_954": 16,
+    "shared_960": 37,
+    "accepted_test": [
+     501,
+     1017
+    ],
+    "by": {
+     "gpt-6-astra": [
+      34,
+      1025,
+      [
+       [
+        "deepseek-v4.1-flash",
+        739
+       ],
+       [
+        "gpt-6.3-astra",
+        109
+       ]
+      ]
+     ],
+     "gpt-6-luna": [
+      157,
+      1028,
+      [
+       [
+        "deepseek-v4.1-flash",
+        683
+       ],
+       [
+        "gpt-6-luna",
+        157
+       ]
+      ]
+     ],
+     "gpt-6-sol": [
+      0,
+      1014,
+      [
+       [
+        "deepseek-v4.1-flash",
+        726
+       ],
+       [
+        "gpt-6-luna",
+        85
+       ]
+      ]
+     ],
+     "deepseek-v4.1-flash": [
+      912,
+      1031,
+      [
+       [
+        "deepseek-v4.1-flash",
+        912
+       ],
+       [
+        "gpt-6-luna",
+        41
+       ]
+      ]
+     ]
+    }
+   },
+   "forms": {
+    "known": 200,
+    "correct": 26,
+    "interval": [
+     0.095,
+     0.16
+    ],
+    "family": 110,
+    "kept": 200,
+    "kept_correct": 26,
+    "shared": 200,
+    "shared_correct": 26,
+    "shared_954": 14,
+    "shared_960": 14,
+    "by": {
+     "gpt-6-astra": [
+      1,
+      10,
+      [
+       [
+        "claude-opus-5-5",
+        4
+       ],
+       [
+        "gpt-6.3-astra",
+        3
+       ]
+      ]
+     ],
+     "gpt-6-luna": [
+      0,
+      10,
+      [
+       [
+        "gpt-6.3-astra",
+        8
+       ],
+       [
+        "claude-opus-5-5",
+        2
+       ]
+      ]
+     ],
+     "gpt-6-sol": [
+      0,
+      10,
+      [
+       [
+        "claude-opus-5-5",
+        10
+       ]
+      ]
+     ],
+     "gpt-6.1-sol": [
+      0,
+      10,
+      [
+       [
+        "gpt-6.3-astra",
+        5
+       ],
+       [
+        "claude-opus-5-5",
+        3
+       ]
+      ]
+     ],
+     "gpt-6.1-terra": [
+      0,
+      10,
+      [
+       [
+        "gpt-6.3-astra",
+        6
+       ],
+       [
+        "claude-opus-5-5",
+        4
+       ]
+      ]
+     ],
+     "gpt-6.2-astra": [
+      0,
+      10,
+      [
+       [
+        "claude-opus-5-5",
+        5
+       ],
+       [
+        "gpt-6.3-astra",
+        2
+       ]
+      ]
+     ],
+     "gpt-6.2-sol": [
+      0,
+      10,
+      [
+       [
+        "claude-opus-5-5",
+        6
+       ],
+       [
+        "gemini-4-argon",
+        2
+       ]
+      ]
+     ],
+     "gpt-6.3-astra": [
+      8,
+      10,
+      [
+       [
+        "gpt-6.3-astra",
+        8
+       ],
+       [
+        "claude-opus-5-5",
+        1
+       ]
+      ]
+     ],
+     "claude-sonnet-5": [
+      0,
+      10,
+      [
+       [
+        "gemini-4-argon",
+        6
+       ],
+       [
+        "claude-fable-5-1",
+        3
+       ]
+      ]
+     ],
+     "claude-fable-5": [
+      0,
+      10,
+      [
+       [
+        "claude-fable-5-1",
+        4
+       ],
+       [
+        "gpt-6.3-astra",
+        3
+       ]
+      ]
+     ],
+     "claude-opus-5": [
+      0,
+      10,
+      [
+       [
+        "claude-fable-5-1",
+        8
+       ],
+       [
+        "claude-sonnet-5",
+        1
+       ]
+      ]
+     ],
+     "claude-fable-5-1": [
+      9,
+      10,
+      [
+       [
+        "claude-fable-5-1",
+        9
+       ],
+       [
+        "gpt-6.3-astra",
+        1
+       ]
+      ]
+     ],
+     "claude-opus-5-5": [
+      4,
+      10,
+      [
+       [
+        "claude-opus-5-5",
+        4
+       ],
+       [
+        "claude-fable-5-1",
+        3
+       ]
+      ]
+     ],
+     "claude-sonnet-5-5": [
+      0,
+      10,
+      [
+       [
+        "claude-opus-5-5",
+        6
+       ],
+       [
+        "claude-fable-5-1",
+        2
+       ]
+      ]
+     ],
+     "claude-haiku-5-5": [
+      0,
+      10,
+      [
+       [
+        "claude-fable-5-1",
+        6
+       ],
+       [
+        "claude-opus-5-5",
+        2
+       ]
+      ]
+     ],
+     "claude-fable-5-2": [
+      0,
+      10,
+      [
+       [
+        "claude-fable-5-1",
+        7
+       ],
+       [
+        "claude-opus-5-5",
+        2
+       ]
+      ]
+     ],
+     "gemini-4-argon": [
+      4,
+      10,
+      [
+       [
+        "claude-opus-5-5",
+        4
+       ],
+       [
+        "gemini-4-argon",
+        4
+       ]
+      ]
+     ],
+     "gemini-4-carbon": [
+      0,
+      10,
+      [
+       [
+        "claude-opus-5-5",
+        4
+       ],
+       [
+        "gemini-4-argon",
+        3
+       ]
+      ]
+     ],
+     "gemini-4-hydrogen": [
+      0,
+      10,
+      [
+       [
+        "claude-opus-5-5",
+        4
+       ],
+       [
+        "gemini-4-argon",
+        3
+       ]
+      ]
+     ],
+     "gemini-4-neon": [
+      0,
+      10,
+      [
+       [
+        "gemini-4-argon",
+        4
+       ],
+       [
+        "claude-opus-5-5",
+        2
+       ]
+      ]
+     ]
+    }
+   }
   }
  },
  "chosen": [
-  "hash",
+  "both 0.5",
   "none class"
  ]
 }
