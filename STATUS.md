@@ -1,5 +1,7 @@
 # MIRA status • 22 December 2026
 
+[Agent handoff](HANDOFF.md) · [Latest training and rejection results](reports/training960.md). Studies 959–961 trained on 13,000 controlled replies across 20 versions and 3,900 older controls. The primary combination scored 2,216/4,000 on new SpeechMap prompts and 14/200 on the earlier all-version forms. The last veto rejected only 11/800 new outsiders. No app change.
+
 [Fresh reply tests](reports/transfer958.md) completed AgentLogs and added 74 target replies across eight versions plus 1,440 older controls. Improved Claude identification and rejection on AgentLogs did not transfer consistently. No exact hits on the new GPT or Gemini samples. [Earlier all-version forms](reports/conditional954.md) remain at 14/200. Keep installed choices unchanged.
 
 ## Expanded single-reply mode
