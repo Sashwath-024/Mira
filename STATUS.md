@@ -1,5 +1,7 @@
 # MIRA status • 23 December 2026
 
+[Balanced agent benchmarks](reports/study966.md). Study 966 reached 33/60 exact and 58/60 family on a publisher scored once, against 26/60 for 965. AgentLogs rose to 18/33, above 954 and 960. The filter got worse, with 727/1,440 older models accepted there. No app change. Next: a new filter, then coding replies for GPT-6.3 Astra, Kimi K3 and Fable 5.1.
+
 [Coding replies from many publishers](reports/study965.md). Study 965 added 3,627 open coding replies. Team coding rose to 894/1,196 and older coding models on AgentLogs are wrongly named 104 instead of 845 times in 1,440. Final publishers scored 81/141, against 79 for 954 and 77 for always answering Opus 5.5. SpeechMap fell to 7,361/9,799 and AgentLogs stays at 3/33. No app change. Next need: balanced GPT, Kimi, Qwen and DeepSeek coding replies.
 
 [32-model study](reports/study964.md). Studies 962–964 cover GPT-6 Astra onward, Claude Opus 5 onward, Gemini 4 Argon onward and three releases each from Kimi, Qwen and DeepSeek. New questions from trained publishers: 7,787/9,799 and 969/1,492 exact. A new rejection rule cut false names on eight unseen releases from 1,160 to 239 of 2,409. It fails on unfamiliar coding and physics replies. No app change. Next need: licensed real-work replies from more publishers.

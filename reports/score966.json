@@ -725,6 +725,79 @@
      98,
      637
     ]
+   },
+   "pareto": {
+    "known": 60,
+    "correct": 26,
+    "family": 52,
+    "kept": 59,
+    "kept_correct": 26,
+    "constant": 9,
+    "owners": 9,
+    "owner_mean": 0.327041477041477,
+    "interval": [
+     0.194,
+     0.442
+    ],
+    "by": {
+     "gpt-6-astra": [
+      4,
+      7
+     ],
+     "gpt-6.1-sol": [
+      1,
+      3
+     ],
+     "gpt-6.2-astra": [
+      0,
+      4
+     ],
+     "gpt-6.2-sol": [
+      2,
+      3
+     ],
+     "claude-fable-5": [
+      5,
+      9
+     ],
+     "claude-opus-5": [
+      0,
+      8
+     ],
+     "claude-fable-5-1": [
+      0,
+      6
+     ],
+     "claude-opus-5-5": [
+      6,
+      8
+     ],
+     "claude-sonnet-5-5": [
+      1,
+      3
+     ],
+     "claude-fable-5-2": [
+      3,
+      3
+     ],
+     "gemini-4-neon": [
+      4,
+      4
+     ],
+     "kimi-k3": [
+      0,
+      2
+     ]
+    },
+    "accepted held": [
+     11,
+     11
+    ],
+    "accepted outside": [
+     3,
+     10
+    ],
+    "balanced": 0.4341931216931217
    }
   },
   "chosen": {
@@ -1367,7 +1440,92 @@
      418,
      637
     ]
+   },
+   "pareto": {
+    "known": 60,
+    "correct": 33,
+    "family": 58,
+    "kept": 60,
+    "kept_correct": 33,
+    "constant": 9,
+    "owners": 9,
+    "owner_mean": 0.5332889332889332,
+    "interval": [
+     0.373,
+     0.703
+    ],
+    "by": {
+     "gpt-6-astra": [
+      6,
+      7
+     ],
+     "gpt-6.1-sol": [
+      1,
+      3
+     ],
+     "gpt-6.2-astra": [
+      1,
+      4
+     ],
+     "gpt-6.2-sol": [
+      3,
+      3
+     ],
+     "claude-fable-5": [
+      7,
+      9
+     ],
+     "claude-opus-5": [
+      4,
+      8
+     ],
+     "claude-fable-5-1": [
+      0,
+      6
+     ],
+     "claude-opus-5-5": [
+      4,
+      8
+     ],
+     "claude-sonnet-5-5": [
+      1,
+      3
+     ],
+     "claude-fable-5-2": [
+      3,
+      3
+     ],
+     "gemini-4-neon": [
+      3,
+      4
+     ],
+     "kimi-k3": [
+      0,
+      2
+     ]
+    },
+    "accepted held": [
+     11,
+     11
+    ],
+    "accepted outside": [
+     2,
+     10
+    ],
+    "balanced": 0.5251322751322751
    }
+  }
+ },
+ "older": {
+  "954": {
+   "correct": 22,
+   "shared": 58,
+   "balanced": 0.2555916305916306
+  },
+  "960": {
+   "correct": 26,
+   "shared": 58,
+   "balanced": 0.34054834054834054
   }
  }
 }
