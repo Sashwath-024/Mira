@@ -1,0 +1,1910 @@
+{
+ "version": "991 mix 0.8",
+ "company": "991 network + 991 encoder",
+ "version_scores": {
+  "970 mix 0.65": {
+   "speech cal": 0.7235064545181628,
+   "bench cal": 0.6793893129770993,
+   "team cal": 0.6967821782178217,
+   "trace cal": 0.7970910138248848,
+   "lhtb cal": 0.25190142037617874,
+   "nebcal": 0.9367838079852319,
+   "tau": 0.09680418930161994,
+   "claw": 0.21153846153846156,
+   "prv cal": 0.12218743196879527,
+   "mix cal": 0.08387289077788006
+  },
+  "991 mix 0.35": {
+   "speech cal": 0.7093965776043231,
+   "bench cal": 0.6335877862595419,
+   "team cal": 0.6311881188118812,
+   "trace cal": 0.7293706797235022,
+   "lhtb cal": 0.30447555189767866,
+   "nebcal": 0.9019946569289757,
+   "tau": 0.15122595800910293,
+   "claw": 0.3269230769230769,
+   "prv cal": 0.5286551590698247,
+   "mix cal": 0.44461200637438925
+  },
+  "991 mix 0.5": {
+   "speech cal": 0.7208045631942359,
+   "bench cal": 0.6473282442748092,
+   "team cal": 0.6782178217821783,
+   "trace cal": 0.7570204493087558,
+   "lhtb cal": 0.30436420536671166,
+   "nebcal": 0.9117651160364624,
+   "tau": 0.1452062839524299,
+   "claw": 0.3333333333333333,
+   "prv cal": 0.5504200808863196,
+   "mix cal": 0.4771335897237351
+  },
+  "991 mix 0.65": {
+   "speech cal": 0.7250075052536775,
+   "bench cal": 0.6687022900763359,
+   "team cal": 0.7054455445544554,
+   "trace cal": 0.765084965437788,
+   "lhtb cal": 0.3021966702059791,
+   "nebcal": 0.928108817839068,
+   "tau": 0.12159252190084667,
+   "claw": 0.3525641025641026,
+   "prv cal": 0.5609007661665227,
+   "mix cal": 0.474650904679555
+  },
+  "991 mix 0.8": {
+   "speech cal": 0.7232062443710597,
+   "bench cal": 0.6793893129770993,
+   "team cal": 0.7271039603960396,
+   "trace cal": 0.7411434331797235,
+   "lhtb cal": 0.31258704165972334,
+   "nebcal": 0.9311284856312202,
+   "tau": 0.093990114031224,
+   "claw": 0.3525641025641026,
+   "prv cal": 0.5754009093064386,
+   "mix cal": 0.4979451867529713
+  }
+ },
+ "company_scores": {
+  "970 network": {
+   "score": 0.4047244843933311,
+   "coding": 0.4510028574816839,
+   "everyday": 0.35844611130497833,
+   "check": 0.811403623818326,
+   "by_source": {
+    "lhtb cal": {
+     "GPT": 0.5650224215246636,
+     "Claude": 0.37514518002322883,
+     "Gemini": 0.22007722007722008,
+     "Kimi": 0.27040816326530615,
+     "Qwen": 0.2673992673992674,
+     "DeepSeek": 0.19873817034700317
+    },
+    "tau": {
+     "GPT": 0.7014652014652014,
+     "Claude": 0.7481481481481481,
+     "Gemini": 0.4798387096774194,
+     "Kimi": 0.10071942446043165
+    },
+    "claw": {
+     "GPT": 0.4406779661016949,
+     "Claude": 0.5424836601307189,
+     "Kimi": 0.16037735849056603,
+     "Qwen": 0.017094017094017096
+    },
+    "android": {
+     "GPT": 0.7857142857142857,
+     "Claude": 0.975,
+     "Kimi": 1.0,
+     "Qwen": 0.0
+    },
+    "prv cal": {
+     "GPT": 0.3686746987951807,
+     "Claude": 0.4145367412140575,
+     "Gemini": 0.6795580110497238,
+     "Kimi": 0.30677290836653387,
+     "Qwen": 0.027888446215139442
+    },
+    "mix cal": {
+     "GPT": 0.48976109215017066,
+     "Claude": 0.4103585657370518,
+     "Gemini": 0.6646884272997032,
+     "Kimi": 0.2222222222222222,
+     "Qwen": 0.0
+    },
+    "speech cal": {
+     "GPT": 0.9568261376896149,
+     "Claude": 0.7835455435847208,
+     "Gemini": 0.9830508474576272,
+     "Kimi": 0.7395498392282959,
+     "Qwen": 0.7755102040816326,
+     "DeepSeek": 0.8485804416403786
+    },
+    "bench cal": {
+     "GPT": 0.808454425363276,
+     "Claude": 0.8722109533468559,
+     "Gemini": 0.8982188295165394,
+     "Kimi": 0.6050420168067226,
+     "Qwen": 0.7901785714285714,
+     "DeepSeek": 0.6756756756756757
+    }
+   }
+  },
+  "991 network": {
+   "score": 0.5282549014232829,
+   "coding": 0.4445960312061288,
+   "everyday": 0.611913771640437,
+   "check": 0.7986550451505032,
+   "by_source": {
+    "lhtb cal": {
+     "GPT": 0.6221973094170403,
+     "Claude": 0.33914053426248547,
+     "Gemini": 0.20463320463320464,
+     "Kimi": 0.2653061224489796,
+     "Qwen": 0.2673992673992674,
+     "DeepSeek": 0.2334384858044164
+    },
+    "tau": {
+     "GPT": 0.6703296703296703,
+     "Claude": 0.653968253968254,
+     "Gemini": 0.5403225806451613,
+     "Kimi": 0.07194244604316546
+    },
+    "claw": {
+     "GPT": 0.3898305084745763,
+     "Claude": 0.5490196078431373,
+     "Kimi": 0.16037735849056603,
+     "Qwen": 0.008547008547008548
+    },
+    "android": {
+     "GPT": 0.8061224489795918,
+     "Claude": 0.975,
+     "Kimi": 1.0,
+     "Qwen": 0.0
+    },
+    "prv cal": {
+     "GPT": 0.41606425702811245,
+     "Claude": 0.7308306709265175,
+     "Gemini": 0.8775322283609577,
+     "Kimi": 0.32669322709163345,
+     "Qwen": 0.7569721115537849
+    },
+    "mix cal": {
+     "GPT": 0.5017064846416383,
+     "Claude": 0.6573705179282868,
+     "Gemini": 0.9020771513353115,
+     "Kimi": 0.18518518518518517,
+     "Qwen": 0.7647058823529411
+    },
+    "speech cal": {
+     "GPT": 0.9649941656942824,
+     "Claude": 0.7835455435847208,
+     "Gemini": 0.9868173258003766,
+     "Kimi": 0.6559485530546624,
+     "Qwen": 0.7721088435374149,
+     "DeepSeek": 0.8264984227129337
+    },
+    "bench cal": {
+     "GPT": 0.8295904887714664,
+     "Claude": 0.8742393509127789,
+     "Gemini": 0.8625954198473282,
+     "Kimi": 0.5546218487394958,
+     "Qwen": 0.8080357142857143,
+     "DeepSeek": 0.6648648648648648
+    }
+   }
+  },
+  "991 encoder": {
+   "score": 0.48231721821788287,
+   "coding": 0.3796455312359731,
+   "everyday": 0.5849889051997926,
+   "check": 0.7819851224928531,
+   "by_source": {
+    "lhtb cal": {
+     "GPT": 0.5952914798206278,
+     "Claude": 0.2775842044134727,
+     "Gemini": 0.15057915057915058,
+     "Kimi": 0.35459183673469385,
+     "Qwen": 0.09523809523809523,
+     "DeepSeek": 0.2082018927444795
+    },
+    "tau": {
+     "GPT": 0.17765567765567766,
+     "Claude": 0.4677248677248677,
+     "Gemini": 0.7258064516129032,
+     "Kimi": 0.4316546762589928
+    },
+    "claw": {
+     "GPT": 0.0847457627118644,
+     "Claude": 0.10457516339869281,
+     "Kimi": 0.49056603773584906,
+     "Qwen": 0.017094017094017096
+    },
+    "android": {
+     "GPT": 0.8979591836734694,
+     "Claude": 1.0,
+     "Kimi": 0.5555555555555556,
+     "Qwen": 0.0
+    },
+    "prv cal": {
+     "GPT": 0.39839357429718875,
+     "Claude": 0.8945686900958466,
+     "Gemini": 0.7882136279926335,
+     "Kimi": 0.04780876494023904,
+     "Qwen": 0.8844621513944223
+    },
+    "mix cal": {
+     "GPT": 0.4249146757679181,
+     "Claude": 0.7808764940239044,
+     "Gemini": 0.8071216617210683,
+     "Kimi": 0.0,
+     "Qwen": 0.8235294117647058
+    },
+    "speech cal": {
+     "GPT": 0.9964994165694282,
+     "Claude": 0.9324191968658179,
+     "Gemini": 0.9981167608286252,
+     "Kimi": 0.6141479099678456,
+     "Qwen": 0.8843537414965986,
+     "DeepSeek": 0.8675078864353313
+    },
+    "bench cal": {
+     "GPT": 0.9379128137384413,
+     "Claude": 0.9411764705882353,
+     "Gemini": 0.9618320610687023,
+     "Kimi": 0.2857142857142857,
+     "Qwen": 0.5803571428571429,
+     "DeepSeek": 0.3837837837837838
+    }
+   }
+  },
+  "991 versions": {
+   "score": 0.43538938024976226,
+   "coding": 0.38579379310921735,
+   "everyday": 0.48498496739030716,
+   "check": 0.7590344543144478,
+   "by_source": {
+    "lhtb cal": {
+     "GPT": 0.27802690582959644,
+     "Claude": 0.3008130081300813,
+     "Gemini": 0.07335907335907337,
+     "Kimi": 0.46938775510204084,
+     "Qwen": 0.014652014652014652,
+     "DeepSeek": 0.34069400630914826
+    },
+    "tau": {
+     "GPT": 0.11904761904761904,
+     "Claude": 0.2984126984126984,
+     "Gemini": 0.6532258064516129,
+     "Kimi": 0.5611510791366906
+    },
+    "claw": {
+     "GPT": 0.1016949152542373,
+     "Claude": 0.0784313725490196,
+     "Kimi": 0.5660377358490566,
+     "Qwen": 0.008547008547008548
+    },
+    "android": {
+     "GPT": 0.826530612244898,
+     "Claude": 0.975,
+     "Kimi": 1.0,
+     "Qwen": 0.0
+    },
+    "prv cal": {
+     "GPT": 0.3301204819277108,
+     "Claude": 0.944888178913738,
+     "Gemini": 0.18047882136279927,
+     "Kimi": 0.07171314741035857,
+     "Qwen": 0.8645418326693227
+    },
+    "mix cal": {
+     "GPT": 0.45051194539249145,
+     "Claude": 0.8784860557768924,
+     "Gemini": 0.18793273986152326,
+     "Kimi": 0.0,
+     "Qwen": 0.9411764705882353
+    },
+    "speech cal": {
+     "GPT": 0.9953325554259043,
+     "Claude": 0.9441723800195886,
+     "Gemini": 1.0,
+     "Kimi": 0.7556270096463023,
+     "Qwen": 0.9387755102040817,
+     "DeepSeek": 0.9116719242902208
+    },
+    "bench cal": {
+     "GPT": 0.42668428005284015,
+     "Claude": 0.7809330628803245,
+     "Gemini": 0.8575063613231552,
+     "Kimi": 0.6470588235294118,
+     "Qwen": 0.47767857142857145,
+     "DeepSeek": 0.372972972972973
+    }
+   }
+  },
+  "970 network + 991 network": {
+   "score": 0.49923532974233853,
+   "coding": 0.45113094611397114,
+   "everyday": 0.5473397133707059,
+   "check": 0.8077956772126444,
+   "by_source": {
+    "lhtb cal": {
+     "GPT": 0.6165919282511211,
+     "Claude": 0.3716608594657375,
+     "Gemini": 0.21621621621621623,
+     "Kimi": 0.2729591836734694,
+     "Qwen": 0.2673992673992674,
+     "DeepSeek": 0.21451104100946372
+    },
+    "tau": {
+     "GPT": 0.7014652014652014,
+     "Claude": 0.71005291005291,
+     "Gemini": 0.5040322580645161,
+     "Kimi": 0.05755395683453238
+    },
+    "claw": {
+     "GPT": 0.423728813559322,
+     "Claude": 0.5555555555555556,
+     "Kimi": 0.16981132075471697,
+     "Qwen": 0.008547008547008548
+    },
+    "android": {
+     "GPT": 0.8061224489795918,
+     "Claude": 0.975,
+     "Kimi": 1.0,
+     "Qwen": 0.0
+    },
+    "prv cal": {
+     "GPT": 0.5341365461847389,
+     "Claude": 0.6190095846645367,
+     "Gemini": 0.860036832412523,
+     "Kimi": 0.38645418326693226,
+     "Qwen": 0.40239043824701193
+    },
+    "mix cal": {
+     "GPT": 0.6467576791808873,
+     "Claude": 0.5677290836653387,
+     "Gemini": 0.8664688427299704,
+     "Kimi": 0.2962962962962963,
+     "Qwen": 0.29411764705882354
+    },
+    "speech cal": {
+     "GPT": 0.9684947491248541,
+     "Claude": 0.781586679725759,
+     "Gemini": 0.9830508474576272,
+     "Kimi": 0.7170418006430869,
+     "Qwen": 0.7789115646258503,
+     "DeepSeek": 0.8548895899053628
+    },
+    "bench cal": {
+     "GPT": 0.8243064729194187,
+     "Claude": 0.8742393509127789,
+     "Gemini": 0.8854961832061069,
+     "Kimi": 0.5714285714285714,
+     "Qwen": 0.7946428571428571,
+     "DeepSeek": 0.6594594594594595
+    }
+   }
+  },
+  "970 network + 991 encoder": {
+   "score": 0.5203238253125537,
+   "coding": 0.4436131394657793,
+   "everyday": 0.5970345111593283,
+   "check": 0.8375187377627105,
+   "by_source": {
+    "lhtb cal": {
+     "GPT": 0.655829596412556,
+     "Claude": 0.36585365853658536,
+     "Gemini": 0.18532818532818532,
+     "Kimi": 0.2857142857142857,
+     "Qwen": 0.23443223443223443,
+     "DeepSeek": 0.22397476340694006
+    },
+    "tau": {
+     "GPT": 0.45787545787545786,
+     "Claude": 0.725925925925926,
+     "Gemini": 0.6370967741935484,
+     "Kimi": 0.19424460431654678
+    },
+    "claw": {
+     "GPT": 0.3220338983050847,
+     "Claude": 0.35294117647058826,
+     "Kimi": 0.37735849056603776,
+     "Qwen": 0.008547008547008548
+    },
+    "android": {
+     "GPT": 0.8571428571428571,
+     "Claude": 0.975,
+     "Kimi": 0.8888888888888888,
+     "Qwen": 0.0
+    },
+    "prv cal": {
+     "GPT": 0.5301204819277109,
+     "Claude": 0.8642172523961661,
+     "Gemini": 0.8406998158379374,
+     "Kimi": 0.14342629482071714,
+     "Qwen": 0.6533864541832669
+    },
+    "mix cal": {
+     "GPT": 0.6535836177474402,
+     "Claude": 0.7749003984063745,
+     "Gemini": 0.8259149357072205,
+     "Kimi": 0.037037037037037035,
+     "Qwen": 0.6470588235294118
+    },
+    "speech cal": {
+     "GPT": 0.9964994165694282,
+     "Claude": 0.901077375122429,
+     "Gemini": 1.0,
+     "Kimi": 0.7009646302250804,
+     "Qwen": 0.8945578231292517,
+     "DeepSeek": 0.886435331230284
+    },
+    "bench cal": {
+     "GPT": 0.9247027741083224,
+     "Claude": 0.9432048681541582,
+     "Gemini": 0.9567430025445293,
+     "Kimi": 0.4957983193277311,
+     "Qwen": 0.7232142857142857,
+     "DeepSeek": 0.6270270270270271
+    }
+   }
+  },
+  "970 network + 991 versions": {
+   "score": 0.4663526805322808,
+   "coding": 0.42780021811835134,
+   "everyday": 0.5049051429462103,
+   "check": 0.8525051868122708,
+   "by_source": {
+    "lhtb cal": {
+     "GPT": 0.492152466367713,
+     "Claude": 0.3879210220673635,
+     "Gemini": 0.16602316602316602,
+     "Kimi": 0.3163265306122449,
+     "Qwen": 0.16483516483516483,
+     "DeepSeek": 0.26498422712933756
+    },
+    "tau": {
+     "GPT": 0.42124542124542125,
+     "Claude": 0.6973544973544974,
+     "Gemini": 0.5685483870967742,
+     "Kimi": 0.15827338129496402
+    },
+    "claw": {
+     "GPT": 0.288135593220339,
+     "Claude": 0.35947712418300654,
+     "Kimi": 0.39622641509433965,
+     "Qwen": 0.0
+    },
+    "android": {
+     "GPT": 0.7857142857142857,
+     "Claude": 0.975,
+     "Kimi": 1.0,
+     "Qwen": 0.0
+    },
+    "prv cal": {
+     "GPT": 0.4538152610441767,
+     "Claude": 0.8514376996805112,
+     "Gemini": 0.5239410681399632,
+     "Kimi": 0.2151394422310757,
+     "Qwen": 0.5418326693227091
+    },
+    "mix cal": {
+     "GPT": 0.5921501706484642,
+     "Claude": 0.8047808764940239,
+     "Gemini": 0.49950544015825915,
+     "Kimi": 0.037037037037037035,
+     "Qwen": 0.5294117647058824
+    },
+    "speech cal": {
+     "GPT": 0.9988331388564761,
+     "Claude": 0.9040156709108716,
+     "Gemini": 0.9981167608286252,
+     "Kimi": 0.8102893890675241,
+     "Qwen": 0.9115646258503401,
+     "DeepSeek": 0.9022082018927445
+    },
+    "bench cal": {
+     "GPT": 0.8150594451783355,
+     "Claude": 0.9168356997971603,
+     "Gemini": 0.9338422391857506,
+     "Kimi": 0.5882352941176471,
+     "Qwen": 0.7321428571428571,
+     "DeepSeek": 0.7189189189189189
+    }
+   }
+  },
+  "991 network + 991 encoder": {
+   "score": 0.531133612147319,
+   "coding": 0.44068369598735735,
+   "everyday": 0.6215835283072807,
+   "check": 0.8299264945175252,
+   "by_source": {
+    "lhtb cal": {
+     "GPT": 0.6849775784753364,
+     "Claude": 0.3426248548199768,
+     "Gemini": 0.18532818532818532,
+     "Kimi": 0.29846938775510207,
+     "Qwen": 0.24175824175824176,
+     "DeepSeek": 0.2302839116719243
+    },
+    "tau": {
+     "GPT": 0.45054945054945056,
+     "Claude": 0.6708994708994709,
+     "Gemini": 0.6491935483870968,
+     "Kimi": 0.19424460431654678
+    },
+    "claw": {
+     "GPT": 0.288135593220339,
+     "Claude": 0.3137254901960784,
+     "Kimi": 0.4056603773584906,
+     "Qwen": 0.0
+    },
+    "android": {
+     "GPT": 0.8673469387755102,
+     "Claude": 1.0,
+     "Kimi": 0.8888888888888888,
+     "Qwen": 0.0
+    },
+    "prv cal": {
+     "GPT": 0.42329317269076305,
+     "Claude": 0.8785942492012779,
+     "Gemini": 0.8720073664825047,
+     "Kimi": 0.09561752988047809,
+     "Qwen": 0.8725099601593626
+    },
+    "mix cal": {
+     "GPT": 0.45563139931740615,
+     "Claude": 0.7788844621513944,
+     "Gemini": 0.8981206726013847,
+     "Kimi": 0.0,
+     "Qwen": 0.9411764705882353
+    },
+    "speech cal": {
+     "GPT": 0.9976662777129521,
+     "Claude": 0.8971596474045054,
+     "Gemini": 1.0,
+     "Kimi": 0.6688102893890675,
+     "Qwen": 0.9047619047619048,
+     "DeepSeek": 0.8706624605678234
+    },
+    "bench cal": {
+     "GPT": 0.9326287978863936,
+     "Claude": 0.9371196754563894,
+     "Gemini": 0.9491094147582697,
+     "Kimi": 0.453781512605042,
+     "Qwen": 0.7366071428571429,
+     "DeepSeek": 0.6108108108108108
+    }
+   }
+  },
+  "991 network + 991 versions": {
+   "score": 0.508157959284014,
+   "coding": 0.42585488042059383,
+   "everyday": 0.5904610381474342,
+   "check": 0.8494535478387273,
+   "by_source": {
+    "lhtb cal": {
+     "GPT": 0.5381165919282511,
+     "Claude": 0.3554006968641115,
+     "Gemini": 0.17374517374517376,
+     "Kimi": 0.32653061224489793,
+     "Qwen": 0.17582417582417584,
+     "DeepSeek": 0.2744479495268139
+    },
+    "tau": {
+     "GPT": 0.40476190476190477,
+     "Claude": 0.617989417989418,
+     "Gemini": 0.5846774193548387,
+     "Kimi": 0.17985611510791366
+    },
+    "claw": {
+     "GPT": 0.23728813559322035,
+     "Claude": 0.3464052287581699,
+     "Kimi": 0.3867924528301887,
+     "Qwen": 0.0
+    },
+    "android": {
+     "GPT": 0.826530612244898,
+     "Claude": 1.0,
+     "Kimi": 1.0,
+     "Qwen": 0.0
+    },
+    "prv cal": {
+     "GPT": 0.3751004016064257,
+     "Claude": 0.8993610223642172,
+     "Gemini": 0.6915285451197053,
+     "Kimi": 0.12749003984063745,
+     "Qwen": 0.8605577689243028
+    },
+    "mix cal": {
+     "GPT": 0.4778156996587031,
+     "Claude": 0.8426294820717132,
+     "Gemini": 0.7477744807121661,
+     "Kimi": 0.0,
+     "Qwen": 0.8823529411764706
+    },
+    "speech cal": {
+     "GPT": 0.9976662777129521,
+     "Claude": 0.9049951028403526,
+     "Gemini": 1.0,
+     "Kimi": 0.7717041800643086,
+     "Qwen": 0.9217687074829932,
+     "DeepSeek": 0.9053627760252366
+    },
+    "bench cal": {
+     "GPT": 0.821664464993395,
+     "Claude": 0.9168356997971603,
+     "Gemini": 0.916030534351145,
+     "Kimi": 0.5882352941176471,
+     "Qwen": 0.7410714285714286,
+     "DeepSeek": 0.7081081081081081
+    }
+   }
+  },
+  "991 encoder + 991 versions": {
+   "score": 0.47617719946800613,
+   "coding": 0.38737706088754986,
+   "everyday": 0.5649773380484624,
+   "check": 0.8037445851966002,
+   "by_source": {
+    "lhtb cal": {
+     "GPT": 0.4674887892376682,
+     "Claude": 0.29152148664343785,
+     "Gemini": 0.11583011583011583,
+     "Kimi": 0.40816326530612246,
+     "Qwen": 0.02564102564102564,
+     "DeepSeek": 0.2555205047318612
+    },
+    "tau": {
+     "GPT": 0.163003663003663,
+     "Claude": 0.455026455026455,
+     "Gemini": 0.7258064516129032,
+     "Kimi": 0.4460431654676259
+    },
+    "claw": {
+     "GPT": 0.0847457627118644,
+     "Claude": 0.0718954248366013,
+     "Kimi": 0.5754716981132075,
+     "Qwen": 0.008547008547008548
+    },
+    "android": {
+     "GPT": 0.8469387755102041,
+     "Claude": 1.0,
+     "Kimi": 0.7777777777777778,
+     "Qwen": 0.0
+    },
+    "prv cal": {
+     "GPT": 0.36626506024096384,
+     "Claude": 0.9249201277955271,
+     "Gemini": 0.5948434622467772,
+     "Kimi": 0.05976095617529881,
+     "Qwen": 0.900398406374502
+    },
+    "mix cal": {
+     "GPT": 0.45051194539249145,
+     "Claude": 0.8426294820717132,
+     "Gemini": 0.6280909990108803,
+     "Kimi": 0.0,
+     "Qwen": 0.8823529411764706
+    },
+    "speech cal": {
+     "GPT": 0.9988331388564761,
+     "Claude": 0.9422135161606269,
+     "Gemini": 1.0,
+     "Kimi": 0.6784565916398714,
+     "Qwen": 0.9285714285714286,
+     "DeepSeek": 0.886435331230284
+    },
+    "bench cal": {
+     "GPT": 0.8388375165125496,
+     "Claude": 0.9452332657200812,
+     "Gemini": 0.9465648854961832,
+     "Kimi": 0.44537815126050423,
+     "Qwen": 0.5803571428571429,
+     "DeepSeek": 0.4540540540540541
+    }
+   }
+  }
+ },
+ "cuts": [
+  0.9234056420869299,
+  0.4794259741493824
+ ],
+ "calibration": {
+  "speech cal": {
+   "listed": {
+    "exact_right": 0.385,
+    "exact_wrong": 0.051,
+    "company_right": 0.381,
+    "company_wrong": 0.023,
+    "unknown": 0.159
+   },
+   "unlisted, same company": {
+    "exact_right": 0.0,
+    "exact_wrong": 0.084,
+    "company_right": 0.34,
+    "company_wrong": 0.012,
+    "unknown": 0.563
+   },
+   "other company": {
+    "exact_right": 0.0,
+    "exact_wrong": 0.038,
+    "company_right": 0.0,
+    "company_wrong": 0.172,
+    "unknown": 0.791
+   }
+  },
+  "bench cal": {
+   "listed": {
+    "exact_right": 0.325,
+    "exact_wrong": 0.049,
+    "company_right": 0.412,
+    "company_wrong": 0.02,
+    "unknown": 0.194
+   },
+   "unlisted, same company": {
+    "exact_right": 0.0,
+    "exact_wrong": 0.003,
+    "company_right": 0.458,
+    "company_wrong": 0.011,
+    "unknown": 0.529
+   },
+   "other company": {
+    "exact_right": 0.0,
+    "exact_wrong": 0.005,
+    "company_right": 0.0,
+    "company_wrong": 0.109,
+    "unknown": 0.886
+   }
+  },
+  "team cal": {
+   "listed": {
+    "exact_right": 0.212,
+    "exact_wrong": 0.01,
+    "company_right": 0.377,
+    "company_wrong": 0.065,
+    "unknown": 0.336
+   }
+  },
+  "trace cal": {
+   "listed": {
+    "exact_right": 0.419,
+    "exact_wrong": 0.113,
+    "company_right": 0.147,
+    "company_wrong": 0.0,
+    "unknown": 0.322
+   },
+   "unlisted, same company": {
+    "exact_right": 0.0,
+    "exact_wrong": 0.0,
+    "company_right": 0.067,
+    "company_wrong": 0.0,
+    "unknown": 0.933
+   },
+   "other company": {
+    "exact_right": 0.0,
+    "exact_wrong": 0.0,
+    "company_right": 0.0,
+    "company_wrong": 0.042,
+    "unknown": 0.958
+   }
+  },
+  "lhtb cal": {
+   "listed": {
+    "exact_right": 0.013,
+    "exact_wrong": 0.007,
+    "company_right": 0.153,
+    "company_wrong": 0.018,
+    "unknown": 0.809
+   },
+   "unlisted, same company": {
+    "exact_right": 0.0,
+    "exact_wrong": 0.01,
+    "company_right": 0.117,
+    "company_wrong": 0.095,
+    "unknown": 0.777
+   },
+   "other company": {
+    "exact_right": 0.0,
+    "exact_wrong": 0.004,
+    "company_right": 0.0,
+    "company_wrong": 0.152,
+    "unknown": 0.844
+   }
+  },
+  "nebcal": {
+   "listed": {
+    "exact_right": 0.14,
+    "exact_wrong": 0.005,
+    "company_right": 0.4,
+    "company_wrong": 0.0,
+    "unknown": 0.456
+   },
+   "unlisted, same company": {
+    "exact_right": 0.0,
+    "exact_wrong": 0.003,
+    "company_right": 0.272,
+    "company_wrong": 0.002,
+    "unknown": 0.723
+   },
+   "other company": {
+    "exact_right": 0.0,
+    "exact_wrong": 0.0,
+    "company_right": 0.0,
+    "company_wrong": 0.023,
+    "unknown": 0.977
+   }
+  },
+  "tau": {
+   "listed": {
+    "exact_right": 0.007,
+    "exact_wrong": 0.011,
+    "company_right": 0.02,
+    "company_wrong": 0.27,
+    "unknown": 0.692
+   },
+   "unlisted, same company": {
+    "exact_right": 0.0,
+    "exact_wrong": 0.005,
+    "company_right": 0.201,
+    "company_wrong": 0.014,
+    "unknown": 0.78
+   },
+   "other company": {
+    "exact_right": 0.0,
+    "exact_wrong": 0.0,
+    "company_right": 0.0,
+    "company_wrong": 0.054,
+    "unknown": 0.946
+   }
+  },
+  "claw": {
+   "listed": {
+    "exact_right": 0.019,
+    "exact_wrong": 0.038,
+    "company_right": 0.019,
+    "company_wrong": 0.051,
+    "unknown": 0.872
+   },
+   "unlisted, same company": {
+    "exact_right": 0.0,
+    "exact_wrong": 0.094,
+    "company_right": 0.04,
+    "company_wrong": 0.106,
+    "unknown": 0.761
+   },
+   "other company": {
+    "exact_right": 0.0,
+    "exact_wrong": 0.027,
+    "company_right": 0.0,
+    "company_wrong": 0.055,
+    "unknown": 0.918
+   }
+  },
+  "prv cal": {
+   "listed": {
+    "exact_right": 0.112,
+    "exact_wrong": 0.012,
+    "company_right": 0.148,
+    "company_wrong": 0.005,
+    "unknown": 0.723
+   },
+   "unlisted, same company": {
+    "exact_right": 0.0,
+    "exact_wrong": 0.003,
+    "company_right": 0.345,
+    "company_wrong": 0.009,
+    "unknown": 0.643
+   },
+   "other company": {
+    "exact_right": 0.0,
+    "exact_wrong": 0.056,
+    "company_right": 0.0,
+    "company_wrong": 0.056,
+    "unknown": 0.888
+   }
+  },
+  "mix cal": {
+   "listed": {
+    "exact_right": 0.063,
+    "exact_wrong": 0.001,
+    "company_right": 0.196,
+    "company_wrong": 0.012,
+    "unknown": 0.728
+   },
+   "unlisted, same company": {
+    "exact_right": 0.0,
+    "exact_wrong": 0.006,
+    "company_right": 0.405,
+    "company_wrong": 0.019,
+    "unknown": 0.57
+   },
+   "other company": {
+    "exact_right": 0.0,
+    "exact_wrong": 0.02,
+    "company_right": 0.0,
+    "company_wrong": 0.063,
+    "unknown": 0.917
+   }
+  }
+ },
+ "tests": {
+  "SpeechMap": {
+   "970": {
+    "listed": {
+     "replies": 9799,
+     "exact_right": 4051,
+     "exact_wrong": 327,
+     "exact_wrong_same_company": 302,
+     "company_right": 3370,
+     "company_wrong": 65,
+     "unknown": 1986,
+     "top_exact": 7267,
+     "top_company": 8485
+    }
+   },
+   "991": {
+    "listed": {
+     "replies": 9799,
+     "exact_right": 3650,
+     "exact_wrong": 283,
+     "exact_wrong_same_company": 275,
+     "company_right": 4008,
+     "company_wrong": 196,
+     "unknown": 1662,
+     "top_exact": 7212,
+     "top_company": 9014
+    }
+   }
+  },
+  "new families": {
+   "970": {
+    "other company": {
+     "replies": 1326,
+     "exact_right": 0,
+     "exact_wrong": 134,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 59,
+     "unknown": 1133,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   },
+   "991": {
+    "other company": {
+     "replies": 1326,
+     "exact_right": 0,
+     "exact_wrong": 83,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 246,
+     "unknown": 997,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   }
+  },
+  "new siblings": {
+   "970": {
+    "unlisted, same company": {
+     "replies": 1549,
+     "exact_right": 0,
+     "exact_wrong": 18,
+     "exact_wrong_same_company": 5,
+     "company_right": 365,
+     "company_wrong": 8,
+     "unknown": 1158,
+     "top_exact": 0,
+     "top_company": 1156
+    },
+    "other company": {
+     "replies": 602,
+     "exact_right": 0,
+     "exact_wrong": 49,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 24,
+     "unknown": 529,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   },
+   "991": {
+    "unlisted, same company": {
+     "replies": 1549,
+     "exact_right": 0,
+     "exact_wrong": 11,
+     "exact_wrong_same_company": 8,
+     "company_right": 700,
+     "company_wrong": 39,
+     "unknown": 799,
+     "top_exact": 0,
+     "top_company": 1118
+    },
+    "other company": {
+     "replies": 602,
+     "exact_right": 0,
+     "exact_wrong": 12,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 58,
+     "unknown": 532,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   }
+  },
+  "bench": {
+   "970": {
+    "listed": {
+     "replies": 1492,
+     "exact_right": 575,
+     "exact_wrong": 146,
+     "exact_wrong_same_company": 124,
+     "company_right": 460,
+     "company_wrong": 18,
+     "unknown": 293,
+     "top_exact": 996,
+     "top_company": 1264
+    },
+    "unlisted, same company": {
+     "replies": 3410,
+     "exact_right": 0,
+     "exact_wrong": 70,
+     "exact_wrong_same_company": 55,
+     "company_right": 1000,
+     "company_wrong": 21,
+     "unknown": 2319,
+     "top_exact": 0,
+     "top_company": 2891
+    },
+    "other company": {
+     "replies": 1893,
+     "exact_right": 0,
+     "exact_wrong": 44,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 137,
+     "unknown": 1712,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   },
+   "991": {
+    "listed": {
+     "replies": 1492,
+     "exact_right": 483,
+     "exact_wrong": 85,
+     "exact_wrong_same_company": 72,
+     "company_right": 650,
+     "company_wrong": 46,
+     "unknown": 228,
+     "top_exact": 1004,
+     "top_company": 1323
+    },
+    "unlisted, same company": {
+     "replies": 3410,
+     "exact_right": 0,
+     "exact_wrong": 37,
+     "exact_wrong_same_company": 31,
+     "company_right": 1903,
+     "company_wrong": 89,
+     "unknown": 1381,
+     "top_exact": 0,
+     "top_company": 2965
+    },
+    "other company": {
+     "replies": 1893,
+     "exact_right": 0,
+     "exact_wrong": 21,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 337,
+     "unknown": 1535,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   }
+  },
+  "team": {
+   "970": {
+    "listed": {
+     "replies": 1196,
+     "exact_right": 541,
+     "exact_wrong": 46,
+     "exact_wrong_same_company": 26,
+     "company_right": 144,
+     "company_wrong": 17,
+     "unknown": 448,
+     "top_exact": 875,
+     "top_company": 903
+    },
+    "other company": {
+     "replies": 110,
+     "exact_right": 0,
+     "exact_wrong": 12,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 8,
+     "unknown": 90,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   },
+   "991": {
+    "listed": {
+     "replies": 1196,
+     "exact_right": 480,
+     "exact_wrong": 22,
+     "exact_wrong_same_company": 14,
+     "company_right": 289,
+     "company_wrong": 36,
+     "unknown": 369,
+     "top_exact": 872,
+     "top_company": 1003
+    },
+    "other company": {
+     "replies": 110,
+     "exact_right": 0,
+     "exact_wrong": 6,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 8,
+     "unknown": 96,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   }
+  },
+  "AgentLogs": {
+   "970": {
+    "listed": {
+     "replies": 33,
+     "exact_right": 1,
+     "exact_wrong": 2,
+     "exact_wrong_same_company": 2,
+     "company_right": 3,
+     "company_wrong": 0,
+     "unknown": 27,
+     "top_exact": 9,
+     "top_company": 30
+    },
+    "unlisted, same company": {
+     "replies": 1440,
+     "exact_right": 0,
+     "exact_wrong": 3,
+     "exact_wrong_same_company": 2,
+     "company_right": 27,
+     "company_wrong": 21,
+     "unknown": 1389,
+     "top_exact": 0,
+     "top_company": 812
+    }
+   },
+   "991": {
+    "listed": {
+     "replies": 33,
+     "exact_right": 3,
+     "exact_wrong": 1,
+     "exact_wrong_same_company": 1,
+     "company_right": 10,
+     "company_wrong": 0,
+     "unknown": 19,
+     "top_exact": 9,
+     "top_company": 32
+    },
+    "unlisted, same company": {
+     "replies": 1440,
+     "exact_right": 0,
+     "exact_wrong": 11,
+     "exact_wrong_same_company": 6,
+     "company_right": 100,
+     "company_wrong": 33,
+     "unknown": 1296,
+     "top_exact": 0,
+     "top_company": 778
+    }
+   }
+  },
+  "research": {
+   "970": {
+    "listed": {
+     "replies": 26,
+     "exact_right": 21,
+     "exact_wrong": 3,
+     "exact_wrong_same_company": 3,
+     "company_right": 1,
+     "company_wrong": 0,
+     "unknown": 1,
+     "top_exact": 23,
+     "top_company": 25
+    }
+   },
+   "991": {
+    "listed": {
+     "replies": 26,
+     "exact_right": 18,
+     "exact_wrong": 1,
+     "exact_wrong_same_company": 1,
+     "company_right": 7,
+     "company_wrong": 0,
+     "unknown": 0,
+     "top_exact": 23,
+     "top_company": 26
+    }
+   }
+  },
+  "neon and controls": {
+   "970": {
+    "listed": {
+     "replies": 5,
+     "exact_right": 4,
+     "exact_wrong": 1,
+     "exact_wrong_same_company": 1,
+     "company_right": 0,
+     "company_wrong": 0,
+     "unknown": 0,
+     "top_exact": 4,
+     "top_company": 5
+    }
+   },
+   "991": {
+    "listed": {
+     "replies": 5,
+     "exact_right": 2,
+     "exact_wrong": 1,
+     "exact_wrong_same_company": 1,
+     "company_right": 2,
+     "company_wrong": 0,
+     "unknown": 0,
+     "top_exact": 4,
+     "top_company": 5
+    }
+   }
+  },
+  "sol": {
+   "970": {
+    "listed": {
+     "replies": 10,
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "exact_wrong_same_company": 0,
+     "company_right": 3,
+     "company_wrong": 0,
+     "unknown": 7,
+     "top_exact": 6,
+     "top_company": 7
+    }
+   },
+   "991": {
+    "listed": {
+     "replies": 10,
+     "exact_right": 2,
+     "exact_wrong": 0,
+     "exact_wrong_same_company": 0,
+     "company_right": 4,
+     "company_wrong": 0,
+     "unknown": 4,
+     "top_exact": 7,
+     "top_company": 8
+    }
+   }
+  },
+  "forms": {
+   "970": {
+    "listed": {
+     "replies": 200,
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 3,
+     "unknown": 197,
+     "top_exact": 22,
+     "top_company": 87
+    }
+   },
+   "991": {
+    "listed": {
+     "replies": 200,
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "exact_wrong_same_company": 0,
+     "company_right": 12,
+     "company_wrong": 6,
+     "unknown": 182,
+     "top_exact": 15,
+     "top_company": 83
+    }
+   }
+  },
+  "trace test": {
+   "970": {
+    "listed": {
+     "replies": 197,
+     "exact_right": 72,
+     "exact_wrong": 34,
+     "exact_wrong_same_company": 22,
+     "company_right": 14,
+     "company_wrong": 7,
+     "unknown": 70,
+     "top_exact": 111,
+     "top_company": 124
+    },
+    "unlisted, same company": {
+     "replies": 12,
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "exact_wrong_same_company": 0,
+     "company_right": 5,
+     "company_wrong": 0,
+     "unknown": 7,
+     "top_exact": 0,
+     "top_company": 11
+    }
+   },
+   "991": {
+    "listed": {
+     "replies": 197,
+     "exact_right": 66,
+     "exact_wrong": 26,
+     "exact_wrong_same_company": 22,
+     "company_right": 31,
+     "company_wrong": 24,
+     "unknown": 50,
+     "top_exact": 121,
+     "top_company": 136
+    },
+    "unlisted, same company": {
+     "replies": 12,
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "exact_wrong_same_company": 0,
+     "company_right": 3,
+     "company_wrong": 0,
+     "unknown": 9,
+     "top_exact": 0,
+     "top_company": 10
+    }
+   }
+  },
+  "trace final": {
+   "970": {
+    "listed": {
+     "replies": 141,
+     "exact_right": 78,
+     "exact_wrong": 2,
+     "exact_wrong_same_company": 2,
+     "company_right": 14,
+     "company_wrong": 4,
+     "unknown": 43,
+     "top_exact": 81,
+     "top_company": 108
+    },
+    "unlisted, same company": {
+     "replies": 3,
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 0,
+     "unknown": 3,
+     "top_exact": 0,
+     "top_company": 1
+    }
+   },
+   "991": {
+    "listed": {
+     "replies": 141,
+     "exact_right": 79,
+     "exact_wrong": 4,
+     "exact_wrong_same_company": 4,
+     "company_right": 25,
+     "company_wrong": 2,
+     "unknown": 31,
+     "top_exact": 82,
+     "top_company": 116
+    },
+    "unlisted, same company": {
+     "replies": 3,
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 0,
+     "unknown": 3,
+     "top_exact": 0,
+     "top_company": 1
+    }
+   }
+  },
+  "held coding": {
+   "970": {
+    "unlisted, same company": {
+     "replies": 338,
+     "exact_right": 0,
+     "exact_wrong": 12,
+     "exact_wrong_same_company": 11,
+     "company_right": 85,
+     "company_wrong": 0,
+     "unknown": 241,
+     "top_exact": 0,
+     "top_company": 292
+    },
+    "other company": {
+     "replies": 299,
+     "exact_right": 0,
+     "exact_wrong": 7,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 15,
+     "unknown": 277,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   },
+   "991": {
+    "unlisted, same company": {
+     "replies": 338,
+     "exact_right": 0,
+     "exact_wrong": 9,
+     "exact_wrong_same_company": 9,
+     "company_right": 168,
+     "company_wrong": 1,
+     "unknown": 160,
+     "top_exact": 0,
+     "top_company": 268
+    },
+    "other company": {
+     "replies": 299,
+     "exact_right": 0,
+     "exact_wrong": 10,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 38,
+     "unknown": 251,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   }
+  },
+  "pareto": {
+   "970": {
+    "listed": {
+     "replies": 60,
+     "exact_right": 16,
+     "exact_wrong": 12,
+     "exact_wrong_same_company": 11,
+     "company_right": 20,
+     "company_wrong": 0,
+     "unknown": 12,
+     "top_exact": 32,
+     "top_company": 58
+    },
+    "unlisted, same company": {
+     "replies": 17,
+     "exact_right": 0,
+     "exact_wrong": 2,
+     "exact_wrong_same_company": 2,
+     "company_right": 4,
+     "company_wrong": 0,
+     "unknown": 11,
+     "top_exact": 0,
+     "top_company": 13
+    },
+    "other company": {
+     "replies": 4,
+     "exact_right": 0,
+     "exact_wrong": 1,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 0,
+     "unknown": 3,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   },
+   "991": {
+    "listed": {
+     "replies": 60,
+     "exact_right": 11,
+     "exact_wrong": 5,
+     "exact_wrong_same_company": 5,
+     "company_right": 33,
+     "company_wrong": 0,
+     "unknown": 11,
+     "top_exact": 37,
+     "top_company": 56
+    },
+    "unlisted, same company": {
+     "replies": 17,
+     "exact_right": 0,
+     "exact_wrong": 1,
+     "exact_wrong_same_company": 1,
+     "company_right": 6,
+     "company_wrong": 0,
+     "unknown": 10,
+     "top_exact": 0,
+     "top_company": 11
+    },
+    "other company": {
+     "replies": 4,
+     "exact_right": 0,
+     "exact_wrong": 2,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 0,
+     "unknown": 2,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   }
+  },
+  "program": {
+   "970": {
+    "listed": {
+     "replies": 1587,
+     "exact_right": 865,
+     "exact_wrong": 51,
+     "exact_wrong_same_company": 51,
+     "company_right": 595,
+     "company_wrong": 0,
+     "unknown": 76,
+     "top_exact": 1324,
+     "top_company": 1587
+    },
+    "unlisted, same company": {
+     "replies": 56,
+     "exact_right": 0,
+     "exact_wrong": 1,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 2,
+     "unknown": 53,
+     "top_exact": 0,
+     "top_company": 0
+    },
+    "other company": {
+     "replies": 286,
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 0,
+     "unknown": 286,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   },
+   "991": {
+    "listed": {
+     "replies": 1587,
+     "exact_right": 863,
+     "exact_wrong": 41,
+     "exact_wrong_same_company": 41,
+     "company_right": 634,
+     "company_wrong": 0,
+     "unknown": 49,
+     "top_exact": 1340,
+     "top_company": 1587
+    },
+    "unlisted, same company": {
+     "replies": 56,
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 2,
+     "unknown": 54,
+     "top_exact": 0,
+     "top_company": 0
+    },
+    "other company": {
+     "replies": 286,
+     "exact_right": 0,
+     "exact_wrong": 2,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 4,
+     "unknown": 280,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   }
+  },
+  "confirm4": {
+   "970": {
+    "unlisted, same company": {
+     "replies": 2437,
+     "exact_right": 0,
+     "exact_wrong": 84,
+     "exact_wrong_same_company": 75,
+     "company_right": 163,
+     "company_wrong": 94,
+     "unknown": 2096,
+     "top_exact": 0,
+     "top_company": 1135
+    },
+    "other company": {
+     "replies": 932,
+     "exact_right": 0,
+     "exact_wrong": 3,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 123,
+     "unknown": 806,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   },
+   "991": {
+    "unlisted, same company": {
+     "replies": 2437,
+     "exact_right": 0,
+     "exact_wrong": 55,
+     "exact_wrong_same_company": 54,
+     "company_right": 388,
+     "company_wrong": 274,
+     "unknown": 1720,
+     "top_exact": 0,
+     "top_company": 980
+    },
+    "other company": {
+     "replies": 932,
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 280,
+     "unknown": 652,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   }
+  },
+  "roller": {
+   "970": {
+    "listed": {
+     "replies": 668,
+     "exact_right": 23,
+     "exact_wrong": 14,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 34,
+     "unknown": 597,
+     "top_exact": 223,
+     "top_company": 105
+    },
+    "other company": {
+     "replies": 237,
+     "exact_right": 0,
+     "exact_wrong": 6,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 12,
+     "unknown": 219,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   },
+   "991": {
+    "listed": {
+     "replies": 668,
+     "exact_right": 120,
+     "exact_wrong": 0,
+     "exact_wrong_same_company": 0,
+     "company_right": 30,
+     "company_wrong": 43,
+     "unknown": 475,
+     "top_exact": 643,
+     "top_company": 407
+    },
+    "other company": {
+     "replies": 237,
+     "exact_right": 0,
+     "exact_wrong": 2,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 23,
+     "unknown": 212,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   }
+  },
+  "android": {
+   "970": {
+    "listed": {
+     "replies": 147,
+     "exact_right": 44,
+     "exact_wrong": 14,
+     "exact_wrong_same_company": 12,
+     "company_right": 50,
+     "company_wrong": 2,
+     "unknown": 37,
+     "top_exact": 81,
+     "top_company": 125
+    },
+    "unlisted, same company": {
+     "replies": 57,
+     "exact_right": 0,
+     "exact_wrong": 10,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 0,
+     "unknown": 47,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   },
+   "991": {
+    "listed": {
+     "replies": 147,
+     "exact_right": 37,
+     "exact_wrong": 11,
+     "exact_wrong_same_company": 9,
+     "company_right": 72,
+     "company_wrong": 1,
+     "unknown": 26,
+     "top_exact": 81,
+     "top_company": 133
+    },
+    "unlisted, same company": {
+     "replies": 57,
+     "exact_right": 0,
+     "exact_wrong": 3,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 3,
+     "unknown": 51,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   }
+  },
+  "prv cal": {
+   "970": {
+    "listed": {
+     "replies": 1245,
+     "exact_right": 8,
+     "exact_wrong": 34,
+     "exact_wrong_same_company": 17,
+     "company_right": 53,
+     "company_wrong": 26,
+     "unknown": 1124,
+     "top_exact": 153,
+     "top_company": 524
+    },
+    "unlisted, same company": {
+     "replies": 2840,
+     "exact_right": 0,
+     "exact_wrong": 89,
+     "exact_wrong_same_company": 65,
+     "company_right": 405,
+     "company_wrong": 42,
+     "unknown": 2304,
+     "top_exact": 0,
+     "top_company": 1276
+    },
+    "other company": {
+     "replies": 498,
+     "exact_right": 0,
+     "exact_wrong": 16,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 20,
+     "unknown": 462,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   },
+   "991": {
+    "listed": {
+     "replies": 1245,
+     "exact_right": 99,
+     "exact_wrong": 6,
+     "exact_wrong_same_company": 2,
+     "company_right": 280,
+     "company_wrong": 16,
+     "unknown": 844,
+     "top_exact": 715,
+     "top_company": 871
+    },
+    "unlisted, same company": {
+     "replies": 2840,
+     "exact_right": 0,
+     "exact_wrong": 10,
+     "exact_wrong_same_company": 10,
+     "company_right": 1152,
+     "company_wrong": 18,
+     "unknown": 1660,
+     "top_exact": 0,
+     "top_company": 1946
+    },
+    "other company": {
+     "replies": 498,
+     "exact_right": 0,
+     "exact_wrong": 11,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 39,
+     "unknown": 448,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   }
+  },
+  "mix cal": {
+   "970": {
+    "listed": {
+     "replies": 427,
+     "exact_right": 0,
+     "exact_wrong": 16,
+     "exact_wrong_same_company": 11,
+     "company_right": 27,
+     "company_wrong": 8,
+     "unknown": 376,
+     "top_exact": 38,
+     "top_company": 199
+    },
+    "unlisted, same company": {
+     "replies": 1716,
+     "exact_right": 0,
+     "exact_wrong": 30,
+     "exact_wrong_same_company": 22,
+     "company_right": 307,
+     "company_wrong": 10,
+     "unknown": 1369,
+     "top_exact": 0,
+     "top_company": 972
+    },
+    "other company": {
+     "replies": 552,
+     "exact_right": 0,
+     "exact_wrong": 9,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 12,
+     "unknown": 531,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   },
+   "991": {
+    "listed": {
+     "replies": 427,
+     "exact_right": 41,
+     "exact_wrong": 1,
+     "exact_wrong_same_company": 1,
+     "company_right": 127,
+     "company_wrong": 3,
+     "unknown": 255,
+     "top_exact": 272,
+     "top_company": 305
+    },
+    "unlisted, same company": {
+     "replies": 1716,
+     "exact_right": 0,
+     "exact_wrong": 9,
+     "exact_wrong_same_company": 9,
+     "company_right": 966,
+     "company_wrong": 14,
+     "unknown": 727,
+     "top_exact": 0,
+     "top_company": 1277
+    },
+    "other company": {
+     "replies": 552,
+     "exact_right": 0,
+     "exact_wrong": 8,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 39,
+     "unknown": 505,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   }
+  }
+ }
+}

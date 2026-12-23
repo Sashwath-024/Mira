@@ -38,7 +38,7 @@ def fit(D,kind,skip,seeds=(973,974,975),ep=12):
     keep=~np.isin(D.src,[skip,*(NEW if kind=="old" else ())]);ix=np.flatnonzero(keep);y,src,rel=D.y[ix],D.src[ix],D.rel[ix];w=torch.as_tensor(weights(y,src,rel),device=DEV)
     S=sorted(set(src));si=torch.as_tensor([S.index(a) for a in src],device=DEV);R=sorted(set(rel));byrel="release" in kind;off="offset" in kind
     C=torch.as_tensor([company(a) for a in R] if byrel else list(range(7)),device=DEV);lab=torch.as_tensor([R.index(a) for a in rel] if byrel else y,device=DEV);G=torch.as_tensor(ix,device=DEV)
-    s=D.X[G][:,NG:].float();mean,sd=s.mean(0),s.std(0).clamp_min(.05);del s;nets=[]
+    s=D.X[:,NG:][G].float();mean,sd=s.mean(0),s.std(0).clamp_min(.05);del s;nets=[]
     for seed in seeds:
         torch.manual_seed(seed);m=Net(D.X.shape[1],len(C)).to(DEV);B=nn.Parameter(torch.zeros(len(S),7,device=DEV))
         opt=torch.optim.AdamW([dict(params=m.parameters(),lr=.0015,weight_decay=.03),dict(params=[B],lr=.03,weight_decay=0)]);n=len(ix);sch=torch.optim.lr_scheduler.OneCycleLR(opt,[.0015,.03],total_steps=ep*(n//512+1),pct_start=.1)
