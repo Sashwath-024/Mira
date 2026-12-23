@@ -1,11 +1,11 @@
-"""970 beside 973 for all three answers. The final is read only with --final. See research/study973.md."""
+"""970 beside 973 for all three answers. The final is read only with --final. See research/study990.md."""
 import json,sys
 from collections import Counter
 import numpy as np
-from . import net973 as n3,collect973 as c3,company969 as co,tiers969 as t9,tiers970 as t0,score972 as s2
+from . import net990 as n3,collect990 as c3,company969 as co,tiers969 as t9,tiers970 as t0,score972 as s2
 from .train962 import ROOT,ro
 from .collect969 import company
-REPORT=ROOT/"reports/tiers973.json";NAME=(*s2.NAME,"other");CACHE=c3.OUT/"full973.npz"
+REPORT=ROOT/"reports/tiers990.json";NAME=(*s2.NAME,"other");CACHE=c3.OUT/"full990.npz"
 
 def score(d):
     """Company scores of the chosen candidate. WildClawBench calibration uses networks without Roller, which shares its tasks."""
@@ -37,10 +37,10 @@ def main():
     if final:assert np.allclose(json.loads(REPORT.read_text(encoding="utf-8"))["cuts"],new["cuts"],atol=1e-6),"changed since freeze"
     for k in d:
         if "cal" in k or k in t0.CALS or k=="openrsi":continue
-        out["tests"][k]={n:t9.outcome(d[k][0],r["version"][k],r["top"][k],r["exact"](k),r["maker"](k)) for n,r in (("970",old),("973",new))};print("test |",k,"(now in training)" if k in ("program","roller","trace test") else "")
-        for g in out["tests"][k]["973"]:[print("  ",n,g,out["tests"][k][n][g]) for n in ("970","973")]
+        out["tests"][k]={n:t9.outcome(d[k][0],r["version"][k],r["top"][k],r["exact"](k),r["maker"](k)) for n,r in (("970",old),("990",new))};print("test |",k,"(now in training)" if k in ("program","roller","trace test") else "")
+        for g in out["tests"][k]["990"]:[print("  ",n,g,out["tests"][k][n][g]) for n in ("970","990")]
     if final:
-        out["final"]={n:final_table(d["openrsi"][0],r,"openrsi") for n,r in (("970",old),("973",new))}
+        out["final"]={n:final_table(d["openrsi"][0],r,"openrsi") for n,r in (("970",old),("990",new))}
         for n in out["final"]:print("FINAL",n);[print("   ",a,b) for a,b in out["final"][n].items()]
     REPORT.write_text(json.dumps(out,indent=1),encoding="utf-8",newline="\n")
 if __name__=="__main__":main()

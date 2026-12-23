@@ -1,11 +1,11 @@
-"""Company networks that separate the writer from the setting, chosen by source holdout. See research/study973.md."""
+"""Company networks that separate the writer from the setting, chosen by source holdout. See research/study990.md."""
 import json,sys,time
 from collections import Counter
 import numpy as np
-from . import company969 as co,train962 as t,collect973 as c3,bank970,score966 as s6,score972 as s2
+from . import company969 as co,train962 as t,collect990 as c3,bank970,score966 as s6,score972 as s2
 from .train962 import torch,nn,F,DEV,NG,ROOT
 from .collect969 import company
-REPORT=ROOT/"reports/net973.json";ART=t.ex.RUN/"company973.npz";NAME=s2.NAME;KINDS=("old","more","offset","release","release offset");NEW=("roller","robot")
+REPORT=ROOT/"reports/net990.json";ART=t.ex.RUN/"company990.npz";NAME=s2.NAME;KINDS=("old","more","offset","release","release offset");NEW=("roller","robot")
 FOLDS=("longtail","program","trace","team_train","nebius","dogma","robot","roller","none")
 
 def weights(y,src,rel):
@@ -89,7 +89,7 @@ def main():
                 if kind=="old":
                     for a in NEW:Z[f"old|{a}"]=s(D.X[torch.as_tensor(np.flatnonzero(D.src==a),device=DEV)])
             del s;torch.cuda.empty_cache();print(kind,f,f"{time.time()-t0:.0f}s",flush=True)
-        np.savez(c3.OUT/"net973.npz",**Z)
+        np.savez(c3.OUT/"net990.npz",**Z)
     choose(D,E,Z)
 
 def choose(D,E,Z):

@@ -1,6 +1,8 @@
-# 973 • company from the writer, not the coding app
+# 990 • company from the writer, not the coding app
 
 Locked 24 December 2026, before fitting. Local computation, $0.
+
+Renumbered from 973 after the run, because another branch had already used 973 to 981. Sampling salts and seeds in the code keep the old number.
 
 **Why.** In [972](../reports/study972.md) unfamiliar Kimi, Qwen and DeepSeek replies were called Claude or GPT, and the guess moved with the coding app. In most training sources the app or publisher almost gives the company away, so a network can learn the setting.
 
@@ -22,4 +24,4 @@ Averages of any two may also be compared, as may a company encoder trained with 
 
 **Limits known now.** The final has no Qwen, one harness per model and eight related tasks, so intervals are over tasks and will be wide. A model's app and its company cannot be separated in this final.
 
-**Report.** Company recall for each model, 970 beside 973, all three answers, and wrong names on GLM.
+**Report.** Company recall for each model, 970 beside 990, all three answers, and wrong names on GLM.

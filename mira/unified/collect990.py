@@ -1,4 +1,4 @@
-"""Replies for study 973. OpenRSI is read only with --final. Text stays local. See research/study973.md."""
+"""Replies for study 990. OpenRSI is read only with --final. Text stays local. See research/study990.md."""
 import gzip,json,re,sys,zlib
 from collections import Counter,defaultdict
 from concurrent.futures import ThreadPoolExecutor
@@ -7,7 +7,7 @@ import numpy as np
 from . import collect966 as c6,collect972 as c2
 from .collect965 import ROOT,ag,co
 from .collect963 import job
-OUT=ROOT/"data/agent973";TEXT=lambda w:OUT/f"{w}973.jsonl.gz";BANK=lambda w:OUT/f"bank{w}.npz"
+OUT=ROOT/"data/agent990";TEXT=lambda w:OUT/f"{w}973.jsonl.gz";BANK=lambda w:OUT/f"bank{w}.npz"
 ROBOT=("keplerccc/agentic-robotics-coding-traces","74453daf13fd2c9166bfbaaf2d3f2c51a7cb1f65");OPEN=("OpenRSI-Foundation/OpenRSI-AI-Infra-Bench-Logs","899eb3ebe50feb117125fd4a7b534b7d72cc6695")
 MODEL={"moonshotai/kimi-k3":"kimi-k3","deepseek/deepseek-v4-pro-0813":"deepseek-v4-pro-0813"}
 FINAL={"antigravity-gemini-4-carbon-high":"gemini-4-carbon","claude-code-claude-opus-5-5":"claude-opus-5-5","codex-gpt-6-astra":"gpt-6-astra","dsh-deepseek-v4.1-flash-m17":"deepseek-v4.1-flash-1017","kimi-code-kimi-k3.1-pro-m17":"kimi-k3.1-pro","zcode-glm-5.3":"glm-5.3"}
@@ -99,7 +99,7 @@ def main(which):
     with Pool(6) as pool:x=np.vstack(pool.map(job,[ts[i:i+256] for i in range(0,len(ts),256)]))
     np.savez_compressed(BANK(which),ids=np.asarray([r[:7] for r in R]),x=x)
     n={" | ".join(k):v for k,v in sorted(Counter((r[3],r[8],r[4]) for r in R).items())}
-    (ROOT/f"reports/collect973-{which}.json").write_text(json.dumps(dict(counts=c,replies=n),indent=1),encoding="utf-8",newline="\n");print(dict(c));print(json.dumps(n))
+    (ROOT/f"reports/collect990-{which}.json").write_text(json.dumps(dict(counts=c,replies=n),indent=1),encoding="utf-8",newline="\n");print(dict(c));print(json.dumps(n))
 
 def rows(which):return [json.loads(l) for l in gzip.open(TEXT(which),"rt",encoding="utf-8")]
 def read(which):
