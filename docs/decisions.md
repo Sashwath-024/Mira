@@ -73,3 +73,5 @@ Dec 14, 2026. Original decisions 001–004 are preserved in the baseline Git his
 039. The [968 filter](../reports/study968.md) is not adopted. Its cut let more unlisted replies through on nine fresh makers. Never let Terminal-Bench calibration set the cut again. The nine makers are now exposed.
 
 040. The [three-answer rule](../reports/study969.md) becomes the research candidate for giving answers, on top of the 966 version classifier. It halves wrong versions on new coding text, but its exact answers are right only 54% of the time there and it names a listed company too often for outsiders. It stays out of the installed default. ProgramBench Pro and `CONFIRM4` are now exposed.
+
+041. The [970 answers](../reports/study970.md) replace 969 as the research candidate because they halve wrong versions on new coding text. More single coding replies did not improve version accuracy, so do not repeat that step without a new idea. Embodied First Exam is exposed, and its authors ask that it never be used for training.
