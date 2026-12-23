@@ -54,16 +54,18 @@ def batch(seqs):
         s=[TOK.cls_token_id,*s,TOK.sep_token_id];ids[i,:len(s)]=torch.tensor(s);mask[i,:len(s)]=1
     return ids.cuda(non_blocking=True),mask.cuda(non_blocking=True)
 
-def train(epochs=3,bs=24):
+def train(epochs=3,bs=24,rate=5e-5,data=training,start=None,ckpt=CKPT):
     random.seed(963);torch.manual_seed(963)
-    rows,w=training();seqs=tok([r[0] for r in rows]);y=np.array([r[1] for r in rows])
+    rows,w=data();seqs=tok([r[0] for r in rows]);y=np.array([r[1] for r in rows])
     print(len(rows),"rows",flush=True)
-    m=Model().cuda()
+    m=Model()
+    if start:m.load_state_dict(torch.load(start,weights_only=True))
+    m=m.cuda()
     # The lowest eight layers stay fixed so training fits a 6 GB card.
     for n,p in m.body.named_parameters():p.requires_grad_(not ("embeddings" in n or any(f"layers.{i}." in n for i in range(8))))
     body=[p for n,p in m.named_parameters() if n.startswith("body") and p.requires_grad];head=[p for n,p in m.named_parameters() if not n.startswith("body")]
-    opt=torch.optim.AdamW([dict(params=body,lr=5e-5),dict(params=head,lr=1e-3)],weight_decay=.02,fused=True)
-    total=epochs*(len(rows)//bs);sch=torch.optim.lr_scheduler.OneCycleLR(opt,[5e-5,1e-3],total_steps=total+epochs,pct_start=.08)
+    opt=torch.optim.AdamW([dict(params=body,lr=rate),dict(params=head,lr=rate*20)],weight_decay=.02,fused=True)
+    total=epochs*(len(rows)//bs);sch=torch.optim.lr_scheduler.OneCycleLR(opt,[rate,rate*20],total_steps=total+epochs,pct_start=.08)
     fam=torch.as_tensor(FAM).cuda();t0=time.time();step=0
     for e in range(epochs):
         order=np.random.default_rng(e).permutation(len(rows));tot=0.;m.train()
@@ -78,7 +80,7 @@ def train(epochs=3,bs=24):
             opt.zero_grad(set_to_none=True);loss.backward();nn.utils.clip_grad_norm_(m.parameters(),1.);opt.step();sch.step()
             tot+=float(loss.detach());step+=1
             if step%200==0:print(e,step,total,round(tot/(i//bs+1),3),f"{time.time()-t0:.0f}s",flush=True)
-        torch.save(m.state_dict(),CKPT)
+        torch.save(m.state_dict(),ckpt)
     print("done",flush=True)
 
 def predict(ts,m,bs=64):
@@ -95,6 +97,6 @@ def predict(ts,m,bs=64):
             for (j,_),p in zip(b,lp):out[j]+=p;n[j]+=1
     return (out/n[:,None]).astype(np.float32)
 
-def trained():
-    m=Model();m.load_state_dict(torch.load(CKPT,weights_only=True));return m.cuda().eval()
+def trained(ckpt=CKPT):
+    m=Model();m.load_state_dict(torch.load(ckpt,weights_only=True));return m.cuda().eval()
 if __name__=="__main__":train()

@@ -15,3 +15,12 @@ Locked 23 December 2026, after listing datasets and sampling model names, before
 **Choice.** Highest mean exact accuracy over four calibration sources with equal weight: SpeechMap, BullshitBench, team coding, new owners (owners weighted equally). The 964 filter recipe is refitted with new-owner calibration replies as a fourth source, known and outside. Cut at 90% known retention, sources equal.
 
 **Tests.** Earlier tests are development evidence. Test owners are read once per system. Final owners are scored once, for the 963 and 964 system and the chosen system, after the choice is committed. Report owner-weighted and pooled accuracy, a constant-guess baseline, family accuracy, coverage and false acceptance. Intervals resample owners.
+
+## Amendment 1, before any scoring
+
+The first collection gave 1,367 replies. Calibration had 51 replies from two owners and no outside replies, too few to choose anything. No reply was scored and final labels were not read. Changes:
+
+- Three more session formats: Antigravity steps marked done with no tool call, event timelines in which every usage record names one model, and generic message logs that name the model on a reply without a tool call.
+- Narration of 200 characters or more written alongside a tool call is added to training only.
+- Datasets from the same licensed list whose samples named only unlisted releases are added, at most 150, to supply outside coding replies.
+- Owners not used before are split 40% train, 20% calibration, 20% test, 20% final.

@@ -22,6 +22,15 @@ class SessionTests(unittest.TestCase):
         self.assertEqual(list(c.session([r("msg_1",text,"tool_use")])),[])
         self.assertEqual(list(c.session([r("chatcmpl-1",text,"end_turn")])),[])
 
+    def test_antigravity_and_timeline(self):
+        a=dict(type="PLANNER_RESPONSE",source="MODEL",status="DONE",model="gemini-4-neon-high",content="Finished.")
+        self.assertEqual(list(c.session([a])),[("antigravity","gemini-4-neon-high","Finished.")])
+        self.assertEqual(list(c.session([dict(a,tool_calls=[1])])),[]);self.assertEqual(list(c.session([dict(a,truncated_fields=["content"])])),[])
+        use=dict(kind="usage",model="claude-opus-5-5");say=dict(kind="message",role="assistant",text="Ok.")
+        self.assertEqual(list(c.session([use,say,use])),[("timeline","claude-opus-5-5","Ok.")])
+        self.assertEqual(list(c.session([use,say,dict(kind="usage",model="gpt-6-sol")])),[])
+        self.assertEqual(list(c.session([use,say,dict(kind="tool_call")])),[])
+
     def test_codex_needs_openai_and_completion(self):
         def rows(p):return [dict(type="session_meta",payload=dict(model_provider=p)),dict(type="turn_context",payload=dict(model="gpt-6.2-sol")),
             dict(type="response_item",payload=dict(type="message",role="assistant",content=[dict(type="output_text",text="All set.")])),dict(type="event_msg",payload=dict(type="task_complete"))]

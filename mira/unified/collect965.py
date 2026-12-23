@@ -24,7 +24,7 @@ def name(m):
 def split(owner,used=()):
     if owner.lower() in used:return "train"
     n=int(ag.h("965/"+owner.lower())[:8],16)%100
-    return "train" if n<55 else "cal" if n<70 else "test" if n<85 else "final"
+    return "train" if n<40 else "cal" if n<60 else "test" if n<80 else "final"
 
 def blocks(content):
     """Visible text, or None when the turn also calls a tool."""
@@ -39,16 +39,36 @@ def blocks(content):
         ts.append(b["text"])
     return "\n\n".join(ts)
 
+def spoken(content):
+    """Text written alongside a tool call."""
+    ts=[b["text"] for b in content if isinstance(b,dict) and b.get("type")=="text" and isinstance(b.get("text"),str)] if isinstance(content,list) else []
+    t="\n\n".join(ts);return t if len(t)>=200 else None
+
+def timeline(rows):
+    """Event logs with separate usage records. Used only when one model produced the whole session."""
+    used={name(r.get("model")) for r in rows if r.get("kind")=="usage"};ev=[r for r in rows if r.get("kind") in ("message","tool_call")]
+    if len(used)!=1:return
+    for a,b in zip(ev,ev[1:]+[{}]):
+        if a["kind"]=="message" and a.get("role")=="assistant" and b.get("kind")!="tool_call" and b.get("role")!="assistant":yield "timeline",next(iter(used)),blocks(a.get("text"))
+
 def session(rows):
     """Yield (kind, model, text) for finished replies in one session."""
-    claude={};model=provider=None;last=None
+    rows=[r for r in rows if isinstance(r,dict)];claude={};model=provider=last=None
+    if any(r.get("kind")=="usage" for r in rows):yield from timeline(rows)
     for r in rows:
-        if not isinstance(r,dict):continue
         k=r.get("type");m=r.get("message");p=r.get("payload")
         if k=="assistant" and isinstance(m,dict) and m.get("role")=="assistant" and str(m.get("id","")).startswith("msg_") and not r.get("isApiErrorMessage"):
             a=claude.setdefault(m["id"],[m.get("model"),[],None]);a[1]+=m["content"] if isinstance(m.get("content"),list) else [m.get("content")];a[2]=m.get("stop_reason") or a[2]
-        elif k=="message" and isinstance(m,dict) and m.get("role")=="assistant" and m.get("stopReason")=="stop" and m.get("provider") in PROVIDER:
-            yield "pi",m.get("responseModel") or m.get("model"),blocks(m.get("content"))
+        elif k=="message" and isinstance(m,dict) and m.get("role")=="assistant":
+            who=m.get("responseModel") or m.get("model")
+            if "stopReason" in m:
+                if m.get("provider") in PROVIDER:
+                    if m["stopReason"]=="stop":yield "pi",who,blocks(m.get("content"))
+                    elif m["stopReason"]=="toolUse":yield "step",who,spoken(m.get("content"))
+            elif who and not m.get("toolCalls"):yield "generic",who,blocks(m.get("content"))
+        elif k=="PLANNER_RESPONSE" and r.get("source")=="MODEL" and r.get("status")=="DONE" and isinstance(r.get("content"),str) and "content" not in (r.get("truncated_fields") or ()):
+            if not r.get("tool_calls"):yield "antigravity",r.get("model"),r["content"]
+            elif len(r["content"])>=200:yield "step",r.get("model"),r["content"]
         elif isinstance(p,dict):
             if k=="session_meta":provider=p.get("model_provider")
             elif k=="turn_context":model=p.get("model");last=None
@@ -58,6 +78,7 @@ def session(rows):
                 yield "codex",model,last;last=None
     for m,c,stop in claude.values():
         if stop=="end_turn":yield "claude-code",m,blocks(c)
+        elif stop=="tool_use":yield "step",m,spoken(c)
 
 def get(url,limit):
     for k in range(5):
@@ -84,11 +105,12 @@ def one(job):
             except (ValueError,RecursionError):c["badline"]+=1
     for kind,m,t in session(rows):
         n=name(m)
+        if kind=="step" and not t:continue
         if not n:c["label"]+=1;continue
         if not t or len(t)<40:c["short"]+=1;continue
         t=src.matched.clean(EXTRA.sub("[masked]",t)) if not work.pi.BAD.search(t) else ""
         if not t:c["mask"]+=1;continue
-        c["ok"]+=1;out.append((kind,ag.h("965/"+repo+"/"+f),n,t))
+        c["step" if kind=="step" else "ok"]+=1;out.append((kind,ag.h("965/"+repo+"/"+f),n,t))
     return repo,out,c
 
 def main():
@@ -108,11 +130,12 @@ def main():
     parts=earlier.inputs()
     for k in ("external","benchmark","held","outside"):skip.update(parts[k][0][:,5])
     held={m.split("/")[1].replace(".","-") if m.startswith("anthropic") else m.split("/")[1] for m in (*ro.NEW_FAMILY,*ro.SIBLING,*ro.CONFIRM)}
-    found.sort(key=lambda r:(ORDER.index(split(r[0].split("/")[0],used)),ag.h(r[4])))
+    found.sort(key=lambda r:(ORDER.index(split(r[0].split("/")[0],used)),r[1]=="step",ag.h(r[4])))
     seen=set();cap=Counter();out=[];c=Counter()
     for repo,kind,sess,label,t in found:
         owner=repo.split("/")[0];tok=co.ex.token(t)
         if not tok or tok in seen or tok in skip:c["duplicate or tested"]+=1;continue
+        if kind=="step" and split(owner,used)!="train":continue
         seen.add(tok);known=label in ro.KNOWN;cap[owner,label]+=1
         if cap[owner,label]>(250 if known else 60):c["capped"]+=1;continue
         role="known" if known else "held" if label in held or label.startswith(("hy","muse","ergo","nova","llama","intellect")) else "outside"

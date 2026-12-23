@@ -8,8 +8,8 @@ torch=net.torch;nn=torch.nn;F=nn.functional
 DEV="cuda" if torch.cuda.is_available() else "cpu"
 K=len(ro.KNOWN);NG=net.NGRAM
 FAM=np.array([*ro.FAMILY,len(ro.FAMILIES)])
-BENCH="--bench" in sys.argv
-ART=ex.RUN/("model963.npz" if BENCH else "model962.npz")
+TRACE="--trace" in sys.argv;BENCH=TRACE or "--bench" in sys.argv
+ART=ex.RUN/("model965.npz" if TRACE else "model963.npz" if BENCH else "model962.npz")
 HELD=("meta/","amazon/","tencent/","prime-intellect/")
 
 def target(label):
@@ -46,7 +46,17 @@ def extra():
         with np.load(RAW/"bank963.npz",allow_pickle=False) as a:ids,x=a["ids"],a["x"]
         ok=np.isin(ids[:,1],["train","v1"])&(ids[:,0]!="held")
         out.append(("bench",np.array([target(m) for m in ids[ok,4]]),x[ok]))
+    if TRACE:
+        # Four owner groups count as four sources, so no single publisher dominates the coding share.
+        from .bank965 import read
+        ids,x=read();ok=(ids[:,1]=="train")&(ids[:,0]!="held");g=np.array([int(ex_hash(o),16)%4 for o in ids[:,2]])
+        for j in range(4):
+            m=ok&(g==j);out.append((f"trace{j}",np.array([target(a) for a in ids[m,4]],dtype=int),x[m]))
     return out,parts
+
+def ex_hash(o):
+    import hashlib
+    return hashlib.sha256(("group/"+o).encode()).hexdigest()[:8]
 
 def training():
     ids,keep,x=bank962.read()
