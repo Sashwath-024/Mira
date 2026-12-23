@@ -16,7 +16,7 @@ def measure(ids,x,y,z,ok,compare=True):
     a,b=frozen(x[old]) if compare and old.any() else (np.array([]),)*2
     out=dict(known=int(kn.sum()),correct=int(hit.sum()),interval=interval(hit[kn].astype(float),ids[kn,2]) if kn.any() else None,
         family=int((FAM[guess]==FAM[y])[kn].sum()),kept=int((ok&kn).sum()),kept_correct=int((ok&hit).sum()),
-        shared=int(old.sum()),shared_correct=int(hit[old].sum()),shared_954=int((a==y[old]).sum()),shared_960=int((b==y[old]).sum()))
+        shared=int(old.sum()),shared_correct=int(hit[old].sum()),shared_954=int((a==y[old]).sum()) if len(a) else None,shared_960=int((b==y[old]).sum()) if len(b) else None)
     for role in sorted(set(ids[~kn,0])):
         m=~kn&(ids[:,0]==role);out["accepted_"+str(role)]=[int((ok&m).sum()),int(m.sum())]
     out["by"]={ro.KNOWN[j]:[int(hit[y==j].sum()),int((y==j).sum()),Counter(ro.KNOWN[i] for i in guess[y==j]).most_common(2)] for j in sorted(set(y[kn]))}

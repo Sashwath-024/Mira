@@ -7,7 +7,7 @@ from .train962 import K,FAM,ROOT,target,torch,nn,F
 from .bank962 import load,OUT
 from .collect963 import RAW
 from transformers import AutoModel,AutoTokenizer
-ENC=ROOT/"data/encoder963";CKPT=ENC/"tuned963.pt";LEN=320
+ENC=ROOT/"data/encoder963";CKPT=ENC/"tuned963.pt";LEN=256
 torch.set_float32_matmul_precision("high")
 
 def bench():
@@ -54,11 +54,14 @@ def batch(seqs):
         s=[TOK.cls_token_id,*s,TOK.sep_token_id];ids[i,:len(s)]=torch.tensor(s);mask[i,:len(s)]=1
     return ids.cuda(non_blocking=True),mask.cuda(non_blocking=True)
 
-def train(epochs=3,bs=32):
+def train(epochs=3,bs=24):
     random.seed(963);torch.manual_seed(963)
     rows,w=training();seqs=tok([r[0] for r in rows]);y=np.array([r[1] for r in rows])
     print(len(rows),"rows",flush=True)
-    m=Model().cuda();body=[p for n,p in m.named_parameters() if n.startswith("body")];head=[p for n,p in m.named_parameters() if not n.startswith("body")]
+    m=Model().cuda()
+    # The lowest eight layers stay fixed so training fits a 6 GB card.
+    for n,p in m.body.named_parameters():p.requires_grad_(not ("embeddings" in n or any(f"layers.{i}." in n for i in range(8))))
+    body=[p for n,p in m.named_parameters() if n.startswith("body") and p.requires_grad];head=[p for n,p in m.named_parameters() if not n.startswith("body")]
     opt=torch.optim.AdamW([dict(params=body,lr=5e-5),dict(params=head,lr=1e-3)],weight_decay=.02,fused=True)
     total=epochs*(len(rows)//bs);sch=torch.optim.lr_scheduler.OneCycleLR(opt,[5e-5,1e-3],total_steps=total+epochs,pct_start=.08)
     fam=torch.as_tensor(FAM).cuda();t0=time.time();step=0
@@ -67,7 +70,7 @@ def train(epochs=3,bs=32):
         for i in range(0,len(rows)-bs+1,bs):
             ix=order[i:i+bs];cut=[]
             for j in ix:
-                s=seqs[j];n=min(len(s),random.choice((64,128,LEN,LEN,LEN)))
+                s=seqs[j];n=min(len(s),random.choice((64,128,LEN,LEN)))
                 a=random.choice((0,random.randint(0,len(s)-n)));cut.append(s[a:a+n])
             ids,mask=batch(cut);yy=torch.as_tensor(y[ix]).cuda();ww=torch.as_tensor(w[ix],dtype=torch.float32).cuda()
             with torch.autocast("cuda",dtype=torch.bfloat16):v,f=m(ids,mask)

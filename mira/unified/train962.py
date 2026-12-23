@@ -8,7 +8,8 @@ torch=net.torch;nn=torch.nn;F=nn.functional
 DEV="cuda" if torch.cuda.is_available() else "cpu"
 K=len(ro.KNOWN);NG=net.NGRAM
 FAM=np.array([*ro.FAMILY,len(ro.FAMILIES)])
-ART=ex.RUN/"model962.npz"
+BENCH="--bench" in sys.argv
+ART=ex.RUN/("model963.npz" if BENCH else "model962.npz")
 HELD=("meta/","amazon/","tencent/","prime-intellect/")
 
 def target(label):
@@ -40,6 +41,11 @@ def extra():
         ok=(ids[:,5]!="")&~np.array([str(m).startswith(HELD) for m in ids[:,4]])
         if name=="developer":ok&=y==K
         out.append((name,y[ok],x[ok].astype(np.float16)))
+    if BENCH:
+        from .collect963 import RAW
+        with np.load(RAW/"bank963.npz",allow_pickle=False) as a:ids,x=a["ids"],a["x"]
+        ok=np.isin(ids[:,1],["train","v1"])&(ids[:,0]!="held")
+        out.append(("bench",np.array([target(m) for m in ids[ok,4]]),x[ok]))
     return out,parts
 
 def training():
@@ -108,8 +114,8 @@ def main():
         p.update({f"{kind}{seed}.{k}":v.cpu().numpy() for k,v in m.state_dict().items()})
     np.savez_compressed(ART,**p)
 
-def models():
-    with np.load(ART,allow_pickle=False) as a:p=dict(a)
+def models(art=None):
+    with np.load(art or ART,allow_pickle=False) as a:p=dict(a)
     out=[]
     for tag in ("linear962","net962","net963","net964"):
         s={k.split(".",1)[1]:torch.from_numpy(v) for k,v in p.items() if k.startswith(tag+".")}
