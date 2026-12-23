@@ -3,15 +3,28 @@ import gzip,json,re,sys,time,urllib.parse,urllib.request
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from . import collect965 as c5,roster962 as ro
-from .collect965 import ROOT,ag,co,src,work,EXTRA
+from .collect965 import ROOT,ag,co,src,EXTRA
+from .visible import MARKER
 OUT=ROOT/"data/agent966";TEXT=OUT/"text966.jsonl.gz";REPORT=ROOT/"reports/collect966.json"
 HELD={re.sub(r"\.","-",m.split("/")[1]) if m.startswith("anthropic") else m.split("/")[1] for m in (*ro.NEW_FAMILY,*ro.SIBLING,*ro.CONFIRM)}
 DOGMA={"claudeopus5":"claude-opus-5","gemini4carbon":"gemini-4-carbon","gemini4hydrogen":"gemini-4-hydrogen","gpt5.6sol":"gpt-5.6-sol","gpt5.6terra":"gpt-5.6-terra",
  "gpt6.1sol":"gpt-6.1-sol","gpt6.1terra":"gpt-6.1-terra","gpt6.2astra":"gpt-6.2-astra","gpt6.2sol":"gpt-6.2-sol","gpt6astra":"gpt-6-astra","deepseekv4.1flash1017":"deepseek-v4.1-flash-1017",
  "kimik3.1pro":"kimi-k3.1-pro","minimaxm4":"minimax-m4","qwen4max":"qwen4-max","glm5.3":"glm-5.3"}
 
+KEYS=re.compile(r"\b(?:sk-[A-Za-z0-9]|ghp_|gho_|hf_[A-Za-z]{8}|AKIA[0-9A-Z]{8}|xox[bp]-|AIza[0-9A-Za-z])|BEGIN [A-Z ]*PRIVATE KEY")
+def tidy(t):
+    """Clean public benchmark text by replacing identifiers rather than dropping the reply."""
+    if not isinstance(t,str) or not t.strip() or len(t)>32768 or KEYS.search(t):return ""
+    t=re.sub(r"(?mi)^\s*(?:analysis|plan)\s*:\s*","",t)
+    if MARKER.search(t):return ""
+    t=re.sub(r"[\w.+-]+@[\w-]+\.[\w.]+","[email]",t);t=re.sub(r"(?:https?://|[A-Za-z]:[\\/]|(?<![\w<])/)[^\s`'\")]+","[path]",t);t=re.sub(r"[A-Za-z0-9+/=_-]{45,}","[id]",t)
+    return src.matched.pi.mask(re.sub(r"\b(?:inkling|hy4|miniMax|codex|anthropic|openai|google)\b","[masked]",EXTRA.sub("[masked]",t),flags=re.I)).strip()
+
 def role(label):
     return "known" if label in ro.KNOWN else "held" if label in HELD or label.startswith(("hy","muse","ergo","nova","intellect")) else "outside"
+
+def release(m):
+    return c5.name(re.sub(r"-20\d\d-\d\d-\d\d$","",m)) if m else None
 
 def choose(messages,closing=None):
     """Closing message plus at most two of the longest others."""
@@ -43,7 +56,7 @@ def nebius():
     for p in files:
         for b in pq.ParquetFile(p).iter_batches(64,columns=["model","instance_id","trajectory"]):
             for r in b.to_pylist():
-                label=c5.name(r["model"] if not r["model"].startswith("fable") else "claude-"+r["model"])
+                label=release(r["model"] if not r["model"].startswith("fable") else "claude-"+r["model"])
                 if not label or n[label]>=(320 if label in ro.KNOWN else 100):continue
                 n[label]+=1;ev=json.loads(r["trajectory"]).get("events") or []
                 close=[e.get("content") for e in ev if e.get("type")=="final_message"]
@@ -68,7 +81,7 @@ def lhtb(job):
     try:d=json.loads(fetch(repo,sha,path))
     except ValueError:return "lhtb","",None,[]
     m=str((d.get("agent") or {}).get("model_name","")).split("/")[-1];m=re.sub(r"^(?:api_[a-z]+(?:_[a-z]+)*_|copilot-)","",m).replace("anthropic.","")
-    label=c5.name(m);return "lhtb",path.split("/")[-3].split("__")[0],label,choose([s.get("message") for s in d.get("steps",[]) if s.get("source")=="agent"])
+    label=release(m);return "lhtb",path.split("/")[-3].split("__")[0],label,choose([s.get("message") for s in d.get("steps",[]) if s.get("source")=="agent"])
 
 def pareto(job):
     repo,sha,(path,label,theme)=job
@@ -76,10 +89,11 @@ def pareto(job):
 
 def configured(conf):
     """Listed or other release behind a Pareto Rail configuration name."""
+    conf=re.sub(r"^(?:codex|agy|pi)-(?:openrouter-)?","",conf)
     if re.search(r"b20|delegat|budget|cap",conf):return
     m=re.sub(r"-(?:low|medium|high|xhigh|max|sub|none)$","",re.sub(r"-(?:low|medium|high|xhigh|max|sub|none)$","",conf))
     m=re.sub(r"^(gpt-\d)-(\d)-",r"\1.\2-",m);m=re.sub(r"^(kimi-k\d)-(\d)",r"\1.\2",m);m=re.sub(r"^(deepseek-v4)-(1)-",r"\1.\2-",m);m=re.sub(r"^(?=(?:fable|opus|sonnet|haiku)-)","claude-",m)
-    return c5.name(m)
+    return release(m)
 
 def main():
     load=lambda n:json.loads((OUT/(n+".json")).read_text(encoding="utf-8"));found=list(nebius());print("nebius",len(found),flush=True)
@@ -104,10 +118,10 @@ def main():
     for source,group,label,ms in found:
         if not label:c["label"]+=1;continue
         for kind,t in ms:
-            if work.pi.BAD.search(t):c["mask "+source]+=1;continue
-            t=src.matched.clean(EXTRA.sub("[masked]",t));tok=co.ex.token(t) if t else ""
+            t=tidy(t);tok=co.ex.token(t) if t else ""
             if not tok:c["mask "+source]+=1;continue
             if tok in seen:c["duplicate"]+=1;continue
+            if len(t)<40:c["short"]+=1;continue
             seen.add(tok);cap[source,label]+=1
             if cap[source,label]>(600 if label in ro.KNOWN else 200):c["capped"]+=1;continue
             rows.append([role(label),split[source],source,source+"/"+group,label,tok,kind,t])

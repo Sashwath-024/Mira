@@ -20,3 +20,11 @@ Locked 23 December 2026, after reading file names, model names and record struct
 **Choice.** Highest mean exact accuracy over five equal calibration sources: the four from 965 and Terminal-Bench, whose labels are weighted equally. The 964 filter recipe is refitted on the same five sources, with a cut at 90% known retention.
 
 **Tests.** Earlier tests are development evidence. Pareto Rail is scored once after the choice is committed, for the 954, 960, 965 and chosen systems. Report exact, label-balanced and family accuracy, a constant guess, coverage and false acceptance. Intervals resample level themes.
+
+## Amendment 1, before any scoring
+
+The first pass kept 185 Terminal-Bench and 42 Pareto Rail replies. No reply was scored. Causes and changes:
+
+- The masks written for personal session logs drop any reply with a code block, a decorator, a long identifier or words such as "API key". These four releases are public benchmark runs. Their replies are now cleaned instead: e-mail addresses, links, paths and strings of 45 or more characters are replaced, product names are masked, and replies with key-like strings are dropped. Replies with hidden-reasoning tags are still dropped.
+- Terminal-Bench prefixes visible messages with the format labels "Analysis:" and "Plan:". Those labels are removed.
+- Dated OpenAI names map to their release, and tool prefixes are removed from Pareto Rail configuration names. "codex-sol" and "codex-luna" name no release and stay excluded.
