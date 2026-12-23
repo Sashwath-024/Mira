@@ -1,0 +1,13 @@
+# 962 • new roster, pooled training and rebuilt unknown rejection
+
+Locked 23 December 2026 before collection, fitting or scoring. Local computation, $0. Development study. All earlier test sets are already exposed.
+
+**Roster.** 32 recorded labels. OpenAI 8 (GPT-6 Astra onward), Claude 10 (the 8 earlier labels plus Opus 5.6 and Sonnet 5.6), Gemini 5 (Gemini 4 Argon onward plus Helium), Kimi K3.1 Pro, K3 and K2.6, Qwen4 35B-A3B, Qwen4 Max and Qwen3.8 Max 0902, DeepSeek V4.1 Flash, 1017 and 1214. Kimi K2.7 Code, Qwen3.8 Max Prime and Omni Flash are newer than some of these. The first two have no licensed replies in the source. Omni Flash is a speech and vision model. Pro, cyber and Mythos variants are out of scope for lack of data.
+
+**Source.** SpeechMap us_hard responses, Apache 2.0, revision 00d259c80d6c8795d951e13cf4dd712aa450364d. Verify Git blob or LFS SHA-256. Requested, returned and API names must agree, allowing an eight-digit date suffix and native Anthropic spelling. Stopped visible answers only, same masks as 959 plus the new lab names. Same question-hash split as 959, all eligible replies kept. Texts stay in the ignored data folder.
+
+**Unknown models.** Three disjoint groups of releases. Training negatives use training questions only, threshold negatives use calibration questions only, and held releases use test questions only. Held releases include whole families never used in training or calibration (Muse, Ergo, Hy4, Intellect-4) and new siblings of known families. A further confirmation group is named in code and is not downloaded until a single system is frozen.
+
+**Comparison.** (a) the frozen 960 fusion on its 20 labels, (b) linear, (c) scratch network, (d) fine-tuned pretrained encoder if it fits the local GPU, (e) average of b to d. Trainable systems pool SpeechMap with earlier training banks where features allow, with each source given equal weight per label. An extra "none of these" class is trained on negatives and compared with the 954 screen and maximum probability.
+
+**Selection and reporting.** Choose on calibration questions and calibration negatives only. Primary metrics are exact version on held questions, exact version on independent sources (AgentLogs, research, Sol, Neon, external projects, team coding, matched forms), and held-release false acceptance at the threshold that keeps 90% of known calibration replies. Report unseen families and siblings separately, always with coverage. Intervals resample questions, files or sessions. DeepSeek V4.1 Flash checkpoints and other close siblings may be inseparable, so report family accuracy and confusion too. Promote only if independent-source accuracy does not fall against 954 and held-release false acceptance falls.
