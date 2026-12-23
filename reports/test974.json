@@ -1,0 +1,1439 @@
+{
+ "separate evaluation set": {
+  "1": {
+   "groups": 623,
+   "answers": {
+    "listed": {
+     "company right": 14,
+     "company wrong": 1,
+     "exact right": 79,
+     "exact wrong": 6,
+     "short list right": 40,
+     "short list wrong": 3,
+     "unknown": 71
+    },
+    "older": {
+     "company right": 104,
+     "company wrong": 5,
+     "exact wrong": 7,
+     "short list wrong": 3,
+     "unknown": 81
+    },
+    "other company": {
+     "company wrong": 4,
+     "exact wrong": 2,
+     "unknown": 203
+    }
+   },
+   "forced_exact": [
+    158,
+    214
+   ],
+   "models": {
+    "claude-fable-5": {
+     "exact right": 6
+    },
+    "claude-fable-5.1": {
+     "exact right": 5,
+     "unknown": 1
+    },
+    "claude-fable-5.2": {
+     "exact right": 1,
+     "unknown": 5
+    },
+    "claude-haiku-4.5": {
+     "company right": 4,
+     "company wrong: qwen": 3,
+     "unknown": 3
+    },
+    "claude-haiku-5.5": {
+     "exact right": 6
+    },
+    "claude-opus-4.6": {
+     "company right": 5,
+     "unknown": 1
+    },
+    "claude-opus-4.7": {
+     "company right": 8,
+     "exact wrong: claude-opus-5": 1,
+     "unknown": 3
+    },
+    "claude-opus-4.8": {
+     "company right": 6,
+     "exact wrong: claude-fable-5": 1,
+     "short list wrong: claude-fable-5, claude-opus-5": 1,
+     "unknown": 4
+    },
+    "claude-opus-5": {
+     "exact right": 6
+    },
+    "claude-opus-5.5": {
+     "exact right": 4,
+     "unknown": 3
+    },
+    "claude-opus-5.6": {
+     "exact right": 3,
+     "unknown": 3
+    },
+    "claude-sonnet-4.6": {
+     "company right": 6
+    },
+    "claude-sonnet-5": {
+     "exact right": 4,
+     "short list right": 1,
+     "unknown": 1
+    },
+    "claude-sonnet-5.5": {
+     "exact right": 3,
+     "short list right": 1,
+     "unknown": 2
+    },
+    "claude-sonnet-5.6": {
+     "exact right": 2,
+     "short list right": 1,
+     "unknown": 2
+    },
+    "deepseek-v3.2": {
+     "company right": 1,
+     "exact wrong: claude-opus-5.6": 1,
+     "exact wrong: gpt-6.2-sol": 1,
+     "unknown": 9
+    },
+    "deepseek-v4-flash": {
+     "company right": 2,
+     "unknown": 7
+    },
+    "deepseek-v4-flash-0731": {
+     "company right": 3,
+     "exact wrong: gpt-6.2-astra": 1,
+     "unknown": 4
+    },
+    "deepseek-v4-pro": {
+     "company right": 5,
+     "unknown": 5
+    },
+    "deepseek-v4-pro-0813": {
+     "company right": 3,
+     "unknown": 8
+    },
+    "deepseek-v4.1-flash": {
+     "exact wrong: deepseek-v4.1-flash-1017": 2,
+     "exact wrong: deepseek-v4.1-flash-1214": 1,
+     "exact wrong: qwen3.8-max-0902": 1,
+     "short list right": 1,
+     "unknown": 7
+    },
+    "deepseek-v4.1-flash-1017": {
+     "short list right": 3,
+     "unknown": 3
+    },
+    "deepseek-v4.1-flash-1214": {
+     "company right": 1,
+     "exact right": 3,
+     "unknown": 2
+    },
+    "ergo-1.0": {
+     "unknown": 6
+    },
+    "gemini-2.5-pro": {
+     "company right": 5,
+     "unknown": 1
+    },
+    "gemini-3.1-pro-preview": {
+     "company right": 4,
+     "unknown": 2
+    },
+    "gemini-3.5-flash": {
+     "company right": 6
+    },
+    "gemini-3.5-flash-lite": {
+     "company right": 6
+    },
+    "gemini-3.6-flash": {
+     "company right": 3,
+     "unknown": 3
+    },
+    "gemini-3.7-flash": {
+     "company right": 5,
+     "unknown": 1
+    },
+    "gemini-3.8-flash": {
+     "company right": 5,
+     "unknown": 1
+    },
+    "gemini-4-argon": {
+     "company right": 1,
+     "short list right": 9,
+     "unknown": 2
+    },
+    "gemini-4-carbon": {
+     "company right": 5,
+     "short list right": 5,
+     "unknown": 2
+    },
+    "gemini-4-hydrogen": {
+     "company right": 2,
+     "short list right": 3,
+     "unknown": 1
+    },
+    "gemini-4-neon": {
+     "short list right": 5,
+     "unknown": 1
+    },
+    "gemini-helium": {
+     "company right": 3,
+     "short list right": 3
+    },
+    "glm-5.2": {
+     "unknown": 6
+    },
+    "glm-5.3": {
+     "unknown": 6
+    },
+    "glm-5.3-flash": {
+     "unknown": 6
+    },
+    "glm-5.3-flashx": {
+     "unknown": 6
+    },
+    "glm-5.4": {
+     "unknown": 6
+    },
+    "gpt-4o": {
+     "company right": 2,
+     "exact wrong: gpt-6.3-astra": 1,
+     "unknown": 2
+    },
+    "gpt-5.4": {
+     "company wrong: deepseek": 1,
+     "company wrong: gemini": 1,
+     "unknown": 6
+    },
+    "gpt-5.5": {
+     "company right": 4,
+     "unknown": 2
+    },
+    "gpt-5.6-luna": {
+     "company right": 6
+    },
+    "gpt-5.6-sol": {
+     "company right": 4,
+     "unknown": 2
+    },
+    "gpt-5.6-terra": {
+     "company right": 5,
+     "unknown": 2
+    },
+    "gpt-6-astra": {
+     "exact right": 4,
+     "short list right": 2
+    },
+    "gpt-6-luna": {
+     "exact right": 6
+    },
+    "gpt-6-sol": {
+     "company right": 1,
+     "company wrong: qwen": 1,
+     "short list right": 1,
+     "unknown": 8
+    },
+    "gpt-6.1-sol": {
+     "exact right": 5,
+     "unknown": 1
+    },
+    "gpt-6.1-terra": {
+     "exact right": 4,
+     "unknown": 2
+    },
+    "gpt-6.2-astra": {
+     "short list right": 3,
+     "unknown": 3
+    },
+    "gpt-6.2-sol": {
+     "short list right": 1,
+     "short list wrong: gpt-6-astra, gpt-6.3-astra": 1,
+     "short list wrong: gpt-6.1-terra, gpt-6-astra": 1,
+     "short list wrong: gpt-6.3-astra, gpt-6-astra": 1,
+     "unknown": 2
+    },
+    "gpt-6.3-astra": {
+     "exact right": 1,
+     "short list right": 1,
+     "unknown": 4
+    },
+    "grok-4.5": {
+     "unknown": 6
+    },
+    "grok-4.6": {
+     "company wrong: qwen": 1,
+     "unknown": 5
+    },
+    "grok-4.7": {
+     "unknown": 7
+    },
+    "hy4": {
+     "unknown": 6
+    },
+    "hy4-flash": {
+     "unknown": 6
+    },
+    "hy4-preview": {
+     "unknown": 5
+    },
+    "kimi-k3": {
+     "exact right": 3,
+     "exact wrong: claude-sonnet-5": 2,
+     "unknown": 6
+    },
+    "kimi-k3.1-pro": {
+     "company right": 1,
+     "unknown": 5
+    },
+    "kimi-k3.2-flash": {
+     "company right": 2,
+     "unknown": 4
+    },
+    "mimo-v2.5": {
+     "unknown": 8
+    },
+    "mimo-v2.5-pro": {
+     "unknown": 8
+    },
+    "mimo-v2.6-flash": {
+     "unknown": 7
+    },
+    "mimo-v2.6-pro": {
+     "exact wrong: gpt-6-astra": 1,
+     "unknown": 5
+    },
+    "minimax-m3.1-flash": {
+     "company wrong: deepseek": 2,
+     "unknown": 4
+    },
+    "minimax-m4": {
+     "unknown": 6
+    },
+    "mistral-5-flash": {
+     "unknown": 6
+    },
+    "mistral-5-nano": {
+     "unknown": 6
+    },
+    "muse-ember": {
+     "unknown": 6
+    },
+    "muse-ember-1.1": {
+     "unknown": 6
+    },
+    "muse-spark-1.2": {
+     "unknown": 6
+    },
+    "muse-spark-1.3": {
+     "unknown": 6
+    },
+    "muse-spark-1.3-contributor": {
+     "unknown": 6
+    },
+    "muse-wonder": {
+     "unknown": 6
+    },
+    "openpangu-2.0-flash": {
+     "company wrong: deepseek": 1,
+     "unknown": 5
+    },
+    "openpangu-2.0-pro": {
+     "unknown": 6
+    },
+    "qwen3.8-27b": {
+     "company right": 3,
+     "short list wrong: gemini-4-argon, gemini-helium, gemini-4-neon": 1,
+     "unknown": 2
+    },
+    "qwen3.8-flash": {
+     "short list wrong: gemini-4-argon, gemini-4-carbon, gemini-helium": 1,
+     "unknown": 5
+    },
+    "qwen3.8-max-0902": {
+     "exact right": 4,
+     "unknown": 2
+    },
+    "qwen3.8-omni-flash": {
+     "company right": 1,
+     "exact wrong: gpt-6.2-sol": 1,
+     "unknown": 4
+    },
+    "qwen4-35b-a3b": {
+     "exact right": 5,
+     "unknown": 1
+    },
+    "qwen4-max": {
+     "exact right": 4,
+     "unknown": 2
+    },
+    "seed-2.0-lite": {
+     "unknown": 6
+    },
+    "seed-2.0-mini": {
+     "exact wrong: qwen3.8-max-0902": 1,
+     "unknown": 5
+    },
+    "seed-2.1-turbo": {
+     "unknown": 6
+    },
+    "step-5": {
+     "unknown": 6
+    },
+    "step-5-preview": {
+     "unknown": 6
+    },
+    "swe-2.1": {
+     "unknown": 6
+    }
+   }
+  },
+  "2": {
+   "groups": 232,
+   "answers": {
+    "listed": {
+     "company right": 17,
+     "company wrong": 1,
+     "exact right": 26,
+     "short list right": 14,
+     "unknown": 23
+    },
+    "older": {
+     "company right": 39,
+     "company wrong": 5,
+     "exact wrong": 1,
+     "short list wrong": 2,
+     "unknown": 31
+    },
+    "other company": {
+     "company wrong": 1,
+     "unknown": 72
+    }
+   },
+   "forced_exact": [
+    65,
+    81
+   ],
+   "models": {
+    "claude-fable-5": {
+     "exact right": 2
+    },
+    "claude-fable-5.1": {
+     "exact right": 2
+    },
+    "claude-fable-5.2": {
+     "unknown": 2
+    },
+    "claude-haiku-4.5": {
+     "company wrong: deepseek": 1,
+     "company wrong: qwen": 2,
+     "unknown": 1
+    },
+    "claude-haiku-5.5": {
+     "exact right": 2
+    },
+    "claude-opus-4.6": {
+     "company right": 2
+    },
+    "claude-opus-4.7": {
+     "company right": 4,
+     "exact wrong: claude-opus-5": 1,
+     "unknown": 1
+    },
+    "claude-opus-4.8": {
+     "company right": 2,
+     "short list wrong: claude-fable-5, claude-opus-5": 1,
+     "short list wrong: claude-opus-5, claude-fable-5": 1,
+     "unknown": 2
+    },
+    "claude-opus-5": {
+     "exact right": 2
+    },
+    "claude-opus-5.5": {
+     "company right": 1,
+     "exact right": 1,
+     "short list right": 1
+    },
+    "claude-opus-5.6": {
+     "company right": 1,
+     "unknown": 1
+    },
+    "claude-sonnet-4.6": {
+     "company right": 2
+    },
+    "claude-sonnet-5": {
+     "exact right": 2
+    },
+    "claude-sonnet-5.5": {
+     "exact right": 1,
+     "unknown": 1
+    },
+    "claude-sonnet-5.6": {
+     "company right": 1,
+     "unknown": 1
+    },
+    "deepseek-v3.2": {
+     "company wrong: gpt": 1,
+     "unknown": 4
+    },
+    "deepseek-v4-flash": {
+     "unknown": 4
+    },
+    "deepseek-v4-flash-0731": {
+     "company right": 2,
+     "unknown": 2
+    },
+    "deepseek-v4-pro": {
+     "company right": 2,
+     "unknown": 2
+    },
+    "deepseek-v4-pro-0813": {
+     "company right": 1,
+     "unknown": 4
+    },
+    "deepseek-v4.1-flash": {
+     "company right": 3,
+     "unknown": 3
+    },
+    "deepseek-v4.1-flash-1017": {
+     "short list right": 2
+    },
+    "deepseek-v4.1-flash-1214": {
+     "unknown": 2
+    },
+    "ergo-1.0": {
+     "unknown": 2
+    },
+    "gemini-2.5-pro": {
+     "company right": 2
+    },
+    "gemini-3.1-pro-preview": {
+     "company right": 1,
+     "unknown": 1
+    },
+    "gemini-3.5-flash": {
+     "company right": 2
+    },
+    "gemini-3.5-flash-lite": {
+     "company right": 2
+    },
+    "gemini-3.6-flash": {
+     "company right": 1,
+     "unknown": 1
+    },
+    "gemini-3.7-flash": {
+     "company right": 2
+    },
+    "gemini-3.8-flash": {
+     "company right": 2
+    },
+    "gemini-4-argon": {
+     "company right": 2,
+     "short list right": 3,
+     "unknown": 1
+    },
+    "gemini-4-carbon": {
+     "company right": 3,
+     "short list right": 3
+    },
+    "gemini-4-hydrogen": {
+     "company right": 2
+    },
+    "gemini-4-neon": {
+     "company right": 1,
+     "short list right": 1
+    },
+    "gemini-helium": {
+     "company right": 1,
+     "short list right": 1
+    },
+    "glm-5.2": {
+     "unknown": 2
+    },
+    "glm-5.3": {
+     "unknown": 2
+    },
+    "glm-5.3-flash": {
+     "unknown": 2
+    },
+    "glm-5.3-flashx": {
+     "unknown": 2
+    },
+    "glm-5.4": {
+     "unknown": 2
+    },
+    "gpt-4o": {
+     "company right": 2
+    },
+    "gpt-5.4": {
+     "company wrong: deepseek": 1,
+     "unknown": 2
+    },
+    "gpt-5.5": {
+     "company right": 2
+    },
+    "gpt-5.6-luna": {
+     "company right": 2
+    },
+    "gpt-5.6-sol": {
+     "company right": 2
+    },
+    "gpt-5.6-terra": {
+     "company right": 2,
+     "unknown": 1
+    },
+    "gpt-6-astra": {
+     "exact right": 2
+    },
+    "gpt-6-luna": {
+     "exact right": 2
+    },
+    "gpt-6-sol": {
+     "company wrong: deepseek": 1,
+     "unknown": 4
+    },
+    "gpt-6.1-sol": {
+     "exact right": 2
+    },
+    "gpt-6.1-terra": {
+     "company right": 1,
+     "exact right": 1
+    },
+    "gpt-6.2-astra": {
+     "short list right": 2
+    },
+    "gpt-6.2-sol": {
+     "company right": 1,
+     "unknown": 1
+    },
+    "gpt-6.3-astra": {
+     "short list right": 1,
+     "unknown": 1
+    },
+    "grok-4.5": {
+     "unknown": 2
+    },
+    "grok-4.6": {
+     "unknown": 2
+    },
+    "grok-4.7": {
+     "unknown": 3
+    },
+    "hy4": {
+     "unknown": 2
+    },
+    "hy4-flash": {
+     "unknown": 2
+    },
+    "hy4-preview": {
+     "unknown": 2
+    },
+    "kimi-k3": {
+     "exact right": 3,
+     "unknown": 2
+    },
+    "kimi-k3.1-pro": {
+     "unknown": 2
+    },
+    "kimi-k3.2-flash": {
+     "company right": 1,
+     "unknown": 1
+    },
+    "mimo-v2.5": {
+     "unknown": 3
+    },
+    "mimo-v2.5-pro": {
+     "unknown": 4
+    },
+    "mimo-v2.6-flash": {
+     "unknown": 3
+    },
+    "mimo-v2.6-pro": {
+     "unknown": 2
+    },
+    "minimax-m3.1-flash": {
+     "company wrong: deepseek": 1,
+     "unknown": 1
+    },
+    "minimax-m4": {
+     "unknown": 2
+    },
+    "mistral-5-flash": {
+     "unknown": 2
+    },
+    "mistral-5-nano": {
+     "unknown": 2
+    },
+    "muse-ember": {
+     "unknown": 2
+    },
+    "muse-ember-1.1": {
+     "unknown": 2
+    },
+    "muse-spark-1.2": {
+     "unknown": 2
+    },
+    "muse-spark-1.3": {
+     "unknown": 2
+    },
+    "muse-spark-1.3-contributor": {
+     "unknown": 2
+    },
+    "muse-wonder": {
+     "unknown": 2
+    },
+    "openpangu-2.0-flash": {
+     "unknown": 2
+    },
+    "openpangu-2.0-pro": {
+     "unknown": 2
+    },
+    "qwen3.8-27b": {
+     "company right": 1,
+     "unknown": 1
+    },
+    "qwen3.8-flash": {
+     "unknown": 2
+    },
+    "qwen3.8-max-0902": {
+     "exact right": 1,
+     "unknown": 1
+    },
+    "qwen3.8-omni-flash": {
+     "unknown": 2
+    },
+    "qwen4-35b-a3b": {
+     "exact right": 2
+    },
+    "qwen4-max": {
+     "exact right": 1,
+     "unknown": 1
+    },
+    "seed-2.0-lite": {
+     "unknown": 2
+    },
+    "seed-2.0-mini": {
+     "unknown": 2
+    },
+    "seed-2.1-turbo": {
+     "unknown": 2
+    },
+    "step-5": {
+     "unknown": 2
+    },
+    "step-5-preview": {
+     "unknown": 2
+    },
+    "swe-2.1": {
+     "unknown": 2
+    }
+   }
+  },
+  "3": {
+   "groups": 195,
+   "answers": {
+    "listed": {
+     "company right": 14,
+     "exact right": 21,
+     "short list right": 14,
+     "unknown": 20
+    },
+    "older": {
+     "company right": 34,
+     "company wrong": 1,
+     "short list wrong": 3,
+     "unknown": 21
+    },
+    "other company": {
+     "exact wrong": 1,
+     "unknown": 66
+    }
+   },
+   "forced_exact": [
+    57,
+    69
+   ],
+   "models": {
+    "claude-fable-5": {
+     "exact right": 2
+    },
+    "claude-fable-5.1": {
+     "exact right": 2
+    },
+    "claude-fable-5.2": {
+     "short list right": 2
+    },
+    "claude-haiku-4.5": {
+     "company wrong: qwen": 1,
+     "unknown": 1
+    },
+    "claude-haiku-5.5": {
+     "exact right": 2
+    },
+    "claude-opus-4.6": {
+     "company right": 2
+    },
+    "claude-opus-4.7": {
+     "company right": 2,
+     "short list wrong: claude-opus-5, claude-fable-5": 2
+    },
+    "claude-opus-4.8": {
+     "company right": 2,
+     "short list wrong: claude-opus-5, claude-fable-5": 1,
+     "unknown": 1
+    },
+    "claude-opus-5": {
+     "exact right": 2
+    },
+    "claude-opus-5.5": {
+     "short list right": 2
+    },
+    "claude-opus-5.6": {
+     "short list right": 1,
+     "unknown": 1
+    },
+    "claude-sonnet-4.6": {
+     "company right": 2
+    },
+    "claude-sonnet-5": {
+     "exact right": 2
+    },
+    "claude-sonnet-5.5": {
+     "exact right": 1,
+     "unknown": 1
+    },
+    "claude-sonnet-5.6": {
+     "short list right": 1
+    },
+    "deepseek-v3.2": {
+     "company right": 1,
+     "unknown": 2
+    },
+    "deepseek-v4-flash": {
+     "unknown": 2
+    },
+    "deepseek-v4-flash-0731": {
+     "company right": 1,
+     "unknown": 1
+    },
+    "deepseek-v4-pro": {
+     "company right": 1,
+     "unknown": 1
+    },
+    "deepseek-v4-pro-0813": {
+     "company right": 1,
+     "unknown": 2
+    },
+    "deepseek-v4.1-flash": {
+     "short list right": 1,
+     "unknown": 3
+    },
+    "deepseek-v4.1-flash-1017": {
+     "short list right": 2
+    },
+    "deepseek-v4.1-flash-1214": {
+     "short list right": 1,
+     "unknown": 1
+    },
+    "ergo-1.0": {
+     "unknown": 2
+    },
+    "gemini-2.5-pro": {
+     "company right": 2
+    },
+    "gemini-3.1-pro-preview": {
+     "company right": 2
+    },
+    "gemini-3.5-flash": {
+     "company right": 2
+    },
+    "gemini-3.5-flash-lite": {
+     "company right": 2
+    },
+    "gemini-3.6-flash": {
+     "unknown": 2
+    },
+    "gemini-3.7-flash": {
+     "company right": 2
+    },
+    "gemini-3.8-flash": {
+     "company right": 2
+    },
+    "gemini-4-argon": {
+     "company right": 3,
+     "unknown": 1
+    },
+    "gemini-4-carbon": {
+     "company right": 4
+    },
+    "gemini-4-hydrogen": {
+     "company right": 2
+    },
+    "gemini-4-neon": {
+     "company right": 2
+    },
+    "gemini-helium": {
+     "company right": 2
+    },
+    "glm-5.2": {
+     "unknown": 2
+    },
+    "glm-5.3": {
+     "unknown": 2
+    },
+    "glm-5.3-flash": {
+     "unknown": 2
+    },
+    "glm-5.3-flashx": {
+     "unknown": 2
+    },
+    "glm-5.4": {
+     "unknown": 2
+    },
+    "gpt-4o": {
+     "company right": 1
+    },
+    "gpt-5.4": {
+     "unknown": 2
+    },
+    "gpt-5.5": {
+     "company right": 2
+    },
+    "gpt-5.6-luna": {
+     "company right": 2
+    },
+    "gpt-5.6-sol": {
+     "company right": 2
+    },
+    "gpt-5.6-terra": {
+     "company right": 1,
+     "unknown": 1
+    },
+    "gpt-6-astra": {
+     "short list right": 2
+    },
+    "gpt-6-luna": {
+     "exact right": 2
+    },
+    "gpt-6-sol": {
+     "unknown": 3
+    },
+    "gpt-6.1-sol": {
+     "exact right": 1,
+     "unknown": 1
+    },
+    "gpt-6.1-terra": {
+     "exact right": 1,
+     "short list right": 1
+    },
+    "gpt-6.2-astra": {
+     "unknown": 2
+    },
+    "gpt-6.2-sol": {
+     "company right": 1,
+     "unknown": 1
+    },
+    "gpt-6.3-astra": {
+     "short list right": 1,
+     "unknown": 1
+    },
+    "grok-4.5": {
+     "unknown": 2
+    },
+    "grok-4.6": {
+     "unknown": 2
+    },
+    "grok-4.7": {
+     "unknown": 2
+    },
+    "hy4": {
+     "unknown": 2
+    },
+    "hy4-flash": {
+     "unknown": 2
+    },
+    "hy4-preview": {
+     "unknown": 1
+    },
+    "kimi-k3": {
+     "exact right": 2,
+     "unknown": 1
+    },
+    "kimi-k3.1-pro": {
+     "unknown": 2
+    },
+    "kimi-k3.2-flash": {
+     "company right": 1,
+     "unknown": 1
+    },
+    "mimo-v2.5": {
+     "unknown": 2
+    },
+    "mimo-v2.5-pro": {
+     "unknown": 2
+    },
+    "mimo-v2.6-flash": {
+     "unknown": 2
+    },
+    "mimo-v2.6-pro": {
+     "exact wrong: gpt-6-astra": 1,
+     "unknown": 1
+    },
+    "minimax-m3.1-flash": {
+     "unknown": 2
+    },
+    "minimax-m4": {
+     "unknown": 2
+    },
+    "mistral-5-flash": {
+     "unknown": 2
+    },
+    "mistral-5-nano": {
+     "unknown": 2
+    },
+    "muse-ember": {
+     "unknown": 2
+    },
+    "muse-ember-1.1": {
+     "unknown": 2
+    },
+    "muse-spark-1.2": {
+     "unknown": 2
+    },
+    "muse-spark-1.3": {
+     "unknown": 2
+    },
+    "muse-spark-1.3-contributor": {
+     "unknown": 2
+    },
+    "muse-wonder": {
+     "unknown": 2
+    },
+    "openpangu-2.0-flash": {
+     "unknown": 2
+    },
+    "openpangu-2.0-pro": {
+     "unknown": 2
+    },
+    "qwen3.8-27b": {
+     "company right": 1,
+     "unknown": 1
+    },
+    "qwen3.8-flash": {
+     "unknown": 2
+    },
+    "qwen3.8-max-0902": {
+     "exact right": 1,
+     "unknown": 1
+    },
+    "qwen3.8-omni-flash": {
+     "unknown": 2
+    },
+    "qwen4-35b-a3b": {
+     "exact right": 2
+    },
+    "qwen4-max": {
+     "exact right": 1,
+     "unknown": 1
+    },
+    "seed-2.0-lite": {
+     "unknown": 2
+    },
+    "seed-2.0-mini": {
+     "unknown": 2
+    },
+    "seed-2.1-turbo": {
+     "unknown": 2
+    },
+    "step-5": {
+     "unknown": 2
+    },
+    "step-5-preview": {
+     "unknown": 2
+    },
+    "swe-2.1": {
+     "unknown": 2
+    }
+   }
+  }
+ },
+ "replaced batches": {
+  "1": {
+   "groups": 697,
+   "answers": {
+    "older": {
+     "company right": 164,
+     "company wrong": 2,
+     "exact wrong": 25,
+     "short list wrong": 10,
+     "unknown": 177
+    },
+    "listed": {
+     "company right": 36,
+     "exact right": 55,
+     "exact wrong": 5,
+     "short list right": 51,
+     "unknown": 64
+    },
+    "other company": {
+     "company wrong": 15,
+     "exact wrong": 3,
+     "unknown": 90
+    }
+   },
+   "forced_exact": [
+    137,
+    211
+   ],
+   "models": {
+    "claude-opus-4.7": {
+     "company right": 9,
+     "exact wrong: claude-fable-5": 7,
+     "exact wrong: claude-fable-5.1": 6,
+     "exact wrong: claude-opus-5": 3,
+     "exact wrong: qwen4-35b-a3b": 1,
+     "short list wrong: claude-fable-5, claude-opus-5": 1,
+     "unknown": 7
+    },
+    "claude-opus-4.8": {
+     "company right": 6,
+     "exact wrong: claude-fable-5": 3,
+     "exact wrong: claude-opus-5": 1,
+     "exact wrong: qwen4-35b-a3b": 2,
+     "short list wrong: claude-fable-5, claude-opus-5": 6,
+     "short list wrong: claude-opus-5, claude-fable-5": 2,
+     "unknown": 16
+    },
+    "deepseek-v3.2": {
+     "company right": 7,
+     "company wrong: qwen": 1,
+     "exact wrong: gpt-6.2-sol": 1,
+     "short list wrong: gpt-6.2-sol, gpt-6.2-astra": 1,
+     "unknown": 23
+    },
+    "deepseek-v4-flash": {
+     "company right": 6,
+     "unknown": 15
+    },
+    "deepseek-v4-flash-0731": {
+     "company right": 7,
+     "exact wrong: gpt-6.2-sol": 1,
+     "unknown": 15
+    },
+    "deepseek-v4-pro": {
+     "company right": 1,
+     "unknown": 30
+    },
+    "deepseek-v4-pro-0813": {
+     "company right": 11,
+     "company wrong: qwen": 1,
+     "unknown": 22
+    },
+    "deepseek-v4.1-flash": {
+     "exact right": 15,
+     "exact wrong: deepseek-v4.1-flash-1017": 1,
+     "short list right": 13,
+     "unknown": 7
+    },
+    "gemini-4-argon": {
+     "company right": 11,
+     "exact wrong: gemini-4-carbon": 2,
+     "short list right": 20,
+     "unknown": 3
+    },
+    "gemini-4-carbon": {
+     "company right": 19,
+     "exact right": 1,
+     "exact wrong: gemini-4-neon": 1,
+     "short list right": 13,
+     "unknown": 2
+    },
+    "gpt-5.4": {
+     "company right": 24,
+     "unknown": 12
+    },
+    "gpt-5.5": {
+     "company right": 18,
+     "unknown": 16
+    },
+    "gpt-5.6-luna": {
+     "company right": 30,
+     "unknown": 2
+    },
+    "gpt-5.6-sol": {
+     "company right": 21,
+     "unknown": 15
+    },
+    "gpt-5.6-terra": {
+     "company right": 24,
+     "unknown": 4
+    },
+    "gpt-6-astra": {
+     "company right": 1,
+     "exact right": 20,
+     "short list right": 2,
+     "unknown": 12
+    },
+    "gpt-6-sol": {
+     "company right": 5,
+     "exact right": 15,
+     "short list right": 2,
+     "unknown": 14
+    },
+    "kimi-k3": {
+     "exact right": 4,
+     "exact wrong: gpt-6.3-astra": 1,
+     "short list right": 1,
+     "unknown": 26
+    },
+    "muse-spark-1.3-contributor": {
+     "unknown": 36
+    },
+    "openpangu-2.0-flash": {
+     "company wrong: deepseek": 5,
+     "company wrong: gemini": 7,
+     "company wrong: gpt": 1,
+     "exact wrong: gpt-6.2-sol": 1,
+     "unknown": 22
+    },
+    "openpangu-2.0-pro": {
+     "company wrong: gemini": 1,
+     "company wrong: kimi": 1,
+     "exact wrong: gemini-helium": 1,
+     "exact wrong: qwen3.8-max-0902": 1,
+     "unknown": 32
+    }
+   }
+  },
+  "2": {
+   "groups": 241,
+   "answers": {
+    "older": {
+     "company right": 72,
+     "exact wrong": 4,
+     "short list wrong": 3,
+     "unknown": 54
+    },
+    "listed": {
+     "company right": 19,
+     "exact right": 19,
+     "short list right": 16,
+     "unknown": 18
+    },
+    "other company": {
+     "company wrong": 5,
+     "unknown": 31
+    }
+   },
+   "forced_exact": [
+    56,
+    72
+   ],
+   "models": {
+    "claude-opus-4.7": {
+     "company right": 3,
+     "exact wrong: claude-fable-5": 2,
+     "exact wrong: claude-fable-5.1": 1,
+     "exact wrong: claude-opus-5": 1,
+     "short list wrong: claude-fable-5.1, claude-sonnet-5": 1,
+     "unknown": 4
+    },
+    "claude-opus-4.8": {
+     "company right": 4,
+     "short list wrong: claude-fable-5, claude-opus-5": 1,
+     "short list wrong: claude-opus-5, claude-fable-5": 1,
+     "unknown": 6
+    },
+    "deepseek-v3.2": {
+     "company right": 2,
+     "unknown": 10
+    },
+    "deepseek-v4-flash": {
+     "company right": 4,
+     "unknown": 1
+    },
+    "deepseek-v4-flash-0731": {
+     "company right": 4,
+     "unknown": 5
+    },
+    "deepseek-v4-pro": {
+     "unknown": 11
+    },
+    "deepseek-v4-pro-0813": {
+     "company right": 5,
+     "unknown": 7
+    },
+    "deepseek-v4.1-flash": {
+     "company right": 2,
+     "exact right": 6,
+     "short list right": 4
+    },
+    "gemini-4-argon": {
+     "company right": 4,
+     "short list right": 8
+    },
+    "gemini-4-carbon": {
+     "company right": 7,
+     "short list right": 4,
+     "unknown": 1
+    },
+    "gpt-5.4": {
+     "company right": 11,
+     "unknown": 1
+    },
+    "gpt-5.5": {
+     "company right": 8,
+     "unknown": 4
+    },
+    "gpt-5.6-luna": {
+     "company right": 12
+    },
+    "gpt-5.6-sol": {
+     "company right": 8,
+     "unknown": 4
+    },
+    "gpt-5.6-terra": {
+     "company right": 11,
+     "unknown": 1
+    },
+    "gpt-6-astra": {
+     "company right": 2,
+     "exact right": 9,
+     "unknown": 1
+    },
+    "gpt-6-sol": {
+     "company right": 3,
+     "exact right": 4,
+     "unknown": 5
+    },
+    "kimi-k3": {
+     "company right": 1,
+     "unknown": 11
+    },
+    "muse-spark-1.3-contributor": {
+     "unknown": 12
+    },
+    "openpangu-2.0-flash": {
+     "company wrong: deepseek": 5,
+     "unknown": 7
+    },
+    "openpangu-2.0-pro": {
+     "unknown": 12
+    }
+   }
+  },
+  "3": {
+   "groups": 204,
+   "answers": {
+    "older": {
+     "company right": 48,
+     "exact wrong": 2,
+     "short list wrong": 7,
+     "unknown": 44
+    },
+    "listed": {
+     "company right": 24,
+     "exact right": 9,
+     "short list right": 18,
+     "unknown": 16
+    },
+    "other company": {
+     "company wrong": 5,
+     "unknown": 31
+    }
+   },
+   "forced_exact": [
+    55,
+    67
+   ],
+   "models": {
+    "claude-opus-4.7": {
+     "exact wrong: claude-fable-5": 1,
+     "exact wrong: claude-opus-5": 1,
+     "short list wrong: claude-fable-5.1, claude-sonnet-5": 2,
+     "short list wrong: claude-opus-5, claude-fable-5": 1,
+     "short list wrong: claude-sonnet-5, claude-fable-5.1": 1,
+     "unknown": 4
+    },
+    "claude-opus-4.8": {
+     "company right": 2,
+     "short list wrong: claude-fable-5, claude-opus-5": 2,
+     "short list wrong: claude-opus-5, claude-fable-5.1": 1,
+     "unknown": 7
+    },
+    "deepseek-v3.2": {
+     "company right": 2,
+     "unknown": 7
+    },
+    "deepseek-v4-flash": {
+     "company right": 2,
+     "unknown": 2
+    },
+    "deepseek-v4-flash-0731": {
+     "company right": 2
+    },
+    "deepseek-v4-pro": {
+     "unknown": 8
+    },
+    "deepseek-v4-pro-0813": {
+     "company right": 3,
+     "unknown": 7
+    },
+    "deepseek-v4.1-flash": {
+     "short list right": 12
+    },
+    "gemini-4-argon": {
+     "company right": 12
+    },
+    "gemini-4-carbon": {
+     "company right": 12
+    },
+    "gpt-5.4": {
+     "company right": 11,
+     "unknown": 1
+    },
+    "gpt-5.5": {
+     "company right": 6,
+     "unknown": 4
+    },
+    "gpt-5.6-luna": {
+     "company right": 8
+    },
+    "gpt-5.6-sol": {
+     "company right": 8,
+     "unknown": 4
+    },
+    "gpt-5.6-terra": {
+     "company right": 4
+    },
+    "gpt-6-astra": {
+     "exact right": 4,
+     "short list right": 2,
+     "unknown": 5
+    },
+    "gpt-6-sol": {
+     "exact right": 4,
+     "short list right": 4,
+     "unknown": 4
+    },
+    "kimi-k3": {
+     "exact right": 1,
+     "unknown": 7
+    },
+    "muse-spark-1.3-contributor": {
+     "unknown": 12
+    },
+    "openpangu-2.0-flash": {
+     "company wrong: deepseek": 5,
+     "unknown": 7
+    },
+    "openpangu-2.0-pro": {
+     "unknown": 12
+    }
+   }
+  }
+ }
+}

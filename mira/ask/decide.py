@@ -88,10 +88,16 @@ def build(path):
     MODEL.write_text(json.dumps(dict(source="Dubias reference data, MIT licence, commit 567fb2bf8c38",models=[str(n) for n in names],bias=np.round(b,4).tolist(),weights=np.round(W,3).tolist()),separators=(",",":")))
     print(MODEL.stat().st_size,"bytes",len(names),"models")
 
+def machine(lists):
+    """True when the lists look like a random number generator. Added after the 974 test, see the report."""
+    r=np.median([1-len(set(a))/len(a) for a in lists]);z=np.median([np.corrcoef(a[:-1],a[1:])[0,1] for a in lists])
+    return bool(z>-.17 and (r>=.27 or r<=.005))
+
 def name(texts):
     p=json.loads(MODEL.read_text());cuts=json.loads(CUTS.read_text())
     lists=[a for a in (q.numbers(t)[:300] for t in texts) if len(a)>=165]
     if not lists:return "too short",[],{}
+    if machine(lists):return "random",[],{}
     s=join(p["models"],(np.array([q.features(a) for a in lists])@np.array(p["weights"])+p["bias"]).mean(0));c=cuts[str(min(len(lists),3))]
     return *answer(s,c["gap"],c["margin"],c["rival"]),s
 
