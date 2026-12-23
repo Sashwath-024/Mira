@@ -1,5 +1,7 @@
 # MIRA status • 23 December 2026
 
+[What to expect in a new app](reports/study980.md). With a whole route hidden from training, three replies gave the right version or short list 76% of the time, unknown 15%, wrong 3%. This is the fairer guide for real chats. Several other methods gave no gain, so new lists from real apps matter most.
+
 [Kimi K3 with thinking on](reports/study979.md). SWE-2.1 was trained on Kimi K3 by its makers, so study 979 counts its lists as Kimi K3 with thinking on and answers "Kimi K3 or SWE-2.1". The real Kimi K3 chat, unknown until now, gets that answer; it also gave the idea, so it is not a test. Nothing else moved. Kimi K3.1 Pro with thinking on is still unknown. On the browser page.
 
 [Ask mode, fourth version](reports/study978.md). Study 978 adds a comparison inside the chosen company to tell look-alike versions apart. In practice runs with three replies the exact version came out in 83% of cases (73% under 977), wrong names 0.8% (0.4%). Gemini rose from 30% to 56%. No locked test yet. Kimi is unchanged.

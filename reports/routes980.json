@@ -1,0 +1,157 @@
+{
+ "hidden_routes": 47,
+ "replies": {
+  "1": {
+   "groups": {
+    "older": 1461,
+    "listed": 3836,
+    "other company": 1097
+   },
+   "balanced_percent": {
+    "older": {
+     "company right": 13.5,
+     "company wrong": 1.4,
+     "exact wrong": 2.5,
+     "random": 2.0,
+     "short list wrong": 1.6,
+     "unknown": 79.1
+    },
+    "listed": {
+     "company right": 5.1,
+     "company wrong": 0.1,
+     "exact right": 54.5,
+     "exact wrong": 3.1,
+     "random": 0.5,
+     "short list right": 13.8,
+     "short list wrong": 1.0,
+     "unknown": 21.9
+    },
+    "other company": {
+     "company wrong": 2.0,
+     "exact wrong": 1.3,
+     "random": 0.8,
+     "unknown": 95.9
+    }
+   },
+   "by_company": {
+    "claude": {
+     "company right": 4.2,
+     "company wrong": 0.2,
+     "exact right": 59.6,
+     "exact wrong": 0.1,
+     "short list right": 1.2,
+     "short list wrong": 0.1,
+     "unknown": 34.6
+    },
+    "deepseek": {
+     "company right": 5.8,
+     "exact right": 48.8,
+     "exact wrong": 11.3,
+     "short list right": 7.8,
+     "unknown": 26.3
+    },
+    "gemini": {
+     "company right": 7.6,
+     "exact right": 31.9,
+     "exact wrong": 6.6,
+     "short list right": 44.7,
+     "short list wrong": 3.5,
+     "unknown": 5.7
+    },
+    "gpt": {
+     "company right": 4.7,
+     "exact right": 67.3,
+     "exact wrong": 2.0,
+     "random": 1.4,
+     "short list right": 12.0,
+     "short list wrong": 0.5,
+     "unknown": 12.1
+    },
+    "kimi": {
+     "exact right": 28.9,
+     "exact wrong": 4.4,
+     "short list right": 0.6,
+     "short list wrong": 3.3,
+     "unknown": 62.7
+    },
+    "qwen": {
+     "company right": 6.9,
+     "company wrong": 0.7,
+     "exact right": 50.0,
+     "unknown": 42.4
+    }
+   }
+  },
+  "3": {
+   "groups": {
+    "older": 435,
+    "listed": 1238,
+    "other company": 355
+   },
+   "balanced_percent": {
+    "older": {
+     "company right": 19.5,
+     "company wrong": 0.4,
+     "exact wrong": 1.2,
+     "random": 1.3,
+     "short list wrong": 1.8,
+     "unknown": 75.9
+    },
+    "listed": {
+     "company right": 5.7,
+     "exact right": 64.3,
+     "exact wrong": 2.5,
+     "random": 0.4,
+     "short list right": 11.6,
+     "short list wrong": 0.8,
+     "unknown": 14.7
+    },
+    "other company": {
+     "company wrong": 2.9,
+     "exact wrong": 1.1,
+     "random": 0.4,
+     "short list wrong": 0.2,
+     "unknown": 95.4
+    }
+   },
+   "by_company": {
+    "claude": {
+     "company right": 8.5,
+     "exact right": 59.6,
+     "exact wrong": 0.5,
+     "unknown": 31.5
+    },
+    "deepseek": {
+     "company right": 2.6,
+     "exact right": 64.5,
+     "exact wrong": 13.2,
+     "unknown": 19.7
+    },
+    "gemini": {
+     "company right": 1.4,
+     "exact right": 47.4,
+     "exact wrong": 4.4,
+     "short list right": 43.0,
+     "short list wrong": 3.7
+    },
+    "gpt": {
+     "company right": 5.9,
+     "exact right": 83.3,
+     "exact wrong": 1.2,
+     "random": 1.1,
+     "short list right": 6.5,
+     "unknown": 1.9
+    },
+    "kimi": {
+     "company right": 15.8,
+     "exact right": 30.3,
+     "unknown": 53.9
+    },
+    "qwen": {
+     "exact right": 33.3,
+     "unknown": 66.7
+    }
+   }
+  }
+ }
+}
