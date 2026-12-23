@@ -69,3 +69,5 @@ Dec 14, 2026. Original decisions 001–004 are preserved in the baseline Git his
 037. The [agent benchmark study](../reports/study966.md) makes the 966 mix the leading research classifier. It matches or beats 954 on every independent source rescored so far. Its filter accepts far more older models than 965 and 954 did, so it stays out of the installed default until the filter is rebuilt.
 
 038. The [967 filter](../reports/study967.md) goes with the 966 classifier as the research candidate. It fails on new makers, naming 30% of replies from ten fresh releases, so there is still no change to the installed default. The ten releases are now exposed.
+
+039. The [968 filter](../reports/study968.md) is not adopted. Its cut let more unlisted replies through on nine fresh makers. Never let Terminal-Bench calibration set the cut again. The nine makers are now exposed.

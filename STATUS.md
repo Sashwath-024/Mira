@@ -1,5 +1,7 @@
 # MIRA status • 23 December 2026
 
+[Many more makers](reports/study968.md). Study 968 did not improve the filter at its locked cut. On nine fresh makers it names 965 of 2,621, against 715 for the 967 rule. It keeps more correct answers. The 966 classifier with the 967 filter stays the candidate. No app change. Next: unlisted coding replies, and a company-only answer when the version is doubtful.
+
 [New filter](reports/study967.md). Study 967 keeps the 966 classifier and brings false names on older AgentLogs models down from 727 to 148 of 1,440. On ten fresh releases it still names 854 of 2,829. No app change.
 
 [Balanced agent benchmarks](reports/study966.md). Study 966 reached 33/60 exact and 58/60 family on a publisher scored once, against 26/60 for 965. AgentLogs rose to 18/33, above 954 and 960. The filter got worse, with 727/1,440 older models accepted there. No app change. Next: a new filter, then coding replies for GPT-6.3 Astra, Kimi K3 and Fable 5.1.
