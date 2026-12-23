@@ -28,6 +28,7 @@ def one(path):
         ids.append((role,s,g,"whole",label,tok));ts.append(t)
         crop=passage(t,tok)
         if crop:ids.append((role,s,g,"part",label,tok));ts.append(crop)
+    if not ts:return [],np.empty((0,6198),np.float16)
     with threadpool_limits(1):
         x=np.vstack([features(ts[i:i+256]).astype(np.float16) for i in range(0,len(ts),256)])
     return ids,x

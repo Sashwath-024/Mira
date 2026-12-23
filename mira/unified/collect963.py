@@ -42,7 +42,7 @@ def build():
         for a in rows(v):
             name=label(a["model_id"])
             if not name:c["excluded"]+=1;continue
-            if a.get("status")!="ok" or a.get("response_finish_reason")!="stop" or a.get("response_refusal"):c["unfinished"]+=1;continue
+            if a.get("status")!="ok" or a.get("response_finish_reason") not in ("stop","completed") or a.get("response_refusal"):c["unfinished"]+=1;continue
             t=a.get("response_text")
             t=src.matched.clean(EXTRA.sub("[masked]",t)) if isinstance(t,str) and not work.pi.BAD.search(t) else ""
             tok=ex.token(t) if t else ""

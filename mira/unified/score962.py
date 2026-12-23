@@ -16,6 +16,10 @@ def unknown(z):
     top=z[:,:K].max(1)
     return {"none class":-z[:,K],"max probability":top-np.logaddexp.reduce(z[:,:K],1),"top versus none":top-z[:,K]}
 
+def retain(scores,rate=.9):
+    v=np.concatenate(scores);w=np.concatenate([np.full(len(a),1/len(a)) for a in scores]);o=np.argsort(v)
+    return float(v[o][np.searchsorted(np.cumsum(w[o])/w.sum(),1-rate)])
+
 def frozen(x):
     """954 and 960 exact predictions in the 32-label numbering."""
     a,b=old.reference();m=r.load(old.ART,old.REPORT);c=r.file(old.REPORT)["calibration"]["factors"]
@@ -48,8 +52,8 @@ def main():
         acc=[float((Z[k][:,:K].argmax(1)==Y[k])[Y[k]<K].mean()) for k in ("cal","team cal")]
         for name in unknown(Z["cal"]):
             s={k:unknown(z)[name] for k,z in Z.items()}
-            # Keep 90% of known replies in each calibration source, using the looser cut.
-            cut=min(np.quantile(s[k][group(k)[0]],.1) for k in ("cal","team cal"))
+            # Keep 90% of known calibration replies overall, each source weighted equally, as locked.
+            cut=retain([s[k][group(k)[0]] for k in ("cal","team cal")])
             fa=float((s["cal none"]>=cut).mean())
             choice[mode,name]=(np.mean(acc),-fa,float(cut),acc)
             print(mode,name,"cal exact",np.round(acc,3),"cal false accept",round(fa,3))
