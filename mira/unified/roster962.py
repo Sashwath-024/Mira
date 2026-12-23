@@ -18,3 +18,6 @@ SIBLING=("openai/gpt-5.6-terra","anthropic/claude-opus-4.8","google/gemini-3.7-f
 # Named now, downloaded only after one system is frozen.
 CONFIRM=("meta/muse-ember","tencent/hy4-flash","amazon/nova-premier-v1","mistralai/mistral-5-flash","x-ai/grok-4.5",
  "qwen/qwen3.7-plus","deepseek/deepseek-v4-flash-0731","z-ai/glm-5.2")
+# Study 967, downloaded only after its rule is frozen.
+CONFIRM2=("stepfun/step-5","xiaomi/mimo-v2.6-pro","thinkingmachines/inkling-2-small","inclusionai/ling-3.2-flash","minimax/minimax-m4",
+ "bytedance-seed/seed-2-1-turbo","qwen/qwen3.7-flash","meta/muse-spark-1.3","baidu/ernie-5.5-flash-preview","nvidia/nemotron-3.5-super-vl")

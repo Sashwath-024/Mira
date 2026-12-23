@@ -79,7 +79,7 @@ def collect(job):
 
 def jobs(tree,confirm=False):
     paths={a["path"]:a for a in tree["tree"]}
-    roles=[("confirm",ro.CONFIRM)] if confirm else [("neg_train",ro.NEG_TRAIN),("neg_cal",ro.NEG_CAL),("family",ro.NEW_FAMILY),("sibling",ro.SIBLING)]
+    roles=[("confirm2",ro.CONFIRM2)] if confirm=="2" else [("confirm",ro.CONFIRM)] if confirm else [("neg_train",ro.NEG_TRAIN),("neg_cal",ro.NEG_CAL),("family",ro.NEW_FAMILY),("sibling",ro.SIBLING)]
     todo=[] if confirm else [(m,full(m),"known") for m in ro.KNOWN]
     todo+=[(n,n,role) for role,ns in roles for n in ns]
     out=[];missing=[]
@@ -90,12 +90,12 @@ def jobs(tree,confirm=False):
     return out,missing
 
 def main():
-    confirm="--confirm" in sys.argv
+    confirm="2" if "--confirm2" in sys.argv else "--confirm" in sys.argv
     tree=json.loads(fetch("https://api.github.com/repos/"+sp.K+"/git/trees/"+sp.REV+"?recursive=1"))
     assert tree["sha"]==sp.REV and not tree["truncated"]
     todo,missing=jobs(tree,confirm)
     print(len(todo),"missing",missing,flush=True)
     OUT.mkdir(parents=True,exist_ok=True)
     with ThreadPoolExecutor(5) as pool:done=list(pool.map(collect,todo))
-    ag.record(REPORT.with_name("collect962-confirm.json") if confirm else REPORT,dict(source=sp.K,rev=sp.REV,missing=missing,files={r+":"+l:c for l,r,c in done}))
+    ag.record(REPORT.with_name("collect967-confirm.json" if confirm=="2" else "collect962-confirm.json") if confirm else REPORT,dict(source=sp.K,rev=sp.REV,missing=missing,files={r+":"+l:c for l,r,c in done}))
 if __name__=="__main__":main()
