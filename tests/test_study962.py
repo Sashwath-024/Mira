@@ -62,4 +62,16 @@ class ScoreTests(unittest.TestCase):
         np.testing.assert_allclose(np.exp(z).sum(1),1)
 
 
+class RejectTests(unittest.TestCase):
+    def test_weights_balance_sources_and_releases(self):
+        from mira.unified import reject964 as rj
+        src=np.array(["a"]*5+["b"]*2);rel=np.array(["x"]*4+["y"]+["z"]*2);w=rj.weights(src,rel)
+        self.assertAlmostEqual(w.sum(),1);self.assertAlmostEqual(w[src=="a"].sum(),.5);self.assertAlmostEqual(w[4],.25)
+
+    def test_summary_is_finite_and_agreement_flagged(self):
+        from mira.unified import reject964 as rj
+        z=rj.norm(np.random.default_rng(2).normal(size=(3,33))*9);x=rj.summary(z,z,["a","b {}","c"*900])
+        self.assertTrue(np.isfinite(x).all());self.assertTrue((x[:,18]==1).all());np.testing.assert_allclose(x[:,19],0,atol=1e-9)
+
+
 if __name__=="__main__":unittest.main()

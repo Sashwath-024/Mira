@@ -470,5 +470,87 @@
     "shared_960": null
    }
   }
+ },
+ "confirm": {
+  "963 rule, one cut": {
+   "accepted": [
+    1160,
+    2409
+   ],
+   "by": {
+    "amazon_nova-premier-v1": [
+     11,
+     284
+    ],
+    "deepseek_deepseek-v4-flash-0731": [
+     86,
+     313
+    ],
+    "meta_muse-ember": [
+     231,
+     262
+    ],
+    "mistralai_mistral-5-flash": [
+     298,
+     312
+    ],
+    "qwen_qwen3.7-plus": [
+     158,
+     323
+    ],
+    "tencent_hy4-flash": [
+     215,
+     313
+    ],
+    "x-ai_grok-4.5": [
+     2,
+     290
+    ],
+    "z-ai_glm-5.2": [
+     159,
+     312
+    ]
+   }
+  },
+  "trees, one cut": {
+   "accepted": [
+    239,
+    2409
+   ],
+   "by": {
+    "amazon_nova-premier-v1": [
+     0,
+     284
+    ],
+    "deepseek_deepseek-v4-flash-0731": [
+     1,
+     313
+    ],
+    "meta_muse-ember": [
+     31,
+     262
+    ],
+    "mistralai_mistral-5-flash": [
+     108,
+     312
+    ],
+    "qwen_qwen3.7-plus": [
+     6,
+     323
+    ],
+    "tencent_hy4-flash": [
+     74,
+     313
+    ],
+    "x-ai_grok-4.5": [
+     0,
+     290
+    ],
+    "z-ai_glm-5.2": [
+     19,
+     312
+    ]
+   }
+  }
  }
 }

@@ -1,4 +1,6 @@
-# MIRA status • 22 December 2026
+# MIRA status • 23 December 2026
+
+[32-model study](reports/study964.md). Studies 962–964 cover GPT-6 Astra onward, Claude Opus 5 onward, Gemini 4 Argon onward and three releases each from Kimi, Qwen and DeepSeek. New questions from trained publishers: 7,787/9,799 and 969/1,492 exact. A new rejection rule cut false names on eight unseen releases from 1,160 to 239 of 2,409. It fails on unfamiliar coding and physics replies. No app change. Next need: licensed real-work replies from more publishers.
 
 [Agent handoff](HANDOFF.md) · [Latest training and rejection results](reports/training960.md). Studies 959–961 trained on 13,000 controlled replies across 20 versions and 3,900 older controls. The primary combination scored 2,216/4,000 on new SpeechMap prompts and 14/200 on the earlier all-version forms. The last veto rejected only 11/800 new outsiders. No app change.
 
