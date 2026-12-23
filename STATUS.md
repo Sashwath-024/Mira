@@ -1,6 +1,8 @@
 # MIRA status • 23 December 2026
 
-[Ask mode, fourth version](reports/study978.md). Study 978 adds a comparison inside the chosen company to tell look-alike versions apart. In practice runs with three replies the exact version came out in 83% of cases (73% under 977), wrong names 0.8% (0.4%). Gemini rose from 30% to 56%. It is on the browser page. No locked test yet. Kimi is unchanged.
+[Kimi K3 with thinking on](reports/study979.md). SWE-2.1 was trained on Kimi K3 by its makers, so study 979 counts its lists as Kimi K3 with thinking on and answers "Kimi K3 or SWE-2.1". The real Kimi K3 chat, unknown until now, gets that answer; it also gave the idea, so it is not a test. Nothing else moved. Kimi K3.1 Pro with thinking on is still unknown. On the browser page.
+
+[Ask mode, fourth version](reports/study978.md). Study 978 adds a comparison inside the chosen company to tell look-alike versions apart. In practice runs with three replies the exact version came out in 83% of cases (73% under 977), wrong names 0.8% (0.4%). Gemini rose from 30% to 56%. No locked test yet. Kimi is unchanged.
 
 [Ask mode, third version](reports/study977.md). Study 977 adds 1,302 lists and 318 measurements to the 975 rules and was on the browser page until 978. Cross-validated with three replies, the right version or short list came out in 90% of cases (87% before) and unknown in 5.5%. No locked test yet, because every free list is used. On eight real chats it named Gemini Helium, Claude Opus 5.6 and GPT-6.3 Astra (three replies together). Kimi still comes out as unknown. No app change. Next: Kimi chat lists, then one locked test on new chats.
 

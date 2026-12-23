@@ -15,7 +15,8 @@ from . import screen973 as q
 
 HERE=Path(__file__).parent;CUTS=HERE/"cuts974.json";MODEL=HERE/"model974.json"
 MOST=3  # longest short list that is still worth showing
-LISTED={q.TWINS.get(m,m) for m in q.TARGETS}
+SWE="kimi-k3-swe"  # from study 979: SWE-2.1, which its makers trained on Kimi K3; stands for Kimi K3 with thinking on
+LISTED={q.TWINS.get(m,m) for m in q.TARGETS}|{SWE}
 
 def join(names,score):
     """GPT-6 Astra and GPT-6.1 Sol are one answer; keep the better score."""
@@ -36,7 +37,7 @@ def answer(score,gap,margin,rival=0):
 
 def right(kind,names,truth):
     truth=q.TWINS.get(truth,truth)
-    return q.company(truth) in names if kind=="company" else truth in names
+    return q.company(truth) in names if kind=="company" else truth in names or (truth=="kimi-k3" and SWE in names)
 
 def work(job):
     """Score one prompt setting with a quarter of the unlisted models absent from training."""

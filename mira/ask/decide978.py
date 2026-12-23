@@ -1,7 +1,6 @@
 """Ask mode, fourth version: 977 decides whether and which company, then a comparison inside that company picks the version.
 
     python -m mira.ask.decide978 check pool977.npz    cross-validated results of 977 and 978
-    python -m mira.ask.decide978 build pool977.npz    fit on every list and write the browser copy
     python -m mira.ask.decide978 name  lists.txt      one list per line
 """
 import os
@@ -41,7 +40,7 @@ def work(job):
         for key,ix in d.groups(te,k):x=D["X"][ix].mean(0);v=d.measure(names,x@W+b,table);r.append((k,key[0],key[1],v,narrow(v,{c:(n,x@w+a) for c,(n,w,a) in F.items()},GAPS[k])))
     return r
 
-def check(path):
+def check(path,out_file="reports/check978.json",cutfile=None):
     with ProcessPoolExecutor(4,initializer=d.init,initargs=(path,)) as p:R=[r for v in p.map(work,[(s,e,g) for s in t.OLD+t.NEW if s!="res" for e in range(6) for g in range(4)]) for r in v]
     out={}
     for k,a in d.AIMS.items():
@@ -50,13 +49,14 @@ def check(path):
             for _,m,v in B:
                 if d.who(m)=="listed":x,l=d.answer(v,c["name"],c["company"]);by.setdefault(q.company(m),Counter())[x if x in ("unknown","random") else x+(" right" if d.right(x,l,m) else " wrong")]+=1
             out[f"{k} {tag}"]=dict(c,by_company={f:dict(sorted(v.items())) for f,v in sorted(by.items())})
-    json.dump(out,open("reports/check978.json","w"),indent=1)
+    json.dump(out,open(out_file,"w"),indent=1)
+    if cutfile:cutfile.write_text(json.dumps({k:{a:out[f"{k} 978"][a] for a in ("name","company")} for k in d.AIMS},indent=1)+"\n")
     for k,v in out.items():print(k,v["name"],v["company"],v["balanced_percent"])
 
 def table_of(names,W,b):return dict(models=names.tolist(),bias=np.round(b,3).tolist(),weights=np.round(W,2).tolist())
 
-def build(path):
-    d.init(path);D=d.D;names,W,b,table=d.fit(D["X"],D["model"],D["effort"]);cuts={k:dict(name=c["name"],company=c["company"],gap=GAPS[int(k)]) for k,c in json.loads(t.CUTS.read_text()).items()}
+def build(path,cutfile=t.CUTS):
+    d.init(path);D=d.D;names,W,b,table=d.fit(D["X"],D["model"],D["effort"]);cuts={k:dict(name=c["name"],company=c["company"],gap=GAPS[int(k)]) for k,c in json.loads(cutfile.read_text()).items()}
     MODEL.write_text(json.dumps(dict(source="Dubias (567fb2bf8c38), ModelTrace (9dfc8ae9e6a1) and Chanshui (114d197), all MIT",**table_of(names,W,b),table=np.round(table,1).tolist(),
         within={c:table_of(*v) for c,v in within(D["X"],D["model"]).items()},cuts=cuts,listed=sorted(d.LISTED),rule=dict(gap=d.GAP,ratio=d.RATIO,spread=d.SPREAD,random=d.RANDOM,most=d.MOST)),separators=(",",":")))
     print(MODEL.stat().st_size,"bytes",len(names),"models",W.shape[0],"measurements")
@@ -71,4 +71,4 @@ def name(texts):
 if __name__=="__main__":
     if sys.argv[1]=="name":
         with open(sys.argv[2],encoding="utf-8") as f:print(*name([l for l in f if l.strip() and l[0]!="#"]))
-    else:dict(check=check,build=build)[sys.argv[1]](sys.argv[2])
+    else:check(sys.argv[2])
