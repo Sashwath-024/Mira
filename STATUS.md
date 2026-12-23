@@ -1,5 +1,7 @@
 # MIRA status • 23 December 2026
 
+[Three answers](reports/study969.md). Study 969 answers with a version, a company or unknown. On a coding benchmark scored once, wrong versions fell from 505 to 247 of 1,587 and right versions from 389 to 291, with 274 right company-only answers. The version classifier gets only 30% there before filtering. No app change. Next: more coding by GPT-6 Luna, Kimi and DeepSeek, and a new final source.
+
 [Many more makers](reports/study968.md). Study 968 did not improve the filter at its locked cut. On nine fresh makers it names 965 of 2,621, against 715 for the 967 rule. It keeps more correct answers. The 966 classifier with the 967 filter stays the candidate. No app change. Next: unlisted coding replies, and a company-only answer when the version is doubtful.
 
 [New filter](reports/study967.md). Study 967 keeps the 966 classifier and brings false names on older AgentLogs models down from 727 to 148 of 1,440. On ten fresh releases it still names 854 of 2,829. No app change.

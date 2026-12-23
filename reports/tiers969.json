@@ -498,6 +498,65 @@
     "top_exact": 0,
     "top_company": 0
    }
+  },
+  "program": {
+   "listed": {
+    "replies": 1587,
+    "exact_right": 291,
+    "exact_wrong": 247,
+    "exact_wrong_same_company": 237,
+    "company_right": 274,
+    "company_wrong": 22,
+    "unknown": 753,
+    "top_exact": 481,
+    "top_company": 1262
+   },
+   "unlisted, same company": {
+    "replies": 56,
+    "exact_right": 0,
+    "exact_wrong": 37,
+    "exact_wrong_same_company": 0,
+    "company_right": 0,
+    "company_wrong": 6,
+    "unknown": 13,
+    "top_exact": 0,
+    "top_company": 1
+   },
+   "other company": {
+    "replies": 286,
+    "exact_right": 0,
+    "exact_wrong": 133,
+    "exact_wrong_same_company": 0,
+    "company_right": 0,
+    "company_wrong": 42,
+    "unknown": 111,
+    "top_exact": 0,
+    "top_company": 0
+   }
+  },
+  "confirm4": {
+   "unlisted, same company": {
+    "replies": 2437,
+    "exact_right": 0,
+    "exact_wrong": 132,
+    "exact_wrong_same_company": 115,
+    "company_right": 176,
+    "company_wrong": 121,
+    "unknown": 2008,
+    "top_exact": 0,
+    "top_company": 1151
+   },
+   "other company": {
+    "replies": 932,
+    "exact_right": 0,
+    "exact_wrong": 11,
+    "exact_wrong_same_company": 0,
+    "company_right": 0,
+    "company_wrong": 126,
+    "unknown": 795,
+    "top_exact": 0,
+    "top_company": 0
+   }
   }
  },
  "baseline": {
@@ -816,6 +875,192 @@
     "top_exact": 0,
     "top_company": 0
    }
+  },
+  "program": {
+   "listed": {
+    "replies": 1587,
+    "exact_right": 389,
+    "exact_wrong": 505,
+    "exact_wrong_same_company": 430,
+    "company_right": 0,
+    "company_wrong": 0,
+    "unknown": 693,
+    "top_exact": 481,
+    "top_company": 1020
+   },
+   "unlisted, same company": {
+    "replies": 56,
+    "exact_right": 0,
+    "exact_wrong": 35,
+    "exact_wrong_same_company": 0,
+    "company_right": 0,
+    "company_wrong": 0,
+    "unknown": 21,
+    "top_exact": 0,
+    "top_company": 0
+   },
+   "other company": {
+    "replies": 286,
+    "exact_right": 0,
+    "exact_wrong": 156,
+    "exact_wrong_same_company": 0,
+    "company_right": 0,
+    "company_wrong": 0,
+    "unknown": 130,
+    "top_exact": 0,
+    "top_company": 0
+   }
+  },
+  "confirm4": {
+   "unlisted, same company": {
+    "replies": 2437,
+    "exact_right": 0,
+    "exact_wrong": 174,
+    "exact_wrong_same_company": 125,
+    "company_right": 0,
+    "company_wrong": 0,
+    "unknown": 2263,
+    "top_exact": 0,
+    "top_company": 655
+   },
+   "other company": {
+    "replies": 932,
+    "exact_right": 0,
+    "exact_wrong": 31,
+    "exact_wrong_same_company": 0,
+    "company_right": 0,
+    "company_wrong": 0,
+    "unknown": 901,
+    "top_exact": 0,
+    "top_company": 0
+   }
+  }
+ },
+ "intervals": {
+  "top exact, listed": [
+   481,
+   1587,
+   0.284,
+   0.325
+  ],
+  "top company, listed": [
+   1262,
+   1587,
+   0.771,
+   0.818
+  ],
+  "exact right, listed": [
+   291,
+   1587,
+   0.168,
+   0.199
+  ],
+  "exact or company right, listed": [
+   802,
+   1587,
+   0.487,
+   0.524
+  ]
+ },
+ "by": {
+  "claude-opus-5-5": {
+   "replies": 198,
+   "top_exact": 118,
+   "exact": 104,
+   "exact_wrong": 56,
+   "top_company": 198,
+   "company": 30,
+   "company_wrong": 0
+  },
+  "claude-sonnet-5-5": {
+   "replies": 230,
+   "top_exact": 116,
+   "exact": 91,
+   "exact_wrong": 69,
+   "top_company": 226,
+   "company": 56,
+   "company_wrong": 0
+  },
+  "deepseek-v4.1-flash-1017": {
+   "replies": 55,
+   "top_exact": 9,
+   "exact": 0,
+   "exact_wrong": 5,
+   "top_company": 3,
+   "company": 0,
+   "company_wrong": 3
+  },
+  "doubao-seed-evolving": {
+   "replies": 105,
+   "top_exact": 0,
+   "exact": 0,
+   "exact_wrong": 36,
+   "top_company": 0,
+   "company": 0,
+   "company_wrong": 17
+  },
+  "glm-5.3-flash": {
+   "replies": 104,
+   "top_exact": 0,
+   "exact": 0,
+   "exact_wrong": 69,
+   "top_company": 0,
+   "company": 0,
+   "company_wrong": 12
+  },
+  "gpt-6-astra": {
+   "replies": 333,
+   "top_exact": 72,
+   "exact": 19,
+   "exact_wrong": 61,
+   "top_company": 254,
+   "company": 49,
+   "company_wrong": 0
+  },
+  "gpt-6-luna": {
+   "replies": 333,
+   "top_exact": 12,
+   "exact": 0,
+   "exact_wrong": 35,
+   "top_company": 332,
+   "company": 110,
+   "company_wrong": 0
+  },
+  "gpt-6.1-sol": {
+   "replies": 332,
+   "top_exact": 111,
+   "exact": 75,
+   "exact_wrong": 17,
+   "top_company": 241,
+   "company": 29,
+   "company_wrong": 0
+  },
+  "hy4": {
+   "replies": 77,
+   "top_exact": 0,
+   "exact": 0,
+   "exact_wrong": 28,
+   "top_company": 0,
+   "company": 0,
+   "company_wrong": 13
+  },
+  "kimi-k3.1-pro": {
+   "replies": 106,
+   "top_exact": 43,
+   "exact": 2,
+   "exact_wrong": 4,
+   "top_company": 8,
+   "company": 0,
+   "company_wrong": 19
+  },
+  "qwen3.8-max-undated": {
+   "replies": 56,
+   "top_exact": 0,
+   "exact": 0,
+   "exact_wrong": 37,
+   "top_company": 1,
+   "company": 0,
+   "company_wrong": 6
   }
  }
 }

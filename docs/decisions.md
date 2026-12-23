@@ -71,3 +71,5 @@ Dec 14, 2026. Original decisions 001–004 are preserved in the baseline Git his
 038. The [967 filter](../reports/study967.md) goes with the 966 classifier as the research candidate. It fails on new makers, naming 30% of replies from ten fresh releases, so there is still no change to the installed default. The ten releases are now exposed.
 
 039. The [968 filter](../reports/study968.md) is not adopted. Its cut let more unlisted replies through on nine fresh makers. Never let Terminal-Bench calibration set the cut again. The nine makers are now exposed.
+
+040. The [three-answer rule](../reports/study969.md) becomes the research candidate for giving answers, on top of the 966 version classifier. It halves wrong versions on new coding text, but its exact answers are right only 54% of the time there and it names a listed company too often for outsiders. It stays out of the installed default. ProgramBench Pro and `CONFIRM4` are now exposed.
