@@ -5,7 +5,7 @@
 """
 import os
 os.environ.setdefault("OPENBLAS_NUM_THREADS","1")
-import json,sys,zlib
+import json,re,sys,zlib
 from collections import Counter
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
@@ -61,8 +61,16 @@ def build(path,cutfile=t.CUTS):
         within={c:table_of(*v) for c,v in within(D["X"],D["model"]).items()},cuts=cuts,listed=sorted(d.LISTED),rule=dict(gap=d.GAP,ratio=d.RATIO,spread=d.SPREAD,random=d.RANDOM,most=d.MOST)),separators=(",",":")))
     print(MODEL.stat().st_size,"bytes",len(names),"models",W.shape[0],"measurements")
 
+def tidy(text):
+    """Remove what chat apps and AIs put around the numbers: line numbers, row labels, headings, a few numbers out of range."""
+    lines=[re.sub(r"^[^0-9A-Za-z]*[0-9]+\s*[-\u2013]\s*[0-9]+\s*[^0-9A-Za-z,;.]*:[^0-9A-Za-z]*","",l) for l in re.split(r"\r?\n",text)]
+    of=lambda l:re.findall("[0-9]+",l);full=[of(l) for l in lines if of(l)]
+    if len(full)>=20 and all(len(v)>1 and int(v[0])==int(full[0][0])+i for i,v in enumerate(full)):lines=[re.sub("[0-9]+","",l,count=1) for l in lines]
+    body="\n".join(l for l in lines if not (re.search("[A-Za-z]",l) and len(of(l))<4));bad=lambda v:not 1<=int(v)<=q.TOP;every=of(body)
+    return re.sub("[0-9]+",lambda m:"" if bad(m[0]) else m[0],body) if sum(map(bad,every))<=.05*len(every) else body
+
 def name(texts):
-    p=json.loads(MODEL.read_text());lists=[a for a in (q.numbers(t)[:300] for t in texts) if len(a)>=165]
+    p=json.loads(MODEL.read_text());lists=[a for a in (q.numbers(tidy(t))[:300] for t in texts) if len(a)>=165]
     if not lists:return "too short",[],{}
     x=np.mean([features(a) for a in lists],0);s=lambda v:x@np.array(v["weights"])+v["bias"];c=p["cuts"][str(min(len(lists),3))]
     m=narrow(d.measure(np.array(p["models"]),s(p),np.array(p["table"])),{f:(np.array(v["models"]),s(v)) for f,v in p["within"].items()},c["gap"])

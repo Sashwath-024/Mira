@@ -2,7 +2,16 @@
 (function(root){
 const TOP=355;
 const company=m=>m.match(/[a-z]+/)[0];
+// Removes what chat apps and AIs put around the numbers: line numbers, row labels, headings, a few numbers out of range.
+function tidy(text){
+  let lines=text.split(/\r?\n/).map(l=>l.replace(/^[^0-9A-Za-z]*\d+\s*[-\u2013]\s*\d+\s*[^0-9A-Za-z,;.]*:[^0-9A-Za-z]*/,""));
+  const of=l=>l.match(/\d+/g)||[],full=lines.filter(l=>of(l).length);
+  if(full.length>=20&&full.every((l,i)=>of(l).length>1&&Number(of(l)[0])===Number(of(full[0])[0])+i))lines=lines.map(l=>l.replace(/\d+/,""));
+  const body=lines.filter(l=>!(/[A-Za-z]/.test(l)&&of(l).length<4)).join("\n"),all=of(body),odd=all.filter(v=>Number(v)<1||Number(v)>TOP).length;
+  return odd<=.05*all.length?body.replace(/\d+/g,v=>Number(v)<1||Number(v)>TOP?"":v):body;
+}
 function numbers(text){
+  text=tidy(text);
   let best=[],run=[];
   for(const t of [...(text.match(/\d+|[A-Za-z]/g)||[]),"x"]){
     const n=/^\d/.test(t)?Number(t):0;

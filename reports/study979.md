@@ -13,3 +13,5 @@ Practice results, not a locked test. Numbers: [check979.json](check979.json). On
 **Tried and dropped.** Moving the Kimi K3.1 Pro examples by the same thinking-off to thinking-on step did not bring the real K3.1 Pro chat any closer.
 
 **Next.** Real Kimi chats with thinking on: K3.1 Pro to learn from, K3 to test this.
+
+**Messy pastes.** Numbered lists ("1. 187"), row labels ("1-20:"), headings between blocks and a stray number out of range used to break the reading, often into "unknown". Both copies now clean these first, and a test covers each case. Clean pastes are read exactly as before.
