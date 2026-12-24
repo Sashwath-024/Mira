@@ -1,4 +1,6 @@
-# MIRA status • 23 December 2026
+# MIRA status • 24 December 2026
+
+[How MIRA can reach its goal](research/goal1106.md). Exact versions from ordinary replies should be dropped: trained in one place and read in another, they come out near chance, however many replies are averaged ([1103 to 1105](reports/study1103.md)). Asking works: three number replies split most near-twin versions, and a few fixed ordinary questions split Gemini 4 Argon from Carbon better than numbers do. Filters trained on outside models don't carry over to a new place. The path, pass marks, costs and the laptop's next jobs are in the plan. [Plan if 996 misses only one mark](research/study1102.md) and [review of its code](reports/study1102-review.md).
 
 [Teaching Kimi K3.1 Pro](reports/study1100.md) and [the Kimi short list](reports/study1101.md). Six new real-chat lists from Kimi K3.1 Pro on max: four for learning, two for testing. Taught rules put K3.1 Pro on the short list for one test reply and for both together; the live rules named Kimi K3 or SWE-2.1. The first version narrowly failed the harm check. A slightly wider short list inside Kimi passes it. The page now uses it.
 
