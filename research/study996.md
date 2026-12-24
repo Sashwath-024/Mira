@@ -13,3 +13,27 @@ One difference cannot be removed: the encoder gets one more epoch than 991, so a
 **Known weakness.** These held sets have now judged 994 and 995 too, so passing on them is weaker evidence than it looks. The sealed drafts are the clean test. The film answers stay an exposed check and decide nothing.
 
 **If it fails,** the straightened form is not tried a third time on these sets.
+
+## Paused on 24 December 2026, 23:43 IST
+
+The laptop was shut down at Sash's request. No result of 996 had been computed or read, and nothing was lost.
+
+| Part | State |
+|---|---|
+| Encoder, one epoch | finished, saved |
+| Version networks | finished, saved |
+| Company networks | finished, saved |
+| Reading the test sets with the new encoder | 49 of 54 saved |
+| Comparison with 991 and the four conditions | not started |
+
+The five sets left are `held pyrod3v` straight, `held gridexis` curly and straight, and `SpeechMap` curly and straight.
+
+**To resume** on the laptop, with nothing else on the graphics card, run the command below. It picks up the saved sets, reads the last five and writes `reports/tiers996.json`. Do not run `--encoder` or `--version` again.
+
+```
+PYTHONPATH=data/atlas-gpu PYTHONWARNINGS=ignore HF_HUB_OFFLINE=1 .venv/Scripts/python.exe -m mira.unified.study996
+```
+
+Commit that file as the freeze before anything else. Open the LinkedIn drafts only if all four conditions hold: first `python -m mira.unified.collect994 --final`, then `study996 --final`. The conditions above do not change. If only the condition on unchanged text is missed, that is reported as a miss, and any new rule goes into a new plan first.
+
+The weights, features and replies stay on the laptop, so the comparison cannot be finished anywhere else.
