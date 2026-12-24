@@ -83,3 +83,5 @@ Dec 14, 2026. Original decisions 001–004 are preserved in the baseline Git his
 044. The [990 recipes](../reports/study990.md) are not adopted. Do not spend a sealed test on a development gain this small. OpenRSI AI-Infra-Bench Logs stays sealed. Studies on this branch jump from 972 to 990 because another branch uses 973 to 981.
 
 045. The [991 models](../reports/study991.md) replace 970 as the research candidate for everyday text. They stay out of the installed default, because more outsiders get a wrong company name. The Alisher Yusufov final is now exposed. Before the next final, check training rows for other uploads by the same publisher, not only for equal text. Do not judge Kimi on the `prvsiyan` source.
+
+046. The [992 reader](../reports/study992.md) is not adopted and 991 stays the research candidate. The essay vault stays sealed. The film app answers are exposed and stay out of training, calibration and choices. Test every later candidate on replies with formatting marks removed, because copied app text has none.
