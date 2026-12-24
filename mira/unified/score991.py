@@ -10,12 +10,12 @@ CODING=("lhtb cal","tau","claw","android");EVERY=("prv cal","mix cal");CHECK=("s
 s5.HASH["991"]=n1.ART;s5.ENC["991"]=e1.CKPT
 n7=s2.n7;n6=lambda a:n7(a[:,:6])
 
-def encoder(sets):
+def encoder(sets,tag="991",ckpt=e1.CKPT,com=COM):
     """Version and company log probabilities in one pass. Versions go to the shared cache."""
-    path=s5.OUT/"logits-991.npz";V=dict(np.load(path)) if path.exists() else {};C=dict(np.load(COM)) if COM.exists() else {};m=None
+    path=s5.OUT/f"logits-{tag}.npz";V=dict(np.load(path)) if path.exists() else {};C=dict(np.load(com)) if com.exists() else {};m=None
     for k,(_,_,ts) in sets.items():
         if k in V and k in C and len(V[k])==len(ts)==len(C[k]):continue
-        m=m or en.trained(e1.CKPT);seqs=en.tok(ts);jobs=[]
+        m=m or en.trained(ckpt);seqs=en.tok(ts);jobs=[]
         for i,s in enumerate(seqs):
             q=min(3,max(1,-(-len(s)//en.LEN)));jobs+=[(i,s[a:a+en.LEN]) for a in {int(x) for x in np.linspace(0,max(0,len(s)-en.LEN),q)}]
         jobs.sort(key=lambda j:-len(j[1]));v=np.zeros((len(ts),K+1));c=np.zeros((len(ts),7));n=np.zeros(len(ts))
@@ -23,7 +23,7 @@ def encoder(sets):
             for i in range(0,len(jobs),64):
                 b=jobs[i:i+64];a,f=m(*en.batch([s for _,s in b]));a=a.float().log_softmax(1).cpu().numpy();f=f.float().log_softmax(1).cpu().numpy()
                 for (j,_),p,q in zip(b,a,f):v[j]+=p;c[j]+=q;n[j]+=1
-        V[k]=(v/n[:,None]).astype(np.float32);C[k]=(c/n[:,None]).astype(np.float32);print("read",k,len(ts),flush=True);np.savez(path,**V);np.savez(COM,**C)
+        V[k]=(v/n[:,None]).astype(np.float32);C[k]=(c/n[:,None]).astype(np.float32);print("read",k,len(ts),flush=True);np.savez(path,**V);np.savez(com,**C)
     return {k:n7(C[k]) for k in sets}
 
 def sources():
