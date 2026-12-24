@@ -34,4 +34,5 @@ Step 1 gave 27% and 11% for Kimi, 21% for Qwen and 8% for DeepSeek with 991. Ste
 - **Start.** The 993 encoder and the 993 network recipe, not 991. Study 993 missed its bar because of the filter, while its best guesses were better on nearly every source. The filter keeps the 992 calibration sources, without the plain copies that loosened it.
 - **Company loss.** Its own weights, equal in total for each company, as in 992. Without them undated Qwen and DeepSeek chats would hardly count.
 - **Choice.** Fixed in advance, so nothing is picked: version mix at encoder weight 0.8, company as the average of network and encoder.
+- **Final.** It is opened only if every other condition holds, so it is not spent on a system that has already failed.
 - **Adoption** also needs held Claude chats (`dolci` and `gridexis`) to lose at most 5 points on the company.
