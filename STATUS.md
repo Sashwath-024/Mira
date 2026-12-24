@@ -1,5 +1,7 @@
 # MIRA status • 23 December 2026
 
+[First fair test of Ask mode](reports/study986.md). Study 986 scored the live rules once on 15 fresh replies from Claude Haiku 5.5, Sonnet 5.6 and Opus 5.6, run as Claude Code helpers. 14 exact, 1 company only, 0 wrong, and all three groups of three exact. Claude only, and not the normal chat app. Fable 5.2 could not be run without paid credits.
+
 [Why MIRA is stuck](research/study984.md). Ask mode is close to solved in settings it has seen and loses most in new ones. Eight example lists from a new route bring three-reply answers there from 86% to 93% ([982](reports/study982.md)). Ordinary text has not given exact versions outside the training sources, for us or in published work. A quiz of obscure facts was checked and not built ([983](reports/study983.md)). The page now takes five replies.
 
 [What to expect in a new app](reports/study980.md). With a whole route hidden from training, three replies gave the right version or short list 76% of the time, unknown 15%, wrong 3%. This is the fairer guide for real chats. Several other methods gave no gain, so new lists from real apps matter most.
