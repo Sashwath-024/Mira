@@ -1,5 +1,7 @@
 # MIRA status • 23 December 2026
 
+[Learning from several places](reports/study988.md). Study 988 searched once for new free replies. It found one learning set for all six companies (mostly older versions) and, unopened, 174 answers from the real ChatGPT, Gemini and DeepSeek websites that could serve as a company-level final test. Training on two small places instead of one gave no clear gain on a third, but every score was close to guessing, so the test was too small to settle it.
+
 [One small language model per company](reports/study987.md). Study 987 tried it for ordinary replies in the cloud. Alone it is no better than the usual classifier on a new publisher. Mixed in, it adds 4 points with formatting marks and about nothing without them. Refitting the usual classifier on fresh questions gives a similar gain for almost no work. Reading more replies does not fix a new place: Kimi, DeepSeek and Qwen are then called Claude more often, not less.
 
 [First fair test of Ask mode](reports/study986.md). Study 986 scored the live rules once on 15 fresh replies from Claude Haiku 5.5, Sonnet 5.6 and Opus 5.6, run as Claude Code helpers. 14 exact, 1 company only, 0 wrong, and all three groups of three exact. Claude only, and not the normal chat app. Fable 5.2 could not be run without paid credits.
