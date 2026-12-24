@@ -1,5 +1,7 @@
 # MIRA status • 23 December 2026
 
+[One small language model per company](reports/study987.md). Study 987 tried it for ordinary replies in the cloud. Alone it is no better than the usual classifier on a new publisher. Mixed in, it adds 4 points with formatting marks and about nothing without them. Refitting the usual classifier on fresh questions gives a similar gain for almost no work. Reading more replies does not fix a new place: Kimi, DeepSeek and Qwen are then called Claude more often, not less.
+
 [First fair test of Ask mode](reports/study986.md). Study 986 scored the live rules once on 15 fresh replies from Claude Haiku 5.5, Sonnet 5.6 and Opus 5.6, run as Claude Code helpers. 14 exact, 1 company only, 0 wrong, and all three groups of three exact. Claude only, and not the normal chat app. Fable 5.2 could not be run without paid credits.
 
 [Why MIRA is stuck](research/study984.md). Ask mode is close to solved in settings it has seen and loses most in new ones. Eight example lists from a new route bring three-reply answers there from 86% to 93% ([982](reports/study982.md)). Ordinary text has not given exact versions outside the training sources, for us or in published work. A quiz of obscure facts was checked and not built ([983](reports/study983.md)). The page now takes five replies.
