@@ -1,0 +1,1189 @@
+{
+ "test": {
+  "live": {
+   "list 1": {
+    "answer": "unknown",
+    "names": [],
+    "name": -0.7,
+    "company": [
+     "kimi",
+     -0.76
+    ],
+    "close": [
+     "kimi-k3-swe",
+     "gpt-6-astra",
+     "deepseek-v4.1-flash",
+     "deepseek-v4.1-flash-1214"
+    ]
+   },
+   "list 2": {
+    "answer": "exact",
+    "names": [
+     "kimi-k3-swe"
+    ],
+    "name": -0.03,
+    "company": [
+     "kimi",
+     -0.11
+    ],
+    "close": [
+     "kimi-k3-swe"
+    ]
+   },
+   "together": {
+    "answer": "exact",
+    "names": [
+     "kimi-k3-swe"
+    ],
+    "name": -0.23,
+    "company": [
+     "kimi",
+     -0.34
+    ],
+    "close": [
+     "kimi-k3-swe"
+    ]
+   }
+  },
+  "taught": {
+   "list 1": {
+    "answer": "unknown",
+    "names": [],
+    "name": -0.71,
+    "company": [
+     "kimi",
+     -0.77
+    ],
+    "close": [
+     "kimi-k3-swe",
+     "gpt-6-astra",
+     "deepseek-v4.1-flash",
+     "deepseek-v4.1-flash-1214"
+    ]
+   },
+   "list 2": {
+    "answer": "short list",
+    "names": [
+     "kimi-k3.1-pro",
+     "kimi-k3-swe"
+    ],
+    "name": -0.05,
+    "company": [
+     "kimi",
+     -0.13
+    ],
+    "close": [
+     "kimi-k3.1-pro",
+     "kimi-k3-swe"
+    ]
+   },
+   "together": {
+    "answer": "short list",
+    "names": [
+     "kimi-k3.1-pro",
+     "kimi-k3-swe"
+    ],
+    "name": -0.25,
+    "company": [
+     "kimi",
+     -0.35
+    ],
+    "close": [
+     "kimi-k3.1-pro",
+     "kimi-k3-swe"
+    ]
+   }
+  }
+ },
+ "others": [
+  {
+   "model": "gemini-helium",
+   "live": {
+    "answer": "exact",
+    "names": [
+     "gemini-helium"
+    ],
+    "name": 0.21,
+    "company": [
+     "gemini",
+     0.11
+    ],
+    "close": [
+     "gemini-helium"
+    ]
+   },
+   "taught": {
+    "answer": "exact",
+    "names": [
+     "gemini-helium"
+    ],
+    "name": 0.21,
+    "company": [
+     "gemini",
+     0.11
+    ],
+    "close": [
+     "gemini-helium"
+    ]
+   }
+  },
+  {
+   "model": "gpt-6.3-astra",
+   "live": {
+    "answer": "exact",
+    "names": [
+     "gpt-6.3-astra"
+    ],
+    "name": -0.15,
+    "company": [
+     "gpt",
+     -0.15
+    ],
+    "close": [
+     "gpt-6.3-astra"
+    ]
+   },
+   "taught": {
+    "answer": "exact",
+    "names": [
+     "gpt-6.3-astra"
+    ],
+    "name": -0.15,
+    "company": [
+     "gpt",
+     -0.15
+    ],
+    "close": [
+     "gpt-6.3-astra"
+    ]
+   }
+  },
+  {
+   "model": "claude-opus-5.6",
+   "live": {
+    "answer": "exact",
+    "names": [
+     "claude-opus-5.6"
+    ],
+    "name": -0.26,
+    "company": [
+     "claude",
+     -0.26
+    ],
+    "close": [
+     "claude-opus-5.6"
+    ]
+   },
+   "taught": {
+    "answer": "exact",
+    "names": [
+     "claude-opus-5.6"
+    ],
+    "name": -0.26,
+    "company": [
+     "claude",
+     -0.26
+    ],
+    "close": [
+     "claude-opus-5.6"
+    ]
+   }
+  },
+  {
+   "model": "deepseek-v4.1-flash",
+   "live": {
+    "answer": "exact",
+    "names": [
+     "deepseek-v4.1-flash-1214"
+    ],
+    "name": -0.02,
+    "company": [
+     "deepseek",
+     -0.11
+    ],
+    "close": [
+     "deepseek-v4.1-flash-1214"
+    ]
+   },
+   "taught": {
+    "answer": "exact",
+    "names": [
+     "deepseek-v4.1-flash-1214"
+    ],
+    "name": -0.02,
+    "company": [
+     "deepseek",
+     -0.12
+    ],
+    "close": [
+     "deepseek-v4.1-flash-1214"
+    ]
+   }
+  },
+  {
+   "model": "gpt-6.3-astra",
+   "live": {
+    "answer": "unknown",
+    "names": [],
+    "name": -1.05,
+    "company": [
+     "gpt",
+     -1.05
+    ],
+    "close": [
+     "gpt-6.3-astra",
+     "gpt-6.2-astra",
+     "gpt-6.2-sol"
+    ]
+   },
+   "taught": {
+    "answer": "unknown",
+    "names": [],
+    "name": -1.05,
+    "company": [
+     "gpt",
+     -1.05
+    ],
+    "close": [
+     "gpt-6.3-astra",
+     "gpt-6.2-astra",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  {
+   "model": "gpt-6.3-astra",
+   "live": {
+    "answer": "company",
+    "names": [
+     "gpt"
+    ],
+    "name": -0.71,
+    "company": [
+     "gpt",
+     -0.67
+    ],
+    "close": [
+     "gpt-6.2-astra",
+     "gpt-6.3-astra"
+    ]
+   },
+   "taught": {
+    "answer": "company",
+    "names": [
+     "gpt"
+    ],
+    "name": -0.72,
+    "company": [
+     "gpt",
+     -0.68
+    ],
+    "close": [
+     "gpt-6.2-astra",
+     "gpt-6.3-astra"
+    ]
+   }
+  },
+  {
+   "model": "kimi-k3",
+   "live": {
+    "answer": "exact",
+    "names": [
+     "kimi-k3-swe"
+    ],
+    "name": -0.47,
+    "company": [
+     "kimi",
+     -0.47
+    ],
+    "close": [
+     "kimi-k3-swe"
+    ]
+   },
+   "taught": {
+    "answer": "exact",
+    "names": [
+     "kimi-k3-swe"
+    ],
+    "name": -0.47,
+    "company": [
+     "kimi",
+     -0.47
+    ],
+    "close": [
+     "kimi-k3-swe"
+    ]
+   }
+  },
+  {
+   "model": "claude-haiku-5.5",
+   "live": {
+    "answer": "exact",
+    "names": [
+     "claude-haiku-5.5"
+    ],
+    "name": 0.03,
+    "company": [
+     "claude",
+     -0.0
+    ],
+    "close": [
+     "claude-haiku-5.5"
+    ]
+   },
+   "taught": {
+    "answer": "exact",
+    "names": [
+     "claude-haiku-5.5"
+    ],
+    "name": 0.03,
+    "company": [
+     "claude",
+     -0.01
+    ],
+    "close": [
+     "claude-haiku-5.5"
+    ]
+   }
+  },
+  {
+   "model": "claude-haiku-5.5",
+   "live": {
+    "answer": "exact",
+    "names": [
+     "claude-haiku-5.5"
+    ],
+    "name": 0.15,
+    "company": [
+     "claude",
+     0.15
+    ],
+    "close": [
+     "claude-haiku-5.5"
+    ]
+   },
+   "taught": {
+    "answer": "exact",
+    "names": [
+     "claude-haiku-5.5"
+    ],
+    "name": 0.15,
+    "company": [
+     "claude",
+     0.15
+    ],
+    "close": [
+     "claude-haiku-5.5"
+    ]
+   }
+  },
+  {
+   "model": "claude-haiku-5.5",
+   "live": {
+    "answer": "exact",
+    "names": [
+     "claude-haiku-5.5"
+    ],
+    "name": -0.02,
+    "company": [
+     "claude",
+     0.14
+    ],
+    "close": [
+     "claude-haiku-5.5"
+    ]
+   },
+   "taught": {
+    "answer": "exact",
+    "names": [
+     "claude-haiku-5.5"
+    ],
+    "name": -0.02,
+    "company": [
+     "claude",
+     0.15
+    ],
+    "close": [
+     "claude-haiku-5.5"
+    ]
+   }
+  },
+  {
+   "model": "claude-haiku-5.5",
+   "live": {
+    "answer": "exact",
+    "names": [
+     "claude-haiku-5.5"
+    ],
+    "name": 0.08,
+    "company": [
+     "claude",
+     0.08
+    ],
+    "close": [
+     "claude-haiku-5.5"
+    ]
+   },
+   "taught": {
+    "answer": "exact",
+    "names": [
+     "claude-haiku-5.5"
+    ],
+    "name": 0.07,
+    "company": [
+     "claude",
+     0.07
+    ],
+    "close": [
+     "claude-haiku-5.5"
+    ]
+   }
+  },
+  {
+   "model": "claude-haiku-5.5",
+   "live": {
+    "answer": "exact",
+    "names": [
+     "claude-haiku-5.5"
+    ],
+    "name": 0.24,
+    "company": [
+     "claude",
+     0.24
+    ],
+    "close": [
+     "claude-haiku-5.5"
+    ]
+   },
+   "taught": {
+    "answer": "exact",
+    "names": [
+     "claude-haiku-5.5"
+    ],
+    "name": 0.24,
+    "company": [
+     "claude",
+     0.24
+    ],
+    "close": [
+     "claude-haiku-5.5"
+    ]
+   }
+  },
+  {
+   "model": "claude-sonnet-5.6",
+   "live": {
+    "answer": "exact",
+    "names": [
+     "claude-sonnet-5.6"
+    ],
+    "name": -0.4,
+    "company": [
+     "claude",
+     -0.41
+    ],
+    "close": [
+     "claude-sonnet-5.6"
+    ]
+   },
+   "taught": {
+    "answer": "exact",
+    "names": [
+     "claude-sonnet-5.6"
+    ],
+    "name": -0.4,
+    "company": [
+     "claude",
+     -0.41
+    ],
+    "close": [
+     "claude-sonnet-5.6"
+    ]
+   }
+  },
+  {
+   "model": "claude-sonnet-5.6",
+   "live": {
+    "answer": "exact",
+    "names": [
+     "claude-sonnet-5.6"
+    ],
+    "name": -0.03,
+    "company": [
+     "claude",
+     -0.03
+    ],
+    "close": [
+     "claude-sonnet-5.6"
+    ]
+   },
+   "taught": {
+    "answer": "exact",
+    "names": [
+     "claude-sonnet-5.6"
+    ],
+    "name": -0.03,
+    "company": [
+     "claude",
+     -0.03
+    ],
+    "close": [
+     "claude-sonnet-5.6"
+    ]
+   }
+  },
+  {
+   "model": "claude-sonnet-5.6",
+   "live": {
+    "answer": "exact",
+    "names": [
+     "claude-sonnet-5.6"
+    ],
+    "name": -0.11,
+    "company": [
+     "claude",
+     -0.11
+    ],
+    "close": [
+     "claude-sonnet-5.6"
+    ]
+   },
+   "taught": {
+    "answer": "exact",
+    "names": [
+     "claude-sonnet-5.6"
+    ],
+    "name": -0.11,
+    "company": [
+     "claude",
+     -0.11
+    ],
+    "close": [
+     "claude-sonnet-5.6"
+    ]
+   }
+  },
+  {
+   "model": "claude-sonnet-5.6",
+   "live": {
+    "answer": "exact",
+    "names": [
+     "claude-sonnet-5.6"
+    ],
+    "name": -0.3,
+    "company": [
+     "claude",
+     -0.3
+    ],
+    "close": [
+     "claude-sonnet-5.6"
+    ]
+   },
+   "taught": {
+    "answer": "exact",
+    "names": [
+     "claude-sonnet-5.6"
+    ],
+    "name": -0.3,
+    "company": [
+     "claude",
+     -0.3
+    ],
+    "close": [
+     "claude-sonnet-5.6"
+    ]
+   }
+  },
+  {
+   "model": "claude-sonnet-5.6",
+   "live": {
+    "answer": "company",
+    "names": [
+     "claude"
+    ],
+    "name": -0.52,
+    "company": [
+     "claude",
+     -0.53
+    ],
+    "close": [
+     "claude-sonnet-5.6",
+     "claude-fable-5.2",
+     "deepseek-v4.1-flash-1017"
+    ]
+   },
+   "taught": {
+    "answer": "company",
+    "names": [
+     "claude"
+    ],
+    "name": -0.52,
+    "company": [
+     "claude",
+     -0.53
+    ],
+    "close": [
+     "claude-sonnet-5.6",
+     "claude-fable-5.2",
+     "deepseek-v4.1-flash-1017"
+    ]
+   }
+  },
+  {
+   "model": "claude-opus-5.6",
+   "live": {
+    "answer": "exact",
+    "names": [
+     "claude-opus-5.6"
+    ],
+    "name": 0.25,
+    "company": [
+     "claude",
+     0.25
+    ],
+    "close": [
+     "claude-opus-5.6"
+    ]
+   },
+   "taught": {
+    "answer": "exact",
+    "names": [
+     "claude-opus-5.6"
+    ],
+    "name": 0.25,
+    "company": [
+     "claude",
+     0.25
+    ],
+    "close": [
+     "claude-opus-5.6"
+    ]
+   }
+  },
+  {
+   "model": "claude-opus-5.6",
+   "live": {
+    "answer": "exact",
+    "names": [
+     "claude-opus-5.6"
+    ],
+    "name": 0.04,
+    "company": [
+     "claude",
+     0.04
+    ],
+    "close": [
+     "claude-opus-5.6"
+    ]
+   },
+   "taught": {
+    "answer": "exact",
+    "names": [
+     "claude-opus-5.6"
+    ],
+    "name": 0.04,
+    "company": [
+     "claude",
+     0.04
+    ],
+    "close": [
+     "claude-opus-5.6"
+    ]
+   }
+  },
+  {
+   "model": "claude-opus-5.6",
+   "live": {
+    "answer": "exact",
+    "names": [
+     "claude-opus-5.6"
+    ],
+    "name": 0.16,
+    "company": [
+     "claude",
+     -0.02
+    ],
+    "close": [
+     "claude-opus-5.6"
+    ]
+   },
+   "taught": {
+    "answer": "exact",
+    "names": [
+     "claude-opus-5.6"
+    ],
+    "name": 0.16,
+    "company": [
+     "claude",
+     -0.02
+    ],
+    "close": [
+     "claude-opus-5.6"
+    ]
+   }
+  },
+  {
+   "model": "claude-opus-5.6",
+   "live": {
+    "answer": "exact",
+    "names": [
+     "claude-opus-5.6"
+    ],
+    "name": 0.04,
+    "company": [
+     "claude",
+     -0.09
+    ],
+    "close": [
+     "claude-opus-5.6"
+    ]
+   },
+   "taught": {
+    "answer": "exact",
+    "names": [
+     "claude-opus-5.6"
+    ],
+    "name": 0.04,
+    "company": [
+     "claude",
+     -0.09
+    ],
+    "close": [
+     "claude-opus-5.6"
+    ]
+   }
+  },
+  {
+   "model": "claude-opus-5.6",
+   "live": {
+    "answer": "exact",
+    "names": [
+     "claude-opus-5.6"
+    ],
+    "name": -0.17,
+    "company": [
+     "claude",
+     -0.17
+    ],
+    "close": [
+     "claude-opus-5.6"
+    ]
+   },
+   "taught": {
+    "answer": "exact",
+    "names": [
+     "claude-opus-5.6"
+    ],
+    "name": -0.18,
+    "company": [
+     "claude",
+     -0.18
+    ],
+    "close": [
+     "claude-opus-5.6"
+    ]
+   }
+  }
+ ],
+ "practice": {
+  "live": {
+   "1": {
+    "listed": {
+     "called K3.1 Pro": 0.16,
+     "company right": 4.8,
+     "company wrong": 0.05,
+     "exact right": 66.78,
+     "exact wrong": 2.4,
+     "random": 0.34,
+     "short list right": 10.16,
+     "short list wrong": 0.34,
+     "unknown": 15.14
+    },
+    "older": {
+     "called K3.1 Pro": 0.05,
+     "company right": 18.03,
+     "company wrong": 1.07,
+     "exact wrong": 1.75,
+     "random": 2.11,
+     "short list wrong": 0.9,
+     "unknown": 76.14
+    },
+    "outside": {
+     "called K3.1 Pro": 0.02,
+     "company right": 8.65,
+     "company wrong": 2.36,
+     "exact wrong": 1.64,
+     "random": 1.38,
+     "short list wrong": 0.62,
+     "unknown": 85.37
+    },
+    "other company": {
+     "company wrong": 3.55,
+     "exact wrong": 1.53,
+     "random": 0.7,
+     "short list wrong": 0.35,
+     "unknown": 93.87
+    },
+    "kimi-k3": {
+     "called K3.1 Pro": 4.56,
+     "company right": 1.62,
+     "company wrong": 0.26,
+     "exact right": 14.58,
+     "exact wrong": 1.16,
+     "short list right": 4.33,
+     "unknown": 78.05
+    },
+    "kimi-k3-swe": {
+     "called K3.1 Pro": 0.35,
+     "company right": 3.82,
+     "exact right": 64.93,
+     "short list right": 0.35,
+     "unknown": 30.9
+    },
+    "kimi-k3.1-pro": {
+     "company right": 2.78,
+     "exact right": 21.18,
+     "exact wrong": 9.72,
+     "random": 2.78,
+     "short list right": 2.78,
+     "unknown": 60.76
+    },
+    "kimi-k2.8-preview": {
+     "company right": 5.56,
+     "company wrong": 2.78,
+     "random": 2.78,
+     "unknown": 88.89
+    },
+    "kimi-k3.2-flash": {
+     "company wrong": 3.17,
+     "exact wrong": 0.79,
+     "unknown": 96.03
+    },
+    "random": {
+     "random": 97.97,
+     "unknown": 2.03
+    }
+   },
+   "2": {
+    "listed": {
+     "called K3.1 Pro": 0.15,
+     "company right": 7.17,
+     "exact right": 77.03,
+     "exact wrong": 1.1,
+     "random": 0.1,
+     "short list right": 8.72,
+     "short list wrong": 0.26,
+     "unknown": 5.61
+    },
+    "older": {
+     "company right": 24.64,
+     "company wrong": 0.16,
+     "exact wrong": 0.98,
+     "random": 1.87,
+     "short list wrong": 0.9,
+     "unknown": 71.45
+    },
+    "outside": {
+     "company right": 11.98,
+     "company wrong": 1.98,
+     "exact wrong": 1.39,
+     "random": 1.27,
+     "short list wrong": 0.59,
+     "unknown": 82.79
+    },
+    "other company": {
+     "company wrong": 3.7,
+     "exact wrong": 1.77,
+     "random": 0.69,
+     "short list wrong": 0.31,
+     "unknown": 93.52
+    },
+    "kimi-k3": {
+     "called K3.1 Pro": 0.69,
+     "company right": 6.25,
+     "exact right": 30.69,
+     "short list right": 0.69,
+     "unknown": 62.36
+    },
+    "kimi-k3-swe": {
+     "called K3.1 Pro": 6.25,
+     "company right": 18.75,
+     "exact right": 70.83,
+     "short list right": 6.25,
+     "unknown": 4.17
+    },
+    "kimi-k3.1-pro": {
+     "company right": 50.0,
+     "exact right": 13.54,
+     "unknown": 36.46
+    },
+    "kimi-k2.8-preview": {
+     "unknown": 100.0
+    },
+    "kimi-k3.2-flash": {
+     "unknown": 100.0
+    },
+    "random": {
+     "random": 99.9,
+     "unknown": 0.1
+    }
+   },
+   "3": {
+    "listed": {
+     "company right": 3.1,
+     "exact right": 83.1,
+     "exact wrong": 0.82,
+     "random": 0.35,
+     "short list right": 7.55,
+     "short list wrong": 0.04,
+     "unknown": 5.03
+    },
+    "older": {
+     "company right": 27.22,
+     "company wrong": 0.36,
+     "exact wrong": 0.66,
+     "random": 1.07,
+     "short list wrong": 0.45,
+     "unknown": 70.25
+    },
+    "outside": {
+     "company right": 12.88,
+     "company wrong": 1.74,
+     "exact wrong": 1.54,
+     "random": 0.63,
+     "short list wrong": 0.51,
+     "unknown": 82.7
+    },
+    "other company": {
+     "company wrong": 2.99,
+     "exact wrong": 2.33,
+     "random": 0.24,
+     "short list wrong": 0.56,
+     "unknown": 93.88
+    },
+    "kimi-k3": {
+     "company right": 13.19,
+     "exact right": 30.9,
+     "unknown": 55.9
+    },
+    "kimi-k3-swe": {
+     "exact right": 100.0
+    },
+    "kimi-k3.1-pro": {
+     "company right": 15.62,
+     "exact right": 43.75,
+     "unknown": 40.62
+    },
+    "kimi-k2.8-preview": {
+     "unknown": 100.0
+    },
+    "kimi-k3.2-flash": {
+     "company wrong": 3.33,
+     "unknown": 96.67
+    },
+    "random": {
+     "random": 100.0
+    }
+   }
+  },
+  "taught": {
+   "1": {
+    "listed": {
+     "called K3.1 Pro": 0.16,
+     "company right": 4.88,
+     "company wrong": 0.06,
+     "exact right": 66.62,
+     "exact wrong": 2.41,
+     "random": 0.32,
+     "short list right": 10.22,
+     "short list wrong": 0.29,
+     "unknown": 15.21
+    },
+    "older": {
+     "company right": 17.93,
+     "company wrong": 1.09,
+     "exact wrong": 1.7,
+     "random": 2.11,
+     "short list wrong": 0.86,
+     "unknown": 76.31
+    },
+    "outside": {
+     "company right": 8.6,
+     "company wrong": 2.35,
+     "exact wrong": 1.61,
+     "random": 1.38,
+     "short list wrong": 0.62,
+     "unknown": 85.45
+    },
+    "other company": {
+     "company wrong": 3.51,
+     "exact wrong": 1.53,
+     "random": 0.7,
+     "short list wrong": 0.39,
+     "unknown": 93.87
+    },
+    "kimi-k3": {
+     "called K3.1 Pro": 4.56,
+     "company right": 1.88,
+     "company wrong": 0.26,
+     "exact right": 14.58,
+     "exact wrong": 1.16,
+     "short list right": 4.33,
+     "unknown": 77.79
+    },
+    "kimi-k3-swe": {
+     "called K3.1 Pro": 0.69,
+     "company right": 3.82,
+     "exact right": 64.93,
+     "exact wrong": 0.35,
+     "short list right": 0.35,
+     "unknown": 30.56
+    },
+    "kimi-k3.1-pro": {
+     "company right": 4.17,
+     "exact right": 18.06,
+     "exact wrong": 9.72,
+     "random": 2.08,
+     "short list right": 1.39,
+     "unknown": 64.58
+    },
+    "kimi-k2.8-preview": {
+     "company right": 5.56,
+     "company wrong": 2.78,
+     "random": 2.78,
+     "unknown": 88.89
+    },
+    "kimi-k3.2-flash": {
+     "company wrong": 3.97,
+     "exact wrong": 0.79,
+     "unknown": 95.24
+    },
+    "random": {
+     "random": 97.92,
+     "unknown": 2.08
+    }
+   },
+   "2": {
+    "listed": {
+     "called K3.1 Pro": 0.52,
+     "company right": 6.59,
+     "exact right": 77.1,
+     "exact wrong": 1.62,
+     "random": 0.1,
+     "short list right": 8.57,
+     "short list wrong": 0.26,
+     "unknown": 5.76
+    },
+    "older": {
+     "company right": 24.64,
+     "company wrong": 0.16,
+     "exact wrong": 0.98,
+     "random": 2.04,
+     "short list wrong": 0.9,
+     "unknown": 71.28
+    },
+    "outside": {
+     "company right": 11.98,
+     "company wrong": 2.18,
+     "exact wrong": 1.39,
+     "random": 1.35,
+     "short list wrong": 0.52,
+     "unknown": 82.59
+    },
+    "other company": {
+     "company wrong": 4.09,
+     "exact wrong": 1.77,
+     "random": 0.69,
+     "short list wrong": 0.15,
+     "unknown": 93.29
+    },
+    "kimi-k3": {
+     "company right": 6.94,
+     "exact right": 28.61,
+     "unknown": 64.44
+    },
+    "kimi-k3-swe": {
+     "called K3.1 Pro": 25.0,
+     "exact right": 70.83,
+     "exact wrong": 25.0,
+     "unknown": 4.17
+    },
+    "kimi-k3.1-pro": {
+     "company right": 31.25,
+     "exact right": 33.33,
+     "unknown": 35.42
+    },
+    "kimi-k2.8-preview": {
+     "unknown": 100.0
+    },
+    "kimi-k3.2-flash": {
+     "unknown": 100.0
+    },
+    "random": {
+     "random": 99.9,
+     "unknown": 0.1
+    }
+   },
+   "3": {
+    "listed": {
+     "called K3.1 Pro": 0.52,
+     "company right": 3.45,
+     "exact right": 82.55,
+     "exact wrong": 1.35,
+     "random": 0.35,
+     "short list right": 7.55,
+     "short list wrong": 0.04,
+     "unknown": 4.7
+    },
+    "older": {
+     "company right": 26.64,
+     "company wrong": 0.36,
+     "exact wrong": 0.66,
+     "random": 1.07,
+     "short list wrong": 0.45,
+     "unknown": 70.82
+    },
+    "outside": {
+     "company right": 12.61,
+     "company wrong": 1.74,
+     "exact wrong": 1.54,
+     "random": 0.63,
+     "short list wrong": 0.51,
+     "unknown": 82.97
+    },
+    "other company": {
+     "company wrong": 2.99,
+     "exact wrong": 2.33,
+     "random": 0.24,
+     "short list wrong": 0.56,
+     "unknown": 93.88
+    },
+    "kimi-k3": {
+     "company right": 13.19,
+     "exact right": 30.9,
+     "unknown": 55.9
+    },
+    "kimi-k3-swe": {
+     "called K3.1 Pro": 25.0,
+     "exact right": 75.0,
+     "exact wrong": 25.0
+    },
+    "kimi-k3.1-pro": {
+     "company right": 28.12,
+     "exact right": 47.92,
+     "unknown": 23.96
+    },
+    "kimi-k2.8-preview": {
+     "unknown": 100.0
+    },
+    "kimi-k3.2-flash": {
+     "company wrong": 3.33,
+     "unknown": 96.67
+    },
+    "random": {
+     "random": 100.0
+    }
+   }
+  }
+ }
+}
