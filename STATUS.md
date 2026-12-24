@@ -1,6 +1,6 @@
 # MIRA status • 24 December 2026
 
-[Larger reader and real apps](reports/study992.md). Study 992 trained a larger reader. It gained about 2 points and gave more outsiders a wrong name, so it is not adopted. On answers from the real ChatGPT, Claude, Gemini and DeepSeek apps, scored once, 991 had the right company for 322 of 1,078 and called most Claude answers GPT. Those answers have no visible formatting marks, unlike most training replies. No app change. Next: replies with their marks removed.
+[Larger reader and real apps](reports/study992.md). Study 992 trained a larger reader. It gained about 2 points and gave more outsiders a wrong name, so it is not adopted. On answers from the real ChatGPT, Claude, Gemini and DeepSeek apps, scored once, 991 had the right company for 322 of 1,078 and called most Claude answers GPT. Missing formatting marks explain only a small part: removing them from SpeechMap costs 5 points on the version and 2 on the company. No app change. Now running: study 993, training with and without marks.
 
 [Everyday paragraphs](reports/study991.md). Study 991 trained on 42,703 open short passages. On another publisher's essays scored once, the best guess had the right company for 767 of 1,704 listed replies, against 439 for 970, and the right version for 502 against 64. Kimi is still found only 55 times in 457, and more outsiders get a wrong company name on older tests. 991 is the research candidate for everyday text. No app change. Next: a larger reader.
 

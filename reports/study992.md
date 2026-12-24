@@ -45,7 +45,7 @@ What the filter lets through on those 1,078:
 - Grok and Perplexity get a wrong name in 125, 154 and 174 of 539. Nearly all are Perplexity, which may run other companies' models.
 - Google AI Mode, reported alone: Gemini in 144, 85 and 64 of 271.
 
-## A likely cause
+## A possible cause
 
 Counted after scoring. App answers have several paragraphs and almost no visible formatting marks: bold marks in 0% to 3%, headings and bullets in 0% to 2%. In SpeechMap 59% to 81% of replies have bold marks. The 991 passages have no marks but also no line breaks. So long, plain, multi-paragraph text was hardly in training, and it is what a person gets when copying from an app.
 
@@ -53,7 +53,9 @@ This is an explanation, not a tested result. The topic, web search and the apps'
 
 ## Decision
 
-992 is not adopted. No change to the installed app. The film answers are now exposed. Next: measure how much is lost when formatting marks are removed from held replies, then train on both forms.
+992 is not adopted. No change to the installed app. The film answers are now exposed. Next: [study 993](../research/study993.md) measures what is lost when formatting marks are removed.
+
+**Added later the same morning.** That was measured. Without marks, 991 falls from 9,014 to 8,851 right companies and from 7,212 to 6,676 right versions on 9,799 SpeechMap replies. So missing marks explain only a small part of the poor app result, and the main cause is still open.
 
 **Limits.** One topic, one researcher's collection, web search available. ChatGPT and DeepSeek versions were not shown. Labels are the names of the apps.
 
