@@ -23,11 +23,11 @@ def fit(X,y):
 
 def within(X,y):return {c:fit(X[u],y[u]) for c in sorted(q.OURS) for u in [np.array([a in d.LISTED and q.company(a)==c for a in y])]}
 
-def narrow(m,scores,gap):
+def narrow(m,scores,gap,wide={}):
     """Replace 977's close versions by the ones the company's own comparison cannot separate."""
     c={q.company(a) for a in m["close"]}
     if len(c)!=1:return m
-    names,z=scores[c.pop()];return dict(m,close=[str(names[i]) for i in np.argsort(-z) if z.max()-z[i]<gap])
+    f=c.pop();gap=max(gap,wide.get(f,0));names,z=scores[f];return dict(m,close=[str(names[i]) for i in np.argsort(-z) if z.max()-z[i]<gap])
 
 def work(job):
     source,e,g=job;D=d.D;m=D["model"];kind=np.array([d.who(a) for a in m]);fold=np.array([zlib.crc32(a.encode())%6 for a in D["env"]])
@@ -73,7 +73,7 @@ def name(texts):
     p=json.loads(MODEL.read_text());lists=[a for a in (q.numbers(tidy(t))[:300] for t in texts) if len(a)>=165]
     if not lists:return "too short",[],{}
     x=np.mean([features(a) for a in lists],0);s=lambda v:x@np.array(v["weights"])+v["bias"];c=p["cuts"][str(min(len(lists),3))]
-    m=narrow(d.measure(np.array(p["models"]),s(p),np.array(p["table"])),{f:(np.array(v["models"]),s(v)) for f,v in p["within"].items()},c["gap"])
+    m=narrow(d.measure(np.array(p["models"]),s(p),np.array(p["table"])),{f:(np.array(v["models"]),s(v)) for f,v in p["within"].items()},c["gap"],p.get("wide",{}))
     return *d.answer(m,c["name"],c["company"]),m
 
 if __name__=="__main__":

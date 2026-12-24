@@ -9,7 +9,7 @@ from pathlib import Path
 from . import decide975 as d,decide978 as v,taught1100 as t
 
 PLAIN=v.narrow;WIDE=0
-def narrow(m,scores,gap):return PLAIN(m,scores,max(gap,WIDE) if {a.split("-")[0] for a in m["close"]}=={"kimi"} else gap)
+def narrow(m,scores,gap,wide={}):return PLAIN(m,scores,max(gap,WIDE) if {a.split("-")[0] for a in m["close"]}=={"kimi"} else gap)
 INIT=d.init
 def init(path):
     INIT(path);v.narrow=narrow

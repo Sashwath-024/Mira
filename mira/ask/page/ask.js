@@ -68,7 +68,7 @@ function answer({all:s,within},model,lists){
     const i=top(j=>listed.has(models[j])),f=top(j=>!made(j));
     const close=s.map((_,j)=>j).filter(j=>listed.has(models[j])&&(j===i||s[i]-s[j]<rule.gap||s[i]-s[j]<rule.ratio*(table[i][i]-table[i][j]))).sort((a,b)=>s[b]-s[a]);
     if(typical(s,table,i,j=>!listed.has(models[j]),rule.spread)>=cut.name&&new Set(close.map(j=>co[j])).size===1){
-      const z=within[co[i]],best=Math.max(...z),names=z.map((_,j)=>j).filter(j=>best-z[j]<cut.gap).sort((a,b)=>z[b]-z[a]).map(j=>model.within[co[i]].models[j]);
+      const z=within[co[i]],best=Math.max(...z),names=z.map((_,j)=>j).filter(j=>best-z[j]<Math.max(cut.gap,(model.wide||{})[co[i]]||0)).sort((a,b)=>z[b]-z[a]).map(j=>model.within[co[i]].models[j]);
       if(names.length<=rule.most)return{kind:names.length===1?"exact":"short list",names};
       return{kind:"company",names:[co[i]]};
     }
