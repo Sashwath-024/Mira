@@ -35,5 +35,7 @@ def predict(sets):
                 s=n0.fit(D,"more",f)
                 for k in use:old[k]=s(sets[k][1])
         np.savez(COMPANY,**old)
+        # The rows fill most of a 6 GB card, so later readers crawl if they stay there.
+        import gc;del D,s;gc.collect();t.torch.cuda.empty_cache()
     return {k:old[k] for k in sets}
 if __name__=="__main__":version()

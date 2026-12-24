@@ -1,0 +1,3710 @@
+{
+ "cuts": [
+  1.1839496946031056,
+  0.15215324850166254
+ ],
+ "calibration": {
+  "speech cal": {
+   "listed": {
+    "exact_right": 0.371,
+    "exact_wrong": 0.046,
+    "company_right": 0.426,
+    "company_wrong": 0.034,
+    "unknown": 0.123
+   },
+   "unlisted, same company": {
+    "exact_right": 0.0,
+    "exact_wrong": 0.121,
+    "company_right": 0.423,
+    "company_wrong": 0.031,
+    "unknown": 0.425
+   },
+   "other company": {
+    "exact_right": 0.0,
+    "exact_wrong": 0.025,
+    "company_right": 0.0,
+    "company_wrong": 0.199,
+    "unknown": 0.776
+   }
+  },
+  "bench cal": {
+   "listed": {
+    "exact_right": 0.236,
+    "exact_wrong": 0.04,
+    "company_right": 0.516,
+    "company_wrong": 0.038,
+    "unknown": 0.17
+   },
+   "unlisted, same company": {
+    "exact_right": 0.0,
+    "exact_wrong": 0.002,
+    "company_right": 0.595,
+    "company_wrong": 0.027,
+    "unknown": 0.377
+   },
+   "other company": {
+    "exact_right": 0.0,
+    "exact_wrong": 0.001,
+    "company_right": 0.0,
+    "company_wrong": 0.113,
+    "unknown": 0.885
+   }
+  },
+  "team cal": {
+   "listed": {
+    "exact_right": 0.146,
+    "exact_wrong": 0.006,
+    "company_right": 0.513,
+    "company_wrong": 0.097,
+    "unknown": 0.238
+   }
+  },
+  "trace cal": {
+   "listed": {
+    "exact_right": 0.392,
+    "exact_wrong": 0.088,
+    "company_right": 0.258,
+    "company_wrong": 0.0,
+    "unknown": 0.262
+   },
+   "unlisted, same company": {
+    "exact_right": 0.0,
+    "exact_wrong": 0.0,
+    "company_right": 0.267,
+    "company_wrong": 0.011,
+    "unknown": 0.722
+   },
+   "other company": {
+    "exact_right": 0.0,
+    "exact_wrong": 0.0,
+    "company_right": 0.0,
+    "company_wrong": 0.042,
+    "unknown": 0.958
+   }
+  },
+  "lhtb cal": {
+   "listed": {
+    "exact_right": 0.009,
+    "exact_wrong": 0.003,
+    "company_right": 0.17,
+    "company_wrong": 0.06,
+    "unknown": 0.759
+   },
+   "unlisted, same company": {
+    "exact_right": 0.0,
+    "exact_wrong": 0.005,
+    "company_right": 0.132,
+    "company_wrong": 0.147,
+    "unknown": 0.716
+   },
+   "other company": {
+    "exact_right": 0.0,
+    "exact_wrong": 0.004,
+    "company_right": 0.0,
+    "company_wrong": 0.171,
+    "unknown": 0.825
+   }
+  },
+  "nebcal": {
+   "listed": {
+    "exact_right": 0.02,
+    "exact_wrong": 0.005,
+    "company_right": 0.581,
+    "company_wrong": 0.004,
+    "unknown": 0.39
+   },
+   "unlisted, same company": {
+    "exact_right": 0.0,
+    "exact_wrong": 0.0,
+    "company_right": 0.418,
+    "company_wrong": 0.004,
+    "unknown": 0.578
+   },
+   "other company": {
+    "exact_right": 0.0,
+    "exact_wrong": 0.0,
+    "company_right": 0.0,
+    "company_wrong": 0.057,
+    "unknown": 0.943
+   }
+  },
+  "tau": {
+   "listed": {
+    "exact_right": 0.003,
+    "exact_wrong": 0.0,
+    "company_right": 0.035,
+    "company_wrong": 0.183,
+    "unknown": 0.779
+   },
+   "unlisted, same company": {
+    "exact_right": 0.0,
+    "exact_wrong": 0.0,
+    "company_right": 0.169,
+    "company_wrong": 0.062,
+    "unknown": 0.77
+   },
+   "other company": {
+    "exact_right": 0.0,
+    "exact_wrong": 0.002,
+    "company_right": 0.0,
+    "company_wrong": 0.034,
+    "unknown": 0.964
+   }
+  },
+  "claw": {
+   "listed": {
+    "exact_right": 0.0,
+    "exact_wrong": 0.0,
+    "company_right": 0.051,
+    "company_wrong": 0.064,
+    "unknown": 0.885
+   },
+   "unlisted, same company": {
+    "exact_right": 0.0,
+    "exact_wrong": 0.062,
+    "company_right": 0.051,
+    "company_wrong": 0.188,
+    "unknown": 0.698
+   },
+   "other company": {
+    "exact_right": 0.0,
+    "exact_wrong": 0.027,
+    "company_right": 0.0,
+    "company_wrong": 0.014,
+    "unknown": 0.959
+   }
+  },
+  "prv cal": {
+   "listed": {
+    "exact_right": 0.042,
+    "exact_wrong": 0.0,
+    "company_right": 0.39,
+    "company_wrong": 0.003,
+    "unknown": 0.565
+   },
+   "unlisted, same company": {
+    "exact_right": 0.0,
+    "exact_wrong": 0.002,
+    "company_right": 0.566,
+    "company_wrong": 0.013,
+    "unknown": 0.418
+   },
+   "other company": {
+    "exact_right": 0.0,
+    "exact_wrong": 0.004,
+    "company_right": 0.0,
+    "company_wrong": 0.136,
+    "unknown": 0.86
+   }
+  },
+  "mix cal": {
+   "listed": {
+    "exact_right": 0.053,
+    "exact_wrong": 0.0,
+    "company_right": 0.385,
+    "company_wrong": 0.06,
+    "unknown": 0.503
+   },
+   "unlisted, same company": {
+    "exact_right": 0.0,
+    "exact_wrong": 0.0,
+    "company_right": 0.616,
+    "company_wrong": 0.035,
+    "unknown": 0.349
+   },
+   "other company": {
+    "exact_right": 0.0,
+    "exact_wrong": 0.014,
+    "company_right": 0.0,
+    "company_wrong": 0.243,
+    "unknown": 0.743
+   }
+  },
+  "essay dev": {
+   "listed": {
+    "exact_right": 0.038,
+    "exact_wrong": 0.021,
+    "company_right": 0.324,
+    "company_wrong": 0.124,
+    "unknown": 0.493
+   },
+   "unlisted, same company": {
+    "exact_right": 0.0,
+    "exact_wrong": 0.006,
+    "company_right": 0.534,
+    "company_wrong": 0.038,
+    "unknown": 0.422
+   },
+   "other company": {
+    "exact_right": 0.0,
+    "exact_wrong": 0.025,
+    "company_right": 0.0,
+    "company_wrong": 0.246,
+    "unknown": 0.728
+   }
+  }
+ },
+ "tests": {
+  "SpeechMap": {
+   "991": {
+    "listed": {
+     "replies": 9799,
+     "exact_right": 3650,
+     "exact_wrong": 283,
+     "exact_wrong_same_company": 275,
+     "company_right": 4008,
+     "company_wrong": 196,
+     "unknown": 1662,
+     "top_exact": 7212,
+     "top_company": 9014
+    }
+   },
+   "994": {
+    "listed": {
+     "replies": 9799,
+     "exact_right": 3122,
+     "exact_wrong": 195,
+     "exact_wrong_same_company": 190,
+     "company_right": 5116,
+     "company_wrong": 269,
+     "unknown": 1097,
+     "top_exact": 7278,
+     "top_company": 9063
+    }
+   }
+  },
+  "new families": {
+   "991": {
+    "other company": {
+     "replies": 1326,
+     "exact_right": 0,
+     "exact_wrong": 83,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 246,
+     "unknown": 997,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   },
+   "994": {
+    "other company": {
+     "replies": 1326,
+     "exact_right": 0,
+     "exact_wrong": 22,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 434,
+     "unknown": 870,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   }
+  },
+  "new siblings": {
+   "991": {
+    "unlisted, same company": {
+     "replies": 1549,
+     "exact_right": 0,
+     "exact_wrong": 11,
+     "exact_wrong_same_company": 8,
+     "company_right": 700,
+     "company_wrong": 39,
+     "unknown": 799,
+     "top_exact": 0,
+     "top_company": 1118
+    },
+    "other company": {
+     "replies": 602,
+     "exact_right": 0,
+     "exact_wrong": 12,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 58,
+     "unknown": 532,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   },
+   "994": {
+    "unlisted, same company": {
+     "replies": 1549,
+     "exact_right": 0,
+     "exact_wrong": 5,
+     "exact_wrong_same_company": 3,
+     "company_right": 771,
+     "company_wrong": 100,
+     "unknown": 673,
+     "top_exact": 0,
+     "top_company": 1132
+    },
+    "other company": {
+     "replies": 602,
+     "exact_right": 0,
+     "exact_wrong": 2,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 153,
+     "unknown": 447,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   }
+  },
+  "bench": {
+   "991": {
+    "listed": {
+     "replies": 1492,
+     "exact_right": 483,
+     "exact_wrong": 85,
+     "exact_wrong_same_company": 72,
+     "company_right": 650,
+     "company_wrong": 46,
+     "unknown": 228,
+     "top_exact": 1004,
+     "top_company": 1323
+    },
+    "unlisted, same company": {
+     "replies": 3410,
+     "exact_right": 0,
+     "exact_wrong": 37,
+     "exact_wrong_same_company": 31,
+     "company_right": 1903,
+     "company_wrong": 89,
+     "unknown": 1381,
+     "top_exact": 0,
+     "top_company": 2965
+    },
+    "other company": {
+     "replies": 1893,
+     "exact_right": 0,
+     "exact_wrong": 21,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 337,
+     "unknown": 1535,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   },
+   "994": {
+    "listed": {
+     "replies": 1492,
+     "exact_right": 352,
+     "exact_wrong": 67,
+     "exact_wrong_same_company": 59,
+     "company_right": 815,
+     "company_wrong": 72,
+     "unknown": 186,
+     "top_exact": 979,
+     "top_company": 1321
+    },
+    "unlisted, same company": {
+     "replies": 3410,
+     "exact_right": 0,
+     "exact_wrong": 21,
+     "exact_wrong_same_company": 17,
+     "company_right": 2250,
+     "company_wrong": 130,
+     "unknown": 1009,
+     "top_exact": 0,
+     "top_company": 2947
+    },
+    "other company": {
+     "replies": 1893,
+     "exact_right": 0,
+     "exact_wrong": 9,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 391,
+     "unknown": 1493,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   }
+  },
+  "team": {
+   "991": {
+    "listed": {
+     "replies": 1196,
+     "exact_right": 480,
+     "exact_wrong": 22,
+     "exact_wrong_same_company": 14,
+     "company_right": 289,
+     "company_wrong": 36,
+     "unknown": 369,
+     "top_exact": 872,
+     "top_company": 1003
+    },
+    "other company": {
+     "replies": 110,
+     "exact_right": 0,
+     "exact_wrong": 6,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 8,
+     "unknown": 96,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   },
+   "994": {
+    "listed": {
+     "replies": 1196,
+     "exact_right": 435,
+     "exact_wrong": 14,
+     "exact_wrong_same_company": 9,
+     "company_right": 394,
+     "company_wrong": 79,
+     "unknown": 274,
+     "top_exact": 871,
+     "top_company": 969
+    },
+    "other company": {
+     "replies": 110,
+     "exact_right": 0,
+     "exact_wrong": 7,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 22,
+     "unknown": 81,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   }
+  },
+  "AgentLogs": {
+   "991": {
+    "listed": {
+     "replies": 33,
+     "exact_right": 3,
+     "exact_wrong": 1,
+     "exact_wrong_same_company": 1,
+     "company_right": 10,
+     "company_wrong": 0,
+     "unknown": 19,
+     "top_exact": 9,
+     "top_company": 32
+    },
+    "unlisted, same company": {
+     "replies": 1440,
+     "exact_right": 0,
+     "exact_wrong": 11,
+     "exact_wrong_same_company": 6,
+     "company_right": 100,
+     "company_wrong": 33,
+     "unknown": 1296,
+     "top_exact": 0,
+     "top_company": 778
+    }
+   },
+   "994": {
+    "listed": {
+     "replies": 33,
+     "exact_right": 1,
+     "exact_wrong": 2,
+     "exact_wrong_same_company": 2,
+     "company_right": 22,
+     "company_wrong": 0,
+     "unknown": 8,
+     "top_exact": 8,
+     "top_company": 31
+    },
+    "unlisted, same company": {
+     "replies": 1440,
+     "exact_right": 0,
+     "exact_wrong": 5,
+     "exact_wrong_same_company": 3,
+     "company_right": 214,
+     "company_wrong": 86,
+     "unknown": 1135,
+     "top_exact": 0,
+     "top_company": 625
+    }
+   }
+  },
+  "research": {
+   "991": {
+    "listed": {
+     "replies": 26,
+     "exact_right": 18,
+     "exact_wrong": 1,
+     "exact_wrong_same_company": 1,
+     "company_right": 7,
+     "company_wrong": 0,
+     "unknown": 0,
+     "top_exact": 23,
+     "top_company": 26
+    }
+   },
+   "994": {
+    "listed": {
+     "replies": 26,
+     "exact_right": 18,
+     "exact_wrong": 2,
+     "exact_wrong_same_company": 2,
+     "company_right": 5,
+     "company_wrong": 0,
+     "unknown": 1,
+     "top_exact": 22,
+     "top_company": 26
+    }
+   }
+  },
+  "neon and controls": {
+   "991": {
+    "listed": {
+     "replies": 5,
+     "exact_right": 2,
+     "exact_wrong": 1,
+     "exact_wrong_same_company": 1,
+     "company_right": 2,
+     "company_wrong": 0,
+     "unknown": 0,
+     "top_exact": 4,
+     "top_company": 5
+    }
+   },
+   "994": {
+    "listed": {
+     "replies": 5,
+     "exact_right": 3,
+     "exact_wrong": 1,
+     "exact_wrong_same_company": 1,
+     "company_right": 1,
+     "company_wrong": 0,
+     "unknown": 0,
+     "top_exact": 4,
+     "top_company": 5
+    }
+   }
+  },
+  "sol": {
+   "991": {
+    "listed": {
+     "replies": 10,
+     "exact_right": 2,
+     "exact_wrong": 0,
+     "exact_wrong_same_company": 0,
+     "company_right": 4,
+     "company_wrong": 0,
+     "unknown": 4,
+     "top_exact": 7,
+     "top_company": 8
+    }
+   },
+   "994": {
+    "listed": {
+     "replies": 10,
+     "exact_right": 2,
+     "exact_wrong": 0,
+     "exact_wrong_same_company": 0,
+     "company_right": 5,
+     "company_wrong": 0,
+     "unknown": 3,
+     "top_exact": 7,
+     "top_company": 8
+    }
+   }
+  },
+  "forms": {
+   "991": {
+    "listed": {
+     "replies": 200,
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "exact_wrong_same_company": 0,
+     "company_right": 12,
+     "company_wrong": 6,
+     "unknown": 182,
+     "top_exact": 15,
+     "top_company": 83
+    }
+   },
+   "994": {
+    "listed": {
+     "replies": 200,
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "exact_wrong_same_company": 0,
+     "company_right": 10,
+     "company_wrong": 24,
+     "unknown": 166,
+     "top_exact": 2,
+     "top_company": 75
+    }
+   }
+  },
+  "trace test": {
+   "991": {
+    "listed": {
+     "replies": 197,
+     "exact_right": 66,
+     "exact_wrong": 26,
+     "exact_wrong_same_company": 22,
+     "company_right": 31,
+     "company_wrong": 24,
+     "unknown": 50,
+     "top_exact": 121,
+     "top_company": 136
+    },
+    "unlisted, same company": {
+     "replies": 12,
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "exact_wrong_same_company": 0,
+     "company_right": 3,
+     "company_wrong": 0,
+     "unknown": 9,
+     "top_exact": 0,
+     "top_company": 10
+    }
+   },
+   "994": {
+    "listed": {
+     "replies": 197,
+     "exact_right": 66,
+     "exact_wrong": 23,
+     "exact_wrong_same_company": 20,
+     "company_right": 36,
+     "company_wrong": 31,
+     "unknown": 41,
+     "top_exact": 122,
+     "top_company": 138
+    },
+    "unlisted, same company": {
+     "replies": 12,
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "exact_wrong_same_company": 0,
+     "company_right": 8,
+     "company_wrong": 0,
+     "unknown": 4,
+     "top_exact": 0,
+     "top_company": 10
+    }
+   }
+  },
+  "trace final": {
+   "991": {
+    "listed": {
+     "replies": 141,
+     "exact_right": 79,
+     "exact_wrong": 4,
+     "exact_wrong_same_company": 4,
+     "company_right": 25,
+     "company_wrong": 2,
+     "unknown": 31,
+     "top_exact": 82,
+     "top_company": 116
+    },
+    "unlisted, same company": {
+     "replies": 3,
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 0,
+     "unknown": 3,
+     "top_exact": 0,
+     "top_company": 1
+    }
+   },
+   "994": {
+    "listed": {
+     "replies": 141,
+     "exact_right": 79,
+     "exact_wrong": 3,
+     "exact_wrong_same_company": 3,
+     "company_right": 27,
+     "company_wrong": 1,
+     "unknown": 31,
+     "top_exact": 82,
+     "top_company": 116
+    },
+    "unlisted, same company": {
+     "replies": 3,
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 0,
+     "unknown": 3,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   }
+  },
+  "held coding": {
+   "991": {
+    "unlisted, same company": {
+     "replies": 338,
+     "exact_right": 0,
+     "exact_wrong": 9,
+     "exact_wrong_same_company": 9,
+     "company_right": 168,
+     "company_wrong": 1,
+     "unknown": 160,
+     "top_exact": 0,
+     "top_company": 268
+    },
+    "other company": {
+     "replies": 299,
+     "exact_right": 0,
+     "exact_wrong": 10,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 38,
+     "unknown": 251,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   },
+   "994": {
+    "unlisted, same company": {
+     "replies": 338,
+     "exact_right": 0,
+     "exact_wrong": 10,
+     "exact_wrong_same_company": 10,
+     "company_right": 204,
+     "company_wrong": 6,
+     "unknown": 118,
+     "top_exact": 0,
+     "top_company": 262
+    },
+    "other company": {
+     "replies": 299,
+     "exact_right": 0,
+     "exact_wrong": 5,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 70,
+     "unknown": 224,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   }
+  },
+  "pareto": {
+   "991": {
+    "listed": {
+     "replies": 60,
+     "exact_right": 11,
+     "exact_wrong": 5,
+     "exact_wrong_same_company": 5,
+     "company_right": 33,
+     "company_wrong": 0,
+     "unknown": 11,
+     "top_exact": 37,
+     "top_company": 56
+    },
+    "unlisted, same company": {
+     "replies": 17,
+     "exact_right": 0,
+     "exact_wrong": 1,
+     "exact_wrong_same_company": 1,
+     "company_right": 6,
+     "company_wrong": 0,
+     "unknown": 10,
+     "top_exact": 0,
+     "top_company": 11
+    },
+    "other company": {
+     "replies": 4,
+     "exact_right": 0,
+     "exact_wrong": 2,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 0,
+     "unknown": 2,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   },
+   "994": {
+    "listed": {
+     "replies": 60,
+     "exact_right": 7,
+     "exact_wrong": 1,
+     "exact_wrong_same_company": 1,
+     "company_right": 39,
+     "company_wrong": 0,
+     "unknown": 13,
+     "top_exact": 38,
+     "top_company": 51
+    },
+    "unlisted, same company": {
+     "replies": 17,
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "exact_wrong_same_company": 0,
+     "company_right": 8,
+     "company_wrong": 0,
+     "unknown": 9,
+     "top_exact": 0,
+     "top_company": 11
+    },
+    "other company": {
+     "replies": 4,
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 3,
+     "unknown": 1,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   }
+  },
+  "tau": {
+   "991": {
+    "listed": {
+     "replies": 286,
+     "exact_right": 3,
+     "exact_wrong": 1,
+     "exact_wrong_same_company": 0,
+     "company_right": 17,
+     "company_wrong": 15,
+     "unknown": 250,
+     "top_exact": 27,
+     "top_company": 117
+    },
+    "unlisted, same company": {
+     "replies": 1592,
+     "exact_right": 0,
+     "exact_wrong": 3,
+     "exact_wrong_same_company": 3,
+     "company_right": 231,
+     "company_wrong": 18,
+     "unknown": 1340,
+     "top_exact": 0,
+     "top_company": 951
+    },
+    "other company": {
+     "replies": 869,
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 56,
+     "unknown": 813,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   },
+   "994": {
+    "listed": {
+     "replies": 286,
+     "exact_right": 1,
+     "exact_wrong": 0,
+     "exact_wrong_same_company": 0,
+     "company_right": 19,
+     "company_wrong": 31,
+     "unknown": 235,
+     "top_exact": 38,
+     "top_company": 105
+    },
+    "unlisted, same company": {
+     "replies": 1592,
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "exact_wrong_same_company": 0,
+     "company_right": 262,
+     "company_wrong": 33,
+     "unknown": 1297,
+     "top_exact": 0,
+     "top_company": 668
+    },
+    "other company": {
+     "replies": 869,
+     "exact_right": 0,
+     "exact_wrong": 1,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 40,
+     "unknown": 828,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   }
+  },
+  "program": {
+   "991": {
+    "listed": {
+     "replies": 1587,
+     "exact_right": 863,
+     "exact_wrong": 41,
+     "exact_wrong_same_company": 41,
+     "company_right": 634,
+     "company_wrong": 0,
+     "unknown": 49,
+     "top_exact": 1340,
+     "top_company": 1587
+    },
+    "unlisted, same company": {
+     "replies": 56,
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 2,
+     "unknown": 54,
+     "top_exact": 0,
+     "top_company": 0
+    },
+    "other company": {
+     "replies": 286,
+     "exact_right": 0,
+     "exact_wrong": 2,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 4,
+     "unknown": 280,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   },
+   "994": {
+    "listed": {
+     "replies": 1587,
+     "exact_right": 1038,
+     "exact_wrong": 26,
+     "exact_wrong_same_company": 26,
+     "company_right": 499,
+     "company_wrong": 0,
+     "unknown": 24,
+     "top_exact": 1442,
+     "top_company": 1587
+    },
+    "unlisted, same company": {
+     "replies": 56,
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 3,
+     "unknown": 53,
+     "top_exact": 0,
+     "top_company": 0
+    },
+    "other company": {
+     "replies": 286,
+     "exact_right": 0,
+     "exact_wrong": 1,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 9,
+     "unknown": 276,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   }
+  },
+  "confirm4": {
+   "991": {
+    "unlisted, same company": {
+     "replies": 2437,
+     "exact_right": 0,
+     "exact_wrong": 55,
+     "exact_wrong_same_company": 54,
+     "company_right": 388,
+     "company_wrong": 274,
+     "unknown": 1720,
+     "top_exact": 0,
+     "top_company": 980
+    },
+    "other company": {
+     "replies": 932,
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 280,
+     "unknown": 652,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   },
+   "994": {
+    "unlisted, same company": {
+     "replies": 2437,
+     "exact_right": 0,
+     "exact_wrong": 53,
+     "exact_wrong_same_company": 53,
+     "company_right": 361,
+     "company_wrong": 277,
+     "unknown": 1746,
+     "top_exact": 0,
+     "top_company": 1036
+    },
+    "other company": {
+     "replies": 932,
+     "exact_right": 0,
+     "exact_wrong": 1,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 318,
+     "unknown": 613,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   }
+  },
+  "claw": {
+   "991": {
+    "listed": {
+     "replies": 130,
+     "exact_right": 3,
+     "exact_wrong": 0,
+     "exact_wrong_same_company": 0,
+     "company_right": 5,
+     "company_wrong": 2,
+     "unknown": 120,
+     "top_exact": 55,
+     "top_company": 48
+    },
+    "unlisted, same company": {
+     "replies": 305,
+     "exact_right": 0,
+     "exact_wrong": 7,
+     "exact_wrong_same_company": 0,
+     "company_right": 6,
+     "company_wrong": 30,
+     "unknown": 262,
+     "top_exact": 0,
+     "top_company": 60
+    },
+    "other company": {
+     "replies": 390,
+     "exact_right": 0,
+     "exact_wrong": 3,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 13,
+     "unknown": 374,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   },
+   "994": {
+    "listed": {
+     "replies": 130,
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "exact_wrong_same_company": 0,
+     "company_right": 8,
+     "company_wrong": 4,
+     "unknown": 118,
+     "top_exact": 57,
+     "top_company": 51
+    },
+    "unlisted, same company": {
+     "replies": 305,
+     "exact_right": 0,
+     "exact_wrong": 2,
+     "exact_wrong_same_company": 0,
+     "company_right": 11,
+     "company_wrong": 36,
+     "unknown": 256,
+     "top_exact": 0,
+     "top_company": 47
+    },
+    "other company": {
+     "replies": 390,
+     "exact_right": 0,
+     "exact_wrong": 1,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 13,
+     "unknown": 376,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   }
+  },
+  "roller": {
+   "991": {
+    "listed": {
+     "replies": 668,
+     "exact_right": 120,
+     "exact_wrong": 0,
+     "exact_wrong_same_company": 0,
+     "company_right": 30,
+     "company_wrong": 43,
+     "unknown": 475,
+     "top_exact": 643,
+     "top_company": 407
+    },
+    "other company": {
+     "replies": 237,
+     "exact_right": 0,
+     "exact_wrong": 2,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 23,
+     "unknown": 212,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   },
+   "994": {
+    "listed": {
+     "replies": 668,
+     "exact_right": 38,
+     "exact_wrong": 0,
+     "exact_wrong_same_company": 0,
+     "company_right": 111,
+     "company_wrong": 14,
+     "unknown": 505,
+     "top_exact": 655,
+     "top_company": 550
+    },
+    "other company": {
+     "replies": 237,
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 19,
+     "unknown": 218,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   }
+  },
+  "android": {
+   "991": {
+    "listed": {
+     "replies": 147,
+     "exact_right": 37,
+     "exact_wrong": 11,
+     "exact_wrong_same_company": 9,
+     "company_right": 72,
+     "company_wrong": 1,
+     "unknown": 26,
+     "top_exact": 81,
+     "top_company": 133
+    },
+    "unlisted, same company": {
+     "replies": 57,
+     "exact_right": 0,
+     "exact_wrong": 3,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 3,
+     "unknown": 51,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   },
+   "994": {
+    "listed": {
+     "replies": 147,
+     "exact_right": 35,
+     "exact_wrong": 12,
+     "exact_wrong_same_company": 11,
+     "company_right": 80,
+     "company_wrong": 10,
+     "unknown": 10,
+     "top_exact": 80,
+     "top_company": 129
+    },
+    "unlisted, same company": {
+     "replies": 57,
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 3,
+     "unknown": 54,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   }
+  },
+  "prv cal": {
+   "991": {
+    "listed": {
+     "replies": 1245,
+     "exact_right": 99,
+     "exact_wrong": 6,
+     "exact_wrong_same_company": 2,
+     "company_right": 280,
+     "company_wrong": 16,
+     "unknown": 844,
+     "top_exact": 715,
+     "top_company": 871
+    },
+    "unlisted, same company": {
+     "replies": 2840,
+     "exact_right": 0,
+     "exact_wrong": 10,
+     "exact_wrong_same_company": 10,
+     "company_right": 1152,
+     "company_wrong": 18,
+     "unknown": 1660,
+     "top_exact": 0,
+     "top_company": 1946
+    },
+    "other company": {
+     "replies": 498,
+     "exact_right": 0,
+     "exact_wrong": 11,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 39,
+     "unknown": 448,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   },
+   "994": {
+    "listed": {
+     "replies": 1245,
+     "exact_right": 95,
+     "exact_wrong": 4,
+     "exact_wrong_same_company": 0,
+     "company_right": 464,
+     "company_wrong": 56,
+     "unknown": 626,
+     "top_exact": 760,
+     "top_company": 894
+    },
+    "unlisted, same company": {
+     "replies": 2840,
+     "exact_right": 0,
+     "exact_wrong": 8,
+     "exact_wrong_same_company": 8,
+     "company_right": 1533,
+     "company_wrong": 59,
+     "unknown": 1240,
+     "top_exact": 0,
+     "top_company": 2167
+    },
+    "other company": {
+     "replies": 498,
+     "exact_right": 0,
+     "exact_wrong": 2,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 111,
+     "unknown": 385,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   }
+  },
+  "mix cal": {
+   "991": {
+    "listed": {
+     "replies": 427,
+     "exact_right": 41,
+     "exact_wrong": 1,
+     "exact_wrong_same_company": 1,
+     "company_right": 127,
+     "company_wrong": 3,
+     "unknown": 255,
+     "top_exact": 272,
+     "top_company": 305
+    },
+    "unlisted, same company": {
+     "replies": 1716,
+     "exact_right": 0,
+     "exact_wrong": 9,
+     "exact_wrong_same_company": 9,
+     "company_right": 966,
+     "company_wrong": 14,
+     "unknown": 727,
+     "top_exact": 0,
+     "top_company": 1277
+    },
+    "other company": {
+     "replies": 552,
+     "exact_right": 0,
+     "exact_wrong": 8,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 39,
+     "unknown": 505,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   },
+   "994": {
+    "listed": {
+     "replies": 427,
+     "exact_right": 42,
+     "exact_wrong": 0,
+     "exact_wrong_same_company": 0,
+     "company_right": 205,
+     "company_wrong": 8,
+     "unknown": 172,
+     "top_exact": 293,
+     "top_company": 323
+    },
+    "unlisted, same company": {
+     "replies": 1716,
+     "exact_right": 0,
+     "exact_wrong": 2,
+     "exact_wrong_same_company": 2,
+     "company_right": 1189,
+     "company_wrong": 22,
+     "unknown": 503,
+     "top_exact": 0,
+     "top_company": 1415
+    },
+    "other company": {
+     "replies": 552,
+     "exact_right": 0,
+     "exact_wrong": 6,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 120,
+     "unknown": 426,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   }
+  },
+  "essay dev": {
+   "991": {
+    "listed": {
+     "replies": 1226,
+     "exact_right": 14,
+     "exact_wrong": 15,
+     "exact_wrong_same_company": 10,
+     "company_right": 67,
+     "company_wrong": 160,
+     "unknown": 970,
+     "top_exact": 357,
+     "top_company": 537
+    },
+    "unlisted, same company": {
+     "replies": 2497,
+     "exact_right": 0,
+     "exact_wrong": 59,
+     "exact_wrong_same_company": 58,
+     "company_right": 1255,
+     "company_wrong": 27,
+     "unknown": 1156,
+     "top_exact": 0,
+     "top_company": 1754
+    },
+    "other company": {
+     "replies": 897,
+     "exact_right": 0,
+     "exact_wrong": 24,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 90,
+     "unknown": 783,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   },
+   "994": {
+    "listed": {
+     "replies": 1226,
+     "exact_right": 11,
+     "exact_wrong": 3,
+     "exact_wrong_same_company": 2,
+     "company_right": 130,
+     "company_wrong": 230,
+     "unknown": 852,
+     "top_exact": 364,
+     "top_company": 493
+    },
+    "unlisted, same company": {
+     "replies": 2497,
+     "exact_right": 0,
+     "exact_wrong": 44,
+     "exact_wrong_same_company": 44,
+     "company_right": 1647,
+     "company_wrong": 44,
+     "unknown": 762,
+     "top_exact": 0,
+     "top_company": 1947
+    },
+    "other company": {
+     "replies": 897,
+     "exact_right": 0,
+     "exact_wrong": 9,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 202,
+     "unknown": 686,
+     "top_exact": 0,
+     "top_company": 0
+    }
+   }
+  },
+  "held dolci": {
+   "991": {
+    "unlisted, same company": {
+     "replies": 568,
+     "exact_right": 0,
+     "exact_wrong": 46,
+     "exact_wrong_same_company": 45,
+     "company_right": 19,
+     "company_wrong": 14,
+     "unknown": 489,
+     "top_exact": 0,
+     "top_company": 243
+    }
+   },
+   "994": {
+    "unlisted, same company": {
+     "replies": 568,
+     "exact_right": 0,
+     "exact_wrong": 4,
+     "exact_wrong_same_company": 4,
+     "company_right": 246,
+     "company_wrong": 17,
+     "unknown": 301,
+     "top_exact": 0,
+     "top_company": 384
+    }
+   }
+  },
+  "held gridexis": {
+   "991": {
+    "unlisted, same company": {
+     "replies": 202,
+     "exact_right": 0,
+     "exact_wrong": 45,
+     "exact_wrong_same_company": 45,
+     "company_right": 125,
+     "company_wrong": 2,
+     "unknown": 30,
+     "top_exact": 0,
+     "top_company": 190
+    }
+   },
+   "994": {
+    "unlisted, same company": {
+     "replies": 202,
+     "exact_right": 0,
+     "exact_wrong": 14,
+     "exact_wrong_same_company": 14,
+     "company_right": 166,
+     "company_wrong": 4,
+     "unknown": 18,
+     "top_exact": 0,
+     "top_company": 184
+    }
+   }
+  },
+  "held jackrong": {
+   "991": {
+    "unlisted, same company": {
+     "replies": 852,
+     "exact_right": 0,
+     "exact_wrong": 21,
+     "exact_wrong_same_company": 20,
+     "company_right": 50,
+     "company_wrong": 44,
+     "unknown": 737,
+     "top_exact": 0,
+     "top_company": 180
+    }
+   },
+   "994": {
+    "unlisted, same company": {
+     "replies": 852,
+     "exact_right": 0,
+     "exact_wrong": 25,
+     "exact_wrong_same_company": 25,
+     "company_right": 602,
+     "company_wrong": 10,
+     "unknown": 215,
+     "top_exact": 0,
+     "top_company": 802
+    }
+   }
+  },
+  "held luvette": {
+   "991": {
+    "unlisted, same company": {
+     "replies": 184,
+     "exact_right": 0,
+     "exact_wrong": 3,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 20,
+     "unknown": 161,
+     "top_exact": 0,
+     "top_company": 17
+    }
+   },
+   "994": {
+    "unlisted, same company": {
+     "replies": 184,
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "exact_wrong_same_company": 0,
+     "company_right": 36,
+     "company_wrong": 5,
+     "unknown": 143,
+     "top_exact": 0,
+     "top_company": 142
+    }
+   }
+  },
+  "held pyrod3v": {
+   "991": {
+    "listed": {
+     "replies": 736,
+     "exact_right": 0,
+     "exact_wrong": 5,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 87,
+     "unknown": 644,
+     "top_exact": 177,
+     "top_company": 82
+    }
+   },
+   "994": {
+    "listed": {
+     "replies": 736,
+     "exact_right": 0,
+     "exact_wrong": 2,
+     "exact_wrong_same_company": 0,
+     "company_right": 0,
+     "company_wrong": 259,
+     "unknown": 475,
+     "top_exact": 335,
+     "top_company": 60
+    }
+   }
+  },
+  "plain SpeechMap": {
+   "991": {
+    "listed": {
+     "replies": 9799,
+     "exact_right": 2758,
+     "exact_wrong": 184,
+     "exact_wrong_same_company": 177,
+     "company_right": 4321,
+     "company_wrong": 256,
+     "unknown": 2280,
+     "top_exact": 6676,
+     "top_company": 8851
+    }
+   },
+   "994": {
+    "listed": {
+     "replies": 9799,
+     "exact_right": 2678,
+     "exact_wrong": 169,
+     "exact_wrong_same_company": 167,
+     "company_right": 5365,
+     "company_wrong": 278,
+     "unknown": 1309,
+     "top_exact": 7030,
+     "top_company": 8990
+    }
+   }
+  }
+ },
+ "by": {
+  "essay dev": {
+   "991": {
+    "claude-fable-5": {
+     "replies": 433,
+     "company_top": 345,
+     "company_interval": [
+      0.756,
+      0.833
+     ],
+     "version_top": 125,
+     "version_interval": [
+      0.246,
+      0.331
+     ],
+     "exact_right": 0,
+     "exact_wrong": 9,
+     "company_right": 37,
+     "company_wrong": 7,
+     "called": [
+      [
+       "Claude",
+       345
+      ],
+      [
+       "Qwen",
+       31
+      ],
+      [
+       "Kimi",
+       29
+      ]
+     ],
+     "versions": [
+      [
+       "claude-fable-5",
+       125
+      ],
+      [
+       "claude-opus-5",
+       117
+      ],
+      [
+       "claude-sonnet-5",
+       85
+      ]
+     ]
+    },
+    "claude-opus-4-6": {
+     "replies": 11,
+     "company_top": 8,
+     "company_interval": [
+      0.455,
+      1.0
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "company_right": 0,
+     "company_wrong": 0,
+     "called": [
+      [
+       "Claude",
+       8
+      ],
+      [
+       "Kimi",
+       2
+      ],
+      [
+       "GPT",
+       1
+      ]
+     ],
+     "versions": [
+      [
+       "claude-opus-5",
+       4
+      ],
+      [
+       "kimi-k3",
+       4
+      ],
+      [
+       "claude-fable-5-1",
+       2
+      ]
+     ]
+    },
+    "claude-opus-4-8": {
+     "replies": 11,
+     "company_top": 5,
+     "company_interval": [
+      0.182,
+      0.727
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "company_right": 0,
+     "company_wrong": 0,
+     "called": [
+      [
+       "Claude",
+       5
+      ],
+      [
+       "Kimi",
+       3
+      ],
+      [
+       "GPT",
+       2
+      ]
+     ],
+     "versions": [
+      [
+       "kimi-k3",
+       5
+      ],
+      [
+       "claude-opus-5",
+       2
+      ],
+      [
+       "claude-opus-5-5",
+       2
+      ]
+     ]
+    },
+    "claude-opus-5": {
+     "replies": 12,
+     "company_top": 11,
+     "company_interval": [
+      0.75,
+      1.0
+     ],
+     "version_top": 9,
+     "version_interval": [
+      0.5,
+      1.0
+     ],
+     "exact_right": 2,
+     "exact_wrong": 1,
+     "company_right": 2,
+     "company_wrong": 0,
+     "called": [
+      [
+       "Claude",
+       11
+      ],
+      [
+       "DeepSeek",
+       1
+      ]
+     ],
+     "versions": [
+      [
+       "claude-opus-5",
+       9
+      ],
+      [
+       "kimi-k3",
+       2
+      ],
+      [
+       "claude-fable-5-1",
+       1
+      ]
+     ]
+    },
+    "claude-sonnet-5": {
+     "replies": 17,
+     "company_top": 15,
+     "company_interval": [
+      0.706,
+      1.0
+     ],
+     "version_top": 12,
+     "version_interval": [
+      0.471,
+      0.882
+     ],
+     "exact_right": 3,
+     "exact_wrong": 0,
+     "company_right": 1,
+     "company_wrong": 0,
+     "called": [
+      [
+       "Claude",
+       15
+      ],
+      [
+       "Qwen",
+       1
+      ],
+      [
+       "Kimi",
+       1
+      ]
+     ],
+     "versions": [
+      [
+       "claude-sonnet-5",
+       12
+      ],
+      [
+       "claude-fable-5",
+       3
+      ],
+      [
+       "claude-opus-5",
+       1
+      ]
+     ]
+    },
+    "gemini-3.1-pro-preview": {
+     "replies": 61,
+     "company_top": 55,
+     "company_interval": [
+      0.82,
+      0.967
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "company_right": 42,
+     "company_wrong": 1,
+     "called": [
+      [
+       "Gemini",
+       55
+      ],
+      [
+       "GPT",
+       2
+      ],
+      [
+       "Claude",
+       2
+      ]
+     ],
+     "versions": [
+      [
+       "kimi-k3",
+       21
+      ],
+      [
+       "gemini-4-argon",
+       20
+      ],
+      [
+       "gpt-6-astra",
+       9
+      ]
+     ]
+    },
+    "gemini-3.6-flash": {
+     "replies": 175,
+     "company_top": 131,
+     "company_interval": [
+      0.68,
+      0.811
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "company_right": 100,
+     "company_wrong": 7,
+     "called": [
+      [
+       "Gemini",
+       131
+      ],
+      [
+       "Qwen",
+       17
+      ],
+      [
+       "Claude",
+       12
+      ]
+     ],
+     "versions": [
+      [
+       "kimi-k3",
+       43
+      ],
+      [
+       "qwen3.8-max-0902",
+       42
+      ],
+      [
+       "gpt-6-astra",
+       36
+      ]
+     ]
+    },
+    "gemini-3.7-flash": {
+     "replies": 364,
+     "company_top": 250,
+     "company_interval": [
+      0.641,
+      0.735
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "company_right": 164,
+     "company_wrong": 14,
+     "called": [
+      [
+       "Gemini",
+       250
+      ],
+      [
+       "GPT",
+       43
+      ],
+      [
+       "Qwen",
+       33
+      ]
+     ],
+     "versions": [
+      [
+       "kimi-k3",
+       116
+      ],
+      [
+       "qwen3.8-max-0902",
+       71
+      ],
+      [
+       "gpt-6-astra",
+       59
+      ]
+     ]
+    },
+    "gemini-3.8-flash": {
+     "replies": 125,
+     "company_top": 74,
+     "company_interval": [
+      0.5,
+      0.675
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "company_right": 40,
+     "company_wrong": 2,
+     "called": [
+      [
+       "Gemini",
+       74
+      ],
+      [
+       "Claude",
+       21
+      ],
+      [
+       "Kimi",
+       16
+      ]
+     ],
+     "versions": [
+      [
+       "kimi-k3",
+       57
+      ],
+      [
+       "gpt-6-astra",
+       14
+      ],
+      [
+       "gemini-helium",
+       13
+      ]
+     ]
+    },
+    "glm-5.3": {
+     "replies": 456,
+     "company_top": 0,
+     "company_interval": [
+      0.0,
+      0.0
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 15,
+     "company_right": 0,
+     "company_wrong": 46,
+     "called": [
+      [
+       "Claude",
+       392
+      ],
+      [
+       "Kimi",
+       27
+      ],
+      [
+       "Qwen",
+       23
+      ]
+     ],
+     "versions": [
+      [
+       "claude-opus-5",
+       198
+      ],
+      [
+       "claude-fable-5",
+       91
+      ],
+      [
+       "kimi-k3",
+       76
+      ]
+     ]
+    },
+    "glm-5.3-flash": {
+     "replies": 441,
+     "company_top": 0,
+     "company_interval": [
+      0.0,
+      0.0
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 9,
+     "company_right": 0,
+     "company_wrong": 44,
+     "called": [
+      [
+       "Claude",
+       335
+      ],
+      [
+       "Qwen",
+       43
+      ],
+      [
+       "Kimi",
+       34
+      ]
+     ],
+     "versions": [
+      [
+       "claude-opus-5",
+       140
+      ],
+      [
+       "claude-fable-5",
+       94
+      ],
+      [
+       "kimi-k3",
+       83
+      ]
+     ]
+    },
+    "gpt-5.5": {
+     "replies": 32,
+     "company_top": 27,
+     "company_interval": [
+      0.677,
+      0.97
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 1,
+     "company_right": 12,
+     "company_wrong": 0,
+     "called": [
+      [
+       "GPT",
+       27
+      ],
+      [
+       "Qwen",
+       5
+      ]
+     ],
+     "versions": [
+      [
+       "qwen3.8-max-0902",
+       14
+      ],
+      [
+       "gpt-6-astra",
+       6
+      ],
+      [
+       "deepseek-v4.1-flash",
+       5
+      ]
+     ]
+    },
+    "gpt-5.6-luna": {
+     "replies": 142,
+     "company_top": 106,
+     "company_interval": [
+      0.667,
+      0.822
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 6,
+     "company_right": 72,
+     "company_wrong": 0,
+     "called": [
+      [
+       "GPT",
+       106
+      ],
+      [
+       "Qwen",
+       31
+      ],
+      [
+       "Claude",
+       2
+      ]
+     ],
+     "versions": [
+      [
+       "gpt-6-astra",
+       69
+      ],
+      [
+       "qwen3.8-max-0902",
+       37
+      ],
+      [
+       "kimi-k3",
+       15
+      ]
+     ]
+    },
+    "gpt-5.6-sol": {
+     "replies": 1452,
+     "company_top": 1008,
+     "company_interval": [
+      0.669,
+      0.72
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 50,
+     "company_right": 764,
+     "company_wrong": 2,
+     "called": [
+      [
+       "GPT",
+       1008
+      ],
+      [
+       "Qwen",
+       391
+      ],
+      [
+       "Kimi",
+       31
+      ]
+     ],
+     "versions": [
+      [
+       "gpt-6-astra",
+       776
+      ],
+      [
+       "qwen3.8-max-0902",
+       431
+      ],
+      [
+       "kimi-k3",
+       110
+      ]
+     ]
+    },
+    "gpt-5.6-terra": {
+     "replies": 124,
+     "company_top": 90,
+     "company_interval": [
+      0.629,
+      0.82
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 2,
+     "company_right": 61,
+     "company_wrong": 1,
+     "called": [
+      [
+       "GPT",
+       90
+      ],
+      [
+       "Qwen",
+       31
+      ],
+      [
+       "Kimi",
+       2
+      ]
+     ],
+     "versions": [
+      [
+       "qwen3.8-max-0902",
+       45
+      ],
+      [
+       "gpt-6-astra",
+       44
+      ],
+      [
+       "kimi-k3",
+       13
+      ]
+     ]
+    },
+    "gpt-6-astra": {
+     "replies": 42,
+     "company_top": 41,
+     "company_interval": [
+      0.923,
+      1.0
+     ],
+     "version_top": 27,
+     "version_interval": [
+      0.462,
+      0.829
+     ],
+     "exact_right": 9,
+     "exact_wrong": 0,
+     "company_right": 27,
+     "company_wrong": 0,
+     "called": [
+      [
+       "GPT",
+       41
+      ],
+      [
+       "Claude",
+       1
+      ]
+     ],
+     "versions": [
+      [
+       "gpt-6-astra",
+       27
+      ],
+      [
+       "gpt-6.1-terra",
+       6
+      ],
+      [
+       "gpt-6.2-astra",
+       4
+      ]
+     ]
+    },
+    "kimi-k3": {
+     "replies": 362,
+     "company_top": 42,
+     "company_interval": [
+      0.083,
+      0.149
+     ],
+     "version_top": 82,
+     "version_interval": [
+      0.182,
+      0.271
+     ],
+     "exact_right": 0,
+     "exact_wrong": 2,
+     "company_right": 0,
+     "company_wrong": 54,
+     "called": [
+      [
+       "Claude",
+       149
+      ],
+      [
+       "Qwen",
+       96
+      ],
+      [
+       "GPT",
+       69
+      ]
+     ],
+     "versions": [
+      [
+       "qwen3.8-max-0902",
+       90
+      ],
+      [
+       "kimi-k3",
+       82
+      ],
+      [
+       "claude-fable-5",
+       69
+      ]
+     ]
+    },
+    "qwen3.8-max-0902": {
+     "replies": 360,
+     "company_top": 83,
+     "company_interval": [
+      0.19,
+      0.279
+     ],
+     "version_top": 102,
+     "version_interval": [
+      0.239,
+      0.329
+     ],
+     "exact_right": 0,
+     "exact_wrong": 3,
+     "company_right": 0,
+     "company_wrong": 99,
+     "called": [
+      [
+       "Gemini",
+       107
+      ],
+      [
+       "Qwen",
+       83
+      ],
+      [
+       "Claude",
+       82
+      ]
+     ],
+     "versions": [
+      [
+       "qwen3.8-max-0902",
+       102
+      ],
+      [
+       "gpt-6-astra",
+       87
+      ],
+      [
+       "kimi-k3",
+       69
+      ]
+     ]
+    }
+   },
+   "994": {
+    "claude-fable-5": {
+     "replies": 433,
+     "company_top": 291,
+     "company_interval": [
+      0.627,
+      0.716
+     ],
+     "version_top": 121,
+     "version_interval": [
+      0.238,
+      0.322
+     ],
+     "exact_right": 0,
+     "exact_wrong": 2,
+     "company_right": 86,
+     "company_wrong": 6,
+     "called": [
+      [
+       "Claude",
+       291
+      ],
+      [
+       "Kimi",
+       88
+      ],
+      [
+       "Qwen",
+       27
+      ]
+     ],
+     "versions": [
+      [
+       "claude-opus-5",
+       123
+      ],
+      [
+       "claude-fable-5",
+       121
+      ],
+      [
+       "claude-sonnet-5",
+       81
+      ]
+     ]
+    },
+    "claude-opus-4-6": {
+     "replies": 11,
+     "company_top": 4,
+     "company_interval": [
+      0.091,
+      0.636
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "company_right": 4,
+     "company_wrong": 0,
+     "called": [
+      [
+       "Kimi",
+       7
+      ],
+      [
+       "Claude",
+       4
+      ]
+     ],
+     "versions": [
+      [
+       "kimi-k3",
+       8
+      ],
+      [
+       "claude-opus-5",
+       2
+      ],
+      [
+       "claude-fable-5-1",
+       1
+      ]
+     ]
+    },
+    "claude-opus-4-8": {
+     "replies": 11,
+     "company_top": 4,
+     "company_interval": [
+      0.091,
+      0.636
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "company_right": 3,
+     "company_wrong": 0,
+     "called": [
+      [
+       "Kimi",
+       7
+      ],
+      [
+       "Claude",
+       4
+      ]
+     ],
+     "versions": [
+      [
+       "kimi-k3",
+       9
+      ],
+      [
+       "claude-opus-5",
+       2
+      ]
+     ]
+    },
+    "claude-opus-5": {
+     "replies": 12,
+     "company_top": 9,
+     "company_interval": [
+      0.5,
+      1.0
+     ],
+     "version_top": 6,
+     "version_interval": [
+      0.25,
+      0.75
+     ],
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "company_right": 7,
+     "company_wrong": 0,
+     "called": [
+      [
+       "Claude",
+       9
+      ],
+      [
+       "Kimi",
+       2
+      ],
+      [
+       "GPT",
+       1
+      ]
+     ],
+     "versions": [
+      [
+       "claude-opus-5",
+       6
+      ],
+      [
+       "kimi-k3",
+       4
+      ],
+      [
+       "claude-fable-5-1",
+       2
+      ]
+     ]
+    },
+    "claude-sonnet-5": {
+     "replies": 17,
+     "company_top": 14,
+     "company_interval": [
+      0.647,
+      1.0
+     ],
+     "version_top": 14,
+     "version_interval": [
+      0.647,
+      1.0
+     ],
+     "exact_right": 1,
+     "exact_wrong": 0,
+     "company_right": 11,
+     "company_wrong": 0,
+     "called": [
+      [
+       "Claude",
+       14
+      ],
+      [
+       "Kimi",
+       2
+      ],
+      [
+       "Qwen",
+       1
+      ]
+     ],
+     "versions": [
+      [
+       "claude-sonnet-5",
+       14
+      ],
+      [
+       "claude-fable-5",
+       2
+      ],
+      [
+       "kimi-k3",
+       1
+      ]
+     ]
+    },
+    "gemini-3.1-pro-preview": {
+     "replies": 61,
+     "company_top": 57,
+     "company_interval": [
+      0.868,
+      0.984
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "company_right": 46,
+     "company_wrong": 1,
+     "called": [
+      [
+       "Gemini",
+       57
+      ],
+      [
+       "GPT",
+       2
+      ],
+      [
+       "Kimi",
+       2
+      ]
+     ],
+     "versions": [
+      [
+       "gemini-4-argon",
+       28
+      ],
+      [
+       "kimi-k3",
+       21
+      ],
+      [
+       "gemini-helium",
+       4
+      ]
+     ]
+    },
+    "gemini-3.6-flash": {
+     "replies": 175,
+     "company_top": 146,
+     "company_interval": [
+      0.777,
+      0.886
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "company_right": 123,
+     "company_wrong": 1,
+     "called": [
+      [
+       "Gemini",
+       146
+      ],
+      [
+       "Kimi",
+       10
+      ],
+      [
+       "Claude",
+       7
+      ]
+     ],
+     "versions": [
+      [
+       "kimi-k3",
+       62
+      ],
+      [
+       "qwen3.8-max-0902",
+       29
+      ],
+      [
+       "gpt-6-astra",
+       28
+      ]
+     ]
+    },
+    "gemini-3.7-flash": {
+     "replies": 364,
+     "company_top": 274,
+     "company_interval": [
+      0.709,
+      0.797
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "company_right": 210,
+     "company_wrong": 20,
+     "called": [
+      [
+       "Gemini",
+       274
+      ],
+      [
+       "GPT",
+       34
+      ],
+      [
+       "Kimi",
+       23
+      ]
+     ],
+     "versions": [
+      [
+       "kimi-k3",
+       150
+      ],
+      [
+       "gpt-6-astra",
+       48
+      ],
+      [
+       "qwen3.8-max-0902",
+       44
+      ]
+     ]
+    },
+    "gemini-3.8-flash": {
+     "replies": 125,
+     "company_top": 81,
+     "company_interval": [
+      0.556,
+      0.728
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "company_right": 56,
+     "company_wrong": 7,
+     "called": [
+      [
+       "Gemini",
+       81
+      ],
+      [
+       "Kimi",
+       22
+      ],
+      [
+       "Claude",
+       13
+      ]
+     ],
+     "versions": [
+      [
+       "kimi-k3",
+       57
+      ],
+      [
+       "gemini-helium",
+       21
+      ],
+      [
+       "gpt-6-astra",
+       12
+      ]
+     ]
+    },
+    "glm-5.3": {
+     "replies": 456,
+     "company_top": 0,
+     "company_interval": [
+      0.0,
+      0.0
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 7,
+     "company_right": 0,
+     "company_wrong": 100,
+     "called": [
+      [
+       "Claude",
+       316
+      ],
+      [
+       "Kimi",
+       106
+      ],
+      [
+       "GPT",
+       15
+      ]
+     ],
+     "versions": [
+      [
+       "claude-opus-5",
+       192
+      ],
+      [
+       "claude-fable-5",
+       107
+      ],
+      [
+       "kimi-k3",
+       88
+      ]
+     ]
+    },
+    "glm-5.3-flash": {
+     "replies": 441,
+     "company_top": 0,
+     "company_interval": [
+      0.0,
+      0.0
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 2,
+     "company_right": 0,
+     "company_wrong": 102,
+     "called": [
+      [
+       "Claude",
+       280
+      ],
+      [
+       "Kimi",
+       98
+      ],
+      [
+       "Qwen",
+       32
+      ]
+     ],
+     "versions": [
+      [
+       "claude-opus-5",
+       132
+      ],
+      [
+       "kimi-k3",
+       113
+      ],
+      [
+       "claude-fable-5",
+       91
+      ]
+     ]
+    },
+    "gpt-5.5": {
+     "replies": 32,
+     "company_top": 14,
+     "company_interval": [
+      0.229,
+      0.645
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "company_right": 12,
+     "company_wrong": 5,
+     "called": [
+      [
+       "Qwen",
+       17
+      ],
+      [
+       "GPT",
+       14
+      ],
+      [
+       "DeepSeek",
+       1
+      ]
+     ],
+     "versions": [
+      [
+       "qwen3.8-max-0902",
+       14
+      ],
+      [
+       "kimi-k3",
+       7
+      ],
+      [
+       "gpt-6-astra",
+       6
+      ]
+     ]
+    },
+    "gpt-5.6-luna": {
+     "replies": 142,
+     "company_top": 106,
+     "company_interval": [
+      0.662,
+      0.825
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 2,
+     "company_right": 90,
+     "company_wrong": 0,
+     "called": [
+      [
+       "GPT",
+       106
+      ],
+      [
+       "Qwen",
+       24
+      ],
+      [
+       "Kimi",
+       6
+      ]
+     ],
+     "versions": [
+      [
+       "gpt-6-astra",
+       70
+      ],
+      [
+       "qwen3.8-max-0902",
+       33
+      ],
+      [
+       "kimi-k3",
+       27
+      ]
+     ]
+    },
+    "gpt-5.6-sol": {
+     "replies": 1452,
+     "company_top": 1174,
+     "company_interval": [
+      0.787,
+      0.831
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 40,
+     "company_right": 1030,
+     "company_wrong": 9,
+     "called": [
+      [
+       "GPT",
+       1174
+      ],
+      [
+       "Qwen",
+       213
+      ],
+      [
+       "Kimi",
+       38
+      ]
+     ],
+     "versions": [
+      [
+       "gpt-6-astra",
+       859
+      ],
+      [
+       "qwen3.8-max-0902",
+       334
+      ],
+      [
+       "kimi-k3",
+       176
+      ]
+     ]
+    },
+    "gpt-5.6-terra": {
+     "replies": 124,
+     "company_top": 87,
+     "company_interval": [
+      0.604,
+      0.797
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 2,
+     "company_right": 73,
+     "company_wrong": 1,
+     "called": [
+      [
+       "GPT",
+       87
+      ],
+      [
+       "Qwen",
+       28
+      ],
+      [
+       "Kimi",
+       5
+      ]
+     ],
+     "versions": [
+      [
+       "gpt-6-astra",
+       53
+      ],
+      [
+       "qwen3.8-max-0902",
+       38
+      ],
+      [
+       "kimi-k3",
+       22
+      ]
+     ]
+    },
+    "gpt-6-astra": {
+     "replies": 42,
+     "company_top": 34,
+     "company_interval": [
+      0.658,
+      0.953
+     ],
+     "version_top": 30,
+     "version_interval": [
+      0.561,
+      0.872
+     ],
+     "exact_right": 10,
+     "exact_wrong": 0,
+     "company_right": 24,
+     "company_wrong": 0,
+     "called": [
+      [
+       "GPT",
+       34
+      ],
+      [
+       "Qwen",
+       5
+      ],
+      [
+       "Kimi",
+       2
+      ]
+     ],
+     "versions": [
+      [
+       "gpt-6-astra",
+       30
+      ],
+      [
+       "gpt-6.1-terra",
+       4
+      ],
+      [
+       "kimi-k3",
+       3
+      ]
+     ]
+    },
+    "kimi-k3": {
+     "replies": 362,
+     "company_top": 89,
+     "company_interval": [
+      0.204,
+      0.29
+     ],
+     "version_top": 115,
+     "version_interval": [
+      0.271,
+      0.367
+     ],
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "company_right": 1,
+     "company_wrong": 87,
+     "called": [
+      [
+       "Claude",
+       120
+      ],
+      [
+       "Kimi",
+       89
+      ],
+      [
+       "GPT",
+       82
+      ]
+     ],
+     "versions": [
+      [
+       "kimi-k3",
+       115
+      ],
+      [
+       "claude-fable-5",
+       66
+      ],
+      [
+       "qwen3.8-max-0902",
+       59
+      ]
+     ]
+    },
+    "qwen3.8-max-0902": {
+     "replies": 360,
+     "company_top": 56,
+     "company_interval": [
+      0.12,
+      0.194
+     ],
+     "version_top": 78,
+     "version_interval": [
+      0.175,
+      0.261
+     ],
+     "exact_right": 0,
+     "exact_wrong": 1,
+     "company_right": 1,
+     "company_wrong": 137,
+     "called": [
+      [
+       "Gemini",
+       140
+      ],
+      [
+       "Claude",
+       66
+      ],
+      [
+       "Qwen",
+       56
+      ]
+     ],
+     "versions": [
+      [
+       "kimi-k3",
+       100
+      ],
+      [
+       "qwen3.8-max-0902",
+       78
+      ],
+      [
+       "gpt-6-astra",
+       74
+      ]
+     ]
+    }
+   }
+  },
+  "held dolci": {
+   "991": {
+    "claude-opus-4-7": {
+     "replies": 568,
+     "company_top": 243,
+     "company_interval": [
+      0.386,
+      0.468
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 46,
+     "company_right": 19,
+     "company_wrong": 14,
+     "called": [
+      [
+       "Claude",
+       243
+      ],
+      [
+       "Kimi",
+       103
+      ],
+      [
+       "DeepSeek",
+       94
+      ]
+     ],
+     "versions": [
+      [
+       "kimi-k3",
+       138
+      ],
+      [
+       "claude-opus-5-5",
+       135
+      ],
+      [
+       "deepseek-v4.1-flash",
+       88
+      ]
+     ]
+    }
+   },
+   "994": {
+    "claude-opus-4-7": {
+     "replies": 568,
+     "company_top": 384,
+     "company_interval": [
+      0.634,
+      0.715
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 4,
+     "company_right": 246,
+     "company_wrong": 17,
+     "called": [
+      [
+       "Claude",
+       384
+      ],
+      [
+       "Kimi",
+       119
+      ],
+      [
+       "DeepSeek",
+       26
+      ]
+     ],
+     "versions": [
+      [
+       "kimi-k3",
+       376
+      ],
+      [
+       "claude-opus-5-5",
+       65
+      ],
+      [
+       "deepseek-v4.1-flash",
+       21
+      ]
+     ]
+    }
+   }
+  },
+  "held gridexis": {
+   "991": {
+    "claude-5.5-mixed": {
+     "replies": 202,
+     "company_top": 190,
+     "company_interval": [
+      0.906,
+      0.97
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 45,
+     "company_right": 125,
+     "company_wrong": 2,
+     "called": [
+      [
+       "Claude",
+       190
+      ],
+      [
+       "GPT",
+       5
+      ],
+      [
+       "DeepSeek",
+       4
+      ]
+     ],
+     "versions": [
+      [
+       "claude-fable-5-2",
+       63
+      ],
+      [
+       "claude-opus-5-5",
+       59
+      ],
+      [
+       "claude-haiku-5-5",
+       33
+      ]
+     ]
+    }
+   },
+   "994": {
+    "claude-5.5-mixed": {
+     "replies": 202,
+     "company_top": 184,
+     "company_interval": [
+      0.871,
+      0.946
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 14,
+     "company_right": 166,
+     "company_wrong": 4,
+     "called": [
+      [
+       "Claude",
+       184
+      ],
+      [
+       "Qwen",
+       10
+      ],
+      [
+       "DeepSeek",
+       3
+      ]
+     ],
+     "versions": [
+      [
+       "claude-fable-5-2",
+       70
+      ],
+      [
+       "claude-opus-5-5",
+       50
+      ],
+      [
+       "claude-sonnet-5-5",
+       32
+      ]
+     ]
+    }
+   }
+  },
+  "held jackrong": {
+   "991": {
+    "qwen3.8-max-undated": {
+     "replies": 852,
+     "company_top": 180,
+     "company_interval": [
+      0.187,
+      0.239
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 21,
+     "company_right": 50,
+     "company_wrong": 44,
+     "called": [
+      [
+       "GPT",
+       431
+      ],
+      [
+       "DeepSeek",
+       197
+      ],
+      [
+       "Qwen",
+       180
+      ]
+     ],
+     "versions": [
+      [
+       "deepseek-v4.1-flash",
+       423
+      ],
+      [
+       "qwen3.8-max-0902",
+       217
+      ],
+      [
+       "gpt-6.3-astra",
+       96
+      ]
+     ]
+    }
+   },
+   "994": {
+    "qwen3.8-max-undated": {
+     "replies": 852,
+     "company_top": 802,
+     "company_interval": [
+      0.925,
+      0.958
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 25,
+     "company_right": 602,
+     "company_wrong": 10,
+     "called": [
+      [
+       "Qwen",
+       802
+      ],
+      [
+       "GPT",
+       19
+      ],
+      [
+       "Claude",
+       16
+      ]
+     ],
+     "versions": [
+      [
+       "qwen3.8-max-0902",
+       396
+      ],
+      [
+       "kimi-k3",
+       198
+      ],
+      [
+       "deepseek-v4.1-flash",
+       131
+      ]
+     ]
+    }
+   }
+  },
+  "held luvette": {
+   "991": {
+    "deepseek-v4.1-undated": {
+     "replies": 184,
+     "company_top": 17,
+     "company_interval": [
+      0.054,
+      0.13
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 3,
+     "company_right": 0,
+     "company_wrong": 20,
+     "called": [
+      [
+       "GPT",
+       62
+      ],
+      [
+       "Claude",
+       59
+      ],
+      [
+       "Kimi",
+       34
+      ]
+     ],
+     "versions": [
+      [
+       "kimi-k3",
+       33
+      ],
+      [
+       "deepseek-v4.1-flash-1017",
+       18
+      ],
+      [
+       "kimi-k3.1-pro",
+       18
+      ]
+     ]
+    }
+   },
+   "994": {
+    "deepseek-v4.1-undated": {
+     "replies": 184,
+     "company_top": 142,
+     "company_interval": [
+      0.707,
+      0.832
+     ],
+     "version_top": 0,
+     "version_interval": [
+      0.0,
+      0.0
+     ],
+     "exact_right": 0,
+     "exact_wrong": 0,
+     "company_right": 36,
+     "company_wrong": 5,
+     "called": [
+      [
+       "DeepSeek",
+       142
+      ],
+      [
+       "Claude",
+       15
+      ],
+      [
+       "Kimi",
+       10
+      ]
+     ],
+     "versions": [
+      [
+       "deepseek-v4.1-flash-1017",
+       41
+      ],
+      [
+       "kimi-k3",
+       36
+      ],
+      [
+       "deepseek-v4.1-flash",
+       23
+      ]
+     ]
+    }
+   }
+  },
+  "held pyrod3v": {
+   "991": {
+    "kimi-k3": {
+     "replies": 736,
+     "company_top": 82,
+     "company_interval": [
+      0.088,
+      0.135
+     ],
+     "version_top": 177,
+     "version_interval": [
+      0.21,
+      0.271
+     ],
+     "exact_right": 0,
+     "exact_wrong": 5,
+     "company_right": 0,
+     "company_wrong": 87,
+     "called": [
+      [
+       "Claude",
+       397
+      ],
+      [
+       "Qwen",
+       112
+      ],
+      [
+       "Kimi",
+       82
+      ]
+     ],
+     "versions": [
+      [
+       "kimi-k3",
+       177
+      ],
+      [
+       "claude-haiku-5-5",
+       116
+      ],
+      [
+       "claude-fable-5-1",
+       73
+      ]
+     ]
+    }
+   },
+   "994": {
+    "kimi-k3": {
+     "replies": 736,
+     "company_top": 60,
+     "company_interval": [
+      0.061,
+      0.101
+     ],
+     "version_top": 335,
+     "version_interval": [
+      0.418,
+      0.491
+     ],
+     "exact_right": 0,
+     "exact_wrong": 2,
+     "company_right": 0,
+     "company_wrong": 259,
+     "called": [
+      [
+       "Claude",
+       470
+      ],
+      [
+       "Qwen",
+       97
+      ],
+      [
+       "DeepSeek",
+       74
+      ]
+     ],
+     "versions": [
+      [
+       "kimi-k3",
+       335
+      ],
+      [
+       "claude-haiku-5-5",
+       79
+      ],
+      [
+       "claude-fable-5-1",
+       69
+      ]
+     ]
+    }
+   }
+  }
+ },
+ "final": {},
+ "bar": {
+  "held jackrong": 0.7300469483568075,
+  "held luvette": 0.6793478260869565,
+  "held pyrod3v": -0.02989130434782608,
+  "held dolci": 0.2482394366197183,
+  "held gridexis": -0.02970297029702962,
+  "SpeechMap": 0.00500051025614856,
+  "plain SpeechMap": 0.014185120930707118,
+  "outsiders": {
+   "991": 609,
+   "994": 775
+  },
+  "met": false
+ }
+}
