@@ -4,7 +4,7 @@
 
 **Result.** The taught rules did better on the test, but narrowly failed the harm check, so the page was not changed.
 
-All six lists were complete, 300 numbers each. The label "Kimi K3.1 Pro" was assumed, and the owner has been asked to confirm it.
+All six lists were complete, 300 numbers each. The label was assumed at first. The owner has since confirmed Kimi K3.1 Pro with thinking on max.
 
 | Test | Live rules | Taught rules |
 |---|---|---|
@@ -12,7 +12,7 @@ All six lists were complete, 300 numbers each. The label "Kimi K3.1 Pro" was ass
 | Reply 2 | "Kimi K3 or SWE-2.1" (wrong) | K3.1 Pro, or Kimi K3 or SWE-2.1 |
 | Both together | "Kimi K3 or SWE-2.1" (wrong) | K3.1 Pro, or Kimi K3 or SWE-2.1 |
 
-Two replies can't give a rate. Under the locked study 981 test, which uses the live rules, these count as one unknown and one wrong name if the label is right.
+Two replies can't give a rate. Under the locked study 981 test, which uses the live rules, these count as one unknown and one wrong name.
 
 **Harm check**, listed models in cross-validation:
 
@@ -23,4 +23,4 @@ Two replies can't give a rate. Under the locked study 981 test, which uses the l
 
 The other 22 lists already scored (real chats and Claude helpers) got the same answers as before.
 
-**Cause.** Four of eight held-out groups labelled Kimi K3 with thinking on are now called K3.1 Pro. The two look alike once both have thinking on. Under the live rules the four new learning replies were all unknown, with "Kimi K3 or SWE-2.1" first or fourth among the listed models. So it is also possible that the chats came from Kimi K3, which is why the label matters.
+**Cause.** Four of eight held-out groups labelled Kimi K3 with thinking on are now called K3.1 Pro. The two look alike once both have thinking on. Under the live rules the four new learning replies were all unknown, with "Kimi K3 or SWE-2.1" first or fourth among the listed models. The owner confirmed the chats were K3.1 Pro, so the likeness is real.

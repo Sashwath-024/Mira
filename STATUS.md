@@ -1,6 +1,6 @@
 # MIRA status • 23 December 2026
 
-[Teaching Kimi K3.1 Pro](reports/study1100.md) and [the Kimi short list](reports/study1101.md). Six new real-chat lists, assumed to be Kimi K3.1 Pro: four for learning, two for testing. Taught rules put K3.1 Pro on the short list for one test reply and for both together; the live rules named Kimi K3 or SWE-2.1. The first version narrowly failed the harm check. A slightly wider short list inside Kimi passes it. The page is unchanged until the label is confirmed.
+[Teaching Kimi K3.1 Pro](reports/study1100.md) and [the Kimi short list](reports/study1101.md). Six new real-chat lists from Kimi K3.1 Pro on max: four for learning, two for testing. Taught rules put K3.1 Pro on the short list for one test reply and for both together; the live rules named Kimi K3 or SWE-2.1. The first version narrowly failed the harm check. A slightly wider short list inside Kimi passes it. The page now uses it.
 
 [Quote marks and extra Kimi replies](reports/study989.md). Study 989 checked two questions from study 995. Turning all quotes curly drops Claude from 94% to 13% on a new publisher when MIRA was trained on quotes as published. Straight quotes remove that weakness but don't raise the average there. Extra Kimi replies from one place did not make other companies look like Kimi in a consistent way.
 

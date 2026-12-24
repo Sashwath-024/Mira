@@ -10,4 +10,4 @@ With three replies, held-out K3.1 Pro groups with the right version rise from 44
 
 Study 1100's test lists give the same answers as there.
 
-**Status.** Ready, not published. The page waits for confirmation that the lists came from Kimi K3.1 Pro. The code now accepts a per-company gap; the live model has none, so its answers are unchanged.
+**Status.** Live since 24 December 2026, 18:12 UTC, after the owner confirmed the lists came from Kimi K3.1 Pro with thinking on max. The browser code gave the same answers as the Python code on all 26 cases checked.
