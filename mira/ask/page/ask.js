@@ -60,7 +60,7 @@ function typical(s,table,i,rival,spread){
   return least-spread*Math.sqrt((odd/n)/(uu/n));
 }
 function answer({all:s,within},model,lists){
-  const {models,table,rule}=model,cut=model.cuts[lists],listed=new Set(model.listed),co=models.map(company);
+  const {models,table,rule}=model,cut=model.cuts[Math.min(lists,3)],listed=new Set(model.listed),co=models.map(company);
   const top=ok=>s.reduce((b,v,j)=>ok(j)&&(b<0||v>s[b])?j:b,-1),made=j=>co[j]==="random";
   const lead=s[top(made)]-s[top(j=>!made(j))];
   if(lead>=rule.random)return{kind:"random",names:[]};

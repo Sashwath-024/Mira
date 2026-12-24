@@ -1,5 +1,7 @@
 # MIRA status • 23 December 2026
 
+[Why MIRA is stuck](research/study984.md). Ask mode is close to solved in settings it has seen and loses most in new ones. Eight example lists from a new route bring three-reply answers there from 86% to 93% ([982](reports/study982.md)). Ordinary text has not given exact versions outside the training sources, for us or in published work. A quiz of obscure facts was checked and not built ([983](reports/study983.md)). The page now takes five replies.
+
 [What to expect in a new app](reports/study980.md). With a whole route hidden from training, three replies gave the right version or short list 76% of the time, unknown 15%, wrong 3%. This is the fairer guide for real chats. Several other methods gave no gain, so new lists from real apps matter most.
 
 [Kimi K3 with thinking on](reports/study979.md). SWE-2.1 was trained on Kimi K3 by its makers, so study 979 counts its lists as Kimi K3 with thinking on and answers "Kimi K3 or SWE-2.1". The real Kimi K3 chat, unknown until now, gets that answer; it also gave the idea, so it is not a test. Nothing else moved. Kimi K3.1 Pro with thinking on is still unknown. On the browser page.

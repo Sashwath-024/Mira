@@ -16,7 +16,7 @@ class Ask(unittest.TestCase):
         r=np.random.default_rng(975);example=json.loads(re.search(r"EXAMPLE=(\[\[.*?\]\]);",(PAGE/"index.html").read_text(encoding="utf-8")).group(1))
         sets=[[", ".join(map(str,a)) for a in example[:k]] for k in (1,2,3)]
         for i in range(45):  # from the example's own numbers to pure chance, to reach every kind of answer
-            mix=r.random();sets.append([", ".join(str(v) if r.random()>mix else str(r.integers(1,356)) for v in example[j]) for j in range(1+i%3)])
+            mix=r.random();sets.append([", ".join(str(v) if r.random()>mix else str(r.integers(1,356)) for v in example[j]) for j in (0,1,2,0,1)[:1+i%5]])
         one=example[0];rows=[one[i:i+20] for i in range(0,len(one),20)];plain=d.name([", ".join(map(str,one))])[:2]
         messy=["\n".join(f"{i+1}. {v}" for i,v in enumerate(one)),"\n".join(f"| {i+1} | {v} |" for i,v in enumerate(one)),
             "\n".join(f"**{20*i+1}-{20*i+20}:** "+", ".join(map(str,r)) for i,r in enumerate(rows)),"\n".join(f"**Set {i+1}**\n"+", ".join(map(str,r)) for i,r in enumerate(rows)),
