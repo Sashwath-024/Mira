@@ -1,0 +1,418 @@
+{
+ "training replies": {
+  "claude": 813,
+  "deepseek": 432,
+  "gemini": 329,
+  "gpt": 606,
+  "kimi": 543,
+  "qwen": 339
+ },
+ "quotes": {
+  "published | deseret | as published": {
+   "mean": 0.403,
+   "called kimi": 0.056,
+   "by": {
+    "claude": 0.936,
+    "deepseek": 0.013,
+    "gemini": 0.492,
+    "kimi": 0.188,
+    "qwen": 0.388
+   }
+  },
+  "published | deseret | all curly": {
+   "mean": 0.242,
+   "called kimi": 0.138,
+   "by": {
+    "claude": 0.126,
+    "deepseek": 0.212,
+    "gemini": 0.185,
+    "kimi": 0.3,
+    "qwen": 0.388
+   }
+  },
+  "published | deseret | all straight": {
+   "mean": 0.37,
+   "called kimi": 0.046,
+   "by": {
+    "claude": 0.936,
+    "deepseek": 0.013,
+    "gemini": 0.512,
+    "kimi": 0.2,
+    "qwen": 0.188
+   }
+  },
+  "published | bench | as published": {
+   "mean": 0.696,
+   "called kimi": 0.071,
+   "by": {
+    "claude": 0.914,
+    "deepseek": 0.428,
+    "gemini": 0.899,
+    "gpt": 0.872,
+    "kimi": 0.545,
+    "qwen": 0.516
+   }
+  },
+  "published | bench | all curly": {
+   "mean": 0.558,
+   "called kimi": 0.077,
+   "by": {
+    "claude": 0.203,
+    "deepseek": 0.559,
+    "gemini": 0.646,
+    "gpt": 0.895,
+    "kimi": 0.567,
+    "qwen": 0.481
+   }
+  },
+  "published | bench | all straight": {
+   "mean": 0.623,
+   "called kimi": 0.143,
+   "by": {
+    "claude": 0.914,
+    "deepseek": 0.361,
+    "gemini": 0.9,
+    "gpt": 0.371,
+    "kimi": 0.621,
+    "qwen": 0.569
+   }
+  },
+  "straight | deseret | as published": {
+   "mean": 0.368,
+   "called kimi": 0.061,
+   "by": {
+    "claude": 0.905,
+    "deepseek": 0.025,
+    "gemini": 0.45,
+    "kimi": 0.225,
+    "qwen": 0.237
+   }
+  },
+  "straight | bench | as published": {
+   "mean": 0.685,
+   "called kimi": 0.086,
+   "by": {
+    "claude": 0.889,
+    "deepseek": 0.422,
+    "gemini": 0.902,
+    "gpt": 0.799,
+    "kimi": 0.583,
+    "qwen": 0.516
+   }
+  },
+  "deseret straight minus published 95%": [
+   -0.055,
+   -0.035,
+   -0.015
+  ],
+  "bench straight minus published 95%": [
+   -0.018,
+   -0.01,
+   -0.003
+  ]
+ },
+ "extra kimi": {
+  "econ -> deseret | 0%": {
+   "mean": 0.373,
+   "called kimi": 0.081,
+   "by": {
+    "claude": 0.876,
+    "deepseek": 0.025,
+    "gemini": 0.463,
+    "kimi": 0.225,
+    "qwen": 0.275
+   },
+   "lean over 0% 95%": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "econ -> deseret | 5%": {
+   "mean": 0.372,
+   "called kimi": 0.109,
+   "by": {
+    "claude": 0.858,
+    "deepseek": 0.013,
+    "gemini": 0.44,
+    "kimi": 0.275,
+    "qwen": 0.275
+   },
+   "lean over 0% 95%": [
+    0.014,
+    0.027,
+    0.047
+   ]
+  },
+  "econ -> deseret | natural": {
+   "mean": 0.372,
+   "called kimi": 0.087,
+   "by": {
+    "claude": 0.869,
+    "deepseek": 0.013,
+    "gemini": 0.453,
+    "kimi": 0.25,
+    "qwen": 0.275
+   },
+   "lean over 0% 95%": [
+    -0.006,
+    0.006,
+    0.02
+   ]
+  },
+  "econ -> deseret | 50%": {
+   "mean": 0.37,
+   "called kimi": 0.069,
+   "by": {
+    "claude": 0.891,
+    "deepseek": 0.025,
+    "gemini": 0.47,
+    "kimi": 0.175,
+    "qwen": 0.287
+   },
+   "lean over 0% 95%": [
+    -0.026,
+    -0.011,
+    -0.001
+   ]
+  },
+  "econ -> deseret | 90%": {
+   "mean": 0.361,
+   "called kimi": 0.001,
+   "by": {
+    "claude": 0.937,
+    "deepseek": 0.037,
+    "gemini": 0.507,
+    "kimi": 0.013,
+    "qwen": 0.312
+   },
+   "lean over 0% 95%": [
+    -0.117,
+    -0.078,
+    -0.048
+   ]
+  },
+  "econ -> deseret | all companies": {
+   "mean": 0.381,
+   "called kimi": 0.144,
+   "by": {
+    "claude": 0.834,
+    "deepseek": 0.013,
+    "gemini": 0.407,
+    "kimi": 0.263,
+    "qwen": 0.388
+   },
+   "lean over 0% 95%": [
+    0.039,
+    0.063,
+    0.09
+   ]
+  },
+  "econ natural share": 0.279,
+  "deseret -> bench | 0%": {
+   "mean": 0.683,
+   "called kimi": 0.086,
+   "by": {
+    "claude": 0.884,
+    "deepseek": 0.42,
+    "gemini": 0.905,
+    "gpt": 0.801,
+    "kimi": 0.576,
+    "qwen": 0.515
+   },
+   "lean over 0% 95%": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "deseret -> econ | 0%": {
+   "mean": 0.304,
+   "called kimi": 0.217,
+   "by": {
+    "claude": 0.106,
+    "deepseek": 0.333,
+    "gemini": 0.0,
+    "gpt": 0.766,
+    "kimi": 0.619,
+    "qwen": 0.0
+   },
+   "lean over 0% 95%": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "deseret -> bench | 5%": {
+   "mean": 0.681,
+   "called kimi": 0.092,
+   "by": {
+    "claude": 0.88,
+    "deepseek": 0.412,
+    "gemini": 0.902,
+    "gpt": 0.792,
+    "kimi": 0.586,
+    "qwen": 0.514
+   },
+   "lean over 0% 95%": [
+    0.001,
+    0.006,
+    0.011
+   ]
+  },
+  "deseret -> econ | 5%": {
+   "mean": 0.305,
+   "called kimi": 0.276,
+   "by": {
+    "claude": 0.079,
+    "deepseek": 0.343,
+    "gemini": 0.0,
+    "gpt": 0.722,
+    "kimi": 0.686,
+    "qwen": 0.0
+   },
+   "lean over 0% 95%": [
+    0.046,
+    0.059,
+    0.073
+   ]
+  },
+  "deseret -> bench | natural": {
+   "mean": 0.68,
+   "called kimi": 0.09,
+   "by": {
+    "claude": 0.88,
+    "deepseek": 0.412,
+    "gemini": 0.903,
+    "gpt": 0.797,
+    "kimi": 0.573,
+    "qwen": 0.516
+   },
+   "lean over 0% 95%": [
+    -0.001,
+    0.004,
+    0.009
+   ]
+  },
+  "deseret -> econ | natural": {
+   "mean": 0.305,
+   "called kimi": 0.28,
+   "by": {
+    "claude": 0.076,
+    "deepseek": 0.352,
+    "gemini": 0.0,
+    "gpt": 0.714,
+    "kimi": 0.69,
+    "qwen": 0.0
+   },
+   "lean over 0% 95%": [
+    0.05,
+    0.063,
+    0.078
+   ]
+  },
+  "deseret -> bench | 50%": {
+   "mean": 0.683,
+   "called kimi": 0.062,
+   "by": {
+    "claude": 0.902,
+    "deepseek": 0.438,
+    "gemini": 0.905,
+    "gpt": 0.822,
+    "kimi": 0.503,
+    "qwen": 0.529
+   },
+   "lean over 0% 95%": [
+    -0.034,
+    -0.024,
+    -0.015
+   ]
+  },
+  "deseret -> econ | 50%": {
+   "mean": 0.301,
+   "called kimi": 0.197,
+   "by": {
+    "claude": 0.107,
+    "deepseek": 0.352,
+    "gemini": 0.0,
+    "gpt": 0.776,
+    "kimi": 0.571,
+    "qwen": 0.0
+   },
+   "lean over 0% 95%": [
+    -0.038,
+    -0.02,
+    -0.003
+   ]
+  },
+  "deseret -> bench | 90%": {
+   "mean": 0.652,
+   "called kimi": 0.007,
+   "by": {
+    "claude": 0.956,
+    "deepseek": 0.477,
+    "gemini": 0.912,
+    "gpt": 0.87,
+    "kimi": 0.146,
+    "qwen": 0.554
+   },
+   "lean over 0% 95%": [
+    -0.099,
+    -0.079,
+    -0.06
+   ]
+  },
+  "deseret -> econ | 90%": {
+   "mean": 0.248,
+   "called kimi": 0.005,
+   "by": {
+    "claude": 0.182,
+    "deepseek": 0.371,
+    "gemini": 0.0,
+    "gpt": 0.895,
+    "kimi": 0.043,
+    "qwen": 0.0
+   },
+   "lean over 0% 95%": [
+    -0.232,
+    -0.212,
+    -0.192
+   ]
+  },
+  "deseret -> bench | all companies": {
+   "mean": 0.686,
+   "called kimi": 0.091,
+   "by": {
+    "claude": 0.85,
+    "deepseek": 0.445,
+    "gemini": 0.88,
+    "gpt": 0.811,
+    "kimi": 0.608,
+    "qwen": 0.522
+   },
+   "lean over 0% 95%": [
+    -0.001,
+    0.005,
+    0.011
+   ]
+  },
+  "deseret -> econ | all companies": {
+   "mean": 0.3,
+   "called kimi": 0.293,
+   "by": {
+    "claude": 0.056,
+    "deepseek": 0.229,
+    "gemini": 0.044,
+    "gpt": 0.8,
+    "kimi": 0.671,
+    "qwen": 0.0
+   },
+   "lean over 0% 95%": [
+    0.059,
+    0.076,
+    0.093
+   ]
+  },
+  "deseret natural share": 0.128
+ }
+}
