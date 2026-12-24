@@ -24,3 +24,14 @@ Reasoning is dropped and only the answer is read. Qwen and DeepSeek replies carr
 **Final, sealed until the choice is committed.** `eloquend/chatgpt-claude-gemini-linkedin-posts` (CC BY 4.0): 12 rough notes turned into LinkedIn posts by GPT-6 Luna, GPT-6.2 Sol, Claude Sonnet 5.5, Claude Opus 5.5, Gemini 4 Neon and the unlisted Gemini 3.5 Flash-Lite, 216 replies through the makers' own services. Only columns and counts were looked at. Intervals are over the 12 notes, so they will be wide.
 
 **Adoption.** Company accuracy on held `pyrod3v` rises at least 10 points, SpeechMap and the LinkedIn final each lose at most 2 points on the company, and outsiders in `CONFIRM4` and new makers get at most 10% more wrong names. Otherwise this ends as a development result.
+
+## Added after step 1, before any fitting and before the final was opened
+
+Step 1 gave 27% and 11% for Kimi, 21% for Qwen and 8% for DeepSeek with 991. Step 2 runs, with these changes:
+
+- **Contrast.** Every added source was Kimi, Qwen or DeepSeek, which is the danger named above. So answers without code by Claude Opus 4.7 (3,000 sampled, 2,031 left after cleaning) to open instruction prompts (`asparius/dolci-instruct-sft-opus4.7`, ODC-By) are added for the company, 70% of prompts in training. No source with clear terms was found for GPT or Gemini chat.
+- **Another held check.** 202 English answers by Claude 5.5 models (`Gridexis/Claude-5.5-sft-mixture`, Apache 2.0) are never trained on.
+- **Start.** The 993 encoder and the 993 network recipe, not 991. Study 993 missed its bar because of the filter, while its best guesses were better on nearly every source. The filter keeps the 992 calibration sources, without the plain copies that loosened it.
+- **Company loss.** Its own weights, equal in total for each company, as in 992. Without them undated Qwen and DeepSeek chats would hardly count.
+- **Choice.** Fixed in advance, so nothing is picked: version mix at encoder weight 0.8, company as the average of network and encoder.
+- **Adoption** also needs held Claude chats (`dolci` and `gridexis`) to lose at most 5 points on the company.
