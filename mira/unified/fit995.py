@@ -4,7 +4,7 @@ from collections import Counter
 import numpy as np
 from . import encoder963 as en,encoder993 as e3,encoder994 as e4,train962 as t,net990 as n0,form995 as f5
 from .train962 import K,NG,torch,DEV
-CKPT=en.ENC/"tuned995.pt";STATE=f5.OUT/"state995.pt";ART=t.ex.RUN/"model995.npz";COMPANY=f5.OUT/"company995.npz"
+CKPT=en.ENC/"tuned995.pt";STATE=f5.OUT/"state995.pt";ART=t.ex.RUN/"model995.npz";COMPANY=f5.OUT/"company995.npz";BANK="training";rows=f5.rows
 def form():return json.loads(f5.REPORT.read_text(encoding="utf-8"))["chosen"]
 
 def data():
@@ -12,7 +12,7 @@ def data():
 
 def version():
     """The usual linear model and three networks, on the encoder's rows. Undated rows teach no version."""
-    R,_,_=f5.rows();y=np.array([r[1] for r in R]);src=np.array([f"{r[2].split(':')[0]}/{r[3] if r[1]==K else ''}" for r in R]);m=y>=0;x=f5.bank("training",form(),[r[0] for r in R])[m];y,src=y[m],src[m]
+    R,_,_=rows();y=np.array([r[1] for r in R]);src=np.array([f"{r[2].split(':')[0]}/{r[3] if r[1]==K else ''}" for r in R]);m=y>=0;x=f5.bank(BANK,form(),[r[0] for r in R])[m];y,src=y[m],src[m]
     n=Counter(zip(y.tolist(),src.tolist()));share={k:min(1.,v/40) for k,v in n.items()};tot=Counter()
     for (j,_),v in share.items():tot[j]+=v
     w=np.array([share[j,s]/(tot[j]*n[j,s]) for j,s in zip(y.tolist(),src.tolist())]);w[y==K]*=6;w=(w/w.mean()).clip(0,20)
@@ -25,7 +25,7 @@ def company(sets):
     """Company networks, fitted once more when a new set arrives. WildClawBench is read by networks without Roller."""
     old=dict(np.load(COMPANY)) if COMPANY.exists() else {};need=[k for k in sets if k not in old or len(old[k])!=len(sets[k][1])]
     if need:
-        import gc;R,_,c=f5.rows();D=f5.Data(form(),R,c)
+        import gc;R,_,c=rows();D=f5.Data(form(),R,c,BANK)
         for f in ("roller","none"):
             use=[k for k in need if (k in ("claw","roller"))==(f=="roller")]
             if use:

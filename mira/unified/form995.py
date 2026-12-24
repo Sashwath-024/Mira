@@ -35,9 +35,9 @@ def rows():
 
 class Data:
     """What net990.fit needs, for one form."""
-    def __init__(s,form,R,c):
+    def __init__(s,form,R,c,name="training"):
         from .train962 import torch,DEV
-        x=bank("training",form,[r[0] for r in R]);m=c>=0;s.X=torch.from_numpy(x[m]).to(DEV);s.y=c[m]
+        x=bank(name,form,[r[0] for r in R]);m=c>=0;s.X=torch.from_numpy(x[m]).to(DEV);s.y=c[m]
         s.rel=np.array([ro.KNOWN[r[1]] if 0<=r[1]<K else str(r[3]).lower().split("/")[-1] for r,k in zip(R,m) if k]);s.src=np.array([r[2].split(":")[0] for r,k in zip(R,m) if k])
 
 def held():

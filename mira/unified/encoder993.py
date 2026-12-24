@@ -6,8 +6,8 @@ from .plain993 import OUT,plain
 from .train962 import torch,nn,F
 CKPT=en.ENC/"tuned993.pt";STATE=OUT/"state993.pt"
 
-def train(epochs=2,bs=24,rate=3e-5,limit=None,data=e1.training,start_from=e1.CKPT,ckpt=CKPT,state=STATE,company_weights=None):
-    OUT.mkdir(parents=True,exist_ok=True);random.seed(993);torch.manual_seed(993);rows,w,c=data();wc=w if company_weights is None else company_weights(rows,c);y=np.array([r[1] for r in rows]);ts=[r[0] for r in rows];ps=[plain(t) for t in ts];both=np.array([a!=b and len(b)>40 for a,b in zip(ts,ps)])
+def train(epochs=2,bs=24,rate=3e-5,limit=None,data=e1.training,start_from=e1.CKPT,ckpt=CKPT,state=STATE,company_weights=None,copies=True):
+    OUT.mkdir(parents=True,exist_ok=True);random.seed(993);torch.manual_seed(993);rows,w,c=data();wc=w if company_weights is None else company_weights(rows,c);y=np.array([r[1] for r in rows]);ts=[r[0] for r in rows];ps=[plain(t) for t in ts];both=np.array([copies and a!=b and len(b)>40 for a,b in zip(ts,ps)])
     seqs=en.tok(ts);alt=en.tok([b if q else "x" for b,q in zip(ps,both)]);print(len(rows),"rows, with marks",int(both.sum()),flush=True)
     m=en.Model();m.load_state_dict(torch.load(start_from,weights_only=True));m=m.cuda()
     for n,p in m.body.named_parameters():p.requires_grad_(not ("embeddings" in n or any(f"layers.{i}." in n for i in range(8))))
