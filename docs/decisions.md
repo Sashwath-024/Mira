@@ -89,3 +89,5 @@ Dec 14, 2026. Original decisions 001–004 are preserved in the baseline Git his
 047. The [993 models](../reports/study993.md) are not adopted, since they missed the locked bar. Keep calibration for the filter to sources outside the training publishers where possible.
 
 048. The [994 models](../reports/study994.md) are not adopted. Gains on other questions from a trained collection do not count as evidence. Judge every change on publishers that gave no training row, and read each test with curly and with straight quote marks.
+
+049. The [995 models](../reports/study995.md) are not adopted. Quote marks are the main cause of the Claude app failure, but straightening came together with the 993 and 994 changes. Change one thing at a time from 991 next.
