@@ -1,6 +1,8 @@
 # MIRA status • 24 December 2026
 
-[Larger reader and real apps](reports/study992.md). Study 992 trained a larger reader. It gained about 2 points and gave more outsiders a wrong name, so it is not adopted. On answers from the real ChatGPT, Claude, Gemini and DeepSeek apps, scored once, 991 had the right company for 322 of 1,078 and called most Claude answers GPT. Missing formatting marks explain only a small part: removing them from SpeechMap costs 5 points on the version and 2 on the company. No app change. Now running: study 993, training with and without marks.
+[Formatting marks and ordinary chats](reports/study993.md). Study 993 trained with and without bold marks, headings and bullets. Best guesses improved, but it narrowly missed its bar and named more outsiders, so 991 stays the candidate. A first look at open chats found the bigger gap: 991 has the right company for 11% to 27% of Kimi K3, 21% of Qwen 3.8 Max and 8% of DeepSeek V4.1 Flash chat answers. No app change. Next: study 994 trains on ordinary chats.
+
+[Larger reader and real apps](reports/study992.md). Study 992 trained a larger reader. It gained about 2 points and gave more outsiders a wrong name, so it is not adopted. On answers from the real ChatGPT, Claude, Gemini and DeepSeek apps, scored once, 991 had the right company for 322 of 1,078 and called most Claude answers GPT. Missing formatting marks explain only a small part: removing them from SpeechMap costs 5 points on the version and 2 on the company. No app change.
 
 [Everyday paragraphs](reports/study991.md). Study 991 trained on 42,703 open short passages. On another publisher's essays scored once, the best guess had the right company for 767 of 1,704 listed replies, against 439 for 970, and the right version for 502 against 64. Kimi is still found only 55 times in 457, and more outsiders get a wrong company name on older tests. 991 is the research candidate for everyday text. No app change. Next: a larger reader.
 

@@ -1,0 +1,186 @@
+{
+ "991 chat jackrong": {
+  "replies": 2778,
+  "company": {
+   "network": 892,
+   "encoder": 532,
+   "average": 597
+  },
+  "version": null,
+  "called": {
+   "GPT": 1313,
+   "DeepSeek": 724,
+   "Qwen": 597,
+   "Kimi": 66,
+   "Claude": 65,
+   "Gemini": 13
+  },
+  "versions": {
+   "deepseek-v4.1-flash": 1431,
+   "qwen3.8-max-0902": 693,
+   "gpt-6.3-astra": 255,
+   "kimi-k3.1-pro": 117
+  }
+ },
+ "991 chat jcudit": {
+  "replies": 2559,
+  "company": {
+   "network": 779,
+   "encoder": 592,
+   "average": 692
+  },
+  "version": 1182,
+  "called": {
+   "Claude": 1235,
+   "Kimi": 692,
+   "Qwen": 212,
+   "DeepSeek": 200,
+   "GPT": 176,
+   "Gemini": 44
+  },
+  "versions": {
+   "kimi-k3": 1182,
+   "claude-fable-5": 257,
+   "claude-opus-5-5": 254,
+   "qwen4-35b-a3b": 124
+  }
+ },
+ "991 chat luvette": {
+  "replies": 631,
+  "company": {
+   "network": 59,
+   "encoder": 86,
+   "average": 52
+  },
+  "version": null,
+  "called": {
+   "GPT": 222,
+   "Claude": 216,
+   "Kimi": 101,
+   "DeepSeek": 52,
+   "Qwen": 26,
+   "Gemini": 14
+  },
+  "versions": {
+   "kimi-k3": 104,
+   "deepseek-v4.1-flash-1017": 62,
+   "kimi-k3.1-pro": 61,
+   "deepseek-v4.1-flash": 50
+  }
+ },
+ "991 chat pyrod3v": {
+  "replies": 736,
+  "company": {
+   "network": 107,
+   "encoder": 75,
+   "average": 82
+  },
+  "version": 177,
+  "called": {
+   "Claude": 397,
+   "Qwen": 112,
+   "Kimi": 82,
+   "DeepSeek": 55,
+   "GPT": 49,
+   "Gemini": 41
+  },
+  "versions": {
+   "kimi-k3": 177,
+   "claude-haiku-5-5": 116,
+   "claude-fable-5-1": 73,
+   "claude-opus-5": 56
+  }
+ },
+ "993 chat jackrong": {
+  "replies": 2778,
+  "company": {
+   "network": 851,
+   "encoder": 595,
+   "average": 647
+  },
+  "version": null,
+  "called": {
+   "GPT": 1382,
+   "Qwen": 647,
+   "DeepSeek": 643,
+   "Claude": 53,
+   "Kimi": 38,
+   "Gemini": 15
+  },
+  "versions": {
+   "deepseek-v4.1-flash": 1223,
+   "qwen3.8-max-0902": 734,
+   "gpt-6.3-astra": 371,
+   "kimi-k3.1-pro": 186
+  }
+ },
+ "993 chat jcudit": {
+  "replies": 2559,
+  "company": {
+   "network": 811,
+   "encoder": 712,
+   "average": 782
+  },
+  "version": 1101,
+  "called": {
+   "Claude": 1156,
+   "Kimi": 782,
+   "Qwen": 245,
+   "GPT": 177,
+   "DeepSeek": 162,
+   "Gemini": 37
+  },
+  "versions": {
+   "kimi-k3": 1101,
+   "claude-opus-5-5": 252,
+   "claude-fable-5": 220,
+   "kimi-k2.6": 175
+  }
+ },
+ "993 chat luvette": {
+  "replies": 631,
+  "company": {
+   "network": 75,
+   "encoder": 92,
+   "average": 65
+  },
+  "version": null,
+  "called": {
+   "GPT": 227,
+   "Claude": 207,
+   "Kimi": 89,
+   "DeepSeek": 65,
+   "Qwen": 26,
+   "Gemini": 17
+  },
+  "versions": {
+   "kimi-k3.1-pro": 81,
+   "kimi-k3": 73,
+   "deepseek-v4.1-flash-1017": 68,
+   "claude-haiku-5-5": 50
+  }
+ },
+ "993 chat pyrod3v": {
+  "replies": 736,
+  "company": {
+   "network": 95,
+   "encoder": 49,
+   "average": 70
+  },
+  "version": 92,
+  "called": {
+   "Claude": 423,
+   "Qwen": 103,
+   "Kimi": 70,
+   "DeepSeek": 65,
+   "Gemini": 49,
+   "GPT": 26
+  },
+  "versions": {
+   "claude-haiku-5-5": 131,
+   "kimi-k3": 92,
+   "claude-fable-5-1": 85,
+   "claude-opus-5": 71
+  }
+ }
+}
