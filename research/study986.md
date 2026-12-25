@@ -1,6 +1,6 @@
 # Study 986: first fair test on fresh replies, Claude only
 
-Locked on 24 December 2026, before any of these replies was made. The coordinator approved the 20 runs because Sash asked not to be waited for.
+Locked on 24 December 2026, before any of these replies was made. The coordinator approved the 20 runs because the owner asked not to be waited for.
 
 **Replies.** Four Claude models run as Claude Code helpers: Haiku, Sonnet, Opus and Fable, five times each, 20 in all. Each helper starts fresh and gets the page's question unchanged, nothing else. The version is read from the run's own log, not assumed. None is repeated or replaced. A reply made with a tool, or with under 165 usable numbers, is counted as failed.
 

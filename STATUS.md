@@ -1,5 +1,7 @@
 # MIRA status • 25 December 2026
 
+**New here? Read [START-HERE.md](START-HERE.md).**
+
 [Study 1106](reports/study1106.md), the first fair test of Ask mode in real chats: five of six models exact from three replies, none wrong, Kimi K3.1 Pro unknown. The mark was five. Gemini 4 Argon and Carbon, GPT-6.3 Astra and Qwen are not tested yet.
 
 [How MIRA can reach its goal](research/goal1106.md). Exact versions from ordinary replies should be dropped: trained in one place and read in another, they come out near chance, however many replies are averaged ([1103 to 1105](reports/study1103.md)). Asking works: three number replies split most near-twin versions, and a few fixed ordinary questions split Gemini 4 Argon from Carbon better than numbers do. Filters trained on outside models don't carry over to a new place. The path, pass marks, costs and the laptop's next jobs are in the plan. [Plan if 996 misses only one mark](research/study1102.md) and [review of its code](reports/study1102-review.md).
@@ -31,6 +33,18 @@
 [Ask mode](reports/study974.md). Study 974 answers with an exact version, a short list, a company or unknown. On 136 three-list groups from listed models, scored once, it gave 100 right answers, 36 unknown and none wrong. Unlisted models were wrongly named in 19 of 263. API replies only. Kimi chats with thinking come out as unknown. A browser page is in `mira/ask/page`. No app change. Next: Kimi chat lists and a fresh test on real chats.
 
 [Asking a fixed question](reports/study973.md). Feasibility check 973 scored lists of about 300 numbers from public API replies. Three lists gave the exact version for 613 of 681 groups and the company for 680, with GPT-6 Astra and GPT-6.1 Sol joined. Unlisted models were wrongly named in 3%. Chat apps are untested. No app change. Next: a few lists from real chat apps.
+
+[Typing marks](reports/study995.md). Study 995 straightened quote marks in training and use. MIRA no longer changes its answer with them (worst reading 43.8% to 53.1%), but text as it is lost 2.6 points and outsiders got 25% more wrong names, so it is not adopted and the LinkedIn final stays sealed. On the exposed film answers Claude goes from 21 to 243 of 270, while ChatGPT and Gemini get worse and lean to Kimi. [Study 996](research/study996.md) uses straight quotes as the one planned change from 991. Its training is finished and its comparison is paused at 49 of 54 sets, with the laptop off. The plan says how to resume.
+
+[Everyday chats](reports/study994.md). Study 994 trained on open Kimi, Qwen, DeepSeek and Claude chats. It learned those collections (Qwen 180 to 802 of 852 on other questions) but not Kimi from a new publisher (82 to 60 of 736), so it is not adopted. **Main cause of the app failure found:** quote marks. Training Claude replies almost never have curly apostrophes and GPT replies usually do, while the Claude app adds them. Changing only the quote marks in 270 Claude app answers took the 991 encoder from 17 to 266 right companies. Next: [study 995](research/study995.md) trains without typing marks. No app change.
+
+[Formatting marks and ordinary chats](reports/study993.md). Study 993 trained with and without bold marks, headings and bullets. Best guesses improved, but it narrowly missed its bar and named more outsiders, so 991 stays the candidate. A first look at open chats found the bigger gap: 991 has the right company for 11% to 27% of Kimi K3, 21% of Qwen 3.8 Max and 8% of DeepSeek V4.1 Flash chat answers. No app change. Next: study 994 trains on ordinary chats.
+
+[Larger reader and real apps](reports/study992.md). Study 992 trained a larger reader. It gained about 2 points and gave more outsiders a wrong name, so it is not adopted. On answers from the real ChatGPT, Claude, Gemini and DeepSeek apps, scored once, 991 had the right company for 322 of 1,078 and called most Claude answers GPT. Missing formatting marks explain only a small part: removing them from SpeechMap costs 5 points on the version and 2 on the company. No app change.
+
+[Everyday paragraphs](reports/study991.md). Study 991 trained on 42,703 open short passages. On another publisher's essays scored once, the best guess had the right company for 767 of 1,704 listed replies, against 439 for 970, and the right version for 502 against 64. Kimi is still found only 55 times in 457, and more outsiders get a wrong company name on older tests. 991 is the research candidate for everyday text. No app change. Next: a larger reader.
+
+[Writer or coding app](reports/study990.md). Study 990 compared 15 ways to stop the company network learning the coding app. None gained more than 0.8 points on held-out sources, so its final test was cancelled unopened. 970 stays the candidate. Next: everyday paragraphs from an open pool.
 
 [Kimi, Qwen and DeepSeek](reports/study972.md). Study 972 added a company encoder and did not help. On two publishers scored once, the company guess was right for 111 of 734 replies from these three, against 114 for 970, with more wrong company answers. 970 stays the research candidate. No app change. Next: training sources where several companies share one harness.
 

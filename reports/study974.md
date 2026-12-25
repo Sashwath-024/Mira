@@ -27,9 +27,9 @@ The evaluation set has two to four groups per listed model and the replaced batc
 
 ## Kimi
 
-Both Kimi chats from Sash come out as unknown. The likely cause is thinking. The Kimi K3 and K3.1 Pro examples were collected with thinking off, and the chats had it on. In Kimi K3.2 Flash, the one Kimi model sampled at two levels, repeated numbers fall from 13.6% at low to 1.5% at max. Sash's two lists have 1.3% and 1.7%, against 7.9% in the Kimi K3 examples. The nearest match for the Kimi K3 chat is SWE-2.1, whose examples were collected at its Max setting. This fits but does not prove it. The free data has no Kimi K3 or K3.1 Pro lists marked as thinking.
+Both Kimi chats from the owner come out as unknown. The likely cause is thinking. The Kimi K3 and K3.1 Pro examples were collected with thinking off, and the chats had it on. In Kimi K3.2 Flash, the one Kimi model sampled at two levels, repeated numbers fall from 13.6% at low to 1.5% at max. The owner's two lists have 1.3% and 1.7%, against 7.9% in the Kimi K3 examples. The nearest match for the Kimi K3 chat is SWE-2.1, whose examples were collected at its Max setting. This fits but does not prove it. The free data has no Kimi K3 or K3.1 Pro lists marked as thinking.
 
-## Sash's eight chat lists, already seen before the lock
+## The owner's eight chat lists, already seen before the lock
 
 | Chat | Lists | Answer |
 |---|---:|---|

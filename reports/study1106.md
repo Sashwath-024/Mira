@@ -23,7 +23,7 @@ Single lists: 12 exact, 3 right short lists, 3 unknown, 0 wrong, of 18.
 
 - Study 981's stronger mark needs 20 lists. This is 18, so that mark is still open.
 - Four of the six models (Helium, Opus 5.6, Sonnet 5.6, Haiku 5.5) were expected to do well. The hard ones are untested here: Gemini 4 Argon and Carbon, GPT-6.3 Astra against 6.2, and Qwen.
-- Kimi K3.1 Pro stays weak even after being taught four of Sash's lists, and even though those may come from Arena too. In all three lists K3.1 Pro or its near twin came first, but the scores were too low to answer.
+- Kimi K3.1 Pro stays weak even after being taught four of the owner's lists, and even though those may come from Arena too. In all three lists K3.1 Pro or its near twin came first, but the scores were too low to answer.
 - Claude's lists were copied from screenshots.
 
 These lists are now used up as a test.

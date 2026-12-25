@@ -79,3 +79,15 @@ Dec 14, 2026. Original decisions 001–004 are preserved in the baseline Git his
 042. MIRA must work from one reply. Extra replies from the same chat stay optional and are added only after the unknown filter is tested with them, because [study 971](../reports/study971.md) found a modest version gain. Report company results per company, since averages hid the failure on Kimi, Qwen and DeepSeek.
 
 043. The [972 company encoder](../reports/study972.md) is not adopted. 970 stays the research candidate. Hub code kernels stay switched off, since earlier encoder studies loaded them against the rule on remote model code. Roller WildClawBench and Efflora Android Bench are now exposed.
+
+044. The [990 recipes](../reports/study990.md) are not adopted. Do not spend a sealed test on a development gain this small. OpenRSI AI-Infra-Bench Logs stays sealed. Studies on this branch jump from 972 to 990 because another branch uses 973 to 981.
+
+045. The [991 models](../reports/study991.md) replace 970 as the research candidate for everyday text. They stay out of the installed default, because more outsiders get a wrong company name. The Alisher Yusufov final is now exposed. Before the next final, check training rows for other uploads by the same publisher, not only for equal text. Do not judge Kimi on the `prvsiyan` source.
+
+046. The [992 reader](../reports/study992.md) is not adopted and 991 stays the research candidate. The essay vault stays sealed. The film app answers are exposed and stay out of training, calibration and choices. Test every later candidate on replies with formatting marks removed, because copied app text has none.
+
+047. The [993 models](../reports/study993.md) are not adopted, since they missed the locked bar. Keep calibration for the filter to sources outside the training publishers where possible.
+
+048. The [994 models](../reports/study994.md) are not adopted. Gains on other questions from a trained collection do not count as evidence. Judge every change on publishers that gave no training row, and read each test with curly and with straight quote marks.
+
+049. The [995 models](../reports/study995.md) are not adopted. Quote marks are the main cause of the Claude app failure, but straightening came together with the 993 and 994 changes. Change one thing at a time from 991 next.

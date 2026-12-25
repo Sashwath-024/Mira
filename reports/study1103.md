@@ -44,7 +44,7 @@ Pairs of near-twin versions, two-class test on the training pool, chance 50% (`m
 | **Gemini 4 Argon / Carbon** | 65 | **77** | 75 |
 | **DeepSeek V4.1 Flash / 1017 update** | 70 | **77** | no second setting |
 
-**Real apps so far.** The live rules on every list Sash has pasted, leaving out the ones used for teaching: Gemini Helium and Claude Opus 5.6 exact from one reply; GPT-6.3 Astra exact from its three replies together; the "DeepSeek 4.1 Flash" chat is called the 1214 update, which the app may well be running; the Kimi K3 chat gets "Kimi K3 or SWE-2.1"; Kimi K3.1 Pro gets a short list from its two test replies. None got a wrong company. These lists were seen while the rules were made, so this is encouraging and not a test.
+**Real apps so far.** The live rules on every list the owner has pasted, leaving out the ones used for teaching: Gemini Helium and Claude Opus 5.6 exact from one reply; GPT-6.3 Astra exact from its three replies together; the "DeepSeek 4.1 Flash" chat is called the 1214 update, which the app may well be running; the Kimi K3 chat gets "Kimi K3 or SWE-2.1"; Kimi K3.1 Pro gets a short list from its two test replies. None got a wrong company. These lists were seen while the rules were made, so this is encouraging and not a test.
 
 **One random number per fresh chat** (`mira/ask/one1103.py`, MIT data, 9 versions): 47% from one chat, 73% from five, 82% from ten, 95% from fifty, with the thinking setting hidden. A list of 300 is worth about ten chats, so the list stays.
 

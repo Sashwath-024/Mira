@@ -1,6 +1,6 @@
 # MIRA research and development
 
-Read STATUS.md, research/protocol.md and docs/decisions.md first. Preserve the original Phase 0 report, catalogue and tests. MIRA accepts any lawfully usable, independently identified LLM configuration. Arena is a historical reference only. Never automate Arena or infer training labels from anonymous routing.
+Read START-HERE.md, STATUS.md, research/protocol.md and docs/decisions.md first. Preserve the original Phase 0 report, catalogue and tests. MIRA accepts any lawfully usable, independently identified LLM configuration. Arena is a historical reference only. Never automate Arena or infer training labels from anonymous routing.
 
 Prioritize scientifically valid exact-model top-1 accuracy, genuine contribution, robustness, effort attribution, coverage, then interaction and compute cost. Report version, family and effort separately. Train independent classifiers, compare sparse, scratch and pretrained alternatives fairly. Use hardware-portable configurations. Choose by replicated evidence. A near-perfect score is aspirational.
 
