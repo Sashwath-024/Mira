@@ -1,5 +1,7 @@
 # MIRA | New agent briefing
 
+> This describes the project on 22 December 2026, up to study 961. For the current state read [START-HERE.md](START-HERE.md).
+
 **Model Identification through Response Analysis** · Windows development snapshot after study 961 · 22 December 2026, local project dates. Read this file first. The user wants an honest, usable identifier for an anonymous AI from as little as one ordinary reply. The strongest controlled result does not establish reliable attribution of arbitrary chat. There is no defensible percentage of the end goal completed.
 
 ## Resume in one minute

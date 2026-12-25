@@ -1,0 +1,576 @@
+{
+ "marked": {
+  "plain": false,
+  "characters per company": 1922146,
+  "counts": {
+   "choose": {
+    "claude": 568,
+    "other": 1224,
+    "deepseek": 222,
+    "gemini": 465,
+    "kimi": 134,
+    "gpt": 953,
+    "qwen": 315
+   },
+   "test": {
+    "claude": 1338,
+    "other": 2851,
+    "deepseek": 512,
+    "gemini": 1084,
+    "kimi": 314,
+    "gpt": 2228,
+    "qwen": 734
+   },
+   "new": {
+    "gemini": 400,
+    "deepseek": 80,
+    "other": 1217,
+    "claude": 1440,
+    "kimi": 80,
+    "qwen": 80
+   }
+  },
+  "A usual": {
+   "choose": {
+    "mean": 0.769,
+    "by": {
+     "claude": 0.907,
+     "deepseek": 0.653,
+     "gemini": 0.92,
+     "gpt": 0.911,
+     "kimi": 0.455,
+     "qwen": 0.768
+    },
+    "said": {
+     "claude": 583,
+     "deepseek": 192,
+     "gpt": 935,
+     "gemini": 450,
+     "kimi": 102,
+     "qwen": 395
+    }
+   },
+   "test": {
+    "mean": 0.748,
+    "by": {
+     "claude": 0.924,
+     "deepseek": 0.555,
+     "gemini": 0.961,
+     "gpt": 0.937,
+     "kimi": 0.459,
+     "qwen": 0.653
+    },
+    "said": {
+     "claude": 1451,
+     "gpt": 2333,
+     "kimi": 262,
+     "qwen": 681,
+     "deepseek": 368,
+     "gemini": 1115
+    }
+   },
+   "new": {
+    "mean": 0.41,
+    "by": {
+     "claude": 0.915,
+     "deepseek": 0.037,
+     "gemini": 0.738,
+     "kimi": 0.062,
+     "qwen": 0.3
+    },
+    "said": {
+     "gemini": 295,
+     "claude": 1573,
+     "qwen": 98,
+     "gpt": 35,
+     "deepseek": 47,
+     "kimi": 32
+    }
+   },
+   "kept at 90%": {
+    "test known": 0.901,
+    "test outside": 0.704,
+    "new known": 0.743,
+    "new outside": 0.6
+   }
+  },
+  "B char": {
+   "choose": {
+    "mean": 0.528,
+    "by": {
+     "claude": 0.512,
+     "deepseek": 0.414,
+     "gemini": 0.716,
+     "gpt": 0.425,
+     "kimi": 0.627,
+     "qwen": 0.473
+    },
+    "said": {
+     "claude": 337,
+     "deepseek": 246,
+     "kimi": 838,
+     "gpt": 457,
+     "qwen": 392,
+     "gemini": 387
+    }
+   },
+   "test": {
+    "mean": 0.565,
+    "by": {
+     "claude": 0.539,
+     "deepseek": 0.369,
+     "gemini": 0.843,
+     "gpt": 0.571,
+     "kimi": 0.729,
+     "qwen": 0.338
+    },
+    "said": {
+     "claude": 827,
+     "kimi": 1773,
+     "qwen": 519,
+     "deepseek": 520,
+     "gpt": 1496,
+     "gemini": 1075
+    }
+   },
+   "new": {
+    "mean": 0.319,
+    "by": {
+     "claude": 0.219,
+     "deepseek": 0.075,
+     "gemini": 0.412,
+     "kimi": 0.738,
+     "qwen": 0.15
+    },
+    "said": {
+     "kimi": 1132,
+     "gemini": 169,
+     "deepseek": 390,
+     "claude": 356,
+     "qwen": 32,
+     "gpt": 1
+    }
+   },
+   "kept at 90%": {
+    "test known": 0.879,
+    "test outside": 0.726,
+    "new known": 0.236,
+    "new outside": 0.188
+   }
+  },
+  "C word": {
+   "choose": {
+    "mean": 0.62,
+    "by": {
+     "claude": 0.868,
+     "deepseek": 0.405,
+     "gemini": 0.86,
+     "gpt": 0.513,
+     "kimi": 0.515,
+     "qwen": 0.556
+    },
+    "said": {
+     "claude": 594,
+     "qwen": 506,
+     "kimi": 385,
+     "deepseek": 190,
+     "gemini": 459,
+     "gpt": 523
+    }
+   },
+   "test": {
+    "mean": 0.612,
+    "by": {
+     "claude": 0.827,
+     "deepseek": 0.365,
+     "gemini": 0.9,
+     "gpt": 0.614,
+     "kimi": 0.535,
+     "qwen": 0.431
+    },
+    "said": {
+     "claude": 1458,
+     "deepseek": 434,
+     "gpt": 1543,
+     "gemini": 1164,
+     "kimi": 918,
+     "qwen": 693
+    }
+   },
+   "new": {
+    "mean": 0.422,
+    "by": {
+     "claude": 0.72,
+     "deepseek": 0.037,
+     "gemini": 0.627,
+     "kimi": 0.5,
+     "qwen": 0.225
+    },
+    "said": {
+     "gemini": 258,
+     "kimi": 541,
+     "claude": 1188,
+     "deepseek": 73,
+     "qwen": 19,
+     "gpt": 1
+    }
+   },
+   "kept at 90%": {
+    "test known": 0.858,
+    "test outside": 0.688,
+    "new known": 0.75,
+    "new outside": 0.469
+   }
+  },
+  "D mixed": {
+   "choose": {
+    "mean": 0.808,
+    "by": {
+     "claude": 0.893,
+     "deepseek": 0.82,
+     "gemini": 0.961,
+     "gpt": 0.868,
+     "kimi": 0.612,
+     "qwen": 0.695
+    },
+    "said": {
+     "claude": 556,
+     "deepseek": 265,
+     "gpt": 871,
+     "gemini": 470,
+     "kimi": 201,
+     "qwen": 294
+    }
+   },
+   "test": {
+    "mean": 0.765,
+    "by": {
+     "claude": 0.85,
+     "deepseek": 0.691,
+     "gemini": 0.97,
+     "gpt": 0.892,
+     "kimi": 0.627,
+     "qwen": 0.56
+    },
+    "said": {
+     "claude": 1296,
+     "gpt": 2164,
+     "deepseek": 543,
+     "gemini": 1134,
+     "kimi": 542,
+     "qwen": 531
+    }
+   },
+   "new": {
+    "mean": 0.491,
+    "by": {
+     "claude": 0.785,
+     "deepseek": 0.212,
+     "gemini": 0.82,
+     "kimi": 0.212,
+     "qwen": 0.425
+    },
+    "said": {
+     "gemini": 330,
+     "claude": 1303,
+     "kimi": 118,
+     "qwen": 132,
+     "deepseek": 179,
+     "gpt": 18
+    }
+   },
+   "kept at 90%": {
+    "test known": 0.907,
+    "test outside": 0.76,
+    "new known": 0.613,
+    "new outside": 0.443
+   }
+  }
+ },
+ "plain": {
+  "plain": true,
+  "characters per company": 1854510,
+  "counts": {
+   "choose": {
+    "claude": 568,
+    "other": 1224,
+    "deepseek": 222,
+    "gemini": 465,
+    "kimi": 134,
+    "gpt": 953,
+    "qwen": 315
+   },
+   "test": {
+    "claude": 1338,
+    "other": 2851,
+    "deepseek": 512,
+    "gemini": 1084,
+    "kimi": 314,
+    "gpt": 2228,
+    "qwen": 734
+   },
+   "new": {
+    "gemini": 400,
+    "deepseek": 80,
+    "other": 1217,
+    "claude": 1440,
+    "kimi": 80,
+    "qwen": 80
+   }
+  },
+  "A usual": {
+   "choose": {
+    "mean": 0.748,
+    "by": {
+     "claude": 0.907,
+     "deepseek": 0.608,
+     "gemini": 0.873,
+     "gpt": 0.902,
+     "kimi": 0.433,
+     "qwen": 0.762
+    },
+    "said": {
+     "claude": 582,
+     "gpt": 934,
+     "gemini": 435,
+     "qwen": 414,
+     "kimi": 115,
+     "deepseek": 177
+    }
+   },
+   "test": {
+    "mean": 0.726,
+    "by": {
+     "claude": 0.93,
+     "deepseek": 0.49,
+     "gemini": 0.937,
+     "gpt": 0.938,
+     "kimi": 0.414,
+     "qwen": 0.644
+    },
+    "said": {
+     "claude": 1458,
+     "gpt": 2366,
+     "deepseek": 331,
+     "kimi": 242,
+     "qwen": 690,
+     "gemini": 1123
+    }
+   },
+   "new": {
+    "mean": 0.424,
+    "by": {
+     "claude": 0.898,
+     "deepseek": 0.062,
+     "gemini": 0.657,
+     "kimi": 0.075,
+     "qwen": 0.425
+    },
+    "said": {
+     "gemini": 265,
+     "claude": 1545,
+     "qwen": 111,
+     "gpt": 55,
+     "deepseek": 65,
+     "kimi": 39
+    }
+   },
+   "kept at 90%": {
+    "test known": 0.898,
+    "test outside": 0.722,
+    "new known": 0.691,
+    "new outside": 0.608
+   }
+  },
+  "B char": {
+   "choose": {
+    "mean": 0.485,
+    "by": {
+     "claude": 0.452,
+     "deepseek": 0.374,
+     "gemini": 0.634,
+     "gpt": 0.385,
+     "kimi": 0.627,
+     "qwen": 0.435
+    },
+    "said": {
+     "claude": 305,
+     "deepseek": 254,
+     "gemini": 405,
+     "kimi": 881,
+     "qwen": 393,
+     "gpt": 419
+    }
+   },
+   "test": {
+    "mean": 0.516,
+    "by": {
+     "claude": 0.502,
+     "deepseek": 0.311,
+     "gemini": 0.772,
+     "gpt": 0.515,
+     "kimi": 0.701,
+     "qwen": 0.296
+    },
+    "said": {
+     "claude": 772,
+     "gemini": 1097,
+     "qwen": 533,
+     "gpt": 1388,
+     "deepseek": 514,
+     "kimi": 1906
+    }
+   },
+   "new": {
+    "mean": 0.303,
+    "by": {
+     "claude": 0.176,
+     "deepseek": 0.15,
+     "gemini": 0.315,
+     "kimi": 0.762,
+     "qwen": 0.113
+    },
+    "said": {
+     "gemini": 152,
+     "kimi": 1065,
+     "claude": 288,
+     "qwen": 46,
+     "deepseek": 529
+    }
+   },
+   "kept at 90%": {
+    "test known": 0.882,
+    "test outside": 0.79,
+    "new known": 0.219,
+    "new outside": 0.235
+   }
+  },
+  "C word": {
+   "choose": {
+    "mean": 0.589,
+    "by": {
+     "claude": 0.799,
+     "deepseek": 0.396,
+     "gemini": 0.813,
+     "gpt": 0.489,
+     "kimi": 0.485,
+     "qwen": 0.552
+    },
+    "said": {
+     "claude": 560,
+     "gemini": 475,
+     "kimi": 400,
+     "deepseek": 209,
+     "qwen": 513,
+     "gpt": 500
+    }
+   },
+   "test": {
+    "mean": 0.584,
+    "by": {
+     "claude": 0.797,
+     "deepseek": 0.33,
+     "gemini": 0.881,
+     "gpt": 0.59,
+     "kimi": 0.5,
+     "qwen": 0.407
+    },
+    "said": {
+     "claude": 1404,
+     "deepseek": 423,
+     "gemini": 1316,
+     "gpt": 1486,
+     "kimi": 905,
+     "qwen": 676
+    }
+   },
+   "new": {
+    "mean": 0.399,
+    "by": {
+     "claude": 0.608,
+     "deepseek": 0.037,
+     "gemini": 0.585,
+     "kimi": 0.6,
+     "qwen": 0.163
+    },
+    "said": {
+     "gemini": 287,
+     "kimi": 656,
+     "claude": 986,
+     "deepseek": 133,
+     "qwen": 18
+    }
+   },
+   "kept at 90%": {
+    "test known": 0.872,
+    "test outside": 0.738,
+    "new known": 0.707,
+    "new outside": 0.579
+   }
+  },
+  "D mixed": {
+   "choose": {
+    "mean": 0.795,
+    "by": {
+     "claude": 0.873,
+     "deepseek": 0.77,
+     "gemini": 0.951,
+     "gpt": 0.87,
+     "kimi": 0.634,
+     "qwen": 0.673
+    },
+    "said": {
+     "claude": 548,
+     "deepseek": 262,
+     "gemini": 479,
+     "gpt": 871,
+     "kimi": 220,
+     "qwen": 277
+    }
+   },
+   "test": {
+    "mean": 0.736,
+    "by": {
+     "claude": 0.848,
+     "deepseek": 0.639,
+     "gemini": 0.941,
+     "gpt": 0.882,
+     "kimi": 0.573,
+     "qwen": 0.53
+    },
+    "said": {
+     "claude": 1311,
+     "gpt": 2160,
+     "gemini": 1149,
+     "deepseek": 533,
+     "qwen": 500,
+     "kimi": 557
+    }
+   },
+   "new": {
+    "mean": 0.486,
+    "by": {
+     "claude": 0.78,
+     "deepseek": 0.212,
+     "gemini": 0.802,
+     "kimi": 0.188,
+     "qwen": 0.45
+    },
+    "said": {
+     "gemini": 327,
+     "claude": 1294,
+     "qwen": 122,
+     "deepseek": 216,
+     "kimi": 97,
+     "gpt": 24
+    }
+   },
+   "kept at 90%": {
+    "test known": 0.915,
+    "test outside": 0.792,
+    "new known": 0.645,
+    "new outside": 0.565
+   }
+  }
+ }
+}

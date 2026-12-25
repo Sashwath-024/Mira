@@ -1,0 +1,111 @@
+{
+ "1": {
+  "gap": 6,
+  "margin": 10,
+  "rival": 10,
+  "rates": {
+   "exact_precision": 0.951,
+   "short_precision": 0.951,
+   "named": 0.689,
+   "exact": 0.432,
+   "outsiders_named": 0.069,
+   "company_wrong": 0.048
+  },
+  "counts": {
+   "listed": {
+    "company right": 984,
+    "company wrong": 18,
+    "exact right": 3608,
+    "exact wrong": 184,
+    "short list right": 2155,
+    "short list wrong": 111,
+    "unknown": 1300
+   },
+   "older": {
+    "company right": 228,
+    "company wrong": 11,
+    "exact wrong": 48,
+    "short list wrong": 19,
+    "unknown": 715
+   },
+   "other company": {
+    "company wrong": 53,
+    "exact wrong": 54,
+    "short list wrong": 27,
+    "unknown": 975
+   }
+  }
+ },
+ "2": {
+  "gap": 6,
+  "margin": 14,
+  "rival": 10,
+  "rates": {
+   "exact_precision": 0.976,
+   "short_precision": 0.973,
+   "named": 0.678,
+   "exact": 0.414,
+   "outsiders_named": 0.032,
+   "company_wrong": 0.048
+  },
+  "counts": {
+   "listed": {
+    "company right": 659,
+    "exact right": 1284,
+    "exact wrong": 31,
+    "short list right": 821,
+    "short list wrong": 23,
+    "unknown": 286
+   },
+   "older": {
+    "company right": 86,
+    "company wrong": 3,
+    "exact wrong": 10,
+    "short list wrong": 3,
+    "unknown": 246
+   },
+   "other company": {
+    "company wrong": 18,
+    "exact wrong": 6,
+    "short list wrong": 4,
+    "unknown": 344
+   }
+  }
+ },
+ "3": {
+  "gap": 12,
+  "margin": 0,
+  "rival": 12,
+  "rates": {
+   "exact_precision": 0.991,
+   "short_precision": 0.977,
+   "named": 0.56,
+   "exact": 0.356,
+   "outsiders_named": 0.029,
+   "company_wrong": 0.025
+  },
+  "counts": {
+   "listed": {
+    "company right": 931,
+    "company wrong": 1,
+    "exact right": 969,
+    "exact wrong": 9,
+    "short list right": 557,
+    "short list wrong": 13,
+    "unknown": 244
+   },
+   "older": {
+    "company right": 79,
+    "exact wrong": 6,
+    "short list wrong": 6,
+    "unknown": 234
+   },
+   "other company": {
+    "company wrong": 9,
+    "exact wrong": 5,
+    "short list wrong": 3,
+    "unknown": 346
+   }
+  }
+ }
+}

@@ -1,0 +1,159 @@
+{
+ "replies": {
+  "choose": [
+   2657,
+   1224
+  ],
+  "deseret": [
+   2080,
+   1217
+  ],
+  "econ": [
+   2540,
+   726
+  ]
+ },
+ "ways": {
+  "a top score": {
+   "choose": {
+    "kept": 0.8,
+    "right": 0.648,
+    "outside_named": 0.707,
+    "outside_at_70": 0.583
+   },
+   "deseret": {
+    "kept": 0.711,
+    "right": 0.592,
+    "outside_named": 0.67,
+    "outside_at_70": 0.658
+   },
+   "econ": {
+    "kept": 0.431,
+    "right": 0.212,
+    "outside_named": 0.55,
+    "outside_at_70": 0.853
+   }
+  },
+  "b gap": {
+   "choose": {
+    "kept": 0.8,
+    "right": 0.652,
+    "outside_named": 0.724,
+    "outside_at_70": 0.594
+   },
+   "deseret": {
+    "kept": 0.776,
+    "right": 0.636,
+    "outside_named": 0.725,
+    "outside_at_70": 0.628
+   },
+   "econ": {
+    "kept": 0.542,
+    "right": 0.224,
+    "outside_named": 0.467,
+    "outside_at_70": 0.649
+   }
+  },
+  "c outside class": {
+   "choose": {
+    "kept": 0.8,
+    "right": 0.613,
+    "outside_named": 0.354,
+    "outside_at_70": 0.265
+   },
+   "deseret": {
+    "kept": 0.677,
+    "right": 0.526,
+    "outside_named": 0.653,
+    "outside_at_70": 0.671
+   },
+   "econ": {
+    "kept": 0.774,
+    "right": 0.304,
+    "outside_named": 0.895,
+    "outside_at_70": 0.822
+   }
+  },
+  "d both": {
+   "choose": {
+    "kept": 0.8,
+    "right": 0.638,
+    "outside_named": 0.509,
+    "outside_at_70": 0.374
+   },
+   "deseret": {
+    "kept": 0.652,
+    "right": 0.55,
+    "outside_named": 0.609,
+    "outside_at_70": 0.674
+   },
+   "econ": {
+    "kept": 0.561,
+    "right": 0.27,
+    "outside_named": 0.722,
+    "outside_at_70": 0.831
+   }
+  },
+  "e listed or outside": {
+   "choose": {
+    "kept": 0.8,
+    "right": 0.597,
+    "outside_named": 0.342,
+    "outside_at_70": 0.216
+   },
+   "deseret": {
+    "kept": 0.879,
+    "right": 0.636,
+    "outside_named": 0.831,
+    "outside_at_70": 0.679
+   },
+   "econ": {
+    "kept": 0.852,
+    "right": 0.306,
+    "outside_named": 0.934,
+    "outside_at_70": 0.818
+   }
+  }
+ },
+ "pairs": {
+  "choose": {
+   "first": 0.69,
+   "best_two": 0.883,
+   "close": 0.461,
+   "right_with_pair_when_close": 0.834,
+   "outside_pair": 0.583,
+   "pairs": {
+    "gpt+kimi": 298,
+    "claude+kimi": 168,
+    "deepseek+gpt": 118,
+    "claude+gpt": 107
+   }
+  },
+  "deseret": {
+   "first": 0.346,
+   "best_two": 0.615,
+   "close": 0.434,
+   "right_with_pair_when_close": 0.505,
+   "outside_pair": 0.585,
+   "pairs": {
+    "claude+kimi": 399,
+    "claude+gemini": 152,
+    "claude+qwen": 88,
+    "claude+gpt": 63
+   }
+  },
+  "econ": {
+   "first": 0.295,
+   "best_two": 0.402,
+   "close": 0.85,
+   "right_with_pair_when_close": 0.395,
+   "outside_pair": 0.91,
+   "pairs": {
+    "gpt+kimi": 1112,
+    "deepseek+kimi": 441,
+    "claude+gpt": 296,
+    "claude+kimi": 146
+   }
+  }
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "questions": 100,
+ "low_high_correlation": 0.77,
+ "best": [
+  "med_scf_01",
+  "leg_pnf_02",
+  "med_pnf_03",
+  "fin_fg_01",
+  "med_af_01",
+  "phys_pnf_02",
+  "med_st_01",
+  "leg_pnf_03"
+ ],
+ "check": {
+  "best 5 by low thinking": {
+   "one": 0.61,
+   "five": 0.857
+  },
+  "all": {
+   "one": 0.62,
+   "five": 0.814
+  },
+  "worst 5": {
+   "one": 0.488,
+   "five": 0.739
+  }
+ }
+}

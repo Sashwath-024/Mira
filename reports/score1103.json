@@ -1,0 +1,2538 @@
+{
+ "same thinking, new questions": {
+  "1": {
+   "claude-fable-5": [
+    0.158,
+    0.473,
+    0.33,
+    "kimi-k3"
+   ],
+   "claude-fable-5.1": [
+    0.401,
+    0.827,
+    0.7,
+    "claude-fable-5.1"
+   ],
+   "claude-fable-5.2": [
+    0.674,
+    0.968,
+    0.903,
+    "claude-fable-5.2"
+   ],
+   "claude-haiku-5.5": [
+    0.836,
+    0.99,
+    0.938,
+    "claude-haiku-5.5"
+   ],
+   "claude-opus-5": [
+    0.859,
+    0.946,
+    0.978,
+    "claude-opus-5"
+   ],
+   "claude-opus-5.5": [
+    0.533,
+    0.978,
+    0.734,
+    "claude-opus-5.5"
+   ],
+   "claude-sonnet-5": [
+    0.858,
+    0.909,
+    0.959,
+    "claude-sonnet-5"
+   ],
+   "claude-sonnet-5.5": [
+    0.765,
+    1.0,
+    0.96,
+    "claude-sonnet-5.5"
+   ],
+   "deepseek-v4.1-flash": [
+    0.918,
+    0.918,
+    0.99,
+    "deepseek-v4.1-flash"
+   ],
+   "gemini-4-argon": [
+    0.715,
+    1.0,
+    0.908,
+    "gemini-4-argon"
+   ],
+   "gemini-4-carbon": [
+    0.611,
+    0.959,
+    0.857,
+    "gemini-4-carbon"
+   ],
+   "gemini-4-hydrogen": [
+    0.683,
+    0.928,
+    0.856,
+    "gemini-4-hydrogen"
+   ],
+   "gemini-4-neon": [
+    0.265,
+    0.938,
+    0.663,
+    "gemini-4-hydrogen"
+   ],
+   "gpt-6-astra": [
+    0.318,
+    0.93,
+    0.724,
+    "gpt-6-astra"
+   ],
+   "gpt-6-luna": [
+    0.523,
+    0.94,
+    0.848,
+    "gpt-6-luna"
+   ],
+   "gpt-6-sol": [
+    0.399,
+    0.98,
+    0.634,
+    "gpt-6-sol"
+   ],
+   "gpt-6.1-sol": [
+    0.369,
+    0.889,
+    0.746,
+    "gpt-6.1-sol"
+   ],
+   "gpt-6.1-terra": [
+    0.469,
+    0.949,
+    0.642,
+    "gpt-6.1-terra"
+   ],
+   "gpt-6.2-astra": [
+    0.693,
+    0.99,
+    0.908,
+    "gpt-6.2-astra"
+   ],
+   "gpt-6.2-sol": [
+    0.387,
+    0.99,
+    0.693,
+    "gpt-6.2-astra"
+   ],
+   "gpt-6.3-astra": [
+    0.928,
+    0.99,
+    0.938,
+    "gpt-6.3-astra"
+   ],
+   "kimi-k2.6": [
+    0.929,
+    0.939,
+    0.97,
+    "kimi-k2.6"
+   ],
+   "kimi-k3": [
+    0.519,
+    0.56,
+    0.796,
+    "kimi-k3"
+   ],
+   "kimi-k3.1-pro": [
+    0.54,
+    0.622,
+    0.682,
+    "kimi-k3.1-pro"
+   ],
+   "qwen3.8-max": [
+    0.683,
+    0.683,
+    0.898,
+    "qwen3.8-max"
+   ],
+   "qwen4-max": [
+    0.438,
+    0.5,
+    0.795,
+    "qwen4-max"
+   ]
+  },
+  "3": {
+   "claude-fable-5": [
+    0.25,
+    0.432,
+    0.473,
+    "kimi-k3"
+   ],
+   "claude-fable-5.1": [
+    0.682,
+    0.918,
+    0.868,
+    "claude-fable-5.1"
+   ],
+   "claude-fable-5.2": [
+    0.91,
+    1.0,
+    0.962,
+    "claude-fable-5.2"
+   ],
+   "claude-haiku-5.5": [
+    0.985,
+    1.0,
+    1.0,
+    "claude-haiku-5.5"
+   ],
+   "claude-opus-5": [
+    0.99,
+    0.99,
+    1.0,
+    "claude-opus-5"
+   ],
+   "claude-opus-5.5": [
+    0.74,
+    1.0,
+    0.9,
+    "claude-opus-5.5"
+   ],
+   "claude-sonnet-5": [
+    0.995,
+    0.998,
+    0.998,
+    "claude-sonnet-5"
+   ],
+   "claude-sonnet-5.5": [
+    0.962,
+    1.0,
+    0.998,
+    "claude-sonnet-5.5"
+   ],
+   "deepseek-v4.1-flash": [
+    0.998,
+    0.998,
+    1.0,
+    "deepseek-v4.1-flash"
+   ],
+   "gemini-4-argon": [
+    0.868,
+    1.0,
+    0.992,
+    "gemini-4-argon"
+   ],
+   "gemini-4-carbon": [
+    0.75,
+    1.0,
+    0.942,
+    "gemini-4-carbon"
+   ],
+   "gemini-4-hydrogen": [
+    0.893,
+    0.995,
+    0.965,
+    "gemini-4-hydrogen"
+   ],
+   "gemini-4-neon": [
+    0.28,
+    1.0,
+    0.788,
+    "gemini-4-hydrogen"
+   ],
+   "gpt-6-astra": [
+    0.462,
+    0.988,
+    0.905,
+    "gpt-6-astra"
+   ],
+   "gpt-6-luna": [
+    0.875,
+    0.998,
+    0.982,
+    "gpt-6-luna"
+   ],
+   "gpt-6-sol": [
+    0.518,
+    1.0,
+    0.748,
+    "gpt-6-sol"
+   ],
+   "gpt-6.1-sol": [
+    0.505,
+    0.985,
+    0.932,
+    "gpt-6.1-sol"
+   ],
+   "gpt-6.1-terra": [
+    0.722,
+    0.992,
+    0.932,
+    "gpt-6.1-terra"
+   ],
+   "gpt-6.2-astra": [
+    0.908,
+    1.0,
+    0.988,
+    "gpt-6.2-astra"
+   ],
+   "gpt-6.2-sol": [
+    0.415,
+    1.0,
+    0.852,
+    "gpt-6.2-astra"
+   ],
+   "gpt-6.3-astra": [
+    1.0,
+    1.0,
+    1.0,
+    "gpt-6.3-astra"
+   ],
+   "kimi-k2.6": [
+    0.998,
+    0.998,
+    1.0,
+    "kimi-k2.6"
+   ],
+   "kimi-k3": [
+    0.923,
+    0.925,
+    0.98,
+    "kimi-k3"
+   ],
+   "kimi-k3.1-pro": [
+    0.87,
+    0.902,
+    0.935,
+    "kimi-k3.1-pro"
+   ],
+   "qwen3.8-max": [
+    0.975,
+    0.975,
+    0.998,
+    "qwen3.8-max"
+   ],
+   "qwen4-max": [
+    0.857,
+    0.865,
+    0.98,
+    "qwen4-max"
+   ]
+  },
+  "5": {
+   "claude-fable-5": [
+    0.27,
+    0.392,
+    0.538,
+    "kimi-k3"
+   ],
+   "claude-fable-5.1": [
+    0.808,
+    0.958,
+    0.938,
+    "claude-fable-5.1"
+   ],
+   "claude-fable-5.2": [
+    0.96,
+    1.0,
+    0.99,
+    "claude-fable-5.2"
+   ],
+   "claude-haiku-5.5": [
+    1.0,
+    1.0,
+    1.0,
+    "claude-haiku-5.5"
+   ],
+   "claude-opus-5": [
+    1.0,
+    1.0,
+    1.0,
+    "claude-opus-5"
+   ],
+   "claude-opus-5.5": [
+    0.845,
+    1.0,
+    0.97,
+    "claude-opus-5.5"
+   ],
+   "claude-sonnet-5": [
+    0.998,
+    1.0,
+    1.0,
+    "claude-sonnet-5"
+   ],
+   "claude-sonnet-5.5": [
+    0.988,
+    1.0,
+    1.0,
+    "claude-sonnet-5.5"
+   ],
+   "deepseek-v4.1-flash": [
+    1.0,
+    1.0,
+    1.0,
+    "deepseek-v4.1-flash"
+   ],
+   "gemini-4-argon": [
+    0.938,
+    1.0,
+    1.0,
+    "gemini-4-argon"
+   ],
+   "gemini-4-carbon": [
+    0.858,
+    1.0,
+    0.995,
+    "gemini-4-carbon"
+   ],
+   "gemini-4-hydrogen": [
+    0.982,
+    1.0,
+    1.0,
+    "gemini-4-hydrogen"
+   ],
+   "gemini-4-neon": [
+    0.238,
+    1.0,
+    0.79,
+    "gemini-4-hydrogen"
+   ],
+   "gpt-6-astra": [
+    0.418,
+    0.995,
+    0.932,
+    "gpt-6.1-sol"
+   ],
+   "gpt-6-luna": [
+    0.952,
+    1.0,
+    0.992,
+    "gpt-6-luna"
+   ],
+   "gpt-6-sol": [
+    0.588,
+    1.0,
+    0.818,
+    "gpt-6-sol"
+   ],
+   "gpt-6.1-sol": [
+    0.55,
+    0.998,
+    0.985,
+    "gpt-6.1-sol"
+   ],
+   "gpt-6.1-terra": [
+    0.82,
+    0.998,
+    0.975,
+    "gpt-6.1-terra"
+   ],
+   "gpt-6.2-astra": [
+    0.985,
+    1.0,
+    1.0,
+    "gpt-6.2-astra"
+   ],
+   "gpt-6.2-sol": [
+    0.428,
+    1.0,
+    0.875,
+    "gpt-6.2-astra"
+   ],
+   "gpt-6.3-astra": [
+    1.0,
+    1.0,
+    1.0,
+    "gpt-6.3-astra"
+   ],
+   "kimi-k2.6": [
+    1.0,
+    1.0,
+    1.0,
+    "kimi-k2.6"
+   ],
+   "kimi-k3": [
+    0.975,
+    0.975,
+    0.995,
+    "kimi-k3"
+   ],
+   "kimi-k3.1-pro": [
+    0.955,
+    0.958,
+    0.98,
+    "kimi-k3.1-pro"
+   ],
+   "qwen3.8-max": [
+    0.998,
+    0.998,
+    1.0,
+    "qwen3.8-max"
+   ],
+   "qwen4-max": [
+    0.922,
+    0.922,
+    0.998,
+    "qwen4-max"
+   ]
+  },
+  "10": {
+   "claude-fable-5": [
+    0.232,
+    0.292,
+    0.612,
+    "kimi-k3"
+   ],
+   "claude-fable-5.1": [
+    0.955,
+    0.998,
+    0.992,
+    "claude-fable-5.1"
+   ],
+   "claude-fable-5.2": [
+    0.99,
+    1.0,
+    0.998,
+    "claude-fable-5.2"
+   ],
+   "claude-haiku-5.5": [
+    1.0,
+    1.0,
+    1.0,
+    "claude-haiku-5.5"
+   ],
+   "claude-opus-5": [
+    1.0,
+    1.0,
+    1.0,
+    "claude-opus-5"
+   ],
+   "claude-opus-5.5": [
+    0.962,
+    1.0,
+    0.99,
+    "claude-opus-5.5"
+   ],
+   "claude-sonnet-5": [
+    1.0,
+    1.0,
+    1.0,
+    "claude-sonnet-5"
+   ],
+   "claude-sonnet-5.5": [
+    1.0,
+    1.0,
+    1.0,
+    "claude-sonnet-5.5"
+   ],
+   "deepseek-v4.1-flash": [
+    1.0,
+    1.0,
+    1.0,
+    "deepseek-v4.1-flash"
+   ],
+   "gemini-4-argon": [
+    0.99,
+    1.0,
+    1.0,
+    "gemini-4-argon"
+   ],
+   "gemini-4-carbon": [
+    0.935,
+    1.0,
+    1.0,
+    "gemini-4-carbon"
+   ],
+   "gemini-4-hydrogen": [
+    1.0,
+    1.0,
+    1.0,
+    "gemini-4-hydrogen"
+   ],
+   "gemini-4-neon": [
+    0.21,
+    1.0,
+    0.903,
+    "gemini-4-hydrogen"
+   ],
+   "gpt-6-astra": [
+    0.292,
+    1.0,
+    0.995,
+    "gpt-6.1-sol"
+   ],
+   "gpt-6-luna": [
+    1.0,
+    1.0,
+    1.0,
+    "gpt-6-luna"
+   ],
+   "gpt-6-sol": [
+    0.765,
+    1.0,
+    0.938,
+    "gpt-6-sol"
+   ],
+   "gpt-6.1-sol": [
+    0.57,
+    1.0,
+    1.0,
+    "gpt-6.1-sol"
+   ],
+   "gpt-6.1-terra": [
+    0.96,
+    1.0,
+    0.998,
+    "gpt-6.1-terra"
+   ],
+   "gpt-6.2-astra": [
+    0.998,
+    1.0,
+    1.0,
+    "gpt-6.2-astra"
+   ],
+   "gpt-6.2-sol": [
+    0.358,
+    1.0,
+    0.972,
+    "gpt-6.2-astra"
+   ],
+   "gpt-6.3-astra": [
+    1.0,
+    1.0,
+    1.0,
+    "gpt-6.3-astra"
+   ],
+   "kimi-k2.6": [
+    1.0,
+    1.0,
+    1.0,
+    "kimi-k2.6"
+   ],
+   "kimi-k3": [
+    0.995,
+    0.995,
+    1.0,
+    "kimi-k3"
+   ],
+   "kimi-k3.1-pro": [
+    1.0,
+    1.0,
+    1.0,
+    "kimi-k3.1-pro"
+   ],
+   "qwen3.8-max": [
+    1.0,
+    1.0,
+    1.0,
+    "qwen3.8-max"
+   ],
+   "qwen4-max": [
+    0.985,
+    0.985,
+    1.0,
+    "qwen4-max"
+   ]
+  }
+ },
+ "new thinking, same questions": {
+  "1": {
+   "claude-fable-5": [
+    0.612,
+    0.836,
+    0.791,
+    "claude-fable-5"
+   ],
+   "claude-fable-5.1": [
+    0.326,
+    0.733,
+    0.663,
+    "claude-opus-5"
+   ],
+   "claude-fable-5.2": [
+    0.979,
+    1.0,
+    1.0,
+    "claude-fable-5.2"
+   ],
+   "claude-haiku-5.5": [
+    0.616,
+    1.0,
+    0.919,
+    "claude-haiku-5.5"
+   ],
+   "claude-opus-5": [
+    0.978,
+    0.978,
+    1.0,
+    "claude-opus-5"
+   ],
+   "claude-opus-5.5": [
+    0.5,
+    1.0,
+    0.778,
+    "claude-opus-5.5"
+   ],
+   "claude-sonnet-5": [
+    0.49,
+    0.888,
+    0.612,
+    "claude-sonnet-5"
+   ],
+   "claude-sonnet-5.5": [
+    0.75,
+    1.0,
+    0.9,
+    "claude-sonnet-5.5"
+   ],
+   "deepseek-v4.1-flash": [
+    1.0,
+    1.0,
+    1.0,
+    "deepseek-v4.1-flash"
+   ],
+   "gemini-4-argon": [
+    0.8,
+    1.0,
+    0.96,
+    "gemini-4-argon"
+   ],
+   "gemini-4-carbon": [
+    0.82,
+    1.0,
+    0.94,
+    "gemini-4-carbon"
+   ],
+   "gemini-4-hydrogen": [
+    0.27,
+    0.99,
+    0.5,
+    "gemini-4-carbon"
+   ],
+   "gemini-4-neon": [
+    0.38,
+    1.0,
+    0.75,
+    "gemini-4-carbon"
+   ],
+   "gpt-6-astra": [
+    0.53,
+    1.0,
+    0.97,
+    "gpt-6-astra"
+   ],
+   "gpt-6-luna": [
+    0.33,
+    0.97,
+    0.46,
+    "gpt-6-luna"
+   ],
+   "gpt-6-sol": [
+    0.39,
+    0.99,
+    0.58,
+    "gpt-6-sol"
+   ],
+   "gpt-6.1-sol": [
+    0.37,
+    1.0,
+    0.97,
+    "gpt-6-astra"
+   ],
+   "gpt-6.1-terra": [
+    0.32,
+    1.0,
+    0.45,
+    "gpt-6.1-terra"
+   ],
+   "gpt-6.2-astra": [
+    0.78,
+    1.0,
+    0.97,
+    "gpt-6.2-astra"
+   ],
+   "gpt-6.2-sol": [
+    0.64,
+    1.0,
+    0.96,
+    "gpt-6.2-sol"
+   ],
+   "gpt-6.3-astra": [
+    0.88,
+    1.0,
+    0.94,
+    "gpt-6.3-astra"
+   ],
+   "kimi-k2.6": [
+    0.18,
+    0.19,
+    0.3,
+    "gemini-4-carbon"
+   ],
+   "kimi-k3": [
+    0.74,
+    0.74,
+    0.87,
+    "kimi-k3"
+   ],
+   "kimi-k3.1-pro": [
+    0.01,
+    0.01,
+    0.01,
+    "gpt-6.1-sol"
+   ],
+   "qwen3.8-max": [
+    0.0,
+    0.0,
+    0.0,
+    "deepseek-v4.1-flash"
+   ],
+   "qwen4-max": [
+    0.01,
+    0.01,
+    0.03,
+    "claude-opus-5"
+   ]
+  },
+  "3": {
+   "claude-fable-5": [
+    0.855,
+    0.93,
+    0.94,
+    "claude-fable-5"
+   ],
+   "claude-fable-5.1": [
+    0.395,
+    0.845,
+    0.76,
+    "claude-opus-5"
+   ],
+   "claude-fable-5.2": [
+    1.0,
+    1.0,
+    1.0,
+    "claude-fable-5.2"
+   ],
+   "claude-haiku-5.5": [
+    0.875,
+    1.0,
+    0.98,
+    "claude-haiku-5.5"
+   ],
+   "claude-opus-5": [
+    1.0,
+    1.0,
+    1.0,
+    "claude-opus-5"
+   ],
+   "claude-opus-5.5": [
+    0.715,
+    1.0,
+    0.98,
+    "claude-opus-5.5"
+   ],
+   "claude-sonnet-5": [
+    0.54,
+    0.905,
+    0.735,
+    "claude-sonnet-5"
+   ],
+   "claude-sonnet-5.5": [
+    0.935,
+    1.0,
+    0.985,
+    "claude-sonnet-5.5"
+   ],
+   "deepseek-v4.1-flash": [
+    1.0,
+    1.0,
+    1.0,
+    "deepseek-v4.1-flash"
+   ],
+   "gemini-4-argon": [
+    0.91,
+    1.0,
+    1.0,
+    "gemini-4-argon"
+   ],
+   "gemini-4-carbon": [
+    0.985,
+    1.0,
+    0.995,
+    "gemini-4-carbon"
+   ],
+   "gemini-4-hydrogen": [
+    0.195,
+    1.0,
+    0.475,
+    "gemini-4-carbon"
+   ],
+   "gemini-4-neon": [
+    0.31,
+    1.0,
+    0.975,
+    "gemini-4-carbon"
+   ],
+   "gpt-6-astra": [
+    0.575,
+    1.0,
+    1.0,
+    "gpt-6-astra"
+   ],
+   "gpt-6-luna": [
+    0.42,
+    0.995,
+    0.59,
+    "gpt-6-luna"
+   ],
+   "gpt-6-sol": [
+    0.485,
+    1.0,
+    0.725,
+    "gpt-6-sol"
+   ],
+   "gpt-6.1-sol": [
+    0.41,
+    1.0,
+    1.0,
+    "gpt-6-astra"
+   ],
+   "gpt-6.1-terra": [
+    0.47,
+    1.0,
+    0.625,
+    "gpt-6.1-terra"
+   ],
+   "gpt-6.2-astra": [
+    0.94,
+    1.0,
+    1.0,
+    "gpt-6.2-astra"
+   ],
+   "gpt-6.2-sol": [
+    0.71,
+    1.0,
+    1.0,
+    "gpt-6.2-sol"
+   ],
+   "gpt-6.3-astra": [
+    0.985,
+    1.0,
+    0.995,
+    "gpt-6.3-astra"
+   ],
+   "kimi-k2.6": [
+    0.175,
+    0.195,
+    0.29,
+    "gemini-4-carbon"
+   ],
+   "kimi-k3": [
+    0.975,
+    0.975,
+    1.0,
+    "kimi-k3"
+   ],
+   "kimi-k3.1-pro": [
+    0.0,
+    0.0,
+    0.0,
+    "gpt-6.1-sol"
+   ],
+   "qwen3.8-max": [
+    0.0,
+    0.0,
+    0.0,
+    "deepseek-v4.1-flash"
+   ],
+   "qwen4-max": [
+    0.0,
+    0.0,
+    0.0,
+    "claude-opus-5"
+   ]
+  },
+  "5": {
+   "claude-fable-5": [
+    0.95,
+    0.97,
+    0.99,
+    "claude-fable-5"
+   ],
+   "claude-fable-5.1": [
+    0.43,
+    0.88,
+    0.85,
+    "claude-opus-5"
+   ],
+   "claude-fable-5.2": [
+    1.0,
+    1.0,
+    1.0,
+    "claude-fable-5.2"
+   ],
+   "claude-haiku-5.5": [
+    0.955,
+    1.0,
+    1.0,
+    "claude-haiku-5.5"
+   ],
+   "claude-opus-5": [
+    1.0,
+    1.0,
+    1.0,
+    "claude-opus-5"
+   ],
+   "claude-opus-5.5": [
+    0.78,
+    1.0,
+    0.975,
+    "claude-opus-5.5"
+   ],
+   "claude-sonnet-5": [
+    0.57,
+    0.92,
+    0.73,
+    "claude-sonnet-5"
+   ],
+   "claude-sonnet-5.5": [
+    0.98,
+    1.0,
+    1.0,
+    "claude-sonnet-5.5"
+   ],
+   "deepseek-v4.1-flash": [
+    1.0,
+    1.0,
+    1.0,
+    "deepseek-v4.1-flash"
+   ],
+   "gemini-4-argon": [
+    0.955,
+    1.0,
+    1.0,
+    "gemini-4-argon"
+   ],
+   "gemini-4-carbon": [
+    1.0,
+    1.0,
+    1.0,
+    "gemini-4-carbon"
+   ],
+   "gemini-4-hydrogen": [
+    0.13,
+    1.0,
+    0.455,
+    "gemini-4-carbon"
+   ],
+   "gemini-4-neon": [
+    0.355,
+    1.0,
+    0.995,
+    "gemini-4-carbon"
+   ],
+   "gpt-6-astra": [
+    0.53,
+    1.0,
+    1.0,
+    "gpt-6-astra"
+   ],
+   "gpt-6-luna": [
+    0.5,
+    1.0,
+    0.665,
+    "gpt-6-luna"
+   ],
+   "gpt-6-sol": [
+    0.585,
+    1.0,
+    0.835,
+    "gpt-6-sol"
+   ],
+   "gpt-6.1-sol": [
+    0.39,
+    1.0,
+    1.0,
+    "gpt-6-astra"
+   ],
+   "gpt-6.1-terra": [
+    0.555,
+    1.0,
+    0.745,
+    "gpt-6.1-terra"
+   ],
+   "gpt-6.2-astra": [
+    0.97,
+    1.0,
+    1.0,
+    "gpt-6.2-astra"
+   ],
+   "gpt-6.2-sol": [
+    0.8,
+    1.0,
+    1.0,
+    "gpt-6.2-sol"
+   ],
+   "gpt-6.3-astra": [
+    1.0,
+    1.0,
+    1.0,
+    "gpt-6.3-astra"
+   ],
+   "kimi-k2.6": [
+    0.09,
+    0.09,
+    0.19,
+    "gemini-4-carbon"
+   ],
+   "kimi-k3": [
+    0.995,
+    0.995,
+    1.0,
+    "kimi-k3"
+   ],
+   "kimi-k3.1-pro": [
+    0.0,
+    0.0,
+    0.0,
+    "gpt-6.1-sol"
+   ],
+   "qwen3.8-max": [
+    0.0,
+    0.0,
+    0.0,
+    "deepseek-v4.1-flash"
+   ],
+   "qwen4-max": [
+    0.0,
+    0.0,
+    0.0,
+    "claude-opus-5"
+   ]
+  },
+  "10": {
+   "claude-fable-5": [
+    0.995,
+    1.0,
+    0.995,
+    "claude-fable-5"
+   ],
+   "claude-fable-5.1": [
+    0.48,
+    0.905,
+    0.87,
+    "claude-fable-5.1"
+   ],
+   "claude-fable-5.2": [
+    1.0,
+    1.0,
+    1.0,
+    "claude-fable-5.2"
+   ],
+   "claude-haiku-5.5": [
+    0.995,
+    1.0,
+    1.0,
+    "claude-haiku-5.5"
+   ],
+   "claude-opus-5": [
+    1.0,
+    1.0,
+    1.0,
+    "claude-opus-5"
+   ],
+   "claude-opus-5.5": [
+    0.855,
+    1.0,
+    1.0,
+    "claude-opus-5.5"
+   ],
+   "claude-sonnet-5": [
+    0.685,
+    0.955,
+    0.885,
+    "claude-sonnet-5"
+   ],
+   "claude-sonnet-5.5": [
+    1.0,
+    1.0,
+    1.0,
+    "claude-sonnet-5.5"
+   ],
+   "deepseek-v4.1-flash": [
+    1.0,
+    1.0,
+    1.0,
+    "deepseek-v4.1-flash"
+   ],
+   "gemini-4-argon": [
+    0.99,
+    1.0,
+    1.0,
+    "gemini-4-argon"
+   ],
+   "gemini-4-carbon": [
+    1.0,
+    1.0,
+    1.0,
+    "gemini-4-carbon"
+   ],
+   "gemini-4-hydrogen": [
+    0.09,
+    1.0,
+    0.42,
+    "gemini-4-carbon"
+   ],
+   "gemini-4-neon": [
+    0.315,
+    1.0,
+    1.0,
+    "gemini-4-carbon"
+   ],
+   "gpt-6-astra": [
+    0.575,
+    1.0,
+    1.0,
+    "gpt-6-astra"
+   ],
+   "gpt-6-luna": [
+    0.585,
+    1.0,
+    0.715,
+    "gpt-6-luna"
+   ],
+   "gpt-6-sol": [
+    0.7,
+    1.0,
+    0.945,
+    "gpt-6-sol"
+   ],
+   "gpt-6.1-sol": [
+    0.435,
+    1.0,
+    1.0,
+    "gpt-6-astra"
+   ],
+   "gpt-6.1-terra": [
+    0.765,
+    1.0,
+    0.885,
+    "gpt-6.1-terra"
+   ],
+   "gpt-6.2-astra": [
+    1.0,
+    1.0,
+    1.0,
+    "gpt-6.2-astra"
+   ],
+   "gpt-6.2-sol": [
+    0.905,
+    1.0,
+    1.0,
+    "gpt-6.2-sol"
+   ],
+   "gpt-6.3-astra": [
+    1.0,
+    1.0,
+    1.0,
+    "gpt-6.3-astra"
+   ],
+   "kimi-k2.6": [
+    0.055,
+    0.06,
+    0.125,
+    "gemini-4-carbon"
+   ],
+   "kimi-k3": [
+    1.0,
+    1.0,
+    1.0,
+    "kimi-k3"
+   ],
+   "kimi-k3.1-pro": [
+    0.0,
+    0.0,
+    0.0,
+    "gpt-6.1-sol"
+   ],
+   "qwen3.8-max": [
+    0.0,
+    0.0,
+    0.0,
+    "deepseek-v4.1-flash"
+   ],
+   "qwen4-max": [
+    0.0,
+    0.0,
+    0.0,
+    "claude-opus-5"
+   ]
+  }
+ },
+ "high to low, same questions": {
+  "1": {
+   "claude-fable-5": [
+    0.797,
+    0.906,
+    0.922,
+    "claude-fable-5"
+   ],
+   "claude-fable-5.1": [
+    0.337,
+    0.876,
+    0.618,
+    "claude-fable-5.1"
+   ],
+   "claude-fable-5.2": [
+    0.908,
+    1.0,
+    0.939,
+    "claude-fable-5.2"
+   ],
+   "claude-haiku-5.5": [
+    0.52,
+    1.0,
+    0.79,
+    "claude-haiku-5.5"
+   ],
+   "claude-opus-5": [
+    0.626,
+    0.725,
+    0.89,
+    "claude-opus-5"
+   ],
+   "claude-opus-5.5": [
+    0.462,
+    0.989,
+    0.703,
+    "claude-opus-5.5"
+   ],
+   "claude-sonnet-5": [
+    0.768,
+    0.939,
+    0.919,
+    "claude-sonnet-5"
+   ],
+   "claude-sonnet-5.5": [
+    0.76,
+    1.0,
+    0.92,
+    "claude-sonnet-5.5"
+   ],
+   "deepseek-v4.1-flash": [
+    0.99,
+    0.99,
+    1.0,
+    "deepseek-v4.1-flash"
+   ],
+   "gemini-4-argon": [
+    0.95,
+    1.0,
+    1.0,
+    "gemini-4-argon"
+   ],
+   "gemini-4-carbon": [
+    0.36,
+    1.0,
+    0.9,
+    "gemini-4-argon"
+   ],
+   "gemini-4-hydrogen": [
+    0.45,
+    0.88,
+    0.73,
+    "gemini-4-hydrogen"
+   ],
+   "gemini-4-neon": [
+    0.39,
+    0.97,
+    0.73,
+    "gemini-4-neon"
+   ],
+   "gpt-6-astra": [
+    0.39,
+    0.95,
+    0.79,
+    "gpt-6.1-sol"
+   ],
+   "gpt-6-luna": [
+    0.38,
+    0.99,
+    0.67,
+    "gpt-6-sol"
+   ],
+   "gpt-6-sol": [
+    0.78,
+    0.99,
+    0.84,
+    "gpt-6-sol"
+   ],
+   "gpt-6.1-sol": [
+    0.42,
+    0.99,
+    0.81,
+    "gpt-6.1-sol"
+   ],
+   "gpt-6.1-terra": [
+    0.3,
+    0.96,
+    0.63,
+    "gpt-6-sol"
+   ],
+   "gpt-6.2-astra": [
+    0.59,
+    1.0,
+    0.91,
+    "gpt-6.2-astra"
+   ],
+   "gpt-6.2-sol": [
+    0.76,
+    1.0,
+    0.94,
+    "gpt-6.2-sol"
+   ],
+   "gpt-6.3-astra": [
+    1.0,
+    1.0,
+    1.0,
+    "gpt-6.3-astra"
+   ],
+   "kimi-k2.6": [
+    0.61,
+    0.65,
+    0.8,
+    "kimi-k2.6"
+   ],
+   "kimi-k3": [
+    0.64,
+    0.65,
+    0.83,
+    "kimi-k3"
+   ],
+   "kimi-k3.1-pro": [
+    0.09,
+    0.35,
+    0.17,
+    "kimi-k2.6"
+   ],
+   "qwen3.8-max": [
+    0.0,
+    0.0,
+    0.0,
+    "claude-fable-5"
+   ],
+   "qwen4-max": [
+    0.04,
+    0.05,
+    0.08,
+    "kimi-k2.6"
+   ]
+  },
+  "3": {
+   "claude-fable-5": [
+    0.935,
+    0.94,
+    0.99,
+    "claude-fable-5"
+   ],
+   "claude-fable-5.1": [
+    0.52,
+    0.89,
+    0.8,
+    "claude-fable-5.1"
+   ],
+   "claude-fable-5.2": [
+    1.0,
+    1.0,
+    1.0,
+    "claude-fable-5.2"
+   ],
+   "claude-haiku-5.5": [
+    0.715,
+    1.0,
+    0.92,
+    "claude-haiku-5.5"
+   ],
+   "claude-opus-5": [
+    0.765,
+    0.765,
+    0.98,
+    "claude-opus-5"
+   ],
+   "claude-opus-5.5": [
+    0.66,
+    1.0,
+    0.87,
+    "claude-opus-5.5"
+   ],
+   "claude-sonnet-5": [
+    0.93,
+    0.985,
+    1.0,
+    "claude-sonnet-5"
+   ],
+   "claude-sonnet-5.5": [
+    0.94,
+    1.0,
+    0.99,
+    "claude-sonnet-5.5"
+   ],
+   "deepseek-v4.1-flash": [
+    1.0,
+    1.0,
+    1.0,
+    "deepseek-v4.1-flash"
+   ],
+   "gemini-4-argon": [
+    1.0,
+    1.0,
+    1.0,
+    "gemini-4-argon"
+   ],
+   "gemini-4-carbon": [
+    0.24,
+    1.0,
+    0.98,
+    "gemini-4-argon"
+   ],
+   "gemini-4-hydrogen": [
+    0.69,
+    0.98,
+    0.9,
+    "gemini-4-hydrogen"
+   ],
+   "gemini-4-neon": [
+    0.475,
+    1.0,
+    0.895,
+    "gemini-4-neon"
+   ],
+   "gpt-6-astra": [
+    0.465,
+    0.995,
+    0.96,
+    "gpt-6.1-sol"
+   ],
+   "gpt-6-luna": [
+    0.42,
+    1.0,
+    0.815,
+    "gpt-6-sol"
+   ],
+   "gpt-6-sol": [
+    0.97,
+    0.995,
+    0.995,
+    "gpt-6-sol"
+   ],
+   "gpt-6.1-sol": [
+    0.56,
+    0.99,
+    0.965,
+    "gpt-6.1-sol"
+   ],
+   "gpt-6.1-terra": [
+    0.37,
+    1.0,
+    0.885,
+    "gpt-6-sol"
+   ],
+   "gpt-6.2-astra": [
+    0.745,
+    1.0,
+    0.995,
+    "gpt-6.2-astra"
+   ],
+   "gpt-6.2-sol": [
+    0.89,
+    1.0,
+    0.98,
+    "gpt-6.2-sol"
+   ],
+   "gpt-6.3-astra": [
+    1.0,
+    1.0,
+    1.0,
+    "gpt-6.3-astra"
+   ],
+   "kimi-k2.6": [
+    0.805,
+    0.81,
+    0.96,
+    "kimi-k2.6"
+   ],
+   "kimi-k3": [
+    0.955,
+    0.955,
+    0.995,
+    "kimi-k3"
+   ],
+   "kimi-k3.1-pro": [
+    0.155,
+    0.625,
+    0.225,
+    "kimi-k2.6"
+   ],
+   "qwen3.8-max": [
+    0.0,
+    0.0,
+    0.0,
+    "claude-fable-5"
+   ],
+   "qwen4-max": [
+    0.025,
+    0.025,
+    0.065,
+    "kimi-k2.6"
+   ]
+  },
+  "5": {
+   "claude-fable-5": [
+    0.99,
+    0.99,
+    1.0,
+    "claude-fable-5"
+   ],
+   "claude-fable-5.1": [
+    0.645,
+    0.925,
+    0.875,
+    "claude-fable-5.1"
+   ],
+   "claude-fable-5.2": [
+    1.0,
+    1.0,
+    1.0,
+    "claude-fable-5.2"
+   ],
+   "claude-haiku-5.5": [
+    0.8,
+    1.0,
+    0.96,
+    "claude-haiku-5.5"
+   ],
+   "claude-opus-5": [
+    0.865,
+    0.865,
+    1.0,
+    "claude-opus-5"
+   ],
+   "claude-opus-5.5": [
+    0.72,
+    1.0,
+    0.93,
+    "claude-opus-5.5"
+   ],
+   "claude-sonnet-5": [
+    0.985,
+    1.0,
+    1.0,
+    "claude-sonnet-5"
+   ],
+   "claude-sonnet-5.5": [
+    0.97,
+    1.0,
+    0.995,
+    "claude-sonnet-5.5"
+   ],
+   "deepseek-v4.1-flash": [
+    1.0,
+    1.0,
+    1.0,
+    "deepseek-v4.1-flash"
+   ],
+   "gemini-4-argon": [
+    1.0,
+    1.0,
+    1.0,
+    "gemini-4-argon"
+   ],
+   "gemini-4-carbon": [
+    0.185,
+    1.0,
+    1.0,
+    "gemini-4-argon"
+   ],
+   "gemini-4-hydrogen": [
+    0.775,
+    0.99,
+    0.94,
+    "gemini-4-hydrogen"
+   ],
+   "gemini-4-neon": [
+    0.535,
+    1.0,
+    0.94,
+    "gemini-4-neon"
+   ],
+   "gpt-6-astra": [
+    0.42,
+    0.995,
+    0.985,
+    "gpt-6.1-sol"
+   ],
+   "gpt-6-luna": [
+    0.45,
+    1.0,
+    0.87,
+    "gpt-6-sol"
+   ],
+   "gpt-6-sol": [
+    1.0,
+    1.0,
+    1.0,
+    "gpt-6-sol"
+   ],
+   "gpt-6.1-sol": [
+    0.555,
+    1.0,
+    0.985,
+    "gpt-6.1-sol"
+   ],
+   "gpt-6.1-terra": [
+    0.23,
+    1.0,
+    0.94,
+    "gpt-6-sol"
+   ],
+   "gpt-6.2-astra": [
+    0.8,
+    1.0,
+    1.0,
+    "gpt-6.2-astra"
+   ],
+   "gpt-6.2-sol": [
+    0.985,
+    1.0,
+    0.995,
+    "gpt-6.2-sol"
+   ],
+   "gpt-6.3-astra": [
+    1.0,
+    1.0,
+    1.0,
+    "gpt-6.3-astra"
+   ],
+   "kimi-k2.6": [
+    0.93,
+    0.93,
+    1.0,
+    "kimi-k2.6"
+   ],
+   "kimi-k3": [
+    0.995,
+    0.995,
+    1.0,
+    "kimi-k3"
+   ],
+   "kimi-k3.1-pro": [
+    0.14,
+    0.655,
+    0.27,
+    "kimi-k2.6"
+   ],
+   "qwen3.8-max": [
+    0.0,
+    0.0,
+    0.0,
+    "claude-fable-5"
+   ],
+   "qwen4-max": [
+    0.005,
+    0.005,
+    0.03,
+    "kimi-k2.6"
+   ]
+  },
+  "10": {
+   "claude-fable-5": [
+    1.0,
+    1.0,
+    1.0,
+    "claude-fable-5"
+   ],
+   "claude-fable-5.1": [
+    0.78,
+    0.975,
+    0.97,
+    "claude-fable-5.1"
+   ],
+   "claude-fable-5.2": [
+    1.0,
+    1.0,
+    1.0,
+    "claude-fable-5.2"
+   ],
+   "claude-haiku-5.5": [
+    0.965,
+    1.0,
+    1.0,
+    "claude-haiku-5.5"
+   ],
+   "claude-opus-5": [
+    0.915,
+    0.915,
+    1.0,
+    "claude-opus-5"
+   ],
+   "claude-opus-5.5": [
+    0.845,
+    1.0,
+    0.97,
+    "claude-opus-5.5"
+   ],
+   "claude-sonnet-5": [
+    1.0,
+    1.0,
+    1.0,
+    "claude-sonnet-5"
+   ],
+   "claude-sonnet-5.5": [
+    0.995,
+    1.0,
+    1.0,
+    "claude-sonnet-5.5"
+   ],
+   "deepseek-v4.1-flash": [
+    1.0,
+    1.0,
+    1.0,
+    "deepseek-v4.1-flash"
+   ],
+   "gemini-4-argon": [
+    1.0,
+    1.0,
+    1.0,
+    "gemini-4-argon"
+   ],
+   "gemini-4-carbon": [
+    0.115,
+    1.0,
+    1.0,
+    "gemini-4-argon"
+   ],
+   "gemini-4-hydrogen": [
+    0.85,
+    1.0,
+    0.98,
+    "gemini-4-hydrogen"
+   ],
+   "gemini-4-neon": [
+    0.705,
+    1.0,
+    0.995,
+    "gemini-4-neon"
+   ],
+   "gpt-6-astra": [
+    0.325,
+    1.0,
+    1.0,
+    "gpt-6.1-sol"
+   ],
+   "gpt-6-luna": [
+    0.44,
+    1.0,
+    0.935,
+    "gpt-6-sol"
+   ],
+   "gpt-6-sol": [
+    1.0,
+    1.0,
+    1.0,
+    "gpt-6-sol"
+   ],
+   "gpt-6.1-sol": [
+    0.63,
+    1.0,
+    1.0,
+    "gpt-6.1-sol"
+   ],
+   "gpt-6.1-terra": [
+    0.175,
+    1.0,
+    0.98,
+    "gpt-6-sol"
+   ],
+   "gpt-6.2-astra": [
+    0.92,
+    1.0,
+    1.0,
+    "gpt-6.2-astra"
+   ],
+   "gpt-6.2-sol": [
+    1.0,
+    1.0,
+    1.0,
+    "gpt-6.2-sol"
+   ],
+   "gpt-6.3-astra": [
+    1.0,
+    1.0,
+    1.0,
+    "gpt-6.3-astra"
+   ],
+   "kimi-k2.6": [
+    0.98,
+    0.98,
+    1.0,
+    "kimi-k2.6"
+   ],
+   "kimi-k3": [
+    1.0,
+    1.0,
+    1.0,
+    "kimi-k3"
+   ],
+   "kimi-k3.1-pro": [
+    0.115,
+    0.855,
+    0.265,
+    "kimi-k2.6"
+   ],
+   "qwen3.8-max": [
+    0.0,
+    0.0,
+    0.0,
+    "claude-fable-5"
+   ],
+   "qwen4-max": [
+    0.0,
+    0.0,
+    0.005,
+    "kimi-k2.6"
+   ]
+  }
+ },
+ "new thinking, new questions": {
+  "1": {
+   "claude-fable-5": [
+    0.033,
+    0.428,
+    0.244,
+    "kimi-k3"
+   ],
+   "claude-fable-5.1": [
+    0.143,
+    0.762,
+    0.5,
+    "claude-opus-5"
+   ],
+   "claude-fable-5.2": [
+    0.799,
+    1.0,
+    0.934,
+    "claude-fable-5.2"
+   ],
+   "claude-haiku-5.5": [
+    0.633,
+    1.0,
+    0.857,
+    "claude-haiku-5.5"
+   ],
+   "claude-opus-5": [
+    0.978,
+    0.978,
+    1.0,
+    "claude-opus-5"
+   ],
+   "claude-opus-5.5": [
+    0.244,
+    1.0,
+    0.598,
+    "claude-fable-5.2"
+   ],
+   "claude-sonnet-5": [
+    0.469,
+    0.877,
+    0.654,
+    "claude-sonnet-5"
+   ],
+   "claude-sonnet-5.5": [
+    0.57,
+    1.0,
+    0.857,
+    "claude-sonnet-5.5"
+   ],
+   "deepseek-v4.1-flash": [
+    0.979,
+    0.979,
+    1.0,
+    "deepseek-v4.1-flash"
+   ],
+   "gemini-4-argon": [
+    0.653,
+    0.98,
+    0.878,
+    "gemini-4-argon"
+   ],
+   "gemini-4-carbon": [
+    0.736,
+    0.959,
+    0.857,
+    "gemini-4-carbon"
+   ],
+   "gemini-4-hydrogen": [
+    0.307,
+    0.979,
+    0.49,
+    "gemini-4-carbon"
+   ],
+   "gemini-4-neon": [
+    0.062,
+    0.918,
+    0.511,
+    "gemini-4-carbon"
+   ],
+   "gpt-6-astra": [
+    0.409,
+    1.0,
+    0.834,
+    "gpt-6-astra"
+   ],
+   "gpt-6-luna": [
+    0.369,
+    0.959,
+    0.615,
+    "gpt-6-luna"
+   ],
+   "gpt-6-sol": [
+    0.166,
+    0.98,
+    0.308,
+    "gpt-6-sol"
+   ],
+   "gpt-6.1-sol": [
+    0.431,
+    0.98,
+    0.877,
+    "gpt-6.1-sol"
+   ],
+   "gpt-6.1-terra": [
+    0.347,
+    0.98,
+    0.529,
+    "gpt-6.1-terra"
+   ],
+   "gpt-6.2-astra": [
+    0.733,
+    1.0,
+    0.959,
+    "gpt-6.2-astra"
+   ],
+   "gpt-6.2-sol": [
+    0.408,
+    1.0,
+    0.774,
+    "gpt-6.2-astra"
+   ],
+   "gpt-6.3-astra": [
+    0.856,
+    1.0,
+    0.877,
+    "gpt-6.3-astra"
+   ],
+   "kimi-k2.6": [
+    0.164,
+    0.184,
+    0.246,
+    "qwen4-max"
+   ],
+   "kimi-k3": [
+    0.45,
+    0.45,
+    0.757,
+    "kimi-k3"
+   ],
+   "kimi-k3.1-pro": [
+    0.0,
+    0.041,
+    0.0,
+    "gpt-6-astra"
+   ],
+   "qwen3.8-max": [
+    0.0,
+    0.0,
+    0.0,
+    "deepseek-v4.1-flash"
+   ],
+   "qwen4-max": [
+    0.0,
+    0.0,
+    0.02,
+    "claude-opus-5"
+   ]
+  },
+  "3": {
+   "claude-fable-5": [
+    0.108,
+    0.375,
+    0.342,
+    "kimi-k3"
+   ],
+   "claude-fable-5.1": [
+    0.145,
+    0.9,
+    0.54,
+    "claude-opus-5"
+   ],
+   "claude-fable-5.2": [
+    0.95,
+    1.0,
+    0.988,
+    "claude-fable-5.2"
+   ],
+   "claude-haiku-5.5": [
+    0.788,
+    1.0,
+    0.962,
+    "claude-haiku-5.5"
+   ],
+   "claude-opus-5": [
+    1.0,
+    1.0,
+    1.0,
+    "claude-opus-5"
+   ],
+   "claude-opus-5.5": [
+    0.37,
+    1.0,
+    0.658,
+    "claude-opus-5.5"
+   ],
+   "claude-sonnet-5": [
+    0.555,
+    0.942,
+    0.755,
+    "claude-sonnet-5"
+   ],
+   "claude-sonnet-5.5": [
+    0.847,
+    1.0,
+    0.97,
+    "claude-sonnet-5.5"
+   ],
+   "deepseek-v4.1-flash": [
+    1.0,
+    1.0,
+    1.0,
+    "deepseek-v4.1-flash"
+   ],
+   "gemini-4-argon": [
+    0.795,
+    1.0,
+    0.985,
+    "gemini-4-argon"
+   ],
+   "gemini-4-carbon": [
+    0.928,
+    1.0,
+    0.98,
+    "gemini-4-carbon"
+   ],
+   "gemini-4-hydrogen": [
+    0.292,
+    0.998,
+    0.61,
+    "gemini-4-carbon"
+   ],
+   "gemini-4-neon": [
+    0.088,
+    1.0,
+    0.675,
+    "gemini-4-carbon"
+   ],
+   "gpt-6-astra": [
+    0.425,
+    1.0,
+    0.982,
+    "gpt-6-astra"
+   ],
+   "gpt-6-luna": [
+    0.525,
+    0.978,
+    0.632,
+    "gpt-6-luna"
+   ],
+   "gpt-6-sol": [
+    0.262,
+    0.995,
+    0.493,
+    "gpt-6-sol"
+   ],
+   "gpt-6.1-sol": [
+    0.6,
+    1.0,
+    1.0,
+    "gpt-6.1-sol"
+   ],
+   "gpt-6.1-terra": [
+    0.395,
+    1.0,
+    0.663,
+    "gpt-6.1-terra"
+   ],
+   "gpt-6.2-astra": [
+    0.928,
+    1.0,
+    1.0,
+    "gpt-6.2-astra"
+   ],
+   "gpt-6.2-sol": [
+    0.372,
+    1.0,
+    0.922,
+    "gpt-6.2-astra"
+   ],
+   "gpt-6.3-astra": [
+    0.948,
+    1.0,
+    0.965,
+    "gpt-6.3-astra"
+   ],
+   "kimi-k2.6": [
+    0.128,
+    0.14,
+    0.22,
+    "qwen4-max"
+   ],
+   "kimi-k3": [
+    0.883,
+    0.883,
+    0.995,
+    "kimi-k3"
+   ],
+   "kimi-k3.1-pro": [
+    0.0,
+    0.0,
+    0.0,
+    "gpt-6.1-sol"
+   ],
+   "qwen3.8-max": [
+    0.0,
+    0.0,
+    0.0,
+    "deepseek-v4.1-flash"
+   ],
+   "qwen4-max": [
+    0.0,
+    0.0,
+    0.0,
+    "claude-opus-5"
+   ]
+  },
+  "5": {
+   "claude-fable-5": [
+    0.045,
+    0.202,
+    0.332,
+    "kimi-k3"
+   ],
+   "claude-fable-5.1": [
+    0.08,
+    0.955,
+    0.508,
+    "claude-opus-5"
+   ],
+   "claude-fable-5.2": [
+    0.992,
+    1.0,
+    1.0,
+    "claude-fable-5.2"
+   ],
+   "claude-haiku-5.5": [
+    0.878,
+    1.0,
+    0.978,
+    "claude-haiku-5.5"
+   ],
+   "claude-opus-5": [
+    1.0,
+    1.0,
+    1.0,
+    "claude-opus-5"
+   ],
+   "claude-opus-5.5": [
+    0.412,
+    1.0,
+    0.682,
+    "claude-opus-5.5"
+   ],
+   "claude-sonnet-5": [
+    0.575,
+    0.98,
+    0.82,
+    "claude-sonnet-5"
+   ],
+   "claude-sonnet-5.5": [
+    0.935,
+    1.0,
+    0.99,
+    "claude-sonnet-5.5"
+   ],
+   "deepseek-v4.1-flash": [
+    1.0,
+    1.0,
+    1.0,
+    "deepseek-v4.1-flash"
+   ],
+   "gemini-4-argon": [
+    0.835,
+    1.0,
+    0.998,
+    "gemini-4-argon"
+   ],
+   "gemini-4-carbon": [
+    0.985,
+    1.0,
+    1.0,
+    "gemini-4-carbon"
+   ],
+   "gemini-4-hydrogen": [
+    0.25,
+    1.0,
+    0.658,
+    "gemini-4-carbon"
+   ],
+   "gemini-4-neon": [
+    0.082,
+    1.0,
+    0.785,
+    "gemini-4-carbon"
+   ],
+   "gpt-6-astra": [
+    0.402,
+    1.0,
+    0.998,
+    "gpt-6.1-sol"
+   ],
+   "gpt-6-luna": [
+    0.66,
+    0.998,
+    0.752,
+    "gpt-6-luna"
+   ],
+   "gpt-6-sol": [
+    0.275,
+    1.0,
+    0.497,
+    "gpt-6-luna"
+   ],
+   "gpt-6.1-sol": [
+    0.668,
+    1.0,
+    1.0,
+    "gpt-6.1-sol"
+   ],
+   "gpt-6.1-terra": [
+    0.488,
+    1.0,
+    0.795,
+    "gpt-6.1-terra"
+   ],
+   "gpt-6.2-astra": [
+    0.98,
+    1.0,
+    1.0,
+    "gpt-6.2-astra"
+   ],
+   "gpt-6.2-sol": [
+    0.365,
+    1.0,
+    0.992,
+    "gpt-6.2-astra"
+   ],
+   "gpt-6.3-astra": [
+    0.982,
+    1.0,
+    0.992,
+    "gpt-6.3-astra"
+   ],
+   "kimi-k2.6": [
+    0.098,
+    0.105,
+    0.24,
+    "qwen4-max"
+   ],
+   "kimi-k3": [
+    0.982,
+    0.982,
+    1.0,
+    "kimi-k3"
+   ],
+   "kimi-k3.1-pro": [
+    0.0,
+    0.0,
+    0.0,
+    "gpt-6-astra"
+   ],
+   "qwen3.8-max": [
+    0.0,
+    0.0,
+    0.0,
+    "deepseek-v4.1-flash"
+   ],
+   "qwen4-max": [
+    0.0,
+    0.0,
+    0.0,
+    "claude-opus-5"
+   ]
+  },
+  "10": {
+   "claude-fable-5": [
+    0.0,
+    0.03,
+    0.487,
+    "kimi-k3"
+   ],
+   "claude-fable-5.1": [
+    0.01,
+    0.998,
+    0.515,
+    "claude-opus-5"
+   ],
+   "claude-fable-5.2": [
+    1.0,
+    1.0,
+    1.0,
+    "claude-fable-5.2"
+   ],
+   "claude-haiku-5.5": [
+    0.972,
+    1.0,
+    1.0,
+    "claude-haiku-5.5"
+   ],
+   "claude-opus-5": [
+    1.0,
+    1.0,
+    1.0,
+    "claude-opus-5"
+   ],
+   "claude-opus-5.5": [
+    0.585,
+    1.0,
+    0.795,
+    "claude-opus-5.5"
+   ],
+   "claude-sonnet-5": [
+    0.628,
+    1.0,
+    0.948,
+    "claude-sonnet-5"
+   ],
+   "claude-sonnet-5.5": [
+    0.998,
+    1.0,
+    1.0,
+    "claude-sonnet-5.5"
+   ],
+   "deepseek-v4.1-flash": [
+    1.0,
+    1.0,
+    1.0,
+    "deepseek-v4.1-flash"
+   ],
+   "gemini-4-argon": [
+    0.975,
+    1.0,
+    1.0,
+    "gemini-4-argon"
+   ],
+   "gemini-4-carbon": [
+    1.0,
+    1.0,
+    1.0,
+    "gemini-4-carbon"
+   ],
+   "gemini-4-hydrogen": [
+    0.202,
+    1.0,
+    0.712,
+    "gemini-4-carbon"
+   ],
+   "gemini-4-neon": [
+    0.018,
+    1.0,
+    0.912,
+    "gemini-4-carbon"
+   ],
+   "gpt-6-astra": [
+    0.395,
+    1.0,
+    1.0,
+    "gpt-6-astra"
+   ],
+   "gpt-6-luna": [
+    0.702,
+    1.0,
+    0.795,
+    "gpt-6-luna"
+   ],
+   "gpt-6-sol": [
+    0.275,
+    1.0,
+    0.522,
+    "gpt-6-sol"
+   ],
+   "gpt-6.1-sol": [
+    0.742,
+    1.0,
+    1.0,
+    "gpt-6.1-sol"
+   ],
+   "gpt-6.1-terra": [
+    0.61,
+    1.0,
+    0.945,
+    "gpt-6.1-terra"
+   ],
+   "gpt-6.2-astra": [
+    1.0,
+    1.0,
+    1.0,
+    "gpt-6.2-astra"
+   ],
+   "gpt-6.2-sol": [
+    0.318,
+    1.0,
+    1.0,
+    "gpt-6.2-astra"
+   ],
+   "gpt-6.3-astra": [
+    1.0,
+    1.0,
+    1.0,
+    "gpt-6.3-astra"
+   ],
+   "kimi-k2.6": [
+    0.012,
+    0.012,
+    0.103,
+    "qwen4-max"
+   ],
+   "kimi-k3": [
+    1.0,
+    1.0,
+    1.0,
+    "kimi-k3"
+   ],
+   "kimi-k3.1-pro": [
+    0.0,
+    0.0,
+    0.0,
+    "gpt-6-astra"
+   ],
+   "qwen3.8-max": [
+    0.0,
+    0.0,
+    0.0,
+    "deepseek-v4.1-flash"
+   ],
+   "qwen4-max": [
+    0.0,
+    0.0,
+    0.0,
+    "claude-opus-5"
+   ]
+  }
+ }
+}

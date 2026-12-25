@@ -1,4 +1,38 @@
-# MIRA status • 24 December 2026
+# MIRA status • 25 December 2026
+
+**New here? Read [START-HERE.md](START-HERE.md).**
+
+[Study 1106](reports/study1106.md), the first fair test of Ask mode in real chats: five of six models exact from three replies, none wrong, Kimi K3.1 Pro unknown. The mark was five. Gemini 4 Argon and Carbon, GPT-6.3 Astra and Qwen are not tested yet.
+
+[How MIRA can reach its goal](research/goal1106.md). Exact versions from ordinary replies should be dropped: trained in one place and read in another, they come out near chance, however many replies are averaged ([1103 to 1105](reports/study1103.md)). Asking works: three number replies split most near-twin versions, and a few fixed ordinary questions split Gemini 4 Argon from Carbon better than numbers do. Filters trained on outside models don't carry over to a new place. The path, pass marks, costs and the laptop's next jobs are in the plan. [Plan if 996 misses only one mark](research/study1102.md) and [review of its code](reports/study1102-review.md).
+
+[Teaching Kimi K3.1 Pro](reports/study1100.md) and [the Kimi short list](reports/study1101.md). Six new real-chat lists from Kimi K3.1 Pro on max: four for learning, two for testing. Taught rules put K3.1 Pro on the short list for one test reply and for both together; the live rules named Kimi K3 or SWE-2.1. The first version narrowly failed the harm check. A slightly wider short list inside Kimi passes it. The page now uses it.
+
+[Quote marks and extra Kimi replies](reports/study989.md). Study 989 checked two questions from study 995. Turning all quotes curly drops Claude from 94% to 13% on a new publisher when MIRA was trained on quotes as published. Straight quotes remove that weakness but don't raise the average there. Extra Kimi replies from one place did not make other companies look like Kimi in a consistent way.
+
+[Learning from several places](reports/study988.md). Study 988 searched once for new free replies. It found one learning set for all six companies (mostly older versions) and, unopened, 174 answers from the real ChatGPT, Gemini and DeepSeek websites that could serve as a company-level final test. Training on two small places instead of one gave no clear gain on a third, but every score was close to guessing, so the test was too small to settle it.
+
+[One small language model per company](reports/study987.md). Study 987 tried it for ordinary replies in the cloud. Alone it is no better than the usual classifier on a new publisher. Mixed in, it adds 4 points with formatting marks and about nothing without them. Refitting the usual classifier on fresh questions gives a similar gain for almost no work. Reading more replies does not fix a new place: Kimi, DeepSeek and Qwen are then called Claude more often, not less.
+
+[First fair test of Ask mode](reports/study986.md). Study 986 scored the live rules once on 15 fresh replies from Claude Haiku 5.5, Sonnet 5.6 and Opus 5.6, run as Claude Code helpers. 14 exact, 1 company only, 0 wrong, and all three groups of three exact. Claude only, and not the normal chat app. Fable 5.2 could not be run without paid credits.
+
+[Why MIRA is stuck](research/study984.md). Ask mode is close to solved in settings it has seen and loses most in new ones. Eight example lists from a new route bring three-reply answers there from 86% to 93% ([982](reports/study982.md)). Ordinary text has not given exact versions outside the training sources, for us or in published work. A quiz of obscure facts was checked and not built ([983](reports/study983.md)). The page now takes five replies.
+
+[What to expect in a new app](reports/study980.md). With a whole route hidden from training, three replies gave the right version or short list 76% of the time, unknown 15%, wrong 3%. This is the fairer guide for real chats. Several other methods gave no gain, so new lists from real apps matter most.
+
+[Kimi K3 with thinking on](reports/study979.md). SWE-2.1 was trained on Kimi K3 by its makers, so study 979 counts its lists as Kimi K3 with thinking on and answers "Kimi K3 or SWE-2.1". The real Kimi K3 chat, unknown until now, gets that answer; it also gave the idea, so it is not a test. Nothing else moved. Kimi K3.1 Pro with thinking on is still unknown. On the browser page.
+
+[Ask mode, fourth version](reports/study978.md). Study 978 adds a comparison inside the chosen company to tell look-alike versions apart. In practice runs with three replies the exact version came out in 83% of cases (73% under 977), wrong names 0.8% (0.4%). Gemini rose from 30% to 56%. No locked test yet. Kimi is unchanged.
+
+[Ask mode, third version](reports/study977.md). Study 977 adds 1,302 lists and 318 measurements to the 975 rules and was on the browser page until 978. Cross-validated with three replies, the right version or short list came out in 90% of cases (87% before) and unknown in 5.5%. No locked test yet, because every free list is used. On eight real chats it named Gemini Helium, Claude Opus 5.6 and GPT-6.3 Astra (three replies together). Kimi still comes out as unknown. No app change. Next: Kimi chat lists, then one locked test on new chats.
+
+[Second check of 975](reports/study976.md). Study 976 scored the unchanged 975 rules once on more unused lists. Three replies gave the right version or short list for 32 of 36 GPT groups at high thinking and 16 of 16 DeepSeek groups, none wrong. None of 297 lists from unlisted models got a version name; 11 got a wrong company.
+
+[Ask mode, second version](reports/study975.md). Study 975 added about 1,700 free lists and new answer rules. On reserved GPT and Claude lists scored once, three replies gave the right version or short list for 184 of 187 groups, against 105 for 974, with 1 unknown and none wrong. 180 of 187 without that source in training. Gemini, Kimi, Qwen and DeepSeek had no fresh lists to test. Kimi chats still come out as unknown. The browser page uses the new rules. No app change. Next: Kimi chat lists and a fresh test on real chats.
+
+[Ask mode](reports/study974.md). Study 974 answers with an exact version, a short list, a company or unknown. On 136 three-list groups from listed models, scored once, it gave 100 right answers, 36 unknown and none wrong. Unlisted models were wrongly named in 19 of 263. API replies only. Kimi chats with thinking come out as unknown. A browser page is in `mira/ask/page`. No app change. Next: Kimi chat lists and a fresh test on real chats.
+
+[Asking a fixed question](reports/study973.md). Feasibility check 973 scored lists of about 300 numbers from public API replies. Three lists gave the exact version for 613 of 681 groups and the company for 680, with GPT-6 Astra and GPT-6.1 Sol joined. Unlisted models were wrongly named in 3%. Chat apps are untested. No app change. Next: a few lists from real chat apps.
 
 [Typing marks](reports/study995.md). Study 995 straightened quote marks in training and use. MIRA no longer changes its answer with them (worst reading 43.8% to 53.1%), but text as it is lost 2.6 points and outsiders got 25% more wrong names, so it is not adopted and the LinkedIn final stays sealed. On the exposed film answers Claude goes from 21 to 243 of 270, while ChatGPT and Gemini get worse and lean to Kimi. [Study 996](research/study996.md) uses straight quotes as the one planned change from 991. Its training is finished and its comparison is paused at 49 of 54 sets, with the laptop off. The plan says how to resume.
 

@@ -1,0 +1,351 @@
+{
+ "live": {
+  "1": {
+   "right": 76.94,
+   "wrong": 2.74,
+   "outside": 4.62
+  },
+  "2": {
+   "right": 85.75,
+   "wrong": 1.36,
+   "outside": 3.96
+  },
+  "3": {
+   "right": 90.65,
+   "wrong": 0.86,
+   "outside": 3.79
+  }
+ },
+ "gap 6": {
+  "1": {
+   "right": 76.84,
+   "wrong": 2.7,
+   "outside": 4.58
+  },
+  "2": {
+   "right": 85.67,
+   "wrong": 1.88,
+   "outside": 4.09
+  },
+  "3": {
+   "right": 90.63,
+   "wrong": 0.86,
+   "outside": 3.79
+  },
+  "passes": true,
+  "kimi": {
+   "1": {
+    "kimi-k3": {
+     "called K3.1 Pro": 4.56,
+     "company right": 1.88,
+     "company wrong": 0.26,
+     "exact right": 14.58,
+     "exact wrong": 1.16,
+     "short list right": 4.33,
+     "unknown": 77.79
+    },
+    "kimi-k3-swe": {
+     "called K3.1 Pro": 0.69,
+     "company right": 3.82,
+     "exact right": 64.93,
+     "exact wrong": 0.35,
+     "short list right": 0.35,
+     "unknown": 30.56
+    },
+    "kimi-k3.1-pro": {
+     "company right": 4.17,
+     "exact right": 18.06,
+     "exact wrong": 9.72,
+     "random": 2.08,
+     "short list right": 1.39,
+     "unknown": 64.58
+    },
+    "kimi-k2.8-preview": {
+     "company right": 5.56,
+     "company wrong": 2.78,
+     "random": 2.78,
+     "unknown": 88.89
+    },
+    "kimi-k3.2-flash": {
+     "company wrong": 3.97,
+     "exact wrong": 0.79,
+     "unknown": 95.24
+    }
+   },
+   "3": {
+    "kimi-k3": {
+     "company right": 13.19,
+     "exact right": 30.9,
+     "unknown": 55.9
+    },
+    "kimi-k3-swe": {
+     "called K3.1 Pro": 25.0,
+     "exact right": 75.0,
+     "short list right": 25.0
+    },
+    "kimi-k3.1-pro": {
+     "company right": 28.12,
+     "exact right": 47.92,
+     "unknown": 23.96
+    },
+    "kimi-k2.8-preview": {
+     "unknown": 100.0
+    },
+    "kimi-k3.2-flash": {
+     "company wrong": 3.33,
+     "unknown": 96.67
+    }
+   }
+  }
+ },
+ "gap 8": {
+  "1": {
+   "right": 76.84,
+   "wrong": 2.7,
+   "outside": 4.58
+  },
+  "2": {
+   "right": 85.67,
+   "wrong": 1.88,
+   "outside": 4.09
+  },
+  "3": {
+   "right": 90.62,
+   "wrong": 0.86,
+   "outside": 3.79
+  },
+  "passes": true,
+  "kimi": {
+   "1": {
+    "kimi-k3": {
+     "called K3.1 Pro": 4.56,
+     "company right": 1.88,
+     "company wrong": 0.26,
+     "exact right": 14.58,
+     "exact wrong": 1.16,
+     "short list right": 4.33,
+     "unknown": 77.79
+    },
+    "kimi-k3-swe": {
+     "called K3.1 Pro": 0.69,
+     "company right": 3.82,
+     "exact right": 64.93,
+     "exact wrong": 0.35,
+     "short list right": 0.35,
+     "unknown": 30.56
+    },
+    "kimi-k3.1-pro": {
+     "company right": 4.17,
+     "exact right": 18.06,
+     "exact wrong": 9.72,
+     "random": 2.08,
+     "short list right": 1.39,
+     "unknown": 64.58
+    },
+    "kimi-k2.8-preview": {
+     "company right": 5.56,
+     "company wrong": 2.78,
+     "random": 2.78,
+     "unknown": 88.89
+    },
+    "kimi-k3.2-flash": {
+     "company wrong": 3.97,
+     "exact wrong": 0.79,
+     "unknown": 95.24
+    }
+   },
+   "3": {
+    "kimi-k3": {
+     "company right": 13.19,
+     "exact right": 28.12,
+     "short list right": 2.78,
+     "unknown": 55.9
+    },
+    "kimi-k3-swe": {
+     "called K3.1 Pro": 25.0,
+     "exact right": 75.0,
+     "short list right": 25.0
+    },
+    "kimi-k3.1-pro": {
+     "company right": 28.12,
+     "exact right": 47.92,
+     "unknown": 23.96
+    },
+    "kimi-k2.8-preview": {
+     "unknown": 100.0
+    },
+    "kimi-k3.2-flash": {
+     "company wrong": 3.33,
+     "unknown": 96.67
+    }
+   }
+  }
+ },
+ "gap 10": {
+  "1": {
+   "right": 76.83,
+   "wrong": 2.7,
+   "outside": 4.58
+  },
+  "2": {
+   "right": 85.67,
+   "wrong": 1.88,
+   "outside": 4.09
+  },
+  "3": {
+   "right": 90.62,
+   "wrong": 0.86,
+   "outside": 3.79
+  },
+  "passes": true,
+  "kimi": {
+   "1": {
+    "kimi-k3": {
+     "called K3.1 Pro": 4.8,
+     "company right": 1.88,
+     "company wrong": 0.26,
+     "exact right": 14.35,
+     "exact wrong": 1.16,
+     "short list right": 4.56,
+     "unknown": 77.79
+    },
+    "kimi-k3-swe": {
+     "called K3.1 Pro": 0.69,
+     "company right": 3.82,
+     "exact right": 64.93,
+     "exact wrong": 0.35,
+     "short list right": 0.35,
+     "unknown": 30.56
+    },
+    "kimi-k3.1-pro": {
+     "company right": 4.17,
+     "exact right": 18.06,
+     "exact wrong": 9.72,
+     "random": 2.08,
+     "short list right": 1.39,
+     "unknown": 64.58
+    },
+    "kimi-k2.8-preview": {
+     "company right": 5.56,
+     "company wrong": 2.78,
+     "random": 2.78,
+     "unknown": 88.89
+    },
+    "kimi-k3.2-flash": {
+     "company wrong": 3.97,
+     "exact wrong": 0.79,
+     "unknown": 95.24
+    }
+   },
+   "3": {
+    "kimi-k3": {
+     "company right": 13.19,
+     "exact right": 28.12,
+     "short list right": 2.78,
+     "unknown": 55.9
+    },
+    "kimi-k3-swe": {
+     "called K3.1 Pro": 25.0,
+     "exact right": 75.0,
+     "short list right": 25.0
+    },
+    "kimi-k3.1-pro": {
+     "company right": 28.12,
+     "exact right": 47.92,
+     "unknown": 23.96
+    },
+    "kimi-k2.8-preview": {
+     "unknown": 100.0
+    },
+    "kimi-k3.2-flash": {
+     "company wrong": 3.33,
+     "unknown": 96.67
+    }
+   }
+  }
+ },
+ "gap 12": {
+  "1": {
+   "right": 77.01,
+   "wrong": 2.53,
+   "outside": 4.58
+  },
+  "2": {
+   "right": 85.67,
+   "wrong": 1.88,
+   "outside": 4.09
+  },
+  "3": {
+   "right": 90.63,
+   "wrong": 0.86,
+   "outside": 3.79
+  },
+  "passes": true,
+  "kimi": {
+   "1": {
+    "kimi-k3": {
+     "called K3.1 Pro": 4.8,
+     "company right": 1.88,
+     "company wrong": 0.26,
+     "exact right": 14.35,
+     "exact wrong": 1.16,
+     "short list right": 4.56,
+     "unknown": 77.79
+    },
+    "kimi-k3-swe": {
+     "called K3.1 Pro": 8.33,
+     "company right": 3.82,
+     "exact right": 57.29,
+     "exact wrong": 0.35,
+     "short list right": 7.99,
+     "unknown": 30.56
+    },
+    "kimi-k3.1-pro": {
+     "company right": 4.17,
+     "exact right": 9.38,
+     "random": 2.08,
+     "short list right": 18.4,
+     "short list wrong": 1.39,
+     "unknown": 64.58
+    },
+    "kimi-k2.8-preview": {
+     "company right": 5.56,
+     "company wrong": 2.78,
+     "random": 2.78,
+     "unknown": 88.89
+    },
+    "kimi-k3.2-flash": {
+     "company wrong": 3.97,
+     "exact wrong": 0.79,
+     "unknown": 95.24
+    }
+   },
+   "3": {
+    "kimi-k3": {
+     "company right": 13.19,
+     "exact right": 28.12,
+     "short list right": 2.78,
+     "unknown": 55.9
+    },
+    "kimi-k3-swe": {
+     "called K3.1 Pro": 25.0,
+     "exact right": 75.0,
+     "short list right": 25.0
+    },
+    "kimi-k3.1-pro": {
+     "company right": 28.12,
+     "exact right": 39.58,
+     "short list right": 8.33,
+     "unknown": 23.96
+    },
+    "kimi-k2.8-preview": {
+     "unknown": 100.0
+    },
+    "kimi-k3.2-flash": {
+     "company wrong": 3.33,
+     "unknown": 96.67
+    }
+   }
+  }
+ }
+}

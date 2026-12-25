@@ -1,0 +1,1212 @@
+{
+ "ModelTrace, reserved half": {
+  "974": {
+   "1": {
+    "answers": {
+     "older": {
+      "company right": 16
+     },
+     "listed": {
+      "company right": 11,
+      "exact right": 283,
+      "exact wrong": 9,
+      "random": 2,
+      "short list right": 51,
+      "short list wrong": 5,
+      "unknown": 235
+     }
+    },
+    "models": {
+     "claude-haiku-4.5": {
+      "company right": 16
+     },
+     "claude-haiku-5.5": {
+      "exact right": 18
+     },
+     "claude-opus-5.5": {
+      "exact right": 15,
+      "unknown": 3
+     },
+     "claude-sonnet-5.5": {
+      "unknown": 11,
+      "exact right": 5,
+      "short list right": 2
+     },
+     "gpt-6-astra": {
+      "exact right": 191,
+      "unknown": 191,
+      "short list right": 19,
+      "company right": 8,
+      "exact wrong: gpt-6.2-sol": 1
+     },
+     "gpt-6-luna": {
+      "exact right": 9,
+      "unknown": 8,
+      "company right": 1
+     },
+     "gpt-6-sol": {
+      "unknown": 9,
+      "exact right": 5,
+      "company right": 2
+     },
+     "gpt-6.1-terra": {
+      "unknown": 4,
+      "exact right": 3,
+      "short list right": 1
+     },
+     "gpt-6.2-astra": {
+      "exact right": 19,
+      "short list right": 14,
+      "exact wrong: gpt-6.3-astra": 1,
+      "short list wrong: gpt-6.3-astra, gpt-6-astra": 1,
+      "unknown": 1
+     },
+     "gpt-6.2-sol": {
+      "unknown": 2,
+      "exact right": 2,
+      "short list wrong: gpt-6.3-astra, gpt-6-astra": 1,
+      "short list wrong: gpt-6.2-astra, gpt-6.3-astra": 1,
+      "exact wrong: gpt-6.3-astra": 1,
+      "exact wrong: gpt-6-astra": 1,
+      "short list right": 1
+     },
+     "gpt-6.3-astra": {
+      "exact right": 16,
+      "short list right": 14,
+      "unknown": 6,
+      "random": 2,
+      "short list wrong: gpt-6.2-astra, gpt-6.2-sol": 2,
+      "exact wrong: gpt-6.2-astra": 2,
+      "exact wrong: gpt-6.2-sol": 2,
+      "exact wrong: gpt-6-astra": 1
+     }
+    }
+   },
+   "2": {
+    "answers": {
+     "older": {
+      "company right": 5
+     },
+     "listed": {
+      "company right": 40,
+      "exact right": 109,
+      "exact wrong": 1,
+      "short list right": 12,
+      "unknown": 94
+     }
+    },
+    "models": {
+     "claude-haiku-4.5": {
+      "company right": 5
+     },
+     "claude-haiku-5.5": {
+      "exact right": 6
+     },
+     "claude-opus-5.5": {
+      "exact right": 5,
+      "company right": 1
+     },
+     "claude-sonnet-5.5": {
+      "unknown": 5,
+      "exact right": 1
+     },
+     "gpt-6-astra": {
+      "unknown": 81,
+      "exact right": 79,
+      "company right": 32,
+      "short list right": 1
+     },
+     "gpt-6-luna": {
+      "unknown": 4,
+      "exact right": 1,
+      "company right": 1
+     },
+     "gpt-6-sol": {
+      "company right": 3,
+      "unknown": 2,
+      "exact right": 1
+     },
+     "gpt-6.1-terra": {
+      "exact right": 2,
+      "unknown": 1
+     },
+     "gpt-6.2-astra": {
+      "exact right": 7,
+      "short list right": 5
+     },
+     "gpt-6.2-sol": {
+      "unknown": 1,
+      "short list right": 1,
+      "exact right": 1
+     },
+     "gpt-6.3-astra": {
+      "exact right": 6,
+      "short list right": 5,
+      "company right": 3,
+      "exact wrong: gpt-6.2-sol": 1
+     }
+    }
+   },
+   "3": {
+    "answers": {
+     "older": {
+      "company right": 5
+     },
+     "listed": {
+      "company right": 2,
+      "exact right": 60,
+      "short list right": 45,
+      "short list wrong": 1,
+      "unknown": 79
+     }
+    },
+    "models": {
+     "claude-haiku-4.5": {
+      "company right": 5
+     },
+     "claude-haiku-5.5": {
+      "exact right": 6
+     },
+     "claude-opus-5.5": {
+      "exact right": 6
+     },
+     "claude-sonnet-5.5": {
+      "unknown": 5,
+      "short list right": 1
+     },
+     "gpt-6-astra": {
+      "unknown": 66,
+      "exact right": 36,
+      "short list right": 25
+     },
+     "gpt-6-luna": {
+      "unknown": 2,
+      "exact right": 2,
+      "short list right": 1,
+      "company right": 1
+     },
+     "gpt-6-sol": {
+      "exact right": 2,
+      "unknown": 2
+     },
+     "gpt-6.1-terra": {
+      "short list right": 1,
+      "exact right": 1
+     },
+     "gpt-6.2-astra": {
+      "exact right": 7,
+      "short list right": 5
+     },
+     "gpt-6.2-sol": {
+      "unknown": 1,
+      "company right": 1,
+      "short list right": 1
+     },
+     "gpt-6.3-astra": {
+      "short list right": 11,
+      "unknown": 3,
+      "short list wrong: gpt-6.2-sol, gpt-6.2-astra": 1
+     }
+    }
+   }
+  },
+  "975": {
+   "1": {
+    "answers": {
+     "older": {
+      "company right": 16
+     },
+     "listed": {
+      "company right": 11,
+      "exact right": 501,
+      "exact wrong": 4,
+      "short list right": 51,
+      "unknown": 29
+     }
+    },
+    "models": {
+     "claude-haiku-4.5": {
+      "company right": 16
+     },
+     "claude-haiku-5.5": {
+      "exact right": 17,
+      "company right": 1
+     },
+     "claude-opus-5.5": {
+      "exact right": 15,
+      "short list right": 2,
+      "company right": 1
+     },
+     "claude-sonnet-5.5": {
+      "exact right": 15,
+      "unknown": 2,
+      "company right": 1
+     },
+     "gpt-6-astra": {
+      "exact right": 381,
+      "short list right": 19,
+      "unknown": 7,
+      "company right": 3
+     },
+     "gpt-6-luna": {
+      "exact right": 9,
+      "unknown": 7,
+      "company right": 2
+     },
+     "gpt-6-sol": {
+      "exact right": 9,
+      "unknown": 3,
+      "company right": 2,
+      "short list right": 2
+     },
+     "gpt-6.1-terra": {
+      "unknown": 4,
+      "exact right": 2,
+      "short list right": 1,
+      "company right": 1
+     },
+     "gpt-6.2-astra": {
+      "exact right": 25,
+      "short list right": 9,
+      "exact wrong: gpt-6.3-astra": 1,
+      "unknown": 1
+     },
+     "gpt-6.2-sol": {
+      "exact right": 5,
+      "short list right": 3,
+      "unknown": 1
+     },
+     "gpt-6.3-astra": {
+      "exact right": 23,
+      "short list right": 15,
+      "unknown": 4,
+      "exact wrong: gpt-6.2-sol": 2,
+      "exact wrong: gpt-6.2-astra": 1
+     }
+    }
+   },
+   "2": {
+    "answers": {
+     "older": {
+      "company right": 5
+     },
+     "listed": {
+      "company right": 4,
+      "exact right": 236,
+      "exact wrong": 1,
+      "short list right": 11,
+      "unknown": 4
+     }
+    },
+    "models": {
+     "claude-haiku-4.5": {
+      "company right": 5
+     },
+     "claude-haiku-5.5": {
+      "exact right": 6
+     },
+     "claude-opus-5.5": {
+      "exact right": 6
+     },
+     "claude-sonnet-5.5": {
+      "exact right": 6
+     },
+     "gpt-6-astra": {
+      "exact right": 190,
+      "company right": 1,
+      "short list right": 1,
+      "unknown": 1
+     },
+     "gpt-6-luna": {
+      "company right": 2,
+      "exact right": 2,
+      "unknown": 2
+     },
+     "gpt-6-sol": {
+      "exact right": 6
+     },
+     "gpt-6.1-terra": {
+      "exact right": 1,
+      "short list right": 1,
+      "unknown": 1
+     },
+     "gpt-6.2-astra": {
+      "exact right": 8,
+      "short list right": 4
+     },
+     "gpt-6.2-sol": {
+      "exact right": 2,
+      "company right": 1
+     },
+     "gpt-6.3-astra": {
+      "exact right": 9,
+      "short list right": 5,
+      "exact wrong: gpt-6.2-sol": 1
+     }
+    }
+   },
+   "3": {
+    "answers": {
+     "older": {
+      "company right": 5
+     },
+     "listed": {
+      "company right": 2,
+      "exact right": 178,
+      "short list right": 6,
+      "unknown": 1
+     }
+    },
+    "models": {
+     "claude-haiku-4.5": {
+      "company right": 5
+     },
+     "claude-haiku-5.5": {
+      "exact right": 6
+     },
+     "claude-opus-5.5": {
+      "exact right": 6
+     },
+     "claude-sonnet-5.5": {
+      "exact right": 6
+     },
+     "gpt-6-astra": {
+      "exact right": 127
+     },
+     "gpt-6-luna": {
+      "exact right": 3,
+      "company right": 2,
+      "unknown": 1
+     },
+     "gpt-6-sol": {
+      "exact right": 4
+     },
+     "gpt-6.1-terra": {
+      "exact right": 2
+     },
+     "gpt-6.2-astra": {
+      "exact right": 10,
+      "short list right": 2
+     },
+     "gpt-6.2-sol": {
+      "exact right": 3
+     },
+     "gpt-6.3-astra": {
+      "exact right": 11,
+      "short list right": 4
+     }
+    }
+   }
+  },
+  "975 without ModelTrace in training": {
+   "1": {
+    "answers": {
+     "older": {
+      "company right": 16
+     },
+     "listed": {
+      "company right": 20,
+      "exact right": 462,
+      "exact wrong": 4,
+      "short list right": 67,
+      "short list wrong": 1,
+      "unknown": 42
+     }
+    },
+    "models": {
+     "claude-haiku-4.5": {
+      "company right": 16
+     },
+     "claude-haiku-5.5": {
+      "exact right": 17,
+      "company right": 1
+     },
+     "claude-opus-5.5": {
+      "exact right": 14,
+      "short list right": 2,
+      "company right": 1,
+      "unknown": 1
+     },
+     "claude-sonnet-5.5": {
+      "exact right": 7,
+      "unknown": 6,
+      "company right": 3,
+      "short list right": 2
+     },
+     "gpt-6-astra": {
+      "exact right": 360,
+      "short list right": 35,
+      "unknown": 10,
+      "company right": 5
+     },
+     "gpt-6-luna": {
+      "unknown": 9,
+      "exact right": 5,
+      "company right": 4
+     },
+     "gpt-6-sol": {
+      "exact right": 6,
+      "company right": 4,
+      "unknown": 4,
+      "short list right": 2
+     },
+     "gpt-6.1-terra": {
+      "unknown": 5,
+      "exact right": 3
+     },
+     "gpt-6.2-astra": {
+      "exact right": 24,
+      "short list right": 8,
+      "unknown": 2,
+      "exact wrong: gpt-6.3-astra": 1,
+      "company right": 1
+     },
+     "gpt-6.2-sol": {
+      "exact right": 6,
+      "short list right": 2,
+      "unknown": 1
+     },
+     "gpt-6.3-astra": {
+      "exact right": 20,
+      "short list right": 16,
+      "unknown": 4,
+      "exact wrong: gpt-6.2-sol": 2,
+      "exact wrong: gpt-6-astra": 1,
+      "company right": 1,
+      "short list wrong: gpt-6.2-sol, gpt-6.2-astra": 1
+     }
+    }
+   },
+   "2": {
+    "answers": {
+     "older": {
+      "company right": 5
+     },
+     "listed": {
+      "company right": 7,
+      "exact right": 227,
+      "exact wrong": 1,
+      "short list right": 14,
+      "unknown": 7
+     }
+    },
+    "models": {
+     "claude-haiku-4.5": {
+      "company right": 5
+     },
+     "claude-haiku-5.5": {
+      "exact right": 6
+     },
+     "claude-opus-5.5": {
+      "exact right": 5,
+      "short list right": 1
+     },
+     "claude-sonnet-5.5": {
+      "exact right": 3,
+      "unknown": 1,
+      "short list right": 1,
+      "company right": 1
+     },
+     "gpt-6-astra": {
+      "exact right": 188,
+      "short list right": 2,
+      "company right": 2,
+      "unknown": 1
+     },
+     "gpt-6-luna": {
+      "unknown": 4,
+      "exact right": 2
+     },
+     "gpt-6-sol": {
+      "exact right": 4,
+      "company right": 2
+     },
+     "gpt-6.1-terra": {
+      "exact right": 1,
+      "short list right": 1,
+      "unknown": 1
+     },
+     "gpt-6.2-astra": {
+      "exact right": 8,
+      "short list right": 4
+     },
+     "gpt-6.2-sol": {
+      "exact right": 2,
+      "company right": 1
+     },
+     "gpt-6.3-astra": {
+      "exact right": 8,
+      "short list right": 5,
+      "company right": 1,
+      "exact wrong: gpt-6.2-sol": 1
+     }
+    }
+   },
+   "3": {
+    "answers": {
+     "older": {
+      "company right": 5
+     },
+     "listed": {
+      "company right": 4,
+      "exact right": 168,
+      "short list right": 12,
+      "unknown": 3
+     }
+    },
+    "models": {
+     "claude-haiku-4.5": {
+      "company right": 5
+     },
+     "claude-haiku-5.5": {
+      "exact right": 6
+     },
+     "claude-opus-5.5": {
+      "exact right": 6
+     },
+     "claude-sonnet-5.5": {
+      "exact right": 3,
+      "unknown": 1,
+      "short list right": 1,
+      "company right": 1
+     },
+     "gpt-6-astra": {
+      "exact right": 126,
+      "short list right": 1
+     },
+     "gpt-6-luna": {
+      "company right": 3,
+      "unknown": 2,
+      "exact right": 1
+     },
+     "gpt-6-sol": {
+      "exact right": 4
+     },
+     "gpt-6.1-terra": {
+      "exact right": 2
+     },
+     "gpt-6.2-astra": {
+      "exact right": 10,
+      "short list right": 2
+     },
+     "gpt-6.2-sol": {
+      "exact right": 3
+     },
+     "gpt-6.3-astra": {
+      "short list right": 8,
+      "exact right": 7
+     }
+    }
+   }
+  }
+ },
+ "raw archives": {
+  "974": {
+   "1": {
+    "answers": {
+     "listed": {
+      "company right": 3,
+      "exact right": 57,
+      "unknown": 2
+     },
+     "older": {
+      "company right": 3,
+      "exact wrong": 1,
+      "unknown": 7
+     },
+     "other company": {
+      "company wrong": 4,
+      "random": 1,
+      "unknown": 159
+     }
+    },
+    "models": {
+     "claude-opus-5.5": {
+      "exact right": 28
+     },
+     "deepseek-v4-flash-0731": {
+      "unknown": 6,
+      "company right": 3,
+      "exact wrong: gpt-6.2-sol": 1
+     },
+     "gpt-6-luna": {
+      "exact right": 14
+     },
+     "gpt-6-sol": {
+      "exact right": 15,
+      "company right": 3,
+      "unknown": 2
+     },
+     "grok-4.7": {
+      "unknown": 19
+     },
+     "mimo-v2.5": {
+      "unknown": 29
+     },
+     "mimo-v2.5-pro": {
+      "unknown": 33,
+      "random": 1
+     },
+     "mimo-v2.6-flash": {
+      "unknown": 24
+     },
+     "mimo-v2.6-pro": {
+      "unknown": 32
+     },
+     "openpangu-2.0-flash": {
+      "company wrong: deepseek": 3,
+      "unknown": 1,
+      "company wrong: gemini": 1
+     },
+     "openpangu-2.0-pro": {
+      "unknown": 2
+     },
+     "qwen3.8-flash": {
+      "unknown": 1
+     },
+     "step-5-preview": {
+      "unknown": 19
+     }
+    }
+   },
+   "2": {
+    "answers": {
+     "listed": {
+      "company right": 7,
+      "exact right": 24
+     },
+     "older": {
+      "company right": 1,
+      "unknown": 2
+     },
+     "other company": {
+      "company wrong": 1,
+      "unknown": 77
+     }
+    },
+    "models": {
+     "claude-opus-5.5": {
+      "exact right": 14
+     },
+     "deepseek-v4-flash-0731": {
+      "unknown": 2,
+      "company right": 1
+     },
+     "gpt-6-luna": {
+      "exact right": 7
+     },
+     "gpt-6-sol": {
+      "company right": 7,
+      "exact right": 3
+     },
+     "grok-4.7": {
+      "unknown": 9
+     },
+     "mimo-v2.5": {
+      "unknown": 14
+     },
+     "mimo-v2.5-pro": {
+      "unknown": 17
+     },
+     "mimo-v2.6-flash": {
+      "unknown": 12
+     },
+     "mimo-v2.6-pro": {
+      "unknown": 16
+     },
+     "openpangu-2.0-flash": {
+      "company wrong: deepseek": 1
+     },
+     "step-5-preview": {
+      "unknown": 9
+     }
+    }
+   },
+   "3": {
+    "answers": {
+     "listed": {
+      "exact right": 18,
+      "unknown": 1
+     },
+     "older": {
+      "unknown": 1
+     },
+     "other company": {
+      "unknown": 50
+     }
+    },
+    "models": {
+     "claude-opus-5.5": {
+      "exact right": 9
+     },
+     "deepseek-v4-flash-0731": {
+      "unknown": 1
+     },
+     "gpt-6-luna": {
+      "exact right": 4
+     },
+     "gpt-6-sol": {
+      "exact right": 5,
+      "unknown": 1
+     },
+     "grok-4.7": {
+      "unknown": 6
+     },
+     "mimo-v2.5": {
+      "unknown": 9
+     },
+     "mimo-v2.5-pro": {
+      "unknown": 11
+     },
+     "mimo-v2.6-flash": {
+      "unknown": 8
+     },
+     "mimo-v2.6-pro": {
+      "unknown": 10
+     },
+     "step-5-preview": {
+      "unknown": 6
+     }
+    }
+   }
+  },
+  "975": {
+   "1": {
+    "answers": {
+     "listed": {
+      "exact right": 62
+     },
+     "older": {
+      "random": 1,
+      "unknown": 10
+     },
+     "other company": {
+      "random": 1,
+      "unknown": 163
+     }
+    },
+    "models": {
+     "claude-opus-5.5": {
+      "exact right": 28
+     },
+     "deepseek-v4-flash-0731": {
+      "unknown": 9,
+      "random": 1
+     },
+     "gpt-6-luna": {
+      "exact right": 14
+     },
+     "gpt-6-sol": {
+      "exact right": 20
+     },
+     "grok-4.7": {
+      "unknown": 19
+     },
+     "mimo-v2.5": {
+      "unknown": 29
+     },
+     "mimo-v2.5-pro": {
+      "unknown": 33,
+      "random": 1
+     },
+     "mimo-v2.6-flash": {
+      "unknown": 24
+     },
+     "mimo-v2.6-pro": {
+      "unknown": 32
+     },
+     "openpangu-2.0-flash": {
+      "unknown": 5
+     },
+     "openpangu-2.0-pro": {
+      "unknown": 2
+     },
+     "qwen3.8-flash": {
+      "unknown": 1
+     },
+     "step-5-preview": {
+      "unknown": 19
+     }
+    }
+   },
+   "2": {
+    "answers": {
+     "listed": {
+      "exact right": 31
+     },
+     "older": {
+      "company right": 1,
+      "random": 1,
+      "unknown": 1
+     },
+     "other company": {
+      "unknown": 78
+     }
+    },
+    "models": {
+     "claude-opus-5.5": {
+      "exact right": 14
+     },
+     "deepseek-v4-flash-0731": {
+      "company right": 1,
+      "random": 1,
+      "unknown": 1
+     },
+     "gpt-6-luna": {
+      "exact right": 7
+     },
+     "gpt-6-sol": {
+      "exact right": 10
+     },
+     "grok-4.7": {
+      "unknown": 9
+     },
+     "mimo-v2.5": {
+      "unknown": 14
+     },
+     "mimo-v2.5-pro": {
+      "unknown": 17
+     },
+     "mimo-v2.6-flash": {
+      "unknown": 12
+     },
+     "mimo-v2.6-pro": {
+      "unknown": 16
+     },
+     "openpangu-2.0-flash": {
+      "unknown": 1
+     },
+     "step-5-preview": {
+      "unknown": 9
+     }
+    }
+   },
+   "3": {
+    "answers": {
+     "listed": {
+      "exact right": 19
+     },
+     "older": {
+      "company right": 1
+     },
+     "other company": {
+      "unknown": 50
+     }
+    },
+    "models": {
+     "claude-opus-5.5": {
+      "exact right": 9
+     },
+     "deepseek-v4-flash-0731": {
+      "company right": 1
+     },
+     "gpt-6-luna": {
+      "exact right": 4
+     },
+     "gpt-6-sol": {
+      "exact right": 6
+     },
+     "grok-4.7": {
+      "unknown": 6
+     },
+     "mimo-v2.5": {
+      "unknown": 9
+     },
+     "mimo-v2.5-pro": {
+      "unknown": 11
+     },
+     "mimo-v2.6-flash": {
+      "unknown": 8
+     },
+     "mimo-v2.6-pro": {
+      "unknown": 10
+     },
+     "step-5-preview": {
+      "unknown": 6
+     }
+    }
+   }
+  },
+  "975 without ModelTrace in training": {
+   "1": {
+    "answers": {
+     "listed": {
+      "exact right": 62
+     },
+     "older": {
+      "random": 1,
+      "unknown": 10
+     },
+     "other company": {
+      "random": 1,
+      "unknown": 163
+     }
+    },
+    "models": {
+     "claude-opus-5.5": {
+      "exact right": 28
+     },
+     "deepseek-v4-flash-0731": {
+      "unknown": 9,
+      "random": 1
+     },
+     "gpt-6-luna": {
+      "exact right": 14
+     },
+     "gpt-6-sol": {
+      "exact right": 20
+     },
+     "grok-4.7": {
+      "unknown": 19
+     },
+     "mimo-v2.5": {
+      "unknown": 29
+     },
+     "mimo-v2.5-pro": {
+      "unknown": 33,
+      "random": 1
+     },
+     "mimo-v2.6-flash": {
+      "unknown": 24
+     },
+     "mimo-v2.6-pro": {
+      "unknown": 32
+     },
+     "openpangu-2.0-flash": {
+      "unknown": 5
+     },
+     "openpangu-2.0-pro": {
+      "unknown": 2
+     },
+     "qwen3.8-flash": {
+      "unknown": 1
+     },
+     "step-5-preview": {
+      "unknown": 19
+     }
+    }
+   },
+   "2": {
+    "answers": {
+     "listed": {
+      "exact right": 31
+     },
+     "older": {
+      "company right": 1,
+      "random": 1,
+      "unknown": 1
+     },
+     "other company": {
+      "unknown": 78
+     }
+    },
+    "models": {
+     "claude-opus-5.5": {
+      "exact right": 14
+     },
+     "deepseek-v4-flash-0731": {
+      "company right": 1,
+      "random": 1,
+      "unknown": 1
+     },
+     "gpt-6-luna": {
+      "exact right": 7
+     },
+     "gpt-6-sol": {
+      "exact right": 10
+     },
+     "grok-4.7": {
+      "unknown": 9
+     },
+     "mimo-v2.5": {
+      "unknown": 14
+     },
+     "mimo-v2.5-pro": {
+      "unknown": 17
+     },
+     "mimo-v2.6-flash": {
+      "unknown": 12
+     },
+     "mimo-v2.6-pro": {
+      "unknown": 16
+     },
+     "openpangu-2.0-flash": {
+      "unknown": 1
+     },
+     "step-5-preview": {
+      "unknown": 9
+     }
+    }
+   },
+   "3": {
+    "answers": {
+     "listed": {
+      "exact right": 19
+     },
+     "older": {
+      "company right": 1
+     },
+     "other company": {
+      "unknown": 50
+     }
+    },
+    "models": {
+     "claude-opus-5.5": {
+      "exact right": 9
+     },
+     "deepseek-v4-flash-0731": {
+      "company right": 1
+     },
+     "gpt-6-luna": {
+      "exact right": 4
+     },
+     "gpt-6-sol": {
+      "exact right": 6
+     },
+     "grok-4.7": {
+      "unknown": 6
+     },
+     "mimo-v2.5": {
+      "unknown": 9
+     },
+     "mimo-v2.5-pro": {
+      "unknown": 11
+     },
+     "mimo-v2.6-flash": {
+      "unknown": 8
+     },
+     "mimo-v2.6-pro": {
+      "unknown": 10
+     },
+     "step-5-preview": {
+      "unknown": 6
+     }
+    }
+   }
+  }
+ },
+ "computer-made": {
+  "974": {
+   "1": {
+    "answers": {
+     "random": {
+      "exact wrong": 1,
+      "random": 899
+     }
+    },
+    "models": {
+     "random": {
+      "random": 899,
+      "exact wrong: gpt-6.2-sol": 1
+     }
+    }
+   },
+   "2": {
+    "answers": {
+     "random": {
+      "random": 300
+     }
+    },
+    "models": {
+     "random": {
+      "random": 300
+     }
+    }
+   },
+   "3": {
+    "answers": {
+     "random": {
+      "random": 300
+     }
+    },
+    "models": {
+     "random": {
+      "random": 300
+     }
+    }
+   }
+  },
+  "975": {
+   "1": {
+    "answers": {
+     "random": {
+      "random": 846,
+      "unknown": 54
+     }
+    },
+    "models": {
+     "random": {
+      "random": 846,
+      "unknown": 54
+     }
+    }
+   },
+   "2": {
+    "answers": {
+     "random": {
+      "random": 300
+     }
+    },
+    "models": {
+     "random": {
+      "random": 300
+     }
+    }
+   },
+   "3": {
+    "answers": {
+     "random": {
+      "random": 300
+     }
+    },
+    "models": {
+     "random": {
+      "random": 300
+     }
+    }
+   }
+  },
+  "975 without ModelTrace in training": {
+   "1": {
+    "answers": {
+     "random": {
+      "random": 844,
+      "unknown": 56
+     }
+    },
+    "models": {
+     "random": {
+      "random": 844,
+      "unknown": 56
+     }
+    }
+   },
+   "2": {
+    "answers": {
+     "random": {
+      "random": 298,
+      "unknown": 2
+     }
+    },
+    "models": {
+     "random": {
+      "random": 298,
+      "unknown": 2
+     }
+    }
+   },
+   "3": {
+    "answers": {
+     "random": {
+      "random": 300
+     }
+    },
+    "models": {
+     "random": {
+      "random": 300
+     }
+    }
+   }
+  }
+ }
+}

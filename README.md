@@ -1,6 +1,8 @@
 # MIRA
 **Model Identification through Response Analysis**
 
+**New here, person or AI? Read [START-HERE.md](START-HERE.md) first.** It says what works, what failed and what to do next. The links below are the older history.
+
 Adaptive Black-Box Identification of Large Language Models Using Behavioural Fingerprinting
 
 **Cross-publisher study** • [Latest findings](reports/diverse.md) | [Private Diversity Lab](docs/diverse.md) | [Matched comparisons](reports/diverse-tables.md)

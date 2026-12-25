@@ -16,7 +16,7 @@ One difference cannot be removed: the encoder gets one more epoch than 991, so a
 
 ## Paused on 24 December 2026, 23:43 IST
 
-The laptop was shut down at Sash's request. No result of 996 had been computed or read, and nothing was lost.
+The laptop was shut down at the owner's request. No result of 996 had been computed or read, and nothing was lost.
 
 | Part | State |
 |---|---|

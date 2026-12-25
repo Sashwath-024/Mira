@@ -1,0 +1,1041 @@
+{
+ "replies": 4220,
+ "dropped": 65,
+ "targets_missing": [
+  "kimi-k2.6"
+ ],
+ "unlisted": 59,
+ "settings": 12,
+ "listed only": {
+  "1": {
+   "n": 2090,
+   "exact": 1566,
+   "exact_twins_joined": 1657,
+   "interval": [
+    0.762,
+    0.823
+   ],
+   "per_model_mean": 0.838,
+   "in_top_two": 1907,
+   "company": 2042,
+   "by": {
+    "claude-fable-5": [
+     31,
+     38,
+     [
+      [
+       "claude-fable-5.1",
+       4
+      ],
+      [
+       "gemini-4-carbon",
+       1
+      ]
+     ]
+    ],
+    "claude-fable-5.1": [
+     38,
+     38,
+     []
+    ],
+    "claude-fable-5.2": [
+     34,
+     36,
+     [
+      [
+       "gpt-6.1-sol",
+       1
+      ],
+      [
+       "kimi-k3.1-pro",
+       1
+      ]
+     ]
+    ],
+    "claude-haiku-5.5": [
+     29,
+     31,
+     [
+      [
+       "claude-fable-5.2",
+       2
+      ]
+     ]
+    ],
+    "claude-opus-5": [
+     82,
+     86,
+     [
+      [
+       "claude-fable-5.2",
+       1
+      ],
+      [
+       "gemini-4-argon",
+       1
+      ]
+     ]
+    ],
+    "claude-opus-5.5": [
+     34,
+     36,
+     [
+      [
+       "claude-fable-5.1",
+       1
+      ],
+      [
+       "deepseek-v4.1-flash",
+       1
+      ]
+     ]
+    ],
+    "claude-opus-5.6": [
+     33,
+     36,
+     [
+      [
+       "claude-opus-5.5",
+       1
+      ],
+      [
+       "deepseek-v4.1-flash-1214",
+       1
+      ]
+     ]
+    ],
+    "claude-sonnet-5": [
+     62,
+     72,
+     [
+      [
+       "claude-opus-5.5",
+       2
+      ],
+      [
+       "kimi-k3.1-pro",
+       2
+      ]
+     ]
+    ],
+    "claude-sonnet-5.5": [
+     36,
+     36,
+     []
+    ],
+    "claude-sonnet-5.6": [
+     29,
+     35,
+     [
+      [
+       "claude-fable-5.2",
+       5
+      ],
+      [
+       "gpt-6.1-sol",
+       1
+      ]
+     ]
+    ],
+    "deepseek-v4.1-flash": [
+     33,
+     36,
+     [
+      [
+       "deepseek-v4.1-flash-1017",
+       2
+      ],
+      [
+       "gemini-4-neon",
+       1
+      ]
+     ]
+    ],
+    "deepseek-v4.1-flash-1017": [
+     20,
+     36,
+     [
+      [
+       "deepseek-v4.1-flash",
+       11
+      ],
+      [
+       "deepseek-v4.1-flash-1214",
+       4
+      ]
+     ]
+    ],
+    "deepseek-v4.1-flash-1214": [
+     34,
+     36,
+     [
+      [
+       "deepseek-v4.1-flash-1017",
+       1
+      ],
+      [
+       "gemini-4-hydrogen",
+       1
+      ]
+     ]
+    ],
+    "gemini-4-argon": [
+     74,
+     144,
+     [
+      [
+       "gemini-4-carbon",
+       43
+      ],
+      [
+       "gemini-4-neon",
+       11
+      ]
+     ]
+    ],
+    "gemini-4-carbon": [
+     84,
+     144,
+     [
+      [
+       "gemini-4-argon",
+       48
+      ],
+      [
+       "gemini-4-neon",
+       7
+      ]
+     ]
+    ],
+    "gemini-4-hydrogen": [
+     97,
+     144,
+     [
+      [
+       "gemini-4-neon",
+       18
+      ],
+      [
+       "gemini-helium",
+       18
+      ]
+     ]
+    ],
+    "gemini-4-neon": [
+     109,
+     144,
+     [
+      [
+       "gemini-4-hydrogen",
+       15
+      ],
+      [
+       "gemini-helium",
+       12
+      ]
+     ]
+    ],
+    "gemini-helium": [
+     104,
+     144,
+     [
+      [
+       "gemini-4-neon",
+       18
+      ],
+      [
+       "gemini-4-hydrogen",
+       13
+      ]
+     ]
+    ],
+    "gpt-6-astra": [
+     104,
+     107,
+     [
+      [
+       "gpt-6.2-sol",
+       3
+      ]
+     ]
+    ],
+    "gpt-6-luna": [
+     32,
+     32,
+     []
+    ],
+    "gpt-6-sol": [
+     34,
+     35,
+     [
+      [
+       "gemini-4-carbon",
+       1
+      ]
+     ]
+    ],
+    "gpt-6.1-sol": [
+     102,
+     107,
+     [
+      [
+       "gpt-6-sol",
+       1
+      ],
+      [
+       "gpt-6.3-astra",
+       1
+      ]
+     ]
+    ],
+    "gpt-6.1-terra": [
+     33,
+     35,
+     [
+      [
+       "gpt-6.1-sol",
+       1
+      ],
+      [
+       "claude-opus-5.6",
+       1
+      ]
+     ]
+    ],
+    "gpt-6.2-astra": [
+     88,
+     107,
+     [
+      [
+       "gpt-6.3-astra",
+       14
+      ],
+      [
+       "gpt-6.2-sol",
+       3
+      ]
+     ]
+    ],
+    "gpt-6.2-sol": [
+     84,
+     108,
+     [
+      [
+       "gpt-6.3-astra",
+       10
+      ],
+      [
+       "gpt-6.1-sol",
+       9
+      ]
+     ]
+    ],
+    "gpt-6.3-astra": [
+     74,
+     107,
+     [
+      [
+       "gpt-6.2-sol",
+       16
+      ],
+      [
+       "gpt-6.2-astra",
+       12
+      ]
+     ]
+    ],
+    "kimi-k3": [
+     18,
+     36,
+     [
+      [
+       "kimi-k3.1-pro",
+       9
+      ],
+      [
+       "gemini-4-carbon",
+       2
+      ]
+     ]
+    ],
+    "kimi-k3.1-pro": [
+     26,
+     36,
+     [
+      [
+       "kimi-k3",
+       4
+      ],
+      [
+       "claude-fable-5.2",
+       2
+      ]
+     ]
+    ],
+    "qwen3.8-max-0902": [
+     33,
+     36,
+     [
+      [
+       "gemini-4-hydrogen",
+       2
+      ],
+      [
+       "kimi-k3.1-pro",
+       1
+      ]
+     ]
+    ],
+    "qwen4-35b-a3b": [
+     32,
+     36,
+     [
+      [
+       "gemini-helium",
+       2
+      ],
+      [
+       "claude-opus-5.5",
+       1
+      ]
+     ]
+    ],
+    "qwen4-max": [
+     34,
+     36,
+     [
+      [
+       "gpt-6-astra",
+       1
+      ],
+      [
+       "qwen4-35b-a3b",
+       1
+      ]
+     ]
+    ]
+   }
+  },
+  "2": {
+   "n": 776,
+   "exact": 644,
+   "exact_twins_joined": 673,
+   "interval": [
+    0.843,
+    0.894
+   ],
+   "per_model_mean": 0.914,
+   "in_top_two": 747,
+   "company": 774,
+   "by": {
+    "claude-fable-5": [
+     11,
+     13,
+     [
+      [
+       "claude-fable-5.1",
+       2
+      ]
+     ]
+    ],
+    "claude-fable-5.1": [
+     13,
+     13,
+     []
+    ],
+    "claude-fable-5.2": [
+     12,
+     12,
+     []
+    ],
+    "claude-haiku-5.5": [
+     11,
+     11,
+     []
+    ],
+    "claude-opus-5": [
+     31,
+     31,
+     []
+    ],
+    "claude-opus-5.5": [
+     12,
+     12,
+     []
+    ],
+    "claude-opus-5.6": [
+     12,
+     12,
+     []
+    ],
+    "claude-sonnet-5": [
+     24,
+     24,
+     []
+    ],
+    "claude-sonnet-5.5": [
+     12,
+     12,
+     []
+    ],
+    "claude-sonnet-5.6": [
+     12,
+     12,
+     []
+    ],
+    "deepseek-v4.1-flash": [
+     12,
+     12,
+     []
+    ],
+    "deepseek-v4.1-flash-1017": [
+     8,
+     12,
+     [
+      [
+       "deepseek-v4.1-flash",
+       4
+      ]
+     ]
+    ],
+    "deepseek-v4.1-flash-1214": [
+     12,
+     12,
+     []
+    ],
+    "gemini-4-argon": [
+     39,
+     60,
+     [
+      [
+       "gemini-4-carbon",
+       14
+      ],
+      [
+       "gemini-4-hydrogen",
+       4
+      ]
+     ]
+    ],
+    "gemini-4-carbon": [
+     42,
+     60,
+     [
+      [
+       "gemini-4-argon",
+       17
+      ],
+      [
+       "gemini-4-neon",
+       1
+      ]
+     ]
+    ],
+    "gemini-4-hydrogen": [
+     51,
+     60,
+     [
+      [
+       "gemini-4-neon",
+       5
+      ],
+      [
+       "gemini-helium",
+       4
+      ]
+     ]
+    ],
+    "gemini-4-neon": [
+     51,
+     60,
+     [
+      [
+       "gemini-4-hydrogen",
+       5
+      ],
+      [
+       "gemini-helium",
+       4
+      ]
+     ]
+    ],
+    "gemini-helium": [
+     60,
+     72,
+     [
+      [
+       "gemini-4-neon",
+       7
+      ],
+      [
+       "gemini-4-argon",
+       3
+      ]
+     ]
+    ],
+    "gpt-6-astra": [
+     35,
+     36,
+     [
+      [
+       "gpt-6.2-sol",
+       1
+      ]
+     ]
+    ],
+    "gpt-6-luna": [
+     12,
+     12,
+     []
+    ],
+    "gpt-6-sol": [
+     12,
+     12,
+     []
+    ],
+    "gpt-6.1-sol": [
+     35,
+     36,
+     [
+      [
+       "claude-sonnet-5.5",
+       1
+      ]
+     ]
+    ],
+    "gpt-6.1-terra": [
+     12,
+     12,
+     []
+    ],
+    "gpt-6.2-astra": [
+     31,
+     36,
+     [
+      [
+       "gpt-6.3-astra",
+       5
+      ]
+     ]
+    ],
+    "gpt-6.2-sol": [
+     30,
+     36,
+     [
+      [
+       "gpt-6.3-astra",
+       3
+      ],
+      [
+       "gpt-6.1-sol",
+       2
+      ]
+     ]
+    ],
+    "gpt-6.3-astra": [
+     26,
+     36,
+     [
+      [
+       "gpt-6.2-sol",
+       8
+      ],
+      [
+       "gpt-6.1-sol",
+       1
+      ]
+     ]
+    ],
+    "kimi-k3": [
+     9,
+     12,
+     [
+      [
+       "kimi-k3.1-pro",
+       3
+      ]
+     ]
+    ],
+    "kimi-k3.1-pro": [
+     11,
+     12,
+     [
+      [
+       "claude-fable-5.2",
+       1
+      ]
+     ]
+    ],
+    "qwen3.8-max-0902": [
+     12,
+     12,
+     []
+    ],
+    "qwen4-35b-a3b": [
+     11,
+     12,
+     [
+      [
+       "qwen4-max",
+       1
+      ]
+     ]
+    ],
+    "qwen4-max": [
+     12,
+     12,
+     []
+    ]
+   }
+  },
+  "3": {
+   "n": 681,
+   "exact": 585,
+   "exact_twins_joined": 613,
+   "interval": [
+    0.875,
+    0.926
+   ],
+   "per_model_mean": 0.93,
+   "in_top_two": 665,
+   "company": 680,
+   "by": {
+    "claude-fable-5": [
+     10,
+     12,
+     [
+      [
+       "claude-fable-5.1",
+       2
+      ]
+     ]
+    ],
+    "claude-fable-5.1": [
+     12,
+     12,
+     []
+    ],
+    "claude-fable-5.2": [
+     12,
+     12,
+     []
+    ],
+    "claude-haiku-5.5": [
+     8,
+     8,
+     []
+    ],
+    "claude-opus-5": [
+     24,
+     24,
+     []
+    ],
+    "claude-opus-5.5": [
+     12,
+     12,
+     []
+    ],
+    "claude-opus-5.6": [
+     12,
+     12,
+     []
+    ],
+    "claude-sonnet-5": [
+     24,
+     24,
+     []
+    ],
+    "claude-sonnet-5.5": [
+     12,
+     12,
+     []
+    ],
+    "claude-sonnet-5.6": [
+     11,
+     11,
+     []
+    ],
+    "deepseek-v4.1-flash": [
+     12,
+     12,
+     []
+    ],
+    "deepseek-v4.1-flash-1017": [
+     9,
+     12,
+     [
+      [
+       "deepseek-v4.1-flash",
+       3
+      ]
+     ]
+    ],
+    "deepseek-v4.1-flash-1214": [
+     12,
+     12,
+     []
+    ],
+    "gemini-4-argon": [
+     33,
+     48,
+     [
+      [
+       "gemini-4-carbon",
+       14
+      ],
+      [
+       "gemini-helium",
+       1
+      ]
+     ]
+    ],
+    "gemini-4-carbon": [
+     38,
+     48,
+     [
+      [
+       "gemini-4-argon",
+       10
+      ]
+     ]
+    ],
+    "gemini-4-hydrogen": [
+     44,
+     48,
+     [
+      [
+       "gemini-4-neon",
+       3
+      ],
+      [
+       "gemini-helium",
+       1
+      ]
+     ]
+    ],
+    "gemini-4-neon": [
+     42,
+     48,
+     [
+      [
+       "gemini-4-hydrogen",
+       5
+      ],
+      [
+       "gemini-helium",
+       1
+      ]
+     ]
+    ],
+    "gemini-helium": [
+     44,
+     48,
+     [
+      [
+       "gemini-4-hydrogen",
+       2
+      ],
+      [
+       "gemini-4-neon",
+       2
+      ]
+     ]
+    ],
+    "gpt-6-astra": [
+     35,
+     35,
+     []
+    ],
+    "gpt-6-luna": [
+     8,
+     8,
+     []
+    ],
+    "gpt-6-sol": [
+     11,
+     11,
+     []
+    ],
+    "gpt-6.1-sol": [
+     35,
+     35,
+     []
+    ],
+    "gpt-6.1-terra": [
+     11,
+     11,
+     []
+    ],
+    "gpt-6.2-astra": [
+     32,
+     35,
+     [
+      [
+       "gpt-6.3-astra",
+       3
+      ]
+     ]
+    ],
+    "gpt-6.2-sol": [
+     29,
+     36,
+     [
+      [
+       "gpt-6.3-astra",
+       4
+      ],
+      [
+       "gpt-6.1-sol",
+       3
+      ]
+     ]
+    ],
+    "gpt-6.3-astra": [
+     26,
+     35,
+     [
+      [
+       "gpt-6.2-sol",
+       7
+      ],
+      [
+       "gpt-6.2-astra",
+       2
+      ]
+     ]
+    ],
+    "kimi-k3": [
+     9,
+     12,
+     [
+      [
+       "kimi-k3.1-pro",
+       3
+      ]
+     ]
+    ],
+    "kimi-k3.1-pro": [
+     10,
+     12,
+     [
+      [
+       "claude-fable-5.2",
+       1
+      ],
+      [
+       "kimi-k3",
+       1
+      ]
+     ]
+    ],
+    "qwen3.8-max-0902": [
+     12,
+     12,
+     []
+    ],
+    "qwen4-35b-a3b": [
+     12,
+     12,
+     []
+    ],
+    "qwen4-max": [
+     12,
+     12,
+     []
+    ]
+   }
+  }
+ },
+ "with unlisted models": {
+  "1 replies, aim to keep 0.95": {
+   "listed": 8360,
+   "kept": 7937,
+   "kept_right": 6223,
+   "wrongly_named": {
+    "older": [
+     269,
+     1021
+    ],
+    "other company": [
+     367,
+     1109
+    ]
+   }
+  },
+  "1 replies, aim to keep 0.9": {
+   "listed": 8360,
+   "kept": 7517,
+   "kept_right": 5941,
+   "wrongly_named": {
+    "older": [
+     130,
+     1021
+    ],
+    "other company": [
+     189,
+     1109
+    ]
+   }
+  },
+  "1 replies, aim to keep 0.8": {
+   "listed": 8360,
+   "kept": 6688,
+   "kept_right": 5371,
+   "wrongly_named": {
+    "older": [
+     68,
+     1021
+    ],
+    "other company": [
+     82,
+     1109
+    ]
+   }
+  },
+  "3 replies, aim to keep 0.95": {
+   "listed": 2724,
+   "kept": 2586,
+   "kept_right": 2304,
+   "wrongly_named": {
+    "older": [
+     14,
+     325
+    ],
+    "other company": [
+     22,
+     363
+    ]
+   }
+  },
+  "3 replies, aim to keep 0.9": {
+   "listed": 2724,
+   "kept": 2447,
+   "kept_right": 2191,
+   "wrongly_named": {
+    "older": [
+     10,
+     325
+    ],
+    "other company": [
+     12,
+     363
+    ]
+   }
+  },
+  "3 replies, aim to keep 0.8": {
+   "listed": 2724,
+   "kept": 2178,
+   "kept_right": 1974,
+   "wrongly_named": {
+    "older": [
+     7,
+     325
+    ],
+    "other company": [
+     5,
+     363
+    ]
+   }
+  }
+ }
+}
