@@ -18,9 +18,7 @@ Open the [Ask mode page](https://claude.ai/artifact/GxWqvbkX4L4XZAU7GSpofW). Cop
 ## If you are new to this
 
 1. Get a copy of this repository. If the owner added you as a collaborator, you can use it directly. Otherwise press **Fork** on GitHub.
-2. Open it in Claude Code and send this:
-
-   > Read START-HERE.md, AGENTS.md and STATUS.md. Explain the project to me in simple words, then help me with job 1.
+2. Open it in Claude Code, copy the prompt in [FRIEND-PROMPT.md](FRIEND-PROMPT.md) and send it. It explains the whole project to your Claude.
 
 ## What works
 
