@@ -14,6 +14,7 @@ from . import decide975 as d,decide977 as t,screen973 as q
 from .pool977 import features
 
 MODEL=Path(__file__).parent/"page/model.json"
+LONG=400              # the question asks for 300 numbers; a reply with more than this many ignored it
 GAPS={1:6,2:4,3:4}     # versions this close to the best one share a short list
 
 def fit(X,y):
@@ -69,6 +70,10 @@ def tidy(text):
     body="\n".join(l for l in lines if not (re.search("[A-Za-z]",l) and len(of(l))<4));bad=lambda v:not 1<=int(v)<=q.TOP;every=of(body)
     return re.sub("[0-9]+",lambda m:"" if bad(m[0]) else m[0],body) if sum(map(bad,every))<=.05*len(every) else body
 
+def long(text):
+    """How many numbers a reply holds if it is far too long to trust, else 0. Counts the whole reply, not only the part that is scored."""
+    n=len(re.findall("[0-9]+",tidy(text)));return n if n>LONG else 0
+
 def name(texts):
     p=json.loads(MODEL.read_text());lists=[a for a in (q.numbers(tidy(t))[:300] for t in texts) if len(a)>=165]
     if not lists:return "too short",[],{}
@@ -78,5 +83,8 @@ def name(texts):
 
 if __name__=="__main__":
     if sys.argv[1]=="name":
-        with open(sys.argv[2],encoding="utf-8") as f:print(*name([l for l in f if l.strip() and l[0]!="#"]))
+        with open(sys.argv[2],encoding="utf-8") as f:lists=[l for l in f if l.strip() and l[0]!="#"]
+        for i,l in enumerate(lists,1):
+            if n:=long(l):print(f"Warning: reply {i} has {n} numbers, but the question asks for 300. It ignored the question, so don't trust an answer that uses it.",file=sys.stderr)
+        print(*name(lists))
     else:check(sys.argv[2])

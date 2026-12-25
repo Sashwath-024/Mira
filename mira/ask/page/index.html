@@ -61,7 +61,8 @@ function draw(){
 }
 function run(){
   const all=ids.map(i=>Ask.numbers($("list"+i).value).slice(0,300));
-  ids.forEach((i,j)=>{const n=all[j].length;$("n"+i).textContent=!$("list"+i).value.trim()?"":n<165?`Only ${n} usable numbers in a row. It needs at least 165.`:`${n} numbers found`});
+  const long=ids.map(i=>Ask.long($("list"+i).value)),over=ids.filter((i,j)=>long[j]&&all[j].length>=165);
+  ids.forEach((i,j)=>{const n=all[j].length;$("n"+i).textContent=!$("list"+i).value.trim()?"":long[j]?`Warning: ${long[j]} numbers, but the question asks for 300. Ask again in a new chat.`:n<165?`Only ${n} usable numbers in a row. It needs at least 165.`:`${n} numbers found`});
   shown=all.filter(a=>a.length>=165);const twice=new Set(shown.map(String)).size<shown.length;
   $("more").hidden=!shown.length||!model;
   if(!model)return;
@@ -69,7 +70,7 @@ function run(){
   if(twice)return say("Same list twice","Two boxes hold the same reply. Ask again in a new chat and paste the new one.");
   const s=Ask.score(shown,model),k=shown.length,r=Ask.answer(s,model,k);
   if(r.kind==="random"){$("more").hidden=true;return say("These look computer-made","The numbers look like they came from a random number tool, not from the AI's own choices. Ask again in a new chat.")}
-  const tip=k<3?` This uses ${k} of 3 replies, so treat it as a hint.`:"";
+  const tip=(k<3?` This uses ${k} of 3 replies, so treat it as a hint.`:"")+(over.length?` Warning: reply ${over.join(" and ")} is far too long, so the AI ignored the question. Don't trust this answer. Replace that reply with one from a new chat.`:"");
   if(r.kind==="exact")say(nice(r.names[0]),"This is the closest match by a clear gap."+tip);
   else if(r.kind==="short list")say(r.names.map(nice).join(", or "),"These versions are too alike to pick just one. Closest first."+tip);
   else if(r.kind==="company")say(FIRM[r.names[0]],"The company looks clear, but the version does not. It may also be an older version that MIRA is not meant to name."+tip);
