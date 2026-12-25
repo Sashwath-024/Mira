@@ -53,12 +53,17 @@ The full plan, with pass marks, is in [goal1106](research/goal1106.md).
 
 ## What is not on GitHub, and why
 
-- **Raw replies and training text.** Many sources don't allow sharing them again.
-- **Trained weights of the text readers.** They were made from that text, and stay on the owner's computer.
+The full list, with sizes and how to get each thing, is in [NOT-ON-GITHUB.md](NOT-ON-GITHUB.md). In short:
+
+- **Collected replies and training text.** The sources have different licences, so this repository links to them instead. Most can be collected again with the scripts listed there, but nobody has tried that from an empty folder yet.
+- **Big public downloads.** `python -m mira.fetch_public reader` gets the starting text reader, and `chats` and `app-answers` get two sets of public replies. The app answers are for testing only.
+- **Our trained models.** They are too big for GitHub and not in this repository.
 - **Number lists collected by hand.** They are private, and some are kept as tests.
 - **The table Ask mode was trained on.** Most of it can be rebuilt with `mira/ask/pool977.py` from public MIT-licensed lists: [Dubias](https://github.com/Ikaleio/dubias) (567fb2bf8c38, plus its separate collections), [ModelTrace](https://github.com/xqy2006/ModelTrace) (9dfc8ae9e6a1) and [Chanshui](https://github.com/kiss-kedaya/chanshui) (114d197). The Kimi lists added by hand can't, so a rebuilt model will differ a little from the live one.
 
-You can use Ask mode and run its tests without any of this. Retraining the text readers is not possible from GitHub alone.
+**Never run `python -m mira.fetch_public sealed`.** It downloads the unused final test for study 996, and a test that someone has read is spoiled.
+
+You can use Ask mode, run its tests and do the three jobs below without any of this. Older run logs and result files are in [archive](archive/README.md).
 
 ## Good next jobs
 
