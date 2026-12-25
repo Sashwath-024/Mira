@@ -1,0 +1,59 @@
+Counter({'ntl': 42703, 'speech': 21458, 'bench': 8542, 'team': 7272, 'nebius': 5325, 'longtail': 4635, 'trace': 3044, 'dogma': 1798, 'program': 1796, 'roller': 1550, 'robot': 1119})
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (12292 > 8192). Running this sequence through the model will result in indexing errors
+99242 rows, company known 98724
+
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]
+Loading weights:  24%|██▍       | 32/134 [00:00<00:00, 310.15it/s]
+Loading weights:  48%|████▊     | 64/134 [00:00<00:00, 234.45it/s]
+Loading weights: 100%|██████████| 134/134 [00:00<00:00, 504.92it/s]
+[transformers] [1mModernBertModel LOAD REPORT[0m from: <MIRA>\data\encoder963
+Key               | Status     |  | 
+------------------+------------+--+-
+decoder.bias      | UNEXPECTED |  | 
+head.norm.weight  | UNEXPECTED |  | 
+head.dense.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+0 200 8270 1.436 62s
+0 400 8270 1.396 123s
+0 600 8270 1.31 181s
+0 800 8270 1.297 243s
+0 1000 8270 1.289 302s
+0 1200 8270 1.282 365s
+0 1400 8270 1.294 427s
+0 1600 8270 1.284 488s
+0 1800 8270 1.277 551s
+0 2000 8270 1.269 611s
+0 2200 8270 1.26 673s
+0 2400 8270 1.251 734s
+0 2600 8270 1.246 796s
+0 2800 8270 1.246 857s
+0 3000 8270 1.235 914s
+0 3200 8270 1.23 974s
+0 3400 8270 1.224 1032s
+0 3600 8270 1.215 1092s
+0 3800 8270 1.206 1152s
+0 4000 8270 1.201 1211s
+1 4200 8270 0.869 1271s
+1 4400 8270 0.917 1331s
+1 4600 8270 0.973 1392s
+1 4800 8270 0.96 1451s
+1 5000 8270 0.942 1512s
+1 5200 8270 0.945 1572s
+1 5400 8270 0.932 1630s
+1 5600 8270 0.932 1693s
+1 5800 8270 0.931 1753s
+1 6000 8270 0.928 1814s
+1 6200 8270 0.923 1874s
+1 6400 8270 0.925 1937s
+1 6600 8270 0.923 1999s
+1 6800 8270 0.917 2059s
+1 7000 8270 0.917 2119s
+1 7200 8270 0.916 2181s
+1 7400 8270 0.911 2241s
+1 7600 8270 0.908 2300s
+1 7800 8270 0.908 2360s
+1 8000 8270 0.909 2418s
+1 8200 8270 0.91 2480s
+done

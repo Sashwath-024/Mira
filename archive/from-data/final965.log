@@ -1,0 +1,84 @@
+team without text 794
+
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]
+Loading weights:  12%|█▏        | 16/134 [00:00<00:00, 156.05it/s]
+Loading weights:  29%|██▉       | 39/134 [00:00<00:00, 182.81it/s]
+Loading weights:  46%|████▋     | 62/134 [00:00<00:00, 201.94it/s]
+Loading weights: 100%|██████████| 134/134 [00:00<00:00, 417.07it/s]
+[transformers] [1mModernBertModel LOAD REPORT[0m from: <MIRA>\data\encoder963
+Key               | Status     |  | 
+------------------+------------+--+-
+head.norm.weight  | UNEXPECTED |  | 
+decoder.bias      | UNEXPECTED |  | 
+head.dense.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]
+Loading weights:   9%|▉         | 12/134 [00:00<00:01, 101.91it/s]
+Loading weights:  18%|█▊        | 24/134 [00:00<00:00, 110.88it/s]
+Loading weights: 100%|██████████| 134/134 [00:00<00:00, 549.21it/s]
+[transformers] [1mModernBertModel LOAD REPORT[0m from: <MIRA>\data\encoder963
+Key               | Status     |  | 
+------------------+------------+--+-
+head.norm.weight  | UNEXPECTED |  | 
+decoder.bias      | UNEXPECTED |  | 
+head.dense.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+<MIRA>\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+<MIRA>\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+<MIRA>\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+<MIRA>\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+<MIRA>\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+<MIRA>\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+<MIRA>\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+<MIRA>\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+<MIRA>\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+<MIRA>\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+963 mix {'speech cal': 0.778, 'bench cal': 0.672, 'team cal': 0.534, 'trace cal': 0.429} 0.6032
+hash 965 {'speech cal': 0.69, 'bench cal': 0.573, 'team cal': 0.625, 'trace cal': 0.538} 0.6063
+encoder 965 {'speech cal': 0.71, 'bench cal': 0.641, 'team cal': 0.697, 'trace cal': 0.643} 0.6729
+965 mix 0.35 {'speech cal': 0.729, 'bench cal': 0.612, 'team cal': 0.718, 'trace cal': 0.57} 0.6575
+965 mix 0.5 {'speech cal': 0.737, 'bench cal': 0.64, 'team cal': 0.746, 'trace cal': 0.594} 0.6792
+965 mix 0.65 {'speech cal': 0.736, 'bench cal': 0.652, 'team cal': 0.754, 'trace cal': 0.661} 0.7009
+963 mix 963 mix trees, one cut {"cut": 0.3310677146609352, "known": {"speech cal": 0.8634043830681477, "bench cal": 0.8763358778625954, "team cal": 0.9603960396039604}, "outside": {"speech cal": 0.17913672060899677, "bench cal": 0.06751589681484914}}
+963 mix | SpeechMap {'known': 9799, 'correct': 7787, 'family': 9424, 'kept': 8543, 'kept_correct': 6793, 'constant': 324}
+963 mix | new families {'accepted family': [348, 1326]}
+963 mix | new siblings {'accepted sibling': [334, 2151]}
+963 mix | bench {'known': 1492, 'correct': 969, 'family': 1359, 'kept': 1368, 'kept_correct': 895, 'constant': 68, 'accepted held': [296, 792], 'accepted outside': [416, 4511]}
+963 mix | team {'known': 1196, 'correct': 740, 'family': 768, 'kept': 1174, 'kept_correct': 732, 'constant': 297, 'accepted test': [106, 110]}
+963 mix | AgentLogs {'known': 33, 'correct': 5, 'family': 27, 'kept': 26, 'kept_correct': 4, 'constant': 19, 'accepted project': [845, 1440]}
+963 mix | research {'known': 26, 'correct': 18, 'family': 26, 'kept': 26, 'kept_correct': 18, 'constant': 17}
+963 mix | neon and controls {'known': 5, 'correct': 1, 'family': 5, 'kept': 3, 'kept_correct': 1, 'constant': 3}
+963 mix | sol {'known': 10, 'correct': 0, 'family': 3, 'kept': 10, 'kept_correct': 0, 'constant': 10}
+963 mix | yale {'known': 4098, 'correct': 1103, 'family': 1615, 'kept': 3937, 'kept_correct': 1049, 'constant': 1031, 'accepted test': [682, 1017]}
+963 mix | forms {'known': 200, 'correct': 26, 'family': 110, 'kept': 200, 'kept_correct': 26, 'constant': 10}
+963 mix | trace test {'known': 197, 'correct': 82, 'family': 112, 'kept': 185, 'kept_correct': 80, 'constant': 87, 'owners': 4, 'owner_mean': 0.2663067000548741, 'interval': [0.039, 0.569], 'accepted outside': [4, 12]}
+963 mix | trace final {'known': 141, 'correct': 72, 'family': 91, 'kept': 125, 'kept_correct': 72, 'constant': 77, 'owners': 4, 'owner_mean': 0.5291666666666667, 'interval': [0.1, 0.958], 'accepted outside': [3, 3]}
+chosen 965 mix 0.65 trees, one cut {"cut": 0.2769717591205142, "known": {"speech cal": 0.881717202041429, "bench cal": 0.917557251908397, "team cal": 0.8780940594059405, "trace cal": 0.9240506329113924}, "outside": {"speech cal": 0.1861889121530536, "bench cal": 0.05422698722407594, "trace cal": 0.20185185185185184}}
+chosen | SpeechMap {'known': 9799, 'correct': 7361, 'family': 9386, 'kept': 8617, 'kept_correct': 6469, 'constant': 324}
+chosen | new families {'accepted family': [434, 1326]}
+chosen | new siblings {'accepted sibling': [377, 2151]}
+chosen | bench {'known': 1492, 'correct': 996, 'family': 1371, 'kept': 1368, 'kept_correct': 915, 'constant': 68, 'accepted held': [234, 792], 'accepted outside': [288, 4511]}
+chosen | team {'known': 1196, 'correct': 894, 'family': 969, 'kept': 1119, 'kept_correct': 860, 'constant': 297, 'accepted test': [86, 110]}
+chosen | AgentLogs {'known': 33, 'correct': 3, 'family': 12, 'kept': 9, 'kept_correct': 2, 'constant': 19, 'accepted project': [104, 1440]}
+chosen | research {'known': 26, 'correct': 23, 'family': 26, 'kept': 26, 'kept_correct': 23, 'constant': 17}
+chosen | neon and controls {'known': 5, 'correct': 4, 'family': 5, 'kept': 5, 'kept_correct': 4, 'constant': 3}
+chosen | sol {'known': 10, 'correct': 5, 'family': 8, 'kept': 8, 'kept_correct': 5, 'constant': 10}
+chosen | yale {'known': 4098, 'correct': 1154, 'family': 1583, 'kept': 1698, 'kept_correct': 524, 'constant': 1031, 'accepted test': [187, 1017]}
+chosen | forms {'known': 200, 'correct': 13, 'family': 67, 'kept': 171, 'kept_correct': 11, 'constant': 10}
+chosen | trace test {'known': 197, 'correct': 98, 'family': 139, 'kept': 175, 'kept_correct': 97, 'constant': 87, 'owners': 4, 'owner_mean': 0.3188061783641324, 'interval': [0.01, 0.642], 'accepted outside': [0, 12]}
+chosen | trace final {'known': 141, 'correct': 81, 'family': 102, 'kept': 121, 'kept_correct': 81, 'constant': 77, 'owners': 4, 'owner_mean': 0.7465277777777778, 'interval': [0.25, 1.0], 'accepted outside': [3, 3]}

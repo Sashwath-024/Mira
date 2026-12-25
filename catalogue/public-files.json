@@ -1,0 +1,146 @@
+[
+ {
+  "group": "reader",
+  "path": "data/encoder963/model.safetensors",
+  "url": "https://huggingface.co/answerdotai/ModernBERT-base/resolve/8949b909ec900327062f0ebf497f51aef5e6f0c8/model.safetensors",
+  "bytes": 598635032,
+  "sha256": "340ac08b74eef0d7bdec2d7981a6a3d4249bf0e6aab60634b72ad02c2b8023a9",
+  "licence": "Apache-2.0"
+ },
+ {
+  "group": "reader",
+  "path": "data/encoder963/config.json",
+  "url": "https://huggingface.co/answerdotai/ModernBERT-base/resolve/8949b909ec900327062f0ebf497f51aef5e6f0c8/config.json",
+  "bytes": 1193,
+  "sha256": "1609d59e627c33eaed524b4f01e546d42e84190a079a5a5ded84b212c41c324f",
+  "licence": "Apache-2.0"
+ },
+ {
+  "group": "reader",
+  "path": "data/encoder963/tokenizer.json",
+  "url": "https://huggingface.co/answerdotai/ModernBERT-base/resolve/8949b909ec900327062f0ebf497f51aef5e6f0c8/tokenizer.json",
+  "bytes": 2132967,
+  "sha256": "9fd55248d51d33976b324fc11592e28071da7d41e0e9401dfb7082e30574b7b1",
+  "licence": "Apache-2.0"
+ },
+ {
+  "group": "reader",
+  "path": "data/encoder963/special_tokens_map.json",
+  "url": "https://huggingface.co/answerdotai/ModernBERT-base/resolve/8949b909ec900327062f0ebf497f51aef5e6f0c8/special_tokens_map.json",
+  "bytes": 694,
+  "sha256": "ea97ecdbcc73713039d8d64dbb05e3689495c96657fbd9a18f5bed381be81049",
+  "licence": "Apache-2.0"
+ },
+ {
+  "group": "reader",
+  "path": "data/encoder963/tokenizer_config.json",
+  "url": "https://huggingface.co/answerdotai/ModernBERT-base/resolve/8949b909ec900327062f0ebf497f51aef5e6f0c8/tokenizer_config.json",
+  "bytes": 20810,
+  "sha256": "3cd2017ff46d0a527e5d39cae39272eccfa1f19bb9f89b05d166aab2e38354e2",
+  "licence": "Apache-2.0"
+ },
+ {
+  "group": "large-reader",
+  "path": "data/encoder992/model.safetensors",
+  "url": "https://huggingface.co/answerdotai/ModernBERT-large/resolve/45bb4654a4d5aaff24dd11d4781fa46d39bf8c13/model.safetensors",
+  "bytes": 1583544840,
+  "sha256": "44510fec5d3a81a1877f225637b869495f18e55f6f23a09abb9be0acc030295f",
+  "licence": "Apache-2.0"
+ },
+ {
+  "group": "large-reader",
+  "path": "data/encoder992/config.json",
+  "url": "https://huggingface.co/answerdotai/ModernBERT-large/resolve/45bb4654a4d5aaff24dd11d4781fa46d39bf8c13/config.json",
+  "bytes": 1194,
+  "sha256": "55dca68059e98f0debf8eb63ab355c451c65b1f5d90fdca4754113fdaadd2cca",
+  "licence": "Apache-2.0"
+ },
+ {
+  "group": "large-reader",
+  "path": "data/encoder992/tokenizer.json",
+  "url": "https://huggingface.co/answerdotai/ModernBERT-large/resolve/45bb4654a4d5aaff24dd11d4781fa46d39bf8c13/tokenizer.json",
+  "bytes": 2132967,
+  "sha256": "9fd55248d51d33976b324fc11592e28071da7d41e0e9401dfb7082e30574b7b1",
+  "licence": "Apache-2.0"
+ },
+ {
+  "group": "large-reader",
+  "path": "data/encoder992/special_tokens_map.json",
+  "url": "https://huggingface.co/answerdotai/ModernBERT-large/resolve/45bb4654a4d5aaff24dd11d4781fa46d39bf8c13/special_tokens_map.json",
+  "bytes": 694,
+  "sha256": "ea97ecdbcc73713039d8d64dbb05e3689495c96657fbd9a18f5bed381be81049",
+  "licence": "Apache-2.0"
+ },
+ {
+  "group": "large-reader",
+  "path": "data/encoder992/tokenizer_config.json",
+  "url": "https://huggingface.co/answerdotai/ModernBERT-large/resolve/45bb4654a4d5aaff24dd11d4781fa46d39bf8c13/tokenizer_config.json",
+  "bytes": 20810,
+  "sha256": "3cd2017ff46d0a527e5d39cae39272eccfa1f19bb9f89b05d166aab2e38354e2",
+  "licence": "Apache-2.0"
+ },
+ {
+  "group": "chats",
+  "path": "data/chat994/jcudit-k3-chat.parquet",
+  "url": "https://huggingface.co/datasets/jcudit/kimi-k3-general-chat-traces/resolve/8eec2bdd58281dc5d48edc6f798d39b27f0425cc/data/train-00000-of-00001.parquet",
+  "bytes": 3980837,
+  "sha256": "df79e159994f6ada4c1763dcdd131eecd344b010ec421291d0977dbea629308d",
+  "licence": "Apache-2.0"
+ },
+ {
+  "group": "chats",
+  "path": "data/chat994/pyrod3v-k3-stem.jsonl",
+  "url": "https://huggingface.co/datasets/pyrod3v/Kimi-K3-STEM-Reasoning-750/resolve/b18682b65ebf4bc4081d44035cb71943fc0c3d11/train_748_unchecked.jsonl",
+  "bytes": 5184660,
+  "sha256": "0187ebe8e34e60019734b9816d9dd8e6c4ec51a7e740a326bac0436832582e28",
+  "licence": "CC BY 4.0"
+ },
+ {
+  "group": "chats",
+  "path": "data/chat994/jackrong-qwen38max.jsonl",
+  "url": "https://huggingface.co/datasets/Jackrong/Qwen3.8-2.4T-A95B-Distill/resolve/f1533723b63ed726363a9b5f33940b1ea75891d8/data/train.jsonl",
+  "bytes": 171119219,
+  "sha256": "b315dc68f08ff14f56d67bf59ddadaa0bd294b55d0b1e53443a01432d355f7af",
+  "licence": "Apache-2.0"
+ },
+ {
+  "group": "chats",
+  "path": "data/chat994/luvette-ds41flash.jsonl",
+  "url": "https://huggingface.co/datasets/luvette/DeepSeek-V4.1-Flash-SFT/resolve/9172b5192c59067b4bdf08abf1c9a80ea474643f/data/sft-all.jsonl",
+  "bytes": 872336,
+  "sha256": "cf29a480d84bc48186f596c5b51b2bb41105a780592f478e64ab99220f745ea4",
+  "licence": "CC BY 4.0"
+ },
+ {
+  "group": "sealed",
+  "path": "data/chat994/eloquend-drafts.csv",
+  "url": "https://huggingface.co/datasets/eloquend/chatgpt-claude-gemini-linkedin-posts/resolve/3ad6c369d74e6b7e517d7b43d72c344f155621e3/drafts.csv",
+  "bytes": 514883,
+  "sha256": "ddf152916bc34ab80ed7c81e5695dc84f472dd10c3c5fc5ccac6ab5bc4a0ed93",
+  "licence": "CC BY 4.0"
+ },
+ {
+  "group": "chats",
+  "path": "data/chat994/dolci-opus47.parquet",
+  "url": "https://huggingface.co/datasets/asparius/dolci-instruct-sft-opus4.7/resolve/a6842a8a1917062ff38236deb028b93419b29b50/data/train-00000-of-00001.parquet",
+  "bytes": 15544973,
+  "sha256": "6e30e59151a997eeff24979ff3d3010f781d5f15dfbfa0daec10a308ff6ac4fa",
+  "licence": "see the dataset page"
+ },
+ {
+  "group": "chats",
+  "path": "data/chat994/gridexis-claude55.jsonl",
+  "url": "https://huggingface.co/datasets/Gridexis/Claude-5.5-sft-mixture/resolve/961edfba52c0778ffca3fa5c502f98e4732c8108/train-english-only.jsonl",
+  "bytes": 684959,
+  "sha256": "f0646b2f93e277d3e1aa89f8b900d2ba3e86747275d3d17169099013a9358817",
+  "licence": "Apache-2.0"
+ },
+ {
+  "group": "app-answers",
+  "path": "data/ntl992/movie-responses.csv",
+  "url": "https://huggingface.co/datasets/alinik/movie-questions-seven-ai-assistants/resolve/21b3ae130283c8b0727d076361bc58510fb84873/responses.csv",
+  "bytes": 4394515,
+  "sha256": "c66ed243c38507b803482148d5abf001d2e6668eb6aff9a16b310e3dae39929b",
+  "licence": "other, testing only"
+ }
+]

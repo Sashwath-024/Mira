@@ -1,0 +1,22 @@
+linear none class cal exact [0.578 0.543] cal false accept 0.793
+linear max probability cal exact [0.578 0.543] cal false accept 0.767
+linear top versus none cal exact [0.578 0.543] cal false accept 0.788
+network none class cal exact [0.64  0.571] cal false accept 0.768
+network max probability cal exact [0.64  0.571] cal false accept 0.854
+network top versus none cal exact [0.64  0.571] cal false accept 0.777
+both none class cal exact [0.626 0.577] cal false accept 0.771
+both max probability cal exact [0.626 0.577] cal false accept 0.816
+both top versus none cal exact [0.626 0.577] cal false accept 0.785
+chosen network none class 0.05299656093120575
+SpeechMap whole {'known': 9799, 'outside': 0, 'correct': 7482, 'interval': [0.7553, 0.7718], 'family': 9335, 'kept': 9786, 'kept_correct': 7476, 'shared': 6148, 'shared_correct': 4417, 'shared_954': 1070, 'shared_960': 3393}
+SpeechMap passages {'known': 8837, 'outside': 0, 'correct': 4478, 'interval': [0.4952, 0.5179], 'family': 7180, 'kept': 8802, 'kept_correct': 4462, 'shared': 5557, 'shared_correct': 2565, 'shared_954': 753, 'shared_960': 1896}
+New families {'known': 0, 'outside': 1326, 'accepted': 1266}
+New siblings {'known': 0, 'outside': 2151, 'accepted': 1650}
+team_test {'known': 1914, 'outside': 186, 'correct': 845, 'interval': [0.319, 0.536], 'family': 862, 'kept': 1166, 'kept_correct': 754, 'shared': 1386, 'shared_correct': 522, 'shared_954': 472, 'shared_960': 459, 'accepted': 105}
+external {'known': 478, 'outside': 166, 'correct': 319, 'interval': [0.5009, 0.8435], 'family': 457, 'kept': 465, 'kept_correct': 310, 'shared': 478, 'shared_correct': 319, 'shared_954': 253, 'shared_960': 178, 'accepted': 113}
+benchmark {'known': 189, 'outside': 133, 'correct': 25, 'interval': [0.1058, 0.1534], 'family': 113, 'kept': 169, 'kept_correct': 24, 'shared': 189, 'shared_correct': 25, 'shared_954': 43, 'shared_960': 46, 'accepted': 77}
+forms {'known': 200, 'outside': 0, 'correct': 19, 'interval': [0.08, 0.11], 'family': 98, 'kept': 200, 'kept_correct': 19, 'shared': 200, 'shared_correct': 19, 'shared_954': 14, 'shared_960': 14}
+AgentLogs {'known': 33, 'outside': 1440, 'correct': 5, 'interval': [0.0312, 0.2903], 'family': 30, 'kept': 16, 'kept_correct': 3, 'shared': 33, 'shared_correct': 5, 'shared_954': 10, 'shared_960': 15, 'accepted': 325}
+research {'known': 26, 'outside': 0, 'correct': 16, 'interval': [0.069, 1.0], 'family': 25, 'kept': 26, 'kept_correct': 16, 'shared': 26, 'shared_correct': 16, 'shared_954': 15, 'shared_960': 15}
+neon and controls {'known': 5, 'outside': 0, 'correct': 0, 'interval': [0.0, 0.0], 'family': 5, 'kept': 5, 'kept_correct': 0, 'shared': 5, 'shared_correct': 0, 'shared_954': 0, 'shared_960': 0}
+sol {'known': 10, 'outside': 0, 'correct': 0, 'interval': [0.0, 0.0], 'family': 0, 'kept': 6, 'kept_correct': 0, 'shared': 10, 'shared_correct': 0, 'shared_954': 0, 'shared_960': 3}

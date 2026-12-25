@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 201, in _run_module_as_main
+  File "<frozen runpy>", line 87, in _run_code
+  File "<MIRA>\mira\unified\score963.py", line 79, in <module>
+    if __name__=="__main__":main()
+                            ~~~~^^
+  File "<MIRA>\mira\unified\score963.py", line 76, in main
+    i,x,_t=data[k];d=measure(i,x,Y[k],Z[k],unknown(Z[k])[u]>=cut,compare=s==best);out["tests"][s][k]=d
+                     ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<MIRA>\mira\unified\transfer963.py", line 19, in measure
+    shared=int(old.sum()),shared_correct=int(hit[old].sum()),shared_954=int((a==y[old]).sum()),shared_960=int((b==y[old]).sum()))
+                                                                             ^^^^^^^^^
+ValueError: operands could not be broadcast together with shapes (0,) (6148,) 
+team without text 794
+hash without bench [0.755 0.285 0.571] {'none class': [0.207, 0.512, 0.598], 'max probability': [-1.149, 0.835, 0.782], 'top versus none': [-2.322, 0.554, 0.62]}
+hash [0.723 0.582 0.567] {'none class': [0.603, 0.329, 0.206], 'max probability': [-1.03, 0.776, 0.683], 'top versus none': [-0.872, 0.356, 0.224]}
+chosen ['hash', 'none class']

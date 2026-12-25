@@ -1,0 +1,72 @@
+[
+  {
+    "worker": 18808,
+    "part": "570425344-603979775",
+    "name": "tmp1y3jo948"
+  },
+  {
+    "worker": 18808,
+    "part": "805306368-838860799",
+    "name": "tmpiw7rf4k4"
+  },
+  {
+    "worker": 18808,
+    "part": "771751936-805306367",
+    "name": "tmpkh_i_yik"
+  },
+  {
+    "worker": 18808,
+    "part": "838860800-872415231",
+    "name": "tmpstk7_dus"
+  },
+  {
+    "worker": 18808,
+    "part": "1006632960-1040187391",
+    "name": "tmp8f29o6y6"
+  },
+  {
+    "worker": 18808,
+    "part": "939524096-973078527",
+    "name": "tmpxzycnf_z"
+  },
+  {
+    "worker": 18808,
+    "part": "973078528-1006632959",
+    "name": "tmpiqd4dpc4"
+  },
+  {
+    "worker": 18808,
+    "part": "1107296256-1140850687",
+    "name": "tmpfy537d9u"
+  },
+  {
+    "worker": 18808,
+    "part": "1040187392-1073741823",
+    "name": "tmpsomi9_0p"
+  },
+  {
+    "worker": 12456,
+    "part": "134217728-167772159",
+    "name": "tmpzjjw4ymf"
+  },
+  {
+    "worker": 12456,
+    "part": "100663296-134217727",
+    "name": "tmp9s_p3fgj"
+  },
+  {
+    "worker": 12456,
+    "part": "167772160-201326591",
+    "name": "tmpx0fq26qd"
+  },
+  {
+    "worker": 22376,
+    "part": "67108864-100663295",
+    "name": "tmpajetfsnu"
+  },
+  {
+    "worker": 18808,
+    "part": "1140850688-1174405119",
+    "name": "tmp8p8fyxqc"
+  }
+]

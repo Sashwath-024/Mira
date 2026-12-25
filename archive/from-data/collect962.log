@@ -1,0 +1,70 @@
+69 missing []
+gpt-6-sol known {'total': 2120, 'test': 324, 'train': 1422, 'cal': 323, 'mask': 49, 'error': 2}
+gpt-6.1-terra known {'total': 2120, 'train': 1406, 'cal': 326, 'test': 320, 'mask': 66, 'error': 2}
+gpt-6-astra known {'total': 2120, 'test': 315, 'train': 1378, 'cal': 324, 'mask': 101, 'error': 2}
+gpt-6.1-sol known {'total': 2120, 'train': 1382, 'test': 314, 'mask': 103, 'cal': 319, 'error': 2}
+gpt-6.2-astra known {'total': 2120, 'test': 312, 'train': 1365, 'cal': 319, 'mask': 124}
+gpt-6-luna known {'total': 2120, 'test': 316, 'train': 1398, 'cal': 322, 'mask': 82, 'error': 2}
+claude-sonnet-5 known {'total': 2120, 'train': 1394, 'mask': 68, 'test': 323, 'cal': 327, 'error': 8}
+gpt-6.2-sol known {'total': 2120, 'test': 314, 'train': 1392, 'cal': 321, 'mask': 93}
+claude-fable-5 known {'total': 2120, 'train': 1339, 'cal': 310, 'test': 312, 'mask': 109, 'error': 50}
+claude-opus-5 known {'total': 2120, 'cal': 309, 'train': 1344, 'test': 306, 'mask': 145, 'error': 16}
+claude-fable-5-1 known {'total': 2120, 'train': 1176, 'cal': 263, 'test': 267, 'error': 236, 'mask': 178}
+gpt-6.3-astra known {'total': 2120, 'test': 314, 'train': 1370, 'cal': 318, 'mask': 118}
+claude-sonnet-5-5 known {'total': 2120, 'train': 1369, 'cal': 319, 'test': 302, 'mask': 123, 'error': 7}
+claude-opus-5-6 known {'total': 2120, 'mask': 161, 'train': 1341, 'cal': 312, 'test': 303, 'error': 3}
+claude-opus-5-5 known {'total': 2120, 'train': 1307, 'test': 283, 'cal': 293, 'mask': 189, 'error': 48}
+claude-sonnet-5-6 known {'total': 2120, 'test': 304, 'train': 1340, 'cal': 307, 'mask': 166, 'error': 3}
+claude-fable-5-2 known {'total': 2120, 'train': 1313, 'test': 295, 'cal': 303, 'mask': 185, 'error': 24}
+claude-haiku-5-5 known {'total': 2120, 'cal': 318, 'test': 311, 'train': 1360, 'mask': 121, 'error': 10}
+gemini-4-argon known {'total': 2120, 'train': 1358, 'test': 307, 'cal': 318, 'mask': 129, 'error': 8}
+gemini-4-carbon known {'total': 2120, 'train': 1359, 'cal': 319, 'test': 305, 'mask': 125, 'error': 12}
+gemini-4-hydrogen known {'total': 2120, 'test': 309, 'train': 1380, 'cal': 326, 'mask': 102, 'error': 3}
+kimi-k2.6 known {'total': 2120, 'test': 323, 'cal': 321, 'train': 1408, 'mask': 68}
+gemini-4-neon known {'total': 2120, 'test': 311, 'train': 1364, 'cal': 319, 'mask': 123, 'error': 3}
+gemini-helium known {'total': 2120, 'cal': 316, 'test': 306, 'train': 1363, 'mask': 121, 'error': 14}
+kimi-k3.1-pro known {'total': 2120, 'train': 1366, 'test': 308, 'mask': 141, 'cal': 305}
+qwen4-35b-a3b known {'total': 2120, 'error': 26, 'test': 302, 'train': 1342, 'cal': 303, 'mask': 147}
+qwen4-max known {'total': 2120, 'train': 1279, 'test': 284, 'cal': 288, 'mask': 205, 'error': 64}
+deepseek-v4.1-flash known {'total': 2120, 'train': 1407, 'test': 313, 'cal': 319, 'mask': 81}
+deepseek-v4.1-flash-1017 known {'total': 2120, 'train': 1364, 'cal': 317, 'test': 305, 'mask': 134}
+kimi-k3 known {'total': 2120, 'train': 1344, 'test': 310, 'cal': 307, 'mask': 147, 'error': 12}
+openai/gpt-5.6-sol neg_train {'total': 2120, 'train': 1383, 'mask': 103}
+openai/gpt-oss-120b neg_train {'total': 2120, 'train': 1265, 'mask': 274}
+qwen3.8-max-0902 known {'total': 2120, 'test': 291, 'train': 1242, 'cal': 293, 'mask': 234, 'error': 60}
+openai/gpt-5.5 neg_train {'total': 2120, 'train': 1367, 'mask': 129}
+google/gemma-4-31b-it neg_train {'total': 2120, 'train': 1370, 'mask': 121}
+anthropic/claude-sonnet-4.6 neg_train {'total': 2120, 'train': 1392, 'mask': 43, 'error': 7, 'version': 38}
+deepseek-v4.1-flash-1214 known {'total': 2120, 'test': 305, 'train': 1356, 'cal': 315, 'mask': 144}
+moonshotai/kimi-k2.5 neg_train {'total': 2120, 'train': 1412, 'mask': 63, 'error': 3}
+google/gemini-3.6-flash neg_train {'total': 2120, 'train': 1342, 'mask': 147, 'error': 9}
+google/gemini-3.8-flash neg_train {'total': 2120, 'train': 1356, 'mask': 130, 'error': 9}
+qwen/qwen3.7-max neg_train {'total': 2120, 'train': 1400, 'mask': 84}
+deepseek/deepseek-v4-pro neg_train {'total': 2120, 'train': 1382, 'mask': 114}
+deepseek/deepseek-v3.2 neg_train {'total': 2120, 'train': 1390, 'mask': 96}
+x-ai/grok-4.3 neg_train {'total': 2120, 'train': 1341, 'mask': 167}
+z-ai/glm-5.1 neg_train {'total': 2120, 'train': 1358, 'mask': 133}
+mistralai/mistral-medium-3.1-2508 neg_train {'total': 2120, 'version': 2120}
+meta-llama/llama-4-maverick neg_train {'total': 2120, 'train': 1416, 'mask': 56, 'version': 1}
+x-ai/grok-4.6 neg_train {'total': 2120, 'train': 1339, 'mask': 166, 'error': 1}
+mistralai/mistral-large-4-0 neg_train {'total': 2120, 'train': 1374, 'mask': 115}
+nvidia/nemotron-3.5-lightning neg_train {'total': 2120, 'version': 159, 'train': 1260, 'mask': 131, 'error': 1}
+openai/gpt-5.6-luna neg_cal {'total': 2120, 'cal': 316, 'mask': 129}
+deepseek/deepseek-v4-flash neg_cal {'total': 2120, 'cal': 326, 'mask': 71}
+minimax/minimax-m2.7 neg_cal {'total': 2120, 'cal': 307, 'mask': 211}
+qwen/qwen3.8-27b neg_cal {'total': 2120, 'cal': 316, 'mask': 99}
+z-ai/glm-5.3-flash neg_train {'total': 2120, 'train': 1301, 'mask': 176, 'error': 50}
+meta/muse-wonder family {'total': 2120, 'test': 135, 'mask': 72, 'error': 1161}
+mistralai/mistral-5-nano neg_cal {'total': 2120, 'cal': 325, 'mask': 63, 'error': 1}
+meta/muse-glimmer-1.5 family {'total': 2120, 'test': 293, 'mask': 215}
+anthropic/claude-opus-4.8 sibling {'total': 2120, 'version': 2111, 'test': 1, 'error': 8}
+amazon/ergo-1.0 family {'total': 2120, 'test': 313, 'mask': 95}
+openai/gpt-5.6-terra sibling {'total': 2120, 'test': 306, 'mask': 139, 'error': 1}
+moonshotai/kimi-k2-thinking sibling {'total': 2120, 'test': 317, 'mask': 105, 'error': 3}
+qwen/qwen3.8-flash sibling {'total': 2120, 'test': 313, 'mask': 68, 'error': 19}
+google/gemini-3.7-flash sibling {'total': 2120, 'test': 307, 'mask': 126, 'error': 17}
+deepseek/deepseek-v4-pro-0813 sibling {'total': 2120, 'test': 308, 'mask': 107}
+x-ai/grok-4.7 sibling {'total': 2120, 'test': 315, 'mask': 143, 'error': 2}
+prime-intellect/intellect-4 family {'total': 2120, 'mask': 190, 'test': 294}
+tencent/hy4 family {'total': 2120, 'test': 291, 'mask': 237, 'error': 57}
+z-ai/glm-5.4 sibling {'total': 2120, 'error': 75, 'test': 287, 'mask': 163}

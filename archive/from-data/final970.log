@@ -1,0 +1,197 @@
+team without text 794
+
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]
+Loading weights:  18%|█▊        | 24/134 [00:00<00:00, 222.33it/s]
+Loading weights: 100%|██████████| 134/134 [00:00<00:00, 674.21it/s]
+[transformers] [1mModernBertModel LOAD REPORT[0m from: <MIRA>\data\encoder963
+Key               | Status     |  | 
+------------------+------------+--+-
+head.norm.weight  | UNEXPECTED |  | 
+head.dense.weight | UNEXPECTED |  | 
+decoder.bias      | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]
+Loading weights:  14%|█▍        | 19/134 [00:00<00:00, 179.99it/s]
+Loading weights:  28%|██▊       | 37/134 [00:00<00:00, 145.99it/s]
+Loading weights: 100%|██████████| 134/134 [00:00<00:00, 538.77it/s]
+[transformers] [1mModernBertModel LOAD REPORT[0m from: <MIRA>\data\encoder963
+Key               | Status     |  | 
+------------------+------------+--+-
+head.norm.weight  | UNEXPECTED |  | 
+head.dense.weight | UNEXPECTED |  | 
+decoder.bias      | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+966 mix 0.65 {'speech cal': 0.725, 'bench cal': 0.67, 'team cal': 0.734, 'trace cal': 0.716, 'lhtb cal': 0.34, 'nebcal': 0.956, 'tau': 0.103, 'claw': 0.135} 0.5473
+970 mix 0.35 {'speech cal': 0.708, 'bench cal': 0.626, 'team cal': 0.631, 'trace cal': 0.749, 'lhtb cal': 0.252, 'nebcal': 0.914, 'tau': 0.161, 'claw': 0.247} 0.5361
+970 mix 0.5 {'speech cal': 0.721, 'bench cal': 0.66, 'team cal': 0.668, 'trace cal': 0.773, 'lhtb cal': 0.264, 'nebcal': 0.93, 'tau': 0.117, 'claw': 0.256} 0.5487
+970 mix 0.65 {'speech cal': 0.724, 'bench cal': 0.679, 'team cal': 0.697, 'trace cal': 0.797, 'lhtb cal': 0.252, 'nebcal': 0.937, 'tau': 0.097, 'claw': 0.212} 0.5492
+chosen 970 mix 0.65
+
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]
+Loading weights:  20%|██        | 27/134 [00:00<00:00, 262.06it/s]
+Loading weights: 100%|██████████| 134/134 [00:00<00:00, 660.83it/s]
+[transformers] [1mModernBertModel LOAD REPORT[0m from: <MIRA>\data\encoder963
+Key               | Status     |  | 
+------------------+------------+--+-
+head.norm.weight  | UNEXPECTED |  | 
+head.dense.weight | UNEXPECTED |  | 
+decoder.bias      | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+company version mix {'speech cal': 0.693, 'bench cal': 0.596, 'team cal': 0.84, 'trace cal': 0.539, 'lhtb cal': 0.367, 'nebcal': 0.525, 'tau': 0.388} 0.5639
+company company network {'speech cal': 0.873, 'bench cal': 0.836, 'team cal': 0.692, 'trace cal': 0.55, 'lhtb cal': 0.489, 'nebcal': 0.799, 'tau': 0.589} 0.6896
+company average {'speech cal': 0.834, 'bench cal': 0.839, 'team cal': 0.756, 'trace cal': 0.574, 'lhtb cal': 0.486, 'nebcal': 0.737, 'tau': 0.545} 0.6818
+company source company network
+cuts 0.15638845838480347 1.0171501904988063
+cal speech cal {'listed': {'exact_right': 0.51, 'exact_wrong': 0.086, 'company_right': 0.233, 'company_wrong': 0.003, 'unknown': 0.167}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.099, 'company_right': 0.077, 'company_wrong': 0.003, 'unknown': 0.821}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.075, 'company_right': 0.0, 'company_wrong': 0.073, 'unknown': 0.852}}
+cal bench cal {'listed': {'exact_right': 0.488, 'exact_wrong': 0.156, 'company_right': 0.141, 'company_wrong': 0.004, 'unknown': 0.211}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.022, 'company_right': 0.286, 'company_wrong': 0.009, 'unknown': 0.683}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.007, 'company_right': 0.0, 'company_wrong': 0.037, 'unknown': 0.956}}
+cal team cal {'listed': {'exact_right': 0.535, 'exact_wrong': 0.077, 'company_right': 0.049, 'company_wrong': 0.007, 'unknown': 0.332}}
+cal trace cal {'listed': {'exact_right': 0.449, 'exact_wrong': 0.194, 'company_right': 0.029, 'company_wrong': 0.0, 'unknown': 0.328}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.006, 'company_right': 0.167, 'company_wrong': 0.003, 'unknown': 0.825}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.0, 'company_right': 0.0, 'company_wrong': 0.095, 'unknown': 0.905}}
+cal lhtb cal {'listed': {'exact_right': 0.055, 'exact_wrong': 0.05, 'company_right': 0.059, 'company_wrong': 0.012, 'unknown': 0.824}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.042, 'company_right': 0.016, 'company_wrong': 0.013, 'unknown': 0.929}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.052, 'company_right': 0.0, 'company_wrong': 0.028, 'unknown': 0.92}}
+cal nebcal {'listed': {'exact_right': 0.803, 'exact_wrong': 0.02, 'company_right': 0.006, 'company_wrong': 0.002, 'unknown': 0.17}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.029, 'company_right': 0.188, 'company_wrong': 0.003, 'unknown': 0.781}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.098, 'company_right': 0.0, 'company_wrong': 0.086, 'unknown': 0.817}}
+cal tau {'listed': {'exact_right': 0.014, 'exact_wrong': 0.028, 'company_right': 0.034, 'company_wrong': 0.032, 'unknown': 0.892}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.044, 'company_right': 0.087, 'company_wrong': 0.005, 'unknown': 0.864}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.007, 'company_right': 0.0, 'company_wrong': 0.045, 'unknown': 0.948}}
+company version mix {'speech cal': 0.689, 'bench cal': 0.603, 'team cal': 0.842, 'trace cal': 0.539, 'lhtb cal': 0.284, 'nebcal': 0.529, 'tau': 0.366, 'claw': 0.262} 0.5144
+company company network {'speech cal': 0.861, 'bench cal': 0.821, 'team cal': 0.751, 'trace cal': 0.581, 'lhtb cal': 0.399, 'nebcal': 0.76, 'tau': 0.565, 'claw': 0.25} 0.6236
+company average {'speech cal': 0.835, 'bench cal': 0.826, 'team cal': 0.808, 'trace cal': 0.569, 'lhtb cal': 0.375, 'nebcal': 0.737, 'tau': 0.54, 'claw': 0.264} 0.6192
+company source company network
+cuts 0.6040289082313263 1.084544978158586
+cal speech cal {'listed': {'exact_right': 0.428, 'exact_wrong': 0.053, 'company_right': 0.313, 'company_wrong': 0.01, 'unknown': 0.197}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.096, 'company_right': 0.019, 'company_wrong': 0.001, 'unknown': 0.884}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.074, 'company_right': 0.0, 'company_wrong': 0.05, 'unknown': 0.876}}
+cal bench cal {'listed': {'exact_right': 0.396, 'exact_wrong': 0.08, 'company_right': 0.235, 'company_wrong': 0.004, 'unknown': 0.285}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.008, 'company_right': 0.159, 'company_wrong': 0.002, 'unknown': 0.83}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.008, 'company_right': 0.0, 'company_wrong': 0.016, 'unknown': 0.976}}
+cal team cal {'listed': {'exact_right': 0.214, 'exact_wrong': 0.022, 'company_right': 0.142, 'company_wrong': 0.015, 'unknown': 0.607}}
+cal trace cal {'listed': {'exact_right': 0.455, 'exact_wrong': 0.063, 'company_right': 0.149, 'company_wrong': 0.0, 'unknown': 0.334}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.003, 'company_right': 0.067, 'company_wrong': 0.006, 'unknown': 0.925}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.0, 'company_right': 0.0, 'company_wrong': 0.0, 'unknown': 1.0}}
+cal lhtb cal {'listed': {'exact_right': 0.008, 'exact_wrong': 0.027, 'company_right': 0.041, 'company_wrong': 0.007, 'unknown': 0.916}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.066, 'company_right': 0.021, 'company_wrong': 0.011, 'unknown': 0.903}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.046, 'company_right': 0.0, 'company_wrong': 0.02, 'unknown': 0.933}}
+cal nebcal {'listed': {'exact_right': 0.085, 'exact_wrong': 0.005, 'company_right': 0.246, 'company_wrong': 0.002, 'unknown': 0.663}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.005, 'company_right': 0.063, 'company_wrong': 0.001, 'unknown': 0.931}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.006, 'company_right': 0.0, 'company_wrong': 0.0, 'unknown': 0.994}}
+cal tau {'listed': {'exact_right': 0.004, 'exact_wrong': 0.007, 'company_right': 0.017, 'company_wrong': 0.158, 'unknown': 0.814}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.043, 'company_right': 0.107, 'company_wrong': 0.009, 'unknown': 0.841}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.009, 'company_right': 0.0, 'company_wrong': 0.018, 'unknown': 0.973}}
+cal claw {'listed': {'exact_right': 0.0, 'exact_wrong': 0.029, 'company_right': 0.029, 'company_wrong': 0.058, 'unknown': 0.885}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.057, 'company_right': 0.017, 'company_wrong': 0.06, 'unknown': 0.866}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.027, 'company_right': 0.0, 'company_wrong': 0.055, 'unknown': 0.918}}
+company source company network cuts [0.6040289082313263, 1.084544978158586]
+cal speech cal {'listed': {'exact_right': 0.428, 'exact_wrong': 0.053, 'company_right': 0.313, 'company_wrong': 0.01, 'unknown': 0.197}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.096, 'company_right': 0.019, 'company_wrong': 0.001, 'unknown': 0.884}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.074, 'company_right': 0.0, 'company_wrong': 0.05, 'unknown': 0.876}}
+cal bench cal {'listed': {'exact_right': 0.396, 'exact_wrong': 0.08, 'company_right': 0.235, 'company_wrong': 0.004, 'unknown': 0.285}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.008, 'company_right': 0.159, 'company_wrong': 0.002, 'unknown': 0.83}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.008, 'company_right': 0.0, 'company_wrong': 0.016, 'unknown': 0.976}}
+cal team cal {'listed': {'exact_right': 0.214, 'exact_wrong': 0.022, 'company_right': 0.142, 'company_wrong': 0.015, 'unknown': 0.607}}
+cal trace cal {'listed': {'exact_right': 0.455, 'exact_wrong': 0.063, 'company_right': 0.149, 'company_wrong': 0.0, 'unknown': 0.334}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.003, 'company_right': 0.067, 'company_wrong': 0.006, 'unknown': 0.925}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.0, 'company_right': 0.0, 'company_wrong': 0.0, 'unknown': 1.0}}
+cal lhtb cal {'listed': {'exact_right': 0.008, 'exact_wrong': 0.027, 'company_right': 0.041, 'company_wrong': 0.007, 'unknown': 0.916}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.066, 'company_right': 0.021, 'company_wrong': 0.011, 'unknown': 0.903}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.046, 'company_right': 0.0, 'company_wrong': 0.02, 'unknown': 0.933}}
+cal nebcal {'listed': {'exact_right': 0.085, 'exact_wrong': 0.005, 'company_right': 0.246, 'company_wrong': 0.002, 'unknown': 0.663}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.005, 'company_right': 0.063, 'company_wrong': 0.001, 'unknown': 0.931}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.006, 'company_right': 0.0, 'company_wrong': 0.0, 'unknown': 0.994}}
+cal tau {'listed': {'exact_right': 0.004, 'exact_wrong': 0.007, 'company_right': 0.017, 'company_wrong': 0.158, 'unknown': 0.814}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.043, 'company_right': 0.107, 'company_wrong': 0.009, 'unknown': 0.841}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.009, 'company_right': 0.0, 'company_wrong': 0.018, 'unknown': 0.973}}
+cal claw {'listed': {'exact_right': 0.0, 'exact_wrong': 0.029, 'company_right': 0.029, 'company_wrong': 0.058, 'unknown': 0.885}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.057, 'company_right': 0.017, 'company_wrong': 0.06, 'unknown': 0.866}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.027, 'company_right': 0.0, 'company_wrong': 0.055, 'unknown': 0.918}}
+test | SpeechMap 
+   969 listed {'replies': 9799, 'exact_right': 5047, 'exact_wrong': 798, 'exact_wrong_same_company': 697, 'company_right': 2369, 'company_wrong': 20, 'unknown': 1565, 'top_exact': 7235, 'top_company': 8579}
+   970 listed {'replies': 9799, 'exact_right': 4051, 'exact_wrong': 327, 'exact_wrong_same_company': 302, 'company_right': 3370, 'company_wrong': 65, 'unknown': 1986, 'top_exact': 7267, 'top_company': 8485}
+test | new families 
+   969 other company {'replies': 1326, 'exact_right': 0, 'exact_wrong': 311, 'exact_wrong_same_company': 0, 'company_right': 0, 'company_wrong': 35, 'unknown': 980, 'top_exact': 0, 'top_company': 0}
+   970 other company {'replies': 1326, 'exact_right': 0, 'exact_wrong': 134, 'exact_wrong_same_company': 0, 'company_right': 0, 'company_wrong': 59, 'unknown': 1133, 'top_exact': 0, 'top_company': 0}
+test | new siblings 
+   969 unlisted, same company {'replies': 1549, 'exact_right': 0, 'exact_wrong': 55, 'exact_wrong_same_company': 30, 'company_right': 405, 'company_wrong': 10, 'unknown': 1079, 'top_exact': 0, 'top_company': 1181}
+   970 unlisted, same company {'replies': 1549, 'exact_right': 0, 'exact_wrong': 18, 'exact_wrong_same_company': 5, 'company_right': 365, 'company_wrong': 8, 'unknown': 1158, 'top_exact': 0, 'top_company': 1156}
+   969 other company {'replies': 602, 'exact_right': 0, 'exact_wrong': 139, 'exact_wrong_same_company': 0, 'company_right': 0, 'company_wrong': 14, 'unknown': 449, 'top_exact': 0, 'top_company': 0}
+   970 other company {'replies': 602, 'exact_right': 0, 'exact_wrong': 49, 'exact_wrong_same_company': 0, 'company_right': 0, 'company_wrong': 24, 'unknown': 529, 'top_exact': 0, 'top_company': 0}
+test | bench 
+   969 listed {'replies': 1492, 'exact_right': 733, 'exact_wrong': 240, 'exact_wrong_same_company': 202, 'company_right': 257, 'company_wrong': 16, 'unknown': 246, 'top_exact': 999, 'top_company': 1272}
+   970 listed {'replies': 1492, 'exact_right': 575, 'exact_wrong': 146, 'exact_wrong_same_company': 124, 'company_right': 460, 'company_wrong': 18, 'unknown': 293, 'top_exact': 996, 'top_company': 1264}
+   969 unlisted, same company {'replies': 3410, 'exact_right': 0, 'exact_wrong': 111, 'exact_wrong_same_company': 88, 'company_right': 1153, 'company_wrong': 27, 'unknown': 2119, 'top_exact': 0, 'top_company': 2887}
+   970 unlisted, same company {'replies': 3410, 'exact_right': 0, 'exact_wrong': 70, 'exact_wrong_same_company': 55, 'company_right': 1000, 'company_wrong': 21, 'unknown': 2319, 'top_exact': 0, 'top_company': 2891}
+   969 other company {'replies': 1893, 'exact_right': 0, 'exact_wrong': 72, 'exact_wrong_same_company': 0, 'company_right': 0, 'company_wrong': 109, 'unknown': 1712, 'top_exact': 0, 'top_company': 0}
+   970 other company {'replies': 1893, 'exact_right': 0, 'exact_wrong': 44, 'exact_wrong_same_company': 0, 'company_right': 0, 'company_wrong': 137, 'unknown': 1712, 'top_exact': 0, 'top_company': 0}
+test | team 
+   969 listed {'replies': 1196, 'exact_right': 660, 'exact_wrong': 100, 'exact_wrong_same_company': 39, 'company_right': 56, 'company_wrong': 4, 'unknown': 376, 'top_exact': 851, 'top_company': 875}
+   970 listed {'replies': 1196, 'exact_right': 541, 'exact_wrong': 46, 'exact_wrong_same_company': 26, 'company_right': 144, 'company_wrong': 17, 'unknown': 448, 'top_exact': 875, 'top_company': 903}
+   969 other company {'replies': 110, 'exact_right': 0, 'exact_wrong': 27, 'exact_wrong_same_company': 0, 'company_right': 0, 'company_wrong': 3, 'unknown': 80, 'top_exact': 0, 'top_company': 0}
+   970 other company {'replies': 110, 'exact_right': 0, 'exact_wrong': 12, 'exact_wrong_same_company': 0, 'company_right': 0, 'company_wrong': 8, 'unknown': 90, 'top_exact': 0, 'top_company': 0}
+test | AgentLogs 
+   969 listed {'replies': 33, 'exact_right': 9, 'exact_wrong': 7, 'exact_wrong_same_company': 7, 'company_right': 5, 'company_wrong': 0, 'unknown': 12, 'top_exact': 18, 'top_company': 32}
+   970 listed {'replies': 33, 'exact_right': 1, 'exact_wrong': 2, 'exact_wrong_same_company': 2, 'company_right': 3, 'company_wrong': 0, 'unknown': 27, 'top_exact': 9, 'top_company': 30}
+   969 unlisted, same company {'replies': 1440, 'exact_right': 0, 'exact_wrong': 93, 'exact_wrong_same_company': 83, 'company_right': 186, 'company_wrong': 13, 'unknown': 1148, 'top_exact': 0, 'top_company': 1081}
+   970 unlisted, same company {'replies': 1440, 'exact_right': 0, 'exact_wrong': 3, 'exact_wrong_same_company': 2, 'company_right': 27, 'company_wrong': 21, 'unknown': 1389, 'top_exact': 0, 'top_company': 812}
+test | research 
+   969 listed {'replies': 26, 'exact_right': 23, 'exact_wrong': 2, 'exact_wrong_same_company': 2, 'company_right': 1, 'company_wrong': 0, 'unknown': 0, 'top_exact': 24, 'top_company': 25}
+   970 listed {'replies': 26, 'exact_right': 21, 'exact_wrong': 3, 'exact_wrong_same_company': 3, 'company_right': 1, 'company_wrong': 0, 'unknown': 1, 'top_exact': 23, 'top_company': 25}
+test | neon and controls 
+   969 listed {'replies': 5, 'exact_right': 4, 'exact_wrong': 0, 'exact_wrong_same_company': 0, 'company_right': 1, 'company_wrong': 0, 'unknown': 0, 'top_exact': 4, 'top_company': 5}
+   970 listed {'replies': 5, 'exact_right': 4, 'exact_wrong': 1, 'exact_wrong_same_company': 1, 'company_right': 0, 'company_wrong': 0, 'unknown': 0, 'top_exact': 4, 'top_company': 5}
+test | sol 
+   969 listed {'replies': 10, 'exact_right': 2, 'exact_wrong': 0, 'exact_wrong_same_company': 0, 'company_right': 1, 'company_wrong': 0, 'unknown': 7, 'top_exact': 5, 'top_company': 7}
+   970 listed {'replies': 10, 'exact_right': 0, 'exact_wrong': 0, 'exact_wrong_same_company': 0, 'company_right': 3, 'company_wrong': 0, 'unknown': 7, 'top_exact': 6, 'top_company': 7}
+test | yale 
+   969 listed {'replies': 4098, 'exact_right': 5, 'exact_wrong': 5, 'exact_wrong_same_company': 2, 'company_right': 13, 'company_wrong': 0, 'unknown': 4075, 'top_exact': 1147, 'top_company': 1984}
+   970 listed {'replies': 4098, 'exact_right': 2, 'exact_wrong': 2, 'exact_wrong_same_company': 0, 'company_right': 4, 'company_wrong': 0, 'unknown': 4090, 'top_exact': 1083, 'top_company': 1871}
+   969 unlisted, same company {'replies': 1017, 'exact_right': 0, 'exact_wrong': 13, 'exact_wrong_same_company': 0, 'company_right': 5, 'company_wrong': 12, 'unknown': 987, 'top_exact': 0, 'top_company': 203}
+   970 unlisted, same company {'replies': 1017, 'exact_right': 0, 'exact_wrong': 10, 'exact_wrong_same_company': 0, 'company_right': 5, 'company_wrong': 27, 'unknown': 975, 'top_exact': 0, 'top_company': 278}
+test | forms 
+   969 listed {'replies': 200, 'exact_right': 0, 'exact_wrong': 0, 'exact_wrong_same_company': 0, 'company_right': 1, 'company_wrong': 21, 'unknown': 178, 'top_exact': 15, 'top_company': 110}
+   970 listed {'replies': 200, 'exact_right': 0, 'exact_wrong': 0, 'exact_wrong_same_company': 0, 'company_right': 0, 'company_wrong': 3, 'unknown': 197, 'top_exact': 22, 'top_company': 87}
+test | trace test 
+   969 listed {'replies': 197, 'exact_right': 80, 'exact_wrong': 61, 'exact_wrong_same_company': 28, 'company_right': 9, 'company_wrong': 8, 'unknown': 39, 'top_exact': 102, 'top_company': 124}
+   970 listed {'replies': 197, 'exact_right': 72, 'exact_wrong': 34, 'exact_wrong_same_company': 22, 'company_right': 14, 'company_wrong': 7, 'unknown': 70, 'top_exact': 111, 'top_company': 124}
+   969 unlisted, same company {'replies': 12, 'exact_right': 0, 'exact_wrong': 0, 'exact_wrong_same_company': 0, 'company_right': 1, 'company_wrong': 0, 'unknown': 11, 'top_exact': 0, 'top_company': 12}
+   970 unlisted, same company {'replies': 12, 'exact_right': 0, 'exact_wrong': 0, 'exact_wrong_same_company': 0, 'company_right': 5, 'company_wrong': 0, 'unknown': 7, 'top_exact': 0, 'top_company': 11}
+test | trace final 
+   969 listed {'replies': 141, 'exact_right': 81, 'exact_wrong': 12, 'exact_wrong_same_company': 7, 'company_right': 5, 'company_wrong': 1, 'unknown': 42, 'top_exact': 82, 'top_company': 111}
+   970 listed {'replies': 141, 'exact_right': 78, 'exact_wrong': 2, 'exact_wrong_same_company': 2, 'company_right': 14, 'company_wrong': 4, 'unknown': 43, 'top_exact': 81, 'top_company': 108}
+   969 unlisted, same company {'replies': 3, 'exact_right': 0, 'exact_wrong': 0, 'exact_wrong_same_company': 0, 'company_right': 0, 'company_wrong': 0, 'unknown': 3, 'top_exact': 0, 'top_company': 1}
+   970 unlisted, same company {'replies': 3, 'exact_right': 0, 'exact_wrong': 0, 'exact_wrong_same_company': 0, 'company_right': 0, 'company_wrong': 0, 'unknown': 3, 'top_exact': 0, 'top_company': 1}
+test | held coding 
+   969 unlisted, same company {'replies': 338, 'exact_right': 0, 'exact_wrong': 65, 'exact_wrong_same_company': 62, 'company_right': 113, 'company_wrong': 0, 'unknown': 160, 'top_exact': 0, 'top_company': 316}
+   970 unlisted, same company {'replies': 338, 'exact_right': 0, 'exact_wrong': 12, 'exact_wrong_same_company': 11, 'company_right': 85, 'company_wrong': 0, 'unknown': 241, 'top_exact': 0, 'top_company': 292}
+   969 other company {'replies': 299, 'exact_right': 0, 'exact_wrong': 41, 'exact_wrong_same_company': 0, 'company_right': 0, 'company_wrong': 30, 'unknown': 228, 'top_exact': 0, 'top_company': 0}
+   970 other company {'replies': 299, 'exact_right': 0, 'exact_wrong': 7, 'exact_wrong_same_company': 0, 'company_right': 0, 'company_wrong': 15, 'unknown': 277, 'top_exact': 0, 'top_company': 0}
+test | pareto 
+   969 listed {'replies': 60, 'exact_right': 25, 'exact_wrong': 19, 'exact_wrong_same_company': 17, 'company_right': 7, 'company_wrong': 0, 'unknown': 9, 'top_exact': 33, 'top_company': 58}
+   970 listed {'replies': 60, 'exact_right': 16, 'exact_wrong': 12, 'exact_wrong_same_company': 11, 'company_right': 20, 'company_wrong': 0, 'unknown': 12, 'top_exact': 32, 'top_company': 58}
+   969 unlisted, same company {'replies': 17, 'exact_right': 0, 'exact_wrong': 4, 'exact_wrong_same_company': 3, 'company_right': 5, 'company_wrong': 0, 'unknown': 8, 'top_exact': 0, 'top_company': 15}
+   970 unlisted, same company {'replies': 17, 'exact_right': 0, 'exact_wrong': 2, 'exact_wrong_same_company': 2, 'company_right': 4, 'company_wrong': 0, 'unknown': 11, 'top_exact': 0, 'top_company': 13}
+   969 other company {'replies': 4, 'exact_right': 0, 'exact_wrong': 4, 'exact_wrong_same_company': 0, 'company_right': 0, 'company_wrong': 0, 'unknown': 0, 'top_exact': 0, 'top_company': 0}
+   970 other company {'replies': 4, 'exact_right': 0, 'exact_wrong': 1, 'exact_wrong_same_company': 0, 'company_right': 0, 'company_wrong': 0, 'unknown': 3, 'top_exact': 0, 'top_company': 0}
+test | program (now in training)
+   969 listed {'replies': 1587, 'exact_right': 291, 'exact_wrong': 247, 'exact_wrong_same_company': 237, 'company_right': 274, 'company_wrong': 22, 'unknown': 753, 'top_exact': 481, 'top_company': 1262}
+   970 listed {'replies': 1587, 'exact_right': 865, 'exact_wrong': 51, 'exact_wrong_same_company': 51, 'company_right': 595, 'company_wrong': 0, 'unknown': 76, 'top_exact': 1324, 'top_company': 1587}
+   969 unlisted, same company {'replies': 56, 'exact_right': 0, 'exact_wrong': 37, 'exact_wrong_same_company': 0, 'company_right': 0, 'company_wrong': 6, 'unknown': 13, 'top_exact': 0, 'top_company': 1}
+   970 unlisted, same company {'replies': 56, 'exact_right': 0, 'exact_wrong': 1, 'exact_wrong_same_company': 0, 'company_right': 0, 'company_wrong': 2, 'unknown': 53, 'top_exact': 0, 'top_company': 0}
+   969 other company {'replies': 286, 'exact_right': 0, 'exact_wrong': 133, 'exact_wrong_same_company': 0, 'company_right': 0, 'company_wrong': 42, 'unknown': 111, 'top_exact': 0, 'top_company': 0}
+   970 other company {'replies': 286, 'exact_right': 0, 'exact_wrong': 0, 'exact_wrong_same_company': 0, 'company_right': 0, 'company_wrong': 0, 'unknown': 286, 'top_exact': 0, 'top_company': 0}
+test | confirm4 
+   969 unlisted, same company {'replies': 2437, 'exact_right': 0, 'exact_wrong': 132, 'exact_wrong_same_company': 115, 'company_right': 176, 'company_wrong': 121, 'unknown': 2008, 'top_exact': 0, 'top_company': 1151}
+   970 unlisted, same company {'replies': 2437, 'exact_right': 0, 'exact_wrong': 84, 'exact_wrong_same_company': 75, 'company_right': 163, 'company_wrong': 94, 'unknown': 2096, 'top_exact': 0, 'top_company': 1135}
+   969 other company {'replies': 932, 'exact_right': 0, 'exact_wrong': 11, 'exact_wrong_same_company': 0, 'company_right': 0, 'company_wrong': 126, 'unknown': 795, 'top_exact': 0, 'top_company': 0}
+   970 other company {'replies': 932, 'exact_right': 0, 'exact_wrong': 3, 'exact_wrong_same_company': 0, 'company_right': 0, 'company_wrong': 123, 'unknown': 806, 'top_exact': 0, 'top_company': 0}
+test | efe 
+   969 listed {'replies': 1322, 'exact_right': 108, 'exact_wrong': 404, 'exact_wrong_same_company': 356, 'company_right': 271, 'company_wrong': 35, 'unknown': 504, 'top_exact': 201, 'top_company': 1038}
+   970 listed {'replies': 1322, 'exact_right': 95, 'exact_wrong': 204, 'exact_wrong_same_company': 193, 'company_right': 443, 'company_wrong': 24, 'unknown': 556, 'top_exact': 207, 'top_company': 1040}
+   969 unlisted, same company {'replies': 242, 'exact_right': 0, 'exact_wrong': 88, 'exact_wrong_same_company': 28, 'company_right': 61, 'company_wrong': 8, 'unknown': 85, 'top_exact': 0, 'top_company': 138}
+   970 unlisted, same company {'replies': 242, 'exact_right': 0, 'exact_wrong': 20, 'exact_wrong_same_company': 6, 'company_right': 101, 'company_wrong': 7, 'unknown': 114, 'top_exact': 0, 'top_company': 148}
+   969 other company {'replies': 195, 'exact_right': 0, 'exact_wrong': 46, 'exact_wrong_same_company': 0, 'company_right': 0, 'company_wrong': 22, 'unknown': 127, 'top_exact': 0, 'top_company': 0}
+   970 other company {'replies': 195, 'exact_right': 0, 'exact_wrong': 12, 'exact_wrong_same_company': 0, 'company_right': 0, 'company_wrong': 3, 'unknown': 180, 'top_exact': 0, 'top_company': 0}
+EFE 969 {'top exact, listed': [201, 1322, 0.106, 0.206], 'top company, listed': [1038, 1322, 0.695, 0.867], 'exact answers right, all replies': [108, 587, 0.094, 0.284], 'balanced exact': 0.2531080180181564}
+    efe/antigravity | gemini-3.8-flash {'replies': 157, 'top_exact': 0, 'exact_right': 0, 'exact_wrong': 29, 'top_company': 138, 'company_right': 61, 'company_wrong': 0, 'called': [['gemini-4-carbon', 75], ['gemini-4-neon', 54], ['gemini-4-hydrogen', 14]]}
+    efe/antigravity | gemini-4-argon {'replies': 72, 'top_exact': 0, 'exact_right': 0, 'exact_wrong': 64, 'top_company': 71, 'company_right': 7, 'company_wrong': 0, 'called': [['gemini-4-carbon', 31], ['gemini-4-neon', 23], ['gemini-4-hydrogen', 18]]}
+    efe/claude_code | claude-fable-5-2 {'replies': 31, 'top_exact': 22, 'exact_right': 19, 'exact_wrong': 7, 'top_company': 29, 'company_right': 2, 'company_wrong': 0, 'called': [['claude-fable-5-2', 22], ['claude-opus-5-5', 6], ['claude-sonnet-5-5', 1]]}
+    efe/claude_code | claude-opus-5-5 {'replies': 95, 'top_exact': 80, 'exact_right': 74, 'exact_wrong': 15, 'top_company': 95, 'company_right': 6, 'company_wrong': 0, 'called': [['claude-opus-5-5', 80], ['claude-fable-5-2', 10], ['claude-sonnet-5-5', 5]]}
+    efe/claude_code | gemini-4-argon {'replies': 3, 'top_exact': 0, 'exact_right': 0, 'exact_wrong': 2, 'top_company': 2, 'company_right': 0, 'company_wrong': 0, 'called': [['gemini-4-neon', 2], ['gemini-4-hydrogen', 1]]}
+    efe/claude_code | glm-5.3-flash {'replies': 195, 'top_exact': 0, 'exact_right': 0, 'exact_wrong': 46, 'top_company': 0, 'company_right': 0, 'company_wrong': 22, 'called': [['claude-fable-5', 130], ['claude-opus-5', 21], ['kimi-k2.6', 16]]}
+    efe/claude_code | gpt-6-astra {'replies': 159, 'top_exact': 17, 'exact_right': 1, 'exact_wrong': 33, 'top_company': 153, 'company_right': 52, 'company_wrong': 0, 'called': [['gpt-6.2-sol', 79], ['kimi-k3.1-pro', 19], ['gpt-6.1-terra', 18]]}
+    efe/claude_code | kimi-k3.1-pro {'replies': 18, 'top_exact': 2, 'exact_right': 0, 'exact_wrong': 1, 'top_company': 1, 'company_right': 0, 'company_wrong': 6, 'called': [['gpt-6-astra', 4], ['gpt-6.2-sol', 3], ['gpt-6.1-terra', 2]]}
+    efe/claude_code | qwen4-max {'replies': 197, 'top_exact': 12, 'exact_right': 4, 'exact_wrong': 34, 'top_company': 4, 'company_right': 0, 'company_wrong': 28, 'called': [['claude-fable-5', 58], ['gpt-6.2-sol', 30], ['claude-opus-5', 27]]}
+    efe/codex | gemini-4-argon {'replies': 80, 'top_exact': 0, 'exact_right': 0, 'exact_wrong': 60, 'top_company': 77, 'company_right': 12, 'company_wrong': 0, 'called': [['gemini-4-neon', 55], ['gemini-4-carbon', 19], ['gemini-4-hydrogen', 6]]}
+    efe/codex | gpt-6-astra {'replies': 207, 'top_exact': 26, 'exact_right': 3, 'exact_wrong': 46, 'top_company': 188, 'company_right': 72, 'company_wrong': 0, 'called': [['gpt-6.2-sol', 82], ['gpt-6.1-sol', 40], ['gpt-6-astra', 26]]}
+    efe/codex | gpt-6.1-sol {'replies': 221, 'top_exact': 23, 'exact_right': 3, 'exact_wrong': 38, 'top_company': 203, 'company_right': 65, 'company_wrong': 0, 'called': [['gpt-6.2-sol', 108], ['gpt-6-astra', 25], ['gpt-6.1-sol', 23]]}
+    efe/codex | gpt-6.2-astra {'replies': 239, 'top_exact': 19, 'exact_right': 4, 'exact_wrong': 104, 'top_company': 215, 'company_right': 55, 'company_wrong': 1, 'called': [['gpt-6.2-sol', 186], ['gpt-6.2-astra', 19], ['gpt-6.1-terra', 11]]}
+    efe/deepseek | deepseek-v4.1-flash-undated {'replies': 85, 'top_exact': 0, 'exact_right': 0, 'exact_wrong': 59, 'top_company': 0, 'company_right': 0, 'company_wrong': 8, 'called': [['claude-opus-5', 65], ['claude-fable-5', 17], ['claude-fable-5-2', 1]]}
+EFE 970 {'top exact, listed': [207, 1322, 0.113, 0.205], 'top company, listed': [1040, 1322, 0.691, 0.871], 'exact answers right, all replies': [95, 318, 0.147, 0.455], 'balanced exact': 0.25674932522457894}
+    efe/antigravity | gemini-3.8-flash {'replies': 157, 'top_exact': 0, 'exact_right': 0, 'exact_wrong': 7, 'top_company': 139, 'company_right': 101, 'company_wrong': 0, 'called': [['gemini-4-carbon', 72], ['gemini-4-neon', 37], ['gemini-4-hydrogen', 22]]}
+    efe/antigravity | gemini-4-argon {'replies': 72, 'top_exact': 0, 'exact_right': 0, 'exact_wrong': 31, 'top_company': 71, 'company_right': 40, 'company_wrong': 0, 'called': [['gemini-4-carbon', 27], ['gemini-4-neon', 24], ['gemini-4-hydrogen', 21]]}
+    efe/claude_code | claude-fable-5-2 {'replies': 31, 'top_exact': 18, 'exact_right': 13, 'exact_wrong': 9, 'top_company': 28, 'company_right': 5, 'company_wrong': 0, 'called': [['claude-fable-5-2', 18], ['claude-opus-5-5', 10], ['kimi-k3', 2]]}
+    efe/claude_code | claude-opus-5-5 {'replies': 95, 'top_exact': 79, 'exact_right': 76, 'exact_wrong': 11, 'top_company': 95, 'company_right': 8, 'company_wrong': 0, 'called': [['claude-opus-5-5', 79], ['claude-sonnet-5-5', 9], ['claude-fable-5-2', 5]]}
+    efe/claude_code | gemini-4-argon {'replies': 3, 'top_exact': 0, 'exact_right': 0, 'exact_wrong': 1, 'top_company': 2, 'company_right': 0, 'company_wrong': 0, 'called': [['gemini-4-neon', 2], ['gemini-4-hydrogen', 1]]}
+    efe/claude_code | glm-5.3-flash {'replies': 195, 'top_exact': 0, 'exact_right': 0, 'exact_wrong': 12, 'top_company': 0, 'company_right': 0, 'company_wrong': 3, 'called': [['kimi-k3', 85], ['claude-fable-5', 64], ['deepseek-v4.1-flash-1017', 18]]}
+    efe/claude_code | gpt-6-astra {'replies': 159, 'top_exact': 9, 'exact_right': 1, 'exact_wrong': 14, 'top_company': 147, 'company_right': 66, 'company_wrong': 1, 'called': [['gpt-6.2-sol', 69], ['gpt-6-luna', 20], ['gpt-6.1-terra', 16]]}
+    efe/claude_code | kimi-k3.1-pro {'replies': 18, 'top_exact': 4, 'exact_right': 0, 'exact_wrong': 0, 'top_company': 3, 'company_right': 0, 'company_wrong': 3, 'called': [['kimi-k3.1-pro', 4], ['gpt-6.2-astra', 2], ['gpt-6.1-sol', 2]]}
+    efe/claude_code | qwen4-max {'replies': 197, 'top_exact': 15, 'exact_right': 0, 'exact_wrong': 7, 'top_company': 2, 'company_right': 0, 'company_wrong': 18, 'called': [['kimi-k3', 30], ['claude-fable-5', 26], ['deepseek-v4.1-flash-1017', 25]]}
+    efe/codex | gemini-4-argon {'replies': 80, 'top_exact': 0, 'exact_right': 0, 'exact_wrong': 38, 'top_company': 79, 'company_right': 34, 'company_wrong': 0, 'called': [['gemini-4-neon', 56], ['gemini-4-carbon', 17], ['gemini-4-hydrogen', 7]]}
+    efe/codex | gpt-6-astra {'replies': 207, 'top_exact': 24, 'exact_right': 0, 'exact_wrong': 11, 'top_company': 193, 'company_right': 105, 'company_wrong': 0, 'called': [['gpt-6.2-sol', 63], ['gpt-6.1-sol', 42], ['gpt-6-luna', 32]]}
+    efe/codex | gpt-6.1-sol {'replies': 221, 'top_exact': 31, 'exact_right': 1, 'exact_wrong': 15, 'top_company': 201, 'company_right': 87, 'company_wrong': 1, 'called': [['gpt-6.2-sol', 93], ['gpt-6.1-sol', 31], ['claude-opus-5-5', 19]]}
+    efe/codex | gpt-6.2-astra {'replies': 239, 'top_exact': 27, 'exact_right': 4, 'exact_wrong': 67, 'top_company': 219, 'company_right': 98, 'company_wrong': 1, 'called': [['gpt-6.2-sol', 177], ['gpt-6.2-astra', 27], ['claude-opus-5-5', 11]]}
+    efe/deepseek | deepseek-v4.1-flash-undated {'replies': 85, 'top_exact': 0, 'exact_right': 0, 'exact_wrong': 13, 'top_company': 9, 'company_right': 0, 'company_wrong': 7, 'called': [['claude-opus-5', 49], ['claude-fable-5', 22], ['claude-fable-5-1', 4]]}
+constant 366 families 74

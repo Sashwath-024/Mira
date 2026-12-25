@@ -1,0 +1,131 @@
+team without text 794
+
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]
+Loading weights:  12%|█▏        | 16/134 [00:00<00:00, 156.29it/s]
+Loading weights: 100%|██████████| 134/134 [00:00<00:00, 771.97it/s]
+[transformers] [1mModernBertModel LOAD REPORT[0m from: <MIRA>\data\encoder963
+Key               | Status     |  | 
+------------------+------------+--+-
+head.norm.weight  | UNEXPECTED |  | 
+head.dense.weight | UNEXPECTED |  | 
+decoder.bias      | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (8951 > 8192). Running this sequence through the model will result in indexing errors
+
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]
+Loading weights:  18%|█▊        | 24/134 [00:00<00:00, 237.04it/s]
+Loading weights: 100%|██████████| 134/134 [00:00<00:00, 681.64it/s]
+[transformers] [1mModernBertModel LOAD REPORT[0m from: <MIRA>\data\encoder963
+Key               | Status     |  | 
+------------------+------------+--+-
+head.norm.weight  | UNEXPECTED |  | 
+head.dense.weight | UNEXPECTED |  | 
+decoder.bias      | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+company version mix {'speech cal': 0.693, 'bench cal': 0.596, 'team cal': 0.84, 'trace cal': 0.539, 'lhtb cal': 0.367, 'nebcal': 0.525, 'tau': 0.388} 0.5639
+company company network {'speech cal': 0.873, 'bench cal': 0.836, 'team cal': 0.692, 'trace cal': 0.55, 'lhtb cal': 0.489, 'nebcal': 0.799, 'tau': 0.589} 0.6896
+company average {'speech cal': 0.834, 'bench cal': 0.839, 'team cal': 0.756, 'trace cal': 0.574, 'lhtb cal': 0.486, 'nebcal': 0.737, 'tau': 0.545} 0.6818
+company source company network
+cuts 0.15638845838480347 1.0171501904988063
+cal speech cal {'listed': {'exact_right': 0.51, 'exact_wrong': 0.086, 'company_right': 0.233, 'company_wrong': 0.003, 'unknown': 0.167}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.099, 'company_right': 0.077, 'company_wrong': 0.003, 'unknown': 0.821}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.075, 'company_right': 0.0, 'company_wrong': 0.073, 'unknown': 0.852}}
+cal bench cal {'listed': {'exact_right': 0.488, 'exact_wrong': 0.156, 'company_right': 0.141, 'company_wrong': 0.004, 'unknown': 0.211}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.022, 'company_right': 0.286, 'company_wrong': 0.009, 'unknown': 0.683}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.007, 'company_right': 0.0, 'company_wrong': 0.037, 'unknown': 0.956}}
+cal team cal {'listed': {'exact_right': 0.535, 'exact_wrong': 0.077, 'company_right': 0.049, 'company_wrong': 0.007, 'unknown': 0.332}}
+cal trace cal {'listed': {'exact_right': 0.449, 'exact_wrong': 0.194, 'company_right': 0.029, 'company_wrong': 0.0, 'unknown': 0.328}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.006, 'company_right': 0.167, 'company_wrong': 0.003, 'unknown': 0.825}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.0, 'company_right': 0.0, 'company_wrong': 0.095, 'unknown': 0.905}}
+cal lhtb cal {'listed': {'exact_right': 0.055, 'exact_wrong': 0.05, 'company_right': 0.059, 'company_wrong': 0.012, 'unknown': 0.824}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.042, 'company_right': 0.016, 'company_wrong': 0.013, 'unknown': 0.929}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.052, 'company_right': 0.0, 'company_wrong': 0.028, 'unknown': 0.92}}
+cal nebcal {'listed': {'exact_right': 0.803, 'exact_wrong': 0.02, 'company_right': 0.006, 'company_wrong': 0.002, 'unknown': 0.17}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.029, 'company_right': 0.188, 'company_wrong': 0.003, 'unknown': 0.781}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.098, 'company_right': 0.0, 'company_wrong': 0.086, 'unknown': 0.817}}
+cal tau {'listed': {'exact_right': 0.014, 'exact_wrong': 0.028, 'company_right': 0.034, 'company_wrong': 0.032, 'unknown': 0.892}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.044, 'company_right': 0.087, 'company_wrong': 0.005, 'unknown': 0.864}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.007, 'company_right': 0.0, 'company_wrong': 0.045, 'unknown': 0.948}}
+test | SpeechMap
+   969 listed {'replies': 9799, 'exact_right': 5047, 'exact_wrong': 798, 'exact_wrong_same_company': 697, 'company_right': 2369, 'company_wrong': 20, 'unknown': 1565, 'top_exact': 7235, 'top_company': 8579} 
+   967 listed {'replies': 9799, 'exact_right': 6479, 'exact_wrong': 2225, 'exact_wrong_same_company': 1952, 'company_right': 0, 'company_wrong': 0, 'unknown': 1095, 'top_exact': 7235, 'top_company': 9321}
+test | new families
+   969 other company {'replies': 1326, 'exact_right': 0, 'exact_wrong': 311, 'exact_wrong_same_company': 0, 'company_right': 0, 'company_wrong': 35, 'unknown': 980, 'top_exact': 0, 'top_company': 0} 
+   967 other company {'replies': 1326, 'exact_right': 0, 'exact_wrong': 465, 'exact_wrong_same_company': 0, 'company_right': 0, 'company_wrong': 0, 'unknown': 861, 'top_exact': 0, 'top_company': 0}
+test | new siblings
+   969 unlisted, same company {'replies': 1549, 'exact_right': 0, 'exact_wrong': 55, 'exact_wrong_same_company': 30, 'company_right': 405, 'company_wrong': 10, 'unknown': 1079, 'top_exact': 0, 'top_company': 1181} 
+   967 unlisted, same company {'replies': 1549, 'exact_right': 0, 'exact_wrong': 70, 'exact_wrong_same_company': 49, 'company_right': 0, 'company_wrong': 0, 'unknown': 1479, 'top_exact': 0, 'top_company': 782}
+   969 other company {'replies': 602, 'exact_right': 0, 'exact_wrong': 139, 'exact_wrong_same_company': 0, 'company_right': 0, 'company_wrong': 14, 'unknown': 449, 'top_exact': 0, 'top_company': 0} 
+   967 other company {'replies': 602, 'exact_right': 0, 'exact_wrong': 331, 'exact_wrong_same_company': 0, 'company_right': 0, 'company_wrong': 0, 'unknown': 271, 'top_exact': 0, 'top_company': 0}
+test | bench
+   969 listed {'replies': 1492, 'exact_right': 733, 'exact_wrong': 240, 'exact_wrong_same_company': 202, 'company_right': 257, 'company_wrong': 16, 'unknown': 246, 'top_exact': 999, 'top_company': 1272} 
+   967 listed {'replies': 1492, 'exact_right': 936, 'exact_wrong': 454, 'exact_wrong_same_company': 352, 'company_right': 0, 'company_wrong': 0, 'unknown': 102, 'top_exact': 999, 'top_company': 1365}
+   969 unlisted, same company {'replies': 3410, 'exact_right': 0, 'exact_wrong': 111, 'exact_wrong_same_company': 88, 'company_right': 1153, 'company_wrong': 27, 'unknown': 2119, 'top_exact': 0, 'top_company': 2887} 
+   967 unlisted, same company {'replies': 3410, 'exact_right': 0, 'exact_wrong': 294, 'exact_wrong_same_company': 199, 'company_right': 0, 'company_wrong': 0, 'unknown': 3116, 'top_exact': 0, 'top_company': 1028}
+   969 other company {'replies': 1893, 'exact_right': 0, 'exact_wrong': 72, 'exact_wrong_same_company': 0, 'company_right': 0, 'company_wrong': 109, 'unknown': 1712, 'top_exact': 0, 'top_company': 0} 
+   967 other company {'replies': 1893, 'exact_right': 0, 'exact_wrong': 285, 'exact_wrong_same_company': 0, 'company_right': 0, 'company_wrong': 0, 'unknown': 1608, 'top_exact': 0, 'top_company': 0}
+test | team
+   969 listed {'replies': 1196, 'exact_right': 660, 'exact_wrong': 100, 'exact_wrong_same_company': 39, 'company_right': 56, 'company_wrong': 4, 'unknown': 376, 'top_exact': 851, 'top_company': 875} 
+   967 listed {'replies': 1196, 'exact_right': 820, 'exact_wrong': 316, 'exact_wrong_same_company': 89, 'company_right': 0, 'company_wrong': 0, 'unknown': 60, 'top_exact': 851, 'top_company': 942}
+   969 other company {'replies': 110, 'exact_right': 0, 'exact_wrong': 27, 'exact_wrong_same_company': 0, 'company_right': 0, 'company_wrong': 3, 'unknown': 80, 'top_exact': 0, 'top_company': 0} 
+   967 other company {'replies': 110, 'exact_right': 0, 'exact_wrong': 83, 'exact_wrong_same_company': 0, 'company_right': 0, 'company_wrong': 0, 'unknown': 27, 'top_exact': 0, 'top_company': 0}
+test | AgentLogs
+   969 listed {'replies': 33, 'exact_right': 9, 'exact_wrong': 7, 'exact_wrong_same_company': 7, 'company_right': 5, 'company_wrong': 0, 'unknown': 12, 'top_exact': 18, 'top_company': 32} 
+   967 listed {'replies': 33, 'exact_right': 5, 'exact_wrong': 9, 'exact_wrong_same_company': 8, 'company_right': 0, 'company_wrong': 0, 'unknown': 19, 'top_exact': 18, 'top_company': 31}
+   969 unlisted, same company {'replies': 1440, 'exact_right': 0, 'exact_wrong': 93, 'exact_wrong_same_company': 83, 'company_right': 186, 'company_wrong': 13, 'unknown': 1148, 'top_exact': 0, 'top_company': 1081} 
+   967 unlisted, same company {'replies': 1440, 'exact_right': 0, 'exact_wrong': 148, 'exact_wrong_same_company': 103, 'company_right': 0, 'company_wrong': 0, 'unknown': 1292, 'top_exact': 0, 'top_company': 737}
+test | research
+   969 listed {'replies': 26, 'exact_right': 23, 'exact_wrong': 2, 'exact_wrong_same_company': 2, 'company_right': 1, 'company_wrong': 0, 'unknown': 0, 'top_exact': 24, 'top_company': 25} 
+   967 listed {'replies': 26, 'exact_right': 24, 'exact_wrong': 2, 'exact_wrong_same_company': 2, 'company_right': 0, 'company_wrong': 0, 'unknown': 0, 'top_exact': 24, 'top_company': 26}
+test | neon and controls
+   969 listed {'replies': 5, 'exact_right': 4, 'exact_wrong': 0, 'exact_wrong_same_company': 0, 'company_right': 1, 'company_wrong': 0, 'unknown': 0, 'top_exact': 4, 'top_company': 5} 
+   967 listed {'replies': 5, 'exact_right': 4, 'exact_wrong': 1, 'exact_wrong_same_company': 1, 'company_right': 0, 'company_wrong': 0, 'unknown': 0, 'top_exact': 4, 'top_company': 5}
+test | sol
+   969 listed {'replies': 10, 'exact_right': 2, 'exact_wrong': 0, 'exact_wrong_same_company': 0, 'company_right': 1, 'company_wrong': 0, 'unknown': 7, 'top_exact': 5, 'top_company': 7} 
+   967 listed {'replies': 10, 'exact_right': 5, 'exact_wrong': 3, 'exact_wrong_same_company': 2, 'company_right': 0, 'company_wrong': 0, 'unknown': 2, 'top_exact': 5, 'top_company': 7}
+test | yale
+   969 listed {'replies': 4098, 'exact_right': 5, 'exact_wrong': 5, 'exact_wrong_same_company': 2, 'company_right': 13, 'company_wrong': 0, 'unknown': 4075, 'top_exact': 1147, 'top_company': 1984} 
+   967 listed {'replies': 4098, 'exact_right': 523, 'exact_wrong': 1059, 'exact_wrong_same_company': 312, 'company_right': 0, 'company_wrong': 0, 'unknown': 2516, 'top_exact': 1147, 'top_company': 1761}
+   969 unlisted, same company {'replies': 1017, 'exact_right': 0, 'exact_wrong': 13, 'exact_wrong_same_company': 0, 'company_right': 5, 'company_wrong': 12, 'unknown': 987, 'top_exact': 0, 'top_company': 203} 
+   967 unlisted, same company {'replies': 1017, 'exact_right': 0, 'exact_wrong': 174, 'exact_wrong_same_company': 1, 'company_right': 0, 'company_wrong': 0, 'unknown': 843, 'top_exact': 0, 'top_company': 13}
+test | forms
+   969 listed {'replies': 200, 'exact_right': 0, 'exact_wrong': 0, 'exact_wrong_same_company': 0, 'company_right': 1, 'company_wrong': 21, 'unknown': 178, 'top_exact': 15, 'top_company': 110} 
+   967 listed {'replies': 200, 'exact_right': 14, 'exact_wrong': 166, 'exact_wrong_same_company': 81, 'company_right': 0, 'company_wrong': 0, 'unknown': 20, 'top_exact': 15, 'top_company': 100}
+test | trace test
+   969 listed {'replies': 197, 'exact_right': 80, 'exact_wrong': 61, 'exact_wrong_same_company': 28, 'company_right': 9, 'company_wrong': 8, 'unknown': 39, 'top_exact': 102, 'top_company': 124} 
+   967 listed {'replies': 197, 'exact_right': 100, 'exact_wrong': 78, 'exact_wrong_same_company': 36, 'company_right': 0, 'company_wrong': 0, 'unknown': 19, 'top_exact': 102, 'top_company': 140}
+   969 unlisted, same company {'replies': 12, 'exact_right': 0, 'exact_wrong': 0, 'exact_wrong_same_company': 0, 'company_right': 1, 'company_wrong': 0, 'unknown': 11, 'top_exact': 0, 'top_company': 12} 
+   967 unlisted, same company {'replies': 12, 'exact_right': 0, 'exact_wrong': 0, 'exact_wrong_same_company': 0, 'company_right': 0, 'company_wrong': 0, 'unknown': 12, 'top_exact': 0, 'top_company': 0}
+test | trace final
+   969 listed {'replies': 141, 'exact_right': 81, 'exact_wrong': 12, 'exact_wrong_same_company': 7, 'company_right': 5, 'company_wrong': 1, 'unknown': 42, 'top_exact': 82, 'top_company': 111} 
+   967 listed {'replies': 141, 'exact_right': 82, 'exact_wrong': 43, 'exact_wrong_same_company': 25, 'company_right': 0, 'company_wrong': 0, 'unknown': 16, 'top_exact': 82, 'top_company': 116}
+   969 unlisted, same company {'replies': 3, 'exact_right': 0, 'exact_wrong': 0, 'exact_wrong_same_company': 0, 'company_right': 0, 'company_wrong': 0, 'unknown': 3, 'top_exact': 0, 'top_company': 1} 
+   967 unlisted, same company {'replies': 3, 'exact_right': 0, 'exact_wrong': 2, 'exact_wrong_same_company': 1, 'company_right': 0, 'company_wrong': 0, 'unknown': 1, 'top_exact': 0, 'top_company': 1}
+test | held coding
+   969 unlisted, same company {'replies': 338, 'exact_right': 0, 'exact_wrong': 65, 'exact_wrong_same_company': 62, 'company_right': 113, 'company_wrong': 0, 'unknown': 160, 'top_exact': 0, 'top_company': 316} 
+   967 unlisted, same company {'replies': 338, 'exact_right': 0, 'exact_wrong': 90, 'exact_wrong_same_company': 63, 'company_right': 0, 'company_wrong': 0, 'unknown': 248, 'top_exact': 0, 'top_company': 224}
+   969 other company {'replies': 299, 'exact_right': 0, 'exact_wrong': 41, 'exact_wrong_same_company': 0, 'company_right': 0, 'company_wrong': 30, 'unknown': 228, 'top_exact': 0, 'top_company': 0} 
+   967 other company {'replies': 299, 'exact_right': 0, 'exact_wrong': 80, 'exact_wrong_same_company': 0, 'company_right': 0, 'company_wrong': 0, 'unknown': 219, 'top_exact': 0, 'top_company': 0}
+test | pareto
+   969 listed {'replies': 60, 'exact_right': 25, 'exact_wrong': 19, 'exact_wrong_same_company': 17, 'company_right': 7, 'company_wrong': 0, 'unknown': 9, 'top_exact': 33, 'top_company': 58} 
+   967 listed {'replies': 60, 'exact_right': 33, 'exact_wrong': 27, 'exact_wrong_same_company': 25, 'company_right': 0, 'company_wrong': 0, 'unknown': 0, 'top_exact': 33, 'top_company': 58}
+   969 unlisted, same company {'replies': 17, 'exact_right': 0, 'exact_wrong': 4, 'exact_wrong_same_company': 3, 'company_right': 5, 'company_wrong': 0, 'unknown': 8, 'top_exact': 0, 'top_company': 15} 
+   967 unlisted, same company {'replies': 17, 'exact_right': 0, 'exact_wrong': 9, 'exact_wrong_same_company': 8, 'company_right': 0, 'company_wrong': 0, 'unknown': 8, 'top_exact': 0, 'top_company': 16}
+   969 other company {'replies': 4, 'exact_right': 0, 'exact_wrong': 4, 'exact_wrong_same_company': 0, 'company_right': 0, 'company_wrong': 0, 'unknown': 0, 'top_exact': 0, 'top_company': 0} 
+   967 other company {'replies': 4, 'exact_right': 0, 'exact_wrong': 4, 'exact_wrong_same_company': 0, 'company_right': 0, 'company_wrong': 0, 'unknown': 0, 'top_exact': 0, 'top_company': 0}
+test | program
+   969 listed {'replies': 1587, 'exact_right': 291, 'exact_wrong': 247, 'exact_wrong_same_company': 237, 'company_right': 274, 'company_wrong': 22, 'unknown': 753, 'top_exact': 481, 'top_company': 1262} 
+   967 listed {'replies': 1587, 'exact_right': 389, 'exact_wrong': 505, 'exact_wrong_same_company': 430, 'company_right': 0, 'company_wrong': 0, 'unknown': 693, 'top_exact': 481, 'top_company': 1020}
+   969 unlisted, same company {'replies': 56, 'exact_right': 0, 'exact_wrong': 37, 'exact_wrong_same_company': 0, 'company_right': 0, 'company_wrong': 6, 'unknown': 13, 'top_exact': 0, 'top_company': 1} 
+   967 unlisted, same company {'replies': 56, 'exact_right': 0, 'exact_wrong': 35, 'exact_wrong_same_company': 0, 'company_right': 0, 'company_wrong': 0, 'unknown': 21, 'top_exact': 0, 'top_company': 0}
+   969 other company {'replies': 286, 'exact_right': 0, 'exact_wrong': 133, 'exact_wrong_same_company': 0, 'company_right': 0, 'company_wrong': 42, 'unknown': 111, 'top_exact': 0, 'top_company': 0} 
+   967 other company {'replies': 286, 'exact_right': 0, 'exact_wrong': 156, 'exact_wrong_same_company': 0, 'company_right': 0, 'company_wrong': 0, 'unknown': 130, 'top_exact': 0, 'top_company': 0}
+{'top exact, listed': [481, 1587, 0.284, 0.325], 'top company, listed': [1262, 1587, 0.771, 0.818], 'exact right, listed': [291, 1587, 0.168, 0.199], 'exact or company right, listed': [802, 1587, 0.487, 0.524]}
+  by claude-opus-5-5 {'replies': 198, 'top_exact': 118, 'exact': 104, 'exact_wrong': 56, 'top_company': 198, 'company': 30, 'company_wrong': 0}
+  by claude-sonnet-5-5 {'replies': 230, 'top_exact': 116, 'exact': 91, 'exact_wrong': 69, 'top_company': 226, 'company': 56, 'company_wrong': 0}
+  by deepseek-v4.1-flash-1017 {'replies': 55, 'top_exact': 9, 'exact': 0, 'exact_wrong': 5, 'top_company': 3, 'company': 0, 'company_wrong': 3}
+  by doubao-seed-evolving {'replies': 105, 'top_exact': 0, 'exact': 0, 'exact_wrong': 36, 'top_company': 0, 'company': 0, 'company_wrong': 17}
+  by glm-5.3-flash {'replies': 104, 'top_exact': 0, 'exact': 0, 'exact_wrong': 69, 'top_company': 0, 'company': 0, 'company_wrong': 12}
+  by gpt-6-astra {'replies': 333, 'top_exact': 72, 'exact': 19, 'exact_wrong': 61, 'top_company': 254, 'company': 49, 'company_wrong': 0}
+  by gpt-6-luna {'replies': 333, 'top_exact': 12, 'exact': 0, 'exact_wrong': 35, 'top_company': 332, 'company': 110, 'company_wrong': 0}
+  by gpt-6.1-sol {'replies': 332, 'top_exact': 111, 'exact': 75, 'exact_wrong': 17, 'top_company': 241, 'company': 29, 'company_wrong': 0}
+  by hy4 {'replies': 77, 'top_exact': 0, 'exact': 0, 'exact_wrong': 28, 'top_company': 0, 'company': 0, 'company_wrong': 13}
+  by kimi-k3.1-pro {'replies': 106, 'top_exact': 43, 'exact': 2, 'exact_wrong': 4, 'top_company': 8, 'company': 0, 'company_wrong': 19}
+  by qwen3.8-max-undated {'replies': 56, 'top_exact': 0, 'exact': 0, 'exact_wrong': 37, 'top_company': 1, 'company': 0, 'company_wrong': 6}
+test | confirm4
+   969 unlisted, same company {'replies': 2437, 'exact_right': 0, 'exact_wrong': 132, 'exact_wrong_same_company': 115, 'company_right': 176, 'company_wrong': 121, 'unknown': 2008, 'top_exact': 0, 'top_company': 1151} 
+   967 unlisted, same company {'replies': 2437, 'exact_right': 0, 'exact_wrong': 174, 'exact_wrong_same_company': 125, 'company_right': 0, 'company_wrong': 0, 'unknown': 2263, 'top_exact': 0, 'top_company': 655}
+   969 other company {'replies': 932, 'exact_right': 0, 'exact_wrong': 11, 'exact_wrong_same_company': 0, 'company_right': 0, 'company_wrong': 126, 'unknown': 795, 'top_exact': 0, 'top_company': 0} 
+   967 other company {'replies': 932, 'exact_right': 0, 'exact_wrong': 31, 'exact_wrong_same_company': 0, 'company_right': 0, 'company_wrong': 0, 'unknown': 901, 'top_exact': 0, 'top_company': 0}

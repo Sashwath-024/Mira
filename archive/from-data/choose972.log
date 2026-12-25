@@ -1,0 +1,76 @@
+team without text 794
+
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]
+Loading weights:  13%|█▎        | 17/134 [00:00<00:00, 148.39it/s]
+Loading weights: 100%|██████████| 134/134 [00:00<00:00, 780.76it/s]
+[transformers] [1mModernBertModel LOAD REPORT[0m from: <MIRA>\data\encoder963
+Key               | Status     |  | 
+------------------+------------+--+-
+head.norm.weight  | UNEXPECTED |  | 
+head.dense.weight | UNEXPECTED |  | 
+decoder.bias      | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (8930 > 8192). Running this sequence through the model will result in indexing errors
+
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]
+Loading weights:  10%|█         | 14/134 [00:00<00:00, 138.22it/s]
+Loading weights:  21%|██        | 28/134 [00:00<00:00, 121.37it/s]
+Loading weights: 100%|██████████| 134/134 [00:00<00:00, 545.11it/s]
+[transformers] [1mModernBertModel LOAD REPORT[0m from: <MIRA>\data\encoder963
+Key               | Status     |  | 
+------------------+------------+--+-
+head.norm.weight  | UNEXPECTED |  | 
+head.dense.weight | UNEXPECTED |  | 
+decoder.bias      | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+network +0 mean 0.451 GPT/Claude/Gemini 0.691 Kimi/Qwen/DeepSeek 0.181  
+network +0.5 mean 0.45 GPT/Claude/Gemini 0.668 Kimi/Qwen/DeepSeek 0.203  
+network +1 mean 0.444 GPT/Claude/Gemini 0.642 Kimi/Qwen/DeepSeek 0.22  
+network +1.5 mean 0.438 GPT/Claude/Gemini 0.616 Kimi/Qwen/DeepSeek 0.235 (dropped) 
+network +2 mean 0.43 GPT/Claude/Gemini 0.584 Kimi/Qwen/DeepSeek 0.256 (dropped) 
+encoder +0 mean 0.426 GPT/Claude/Gemini 0.568 Kimi/Qwen/DeepSeek 0.259 (dropped) 
+encoder +0.5 mean 0.422 GPT/Claude/Gemini 0.521 Kimi/Qwen/DeepSeek 0.302 (dropped) 
+encoder +1 mean 0.412 GPT/Claude/Gemini 0.473 Kimi/Qwen/DeepSeek 0.332 (dropped) 
+encoder +1.5 mean 0.402 GPT/Claude/Gemini 0.423 Kimi/Qwen/DeepSeek 0.363 (dropped) 
+encoder +2 mean 0.387 GPT/Claude/Gemini 0.372 Kimi/Qwen/DeepSeek 0.386 (dropped) 
+average 0.35 +0 mean 0.468 GPT/Claude/Gemini 0.706 Kimi/Qwen/DeepSeek 0.197  <- chosen
+average 0.35 +0.5 mean 0.457 GPT/Claude/Gemini 0.669 Kimi/Qwen/DeepSeek 0.217  
+average 0.35 +1 mean 0.449 GPT/Claude/Gemini 0.629 Kimi/Qwen/DeepSeek 0.243 (dropped) 
+average 0.35 +1.5 mean 0.438 GPT/Claude/Gemini 0.584 Kimi/Qwen/DeepSeek 0.271 (dropped) 
+average 0.35 +2 mean 0.424 GPT/Claude/Gemini 0.533 Kimi/Qwen/DeepSeek 0.297 (dropped) 
+average 0.5 +0 mean 0.464 GPT/Claude/Gemini 0.688 Kimi/Qwen/DeepSeek 0.207  
+average 0.5 +0.5 mean 0.453 GPT/Claude/Gemini 0.644 Kimi/Qwen/DeepSeek 0.234  
+average 0.5 +1 mean 0.444 GPT/Claude/Gemini 0.597 Kimi/Qwen/DeepSeek 0.266 (dropped) 
+average 0.5 +1.5 mean 0.426 GPT/Claude/Gemini 0.538 Kimi/Qwen/DeepSeek 0.294 (dropped) 
+average 0.5 +2 mean 0.411 GPT/Claude/Gemini 0.485 Kimi/Qwen/DeepSeek 0.32 (dropped) 
+average 0.65 +0 mean 0.456 GPT/Claude/Gemini 0.656 Kimi/Qwen/DeepSeek 0.224  
+average 0.65 +0.5 mean 0.445 GPT/Claude/Gemini 0.605 Kimi/Qwen/DeepSeek 0.257 (dropped) 
+average 0.65 +1 mean 0.434 GPT/Claude/Gemini 0.553 Kimi/Qwen/DeepSeek 0.293 (dropped) 
+average 0.65 +1.5 mean 0.42 GPT/Claude/Gemini 0.504 Kimi/Qwen/DeepSeek 0.317 (dropped) 
+average 0.65 +2 mean 0.407 GPT/Claude/Gemini 0.45 Kimi/Qwen/DeepSeek 0.35 (dropped) 
+   network +0 longtail {'GPT': 0.98, 'Claude': 0.98, 'Kimi': 0.14, 'Qwen': 0.36, 'DeepSeek': 0.39}
+   network +0 program {'GPT': 0.82, 'Claude': 1.0, 'Kimi': 0.05, 'Qwen': 0.0, 'DeepSeek': 0.15}
+   network +0 trace cal {'GPT': 0.93, 'Claude': 0.97, 'Gemini': 0.41, 'Kimi': 0.14, 'Qwen': 0.06}
+   network +0 claw {'GPT': 0.68, 'Claude': 0.74, 'Kimi': 0.08, 'Qwen': 0.03}
+   network +0 lhtb cal {'GPT': 0.74, 'Claude': 0.51, 'Gemini': 0.24, 'Kimi': 0.14, 'Qwen': 0.23, 'DeepSeek': 0.16}
+   network +0 tau {'GPT': 0.71, 'Claude': 0.78, 'Gemini': 0.47, 'Kimi': 0.06}
+   network +0 speech cal {'GPT': 0.97, 'Claude': 0.83, 'Gemini': 0.99, 'Kimi': 0.78, 'Qwen': 0.79, 'DeepSeek': 0.86}
+   network +0 bench cal {'GPT': 0.84, 'Claude': 0.9, 'Gemini': 0.89, 'Kimi': 0.51, 'Qwen': 0.8, 'DeepSeek': 0.67}
+   network +0 team cal {'GPT': 0.84, 'Claude': 0.99, 'Gemini': 0.72, 'Kimi': 0.22, 'Qwen': 0.01}
+   network +0 nebcal {'GPT': 0.78, 'Claude': 0.15, 'Gemini': 0.15, 'Kimi': 0.08, 'Qwen': 0.87, 'DeepSeek': 0.2}
+   network +0 dogma {'GPT': 0.9, 'Claude': 0.13, 'Gemini': 0.95, 'Kimi': 0.17, 'Qwen': 0.01, 'DeepSeek': 0.43}
+   average 0.35 +0 longtail {'GPT': 0.99, 'Claude': 0.99, 'Kimi': 0.22, 'Qwen': 0.41, 'DeepSeek': 0.41}
+   average 0.35 +0 program {'GPT': 0.83, 'Claude': 1.0, 'Kimi': 0.06, 'Qwen': 0.0, 'DeepSeek': 0.13}
+   average 0.35 +0 trace cal {'GPT': 0.93, 'Claude': 0.97, 'Gemini': 0.63, 'Kimi': 0.14, 'Qwen': 0.21}
+   average 0.35 +0 claw {'GPT': 0.69, 'Claude': 0.72, 'Kimi': 0.09, 'Qwen': 0.04}
+   average 0.35 +0 lhtb cal {'GPT': 0.77, 'Claude': 0.5, 'Gemini': 0.25, 'Kimi': 0.14, 'Qwen': 0.24, 'DeepSeek': 0.16}
+   average 0.35 +0 tau {'GPT': 0.58, 'Claude': 0.76, 'Gemini': 0.65, 'Kimi': 0.07}
+   average 0.35 +0 speech cal {'GPT': 0.99, 'Claude': 0.85, 'Gemini': 0.99, 'Kimi': 0.82, 'Qwen': 0.84, 'DeepSeek': 0.88}
+   average 0.35 +0 bench cal {'GPT': 0.86, 'Claude': 0.89, 'Gemini': 0.93, 'Kimi': 0.55, 'Qwen': 0.77, 'DeepSeek': 0.66}
+   average 0.35 +0 team cal {'GPT': 0.88, 'Claude': 1.0, 'Gemini': 0.76, 'Kimi': 0.25, 'Qwen': 0.01}
+   average 0.35 +0 nebcal {'GPT': 0.8, 'Claude': 0.14, 'Gemini': 0.21, 'Kimi': 0.07, 'Qwen': 0.9, 'DeepSeek': 0.16}
+   average 0.35 +0 dogma {'GPT': 0.89, 'Claude': 0.16, 'Gemini': 0.86, 'Kimi': 0.16, 'Qwen': 0.0, 'DeepSeek': 0.47}

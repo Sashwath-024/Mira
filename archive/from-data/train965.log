@@ -1,0 +1,8 @@
+rows 158185 labels [3807, 3219, 2566, 2923, 2806, 3997, 2935, 3048, 3071, 2913, 2917, 2642, 6268, 3048, 3450, 2892, 2641, 2651, 2933, 2787, 3245, 4806, 2554, 3679, 2747, 2636, 2471, 2942, 2385, 3234, 2566, 2575, 58831]
+<MIRA>\mira\unified\train962.py:94: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:821.)
+  nn.utils.clip_grad_norm_(m.parameters(),2.);opt.step();sch.step();tot+=float(loss)*len(ix)
+linear 962 loss 0.949
+net 962 loss 0.868
+net 963 loss 0.872
+net 964 loss 0.875

@@ -1,0 +1,5 @@
+Counter({'ntl': 42703, 'speech': 21458, 'bench': 8542, 'team': 7272, 'nebius': 5325, 'longtail': 4635, 'trace': 3044, 'chat/jcudit': 2559, 'chat/jackrong': 1926, 'dogma': 1798, 'program': 1796, 'roller': 1550, 'chat/dolci': 1463, 'robot': 1119, 'chat/luvette': 447})
+linear 962 loss 0.769
+net 962 loss 0.628
+net 963 loss 0.626
+net 964 loss 0.611

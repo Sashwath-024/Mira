@@ -1,0 +1,43 @@
+Counter({'ntl': 42703, 'speech': 21458, 'bench': 8542, 'team': 7272, 'nebius': 5325, 'longtail': 4635, 'trace': 3044, 'chat/jcudit': 2559, 'chat/jackrong': 1926, 'dogma': 1798, 'program': 1796, 'roller': 1550, 'chat/dolci': 1463, 'robot': 1119, 'chat/luvette': 447})
+company weight {0: 0.158, 1: 0.15, 2: 0.139, 3: 0.139, 4: 0.129, 5: 0.127, 6: 0.158} chat share {0: 0.0, 1: 0.014, 2: 0.0, 3: 0.056, 4: 0.054, 5: 0.056, 6: 0.0}
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (12292 > 8192). Running this sequence through the model will result in indexing errors
+105637 rows, with marks 52442
+
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]
+Loading weights:  20%|██        | 27/134 [00:00<00:00, 269.01it/s]
+Loading weights:  40%|████      | 54/134 [00:00<00:00, 236.00it/s]
+Loading weights: 100%|██████████| 134/134 [00:00<00:00, 457.08it/s]
+[transformers] [1mModernBertModel LOAD REPORT[0m from: <MIRA>\data\encoder963
+Key               | Status     |  | 
+------------------+------------+--+-
+head.dense.weight | UNEXPECTED |  | 
+decoder.bias      | UNEXPECTED |  | 
+head.norm.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+200 4401 1.072 61s 4.6GB
+400 4401 1.111 125s 4.6GB
+600 4401 1.103 187s 4.6GB
+800 4401 1.108 248s 4.6GB
+1000 4401 1.12 312s 4.7GB
+1200 4401 1.124 371s 4.7GB
+1400 4401 1.122 431s 4.7GB
+1600 4401 1.111 492s 4.7GB
+1800 4401 1.108 554s 4.7GB
+2000 4401 1.108 616s 4.7GB
+saved 2000
+2200 4401 1.105 678s 4.7GB
+2400 4401 1.1 738s 4.7GB
+2600 4401 1.096 799s 4.7GB
+2800 4401 1.099 863s 4.7GB
+3000 4401 1.089 921s 4.7GB
+3200 4401 1.078 990s 4.7GB
+3400 4401 1.073 1064s 4.7GB
+3600 4401 1.071 1138s 4.7GB
+3800 4401 1.064 1209s 4.7GB
+4000 4401 1.057 1281s 4.7GB
+saved 4000
+4200 4401 1.053 1354s 4.7GB
+4400 4401 1.051 1428s 4.7GB
+done

@@ -1,0 +1,27 @@
+Counter({'speech': 9196, 'team': 7272, 'bench': 4804, 'trace': 3044})
+24316 rows
+
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]
+Loading weights:  14%|█▍        | 19/134 [00:00<00:00, 179.08it/s]
+Loading weights:  28%|██▊       | 37/134 [00:00<00:00, 138.95it/s]
+Loading weights: 100%|██████████| 134/134 [00:00<00:00, 414.43it/s]
+[transformers] [1mModernBertModel LOAD REPORT[0m from: <MIRA>\data\encoder963
+Key               | Status     |  | 
+------------------+------------+--+-
+decoder.bias      | UNEXPECTED |  | 
+head.dense.weight | UNEXPECTED |  | 
+head.norm.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+0 200 2026 1.508 139s
+0 400 2026 1.462 226s
+0 600 2026 1.426 313s
+0 800 2026 1.365 400s
+0 1000 2026 1.334 486s
+1 1200 2026 1.016 575s
+1 1400 2026 1.012 672s
+1 1600 2026 1.007 761s
+1 1800 2026 1.007 846s
+1 2000 2026 0.995 932s
+done

@@ -1,0 +1,63 @@
+Counter({'ntl': 42703, 'speech': 21458, 'bench': 8542, 'team': 7272, 'nebius': 5325, 'longtail': 4635, 'trace': 3044, 'dogma': 1798, 'program': 1796, 'roller': 1550, 'robot': 1119})
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (12292 > 8192). Running this sequence through the model will result in indexing errors
+99242 rows, with marks 47787
+
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]
+Loading weights:  14%|█▍        | 19/134 [00:00<00:00, 184.68it/s]
+Loading weights:  28%|██▊       | 38/134 [00:00<00:00, 182.81it/s]
+Loading weights: 100%|██████████| 134/134 [00:00<00:00, 449.38it/s]
+[transformers] [1mModernBertModel LOAD REPORT[0m from: <MIRA>\data\encoder963
+Key               | Status     |  | 
+------------------+------------+--+-
+decoder.bias      | UNEXPECTED |  | 
+head.norm.weight  | UNEXPECTED |  | 
+head.dense.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+200 8270 0.931 60s 4.7GB
+400 8270 0.915 122s 4.7GB
+600 8270 0.97 182s 4.7GB
+800 8270 1.004 245s 4.7GB
+1000 8270 1.022 308s 4.7GB
+1200 8270 1.039 371s 4.7GB
+1400 8270 1.043 431s 4.7GB
+1600 8270 1.038 490s 4.7GB
+1800 8270 1.041 549s 4.7GB
+2000 8270 1.045 610s 4.7GB
+saved 2000
+2200 8270 1.041 670s 4.7GB
+2400 8270 1.047 732s 4.7GB
+2600 8270 1.045 789s 4.8GB
+2800 8270 1.039 849s 4.8GB
+3000 8270 1.038 910s 4.8GB
+3200 8270 1.041 971s 4.8GB
+3400 8270 1.04 1030s 4.8GB
+3600 8270 1.038 1091s 4.8GB
+3800 8270 1.036 1152s 4.8GB
+4000 8270 1.034 1212s 4.8GB
+saved 4000
+4200 8270 1.031 1276s 4.8GB
+4400 8270 1.028 1340s 4.8GB
+4600 8270 1.025 1402s 4.8GB
+4800 8270 1.015 1458s 4.8GB
+5000 8270 1.01 1520s 4.8GB
+5200 8270 1.004 1580s 4.8GB
+5400 8270 0.998 1640s 4.8GB
+5600 8270 0.991 1697s 4.8GB
+5800 8270 0.984 1757s 4.8GB
+6000 8270 0.98 1818s 4.8GB
+saved 6000
+6200 8270 0.976 1878s 4.8GB
+6400 8270 0.97 1938s 4.8GB
+6600 8270 0.966 2000s 4.8GB
+6800 8270 0.961 2059s 4.8GB
+7000 8270 0.957 2120s 4.8GB
+7200 8270 0.955 2181s 4.8GB
+7400 8270 0.952 2243s 4.8GB
+7600 8270 0.949 2305s 4.8GB
+7800 8270 0.945 2363s 4.8GB
+8000 8270 0.943 2423s 4.8GB
+saved 8000
+8200 8270 0.94 2485s 4.8GB
+done

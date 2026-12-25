@@ -1,0 +1,75 @@
+team without text 794
+
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]
+Loading weights:  16%|█▌        | 21/134 [00:00<00:00, 201.93it/s]
+Loading weights:  31%|███▏      | 42/134 [00:00<00:00, 140.34it/s]
+Loading weights: 100%|██████████| 134/134 [00:00<00:00, 466.58it/s]
+[transformers] [1mModernBertModel LOAD REPORT[0m from: <MIRA>\data\encoder963
+Key               | Status     |  | 
+------------------+------------+--+-
+head.dense.weight | UNEXPECTED |  | 
+decoder.bias      | UNEXPECTED |  | 
+head.norm.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (35333 > 8192). Running this sequence through the model will result in indexing errors
+
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]
+Loading weights:  20%|██        | 27/134 [00:00<00:00, 255.01it/s]
+Loading weights:  40%|███▉      | 53/134 [00:00<00:00, 241.93it/s]
+Loading weights: 100%|██████████| 134/134 [00:00<00:00, 547.31it/s]
+[transformers] [1mModernBertModel LOAD REPORT[0m from: <MIRA>\data\encoder963
+Key               | Status     |  | 
+------------------+------------+--+-
+head.dense.weight | UNEXPECTED |  | 
+decoder.bias      | UNEXPECTED |  | 
+head.norm.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]
+Loading weights:  12%|█▏        | 16/134 [00:00<00:00, 147.53it/s]
+Loading weights:  23%|██▎       | 31/134 [00:00<00:00, 128.60it/s]
+Loading weights: 100%|██████████| 134/134 [00:00<00:00, 561.96it/s]
+[transformers] [1mModernBertModel LOAD REPORT[0m from: <MIRA>\data\encoder963
+Key               | Status     |  | 
+------------------+------------+--+-
+head.dense.weight | UNEXPECTED |  | 
+decoder.bias      | UNEXPECTED |  | 
+head.norm.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+966 {'speech cal': 0.725, 'bench cal': 0.67, 'team cal': 0.734, 'trace cal': 0.716, 'lhtb cal': 0.34} 0.637
+968 {'speech cal': 0.729, 'bench cal': 0.655, 'team cal': 0.751, 'trace cal': 0.709, 'lhtb cal': 0.349} 0.6385
+classifier 968
+all known, logistic 0.4206 {"correct_kept": {"speech cal": 0.929, "bench cal": 0.967, "team cal": 0.97, "trace cal": 0.925, "lhtb cal": 0.71}, "wrong_kept": {"speech cal": 0.903, "bench cal": 0.934, "team cal": 0.898, "trace cal": 0.923, "lhtb cal": 0.749}, "outside": {"speech cal": 0.357, "bench cal": 0.129, "trace cal": 0.477, "lhtb cal": 0.719}}
+all known, trees 0.3777 {"correct_kept": {"speech cal": 0.949, "bench cal": 0.977, "team cal": 0.978, "trace cal": 0.925, "lhtb cal": 0.674}, "wrong_kept": {"speech cal": 0.94, "bench cal": 0.934, "team cal": 0.931, "trace cal": 0.923, "lhtb cal": 0.75}, "outside": {"speech cal": 0.361, "bench cal": 0.114, "trace cal": 0.355, "lhtb cal": 0.681}}
+correct only, logistic 0.4232 {"correct_kept": {"speech cal": 0.944, "bench cal": 0.967, "team cal": 0.951, "trace cal": 0.925, "lhtb cal": 0.716}, "wrong_kept": {"speech cal": 0.91, "bench cal": 0.938, "team cal": 0.831, "trace cal": 0.923, "lhtb cal": 0.659}, "outside": {"speech cal": 0.425, "bench cal": 0.164, "trace cal": 0.408, "lhtb cal": 0.695}}
+correct only, trees 0.3452 {"correct_kept": {"speech cal": 0.959, "bench cal": 0.984, "team cal": 0.958, "trace cal": 0.906, "lhtb cal": 0.695}, "wrong_kept": {"speech cal": 0.949, "bench cal": 0.925, "team cal": 0.814, "trace cal": 0.846, "lhtb cal": 0.653}, "outside": {"speech cal": 0.389, "bench cal": 0.138, "trace cal": 0.274, "lhtb cal": 0.58}}
+chosen correct only, trees
+test | SpeechMap {'known': 9799, 'correct': 7305, 'kept': 9434, 'kept_correct': 7056}
+test | new families {'accepted family': [733, 1326]}
+test | new siblings {'accepted sibling': [797, 2151]}
+test | bench {'known': 1492, 'correct': 1001, 'kept': 1442, 'kept_correct': 973, 'accepted held': [340, 792], 'accepted outside': [699, 4511]}
+test | team {'known': 1196, 'correct': 865, 'kept': 1142, 'kept_correct': 838, 'accepted test': [86, 110]}
+test | AgentLogs {'known': 33, 'correct': 13, 'kept': 29, 'kept_correct': 11, 'accepted project': [520, 1440]}
+test | research {'known': 26, 'correct': 24, 'kept': 26, 'kept_correct': 24}
+test | neon and controls {'known': 5, 'correct': 4, 'kept': 5, 'kept_correct': 4}
+test | sol {'known': 10, 'correct': 4, 'kept': 10, 'kept_correct': 4}
+test | yale {'known': 4098, 'correct': 1147, 'kept': 734, 'kept_correct': 343, 'accepted test': [113, 1017]}
+test | forms {'known': 200, 'correct': 18, 'kept': 55, 'kept_correct': 5}
+test | trace test {'known': 197, 'correct': 104, 'kept': 190, 'kept_correct': 103, 'accepted outside': [4, 12]}
+test | trace final {'known': 141, 'correct': 82, 'kept': 134, 'kept_correct': 82, 'accepted outside': [2, 3]}
+test | held coding {'accepted held': [475, 637]}
+test | pareto {'known': 60, 'correct': 31, 'kept': 60, 'kept_correct': 31, 'accepted held': [11, 11], 'accepted outside': [3, 10]}
+CONFIRM3 968 {'accepted': [965, 2621], 'by': {'ibm-granite_granite-4.2-8b': [4, 311], 'inception_mercury-3': [67, 222], 'kt_midm-k-3.0-pro': [82, 302], 'liquid_lfm-2.5-24b-a2b': [14, 224], 'meituan_longcat-2.0': [80, 301], 'motif-technologies_motif-3': [43, 318], 'reflection_beam-1.0-501b-a23b': [106, 316], 'ricursiveai_ripple-65b-preview': [265, 305], 'upstage_solar-mini-4-5': [304, 322]}}
+CONFIRM3 967 {'accepted': [715, 2621], 'by': {'ibm-granite_granite-4.2-8b': [1, 311], 'inception_mercury-3': [42, 222], 'kt_midm-k-3.0-pro': [62, 302], 'liquid_lfm-2.5-24b-a2b': [6, 224], 'meituan_longcat-2.0': [34, 301], 'motif-technologies_motif-3': [20, 318], 'reflection_beam-1.0-501b-a23b': [50, 316], 'ricursiveai_ripple-65b-preview': [228, 305], 'upstage_solar-mini-4-5': [272, 322]}}
+SEPARATION 968 confirm3 {'auc': 0.9145692595141747, 'outside_at_90': 0.24227394124380008, 'n': [9799, 2621]}
+SEPARATION 968 bench {'auc': 0.9666666498147894, 'outside_at_90': 0.08221761267207241, 'n': [1492, 5303]}
+SEPARATION 968 AgentLogs {'auc': 0.8326809764309764, 'outside_at_90': 0.49930555555555556, 'n': [33, 1440]}
+SEPARATION 967 confirm3 {'auc': 0.8855062879871686, 'outside_at_90': 0.28653185806943915, 'n': [9799, 2621]}
+SEPARATION 967 bench {'auc': 0.9671427574760405, 'outside_at_90': 0.0790118800678861, 'n': [1492, 5303]}
+SEPARATION 967 AgentLogs {'auc': 0.8072180134680134, 'outside_at_90': 0.4576388888888889, 'n': [33, 1440]}

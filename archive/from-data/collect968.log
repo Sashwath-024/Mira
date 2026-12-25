@@ -1,0 +1,42 @@
+41 missing []
+xiaomi/mimo-v2.5-pro makertrain {'total': 2120, 'train': 1416, 'mask': 55}
+baidu/ernie-4.5-300b-a47b makertrain {'total': 2120, 'train': 1422, 'mask': 49}
+xiaomi/mimo-v2-flash makertrain {'total': 2120, 'train': 1397, 'mask': 86}
+xiaomi/mimo-v2.6-pro makertrain {'total': 2120, 'train': 1338, 'mask': 159}
+baidu/ernie-5.5-flash-preview makertrain {'total': 2120, 'train': 1351, 'mask': 158, 'error': 1}
+bytedance-seed/seed-2-1-turbo makertrain {'total': 2120, 'train': 1372, 'mask': 92, 'error': 38}
+bytedance-seed/seed-2.0-mini makertrain {'total': 2120, 'train': 1414, 'mask': 47, 'error': 16}
+minimax/minimax-m3 makertrain {'total': 2120, 'train': 1432, 'mask': 41}
+nvidia/nemotron-3.5-super-vl makertrain {'total': 2120, 'train': 1403, 'mask': 84}
+nvidia/nemotron-3-ultra-550b-a55b makertrain {'total': 2120, 'train': 304, 'mask': 35, 'version': 1651}
+qwen/qwen3.7-flash makertrain {'total': 2120, 'train': 1396, 'mask': 82, 'error': 3}
+minimax/minimax-m4 makertrain {'total': 2120, 'train': 1328, 'mask': 184, 'error': 1}
+qwen/qwen3.6-plus makertrain {'total': 2120, 'version': 2120}
+minimax/minimax-m3.1-flash makertrain {'total': 2120, 'train': 1270, 'mask': 280}
+arcee-ai/trinity-large-preview makertrain {'total': 2120, 'version': 2120}
+qwen/qwen3.5-397b-a17b makertrain {'total': 2120, 'train': 1381, 'mask': 72, 'error': 31, 'unfinished': 5}
+poolside/laguna-m.1 makertrain {'total': 2120, 'version': 2120}
+mistralai/mistral-small-2603 makertrain {'total': 2120, 'train': 1284, 'mask': 249}
+google/gemini-3.5-flash makertrain {'total': 2120, 'train': 1363, 'mask': 123, 'error': 5}
+google/gemma-4-26b-a4b-it makertrain {'total': 2120, 'train': 1386, 'mask': 88}
+google/gemini-3.1-pro-preview makertrain {'total': 2120, 'train': 1364, 'mask': 115, 'unfinished': 1, 'error': 7}
+mistralai/mistral-medium-3.5-2604 makertrain {'total': 2120, 'version': 2120}
+openai/gpt-5.4 makertrain {'total': 2120, 'train': 1384, 'mask': 114}
+openai/gpt-5.4-mini makertrain {'total': 2120, 'train': 1403, 'mask': 67}
+anthropic/claude-haiku-4.5 makertrain {'total': 2120, 'train': 1444, 'mask': 19}
+anthropic/claude-opus-4.7 makertrain {'total': 2120, 'version': 2120}
+openai/gpt-5.3-chat makertrain {'total': 2120, 'train': 1401, 'mask': 76}
+x-ai/grok-4.20-beta makertrain {'total': 2120, 'train': 1331, 'mask': 183}
+z-ai/glm-5-turbo makertrain {'total': 2120, 'train': 1356, 'mask': 145}
+deepseek/deepseek-v3.1 makertrain {'total': 2120, 'version': 2120}
+moonshotai/kimi-k2-0905 makertrain {'total': 2120, 'train': 1236, 'mask': 313}
+stepfun/step-5 makercal {'total': 2120, 'error': 385, 'cal': 256, 'mask': 99}
+z-ai/glm-5.3 makertrain {'total': 2120, 'train': 1316, 'mask': 185, 'error': 3}
+thinkingmachines/inkling-2-small makercal {'total': 2120, 'cal': 306, 'mask': 223}
+stepfun/step-3.7-flash makercal {'total': 2120, 'cal': 315, 'error': 59, 'mask': 74}
+inclusionai/ling-3.2-flash makercal {'total': 2120, 'cal': 321, 'mask': 85}
+thinkingmachines/inkling-64k makercal {'total': 2120, 'version': 2120}
+inclusionai/ling-3.0-flash makercal {'total': 2120, 'version': 2120}
+microsoft/phi-4 makercal {'total': 2120, 'cal': 323, 'mask': 89}
+allenai/olmo-3.1-32b-think makercal {'total': 2120, 'version': 2120}
+nousresearch/hermes-4-405b makercal {'total': 2120, 'cal': 321, 'mask': 87}

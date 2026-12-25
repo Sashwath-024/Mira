@@ -1,0 +1,281 @@
+team without text 794
+
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]
+Loading weights:   4%|▍         | 6/134 [00:00<00:03, 41.39it/s]
+Loading weights:  10%|█         | 14/134 [00:00<00:02, 58.20it/s]
+Loading weights:  16%|█▌        | 21/134 [00:00<00:01, 60.16it/s]
+Loading weights: 100%|██████████| 134/134 [00:00<00:00, 352.80it/s]
+[transformers] [1mModernBertModel LOAD REPORT[0m from: <MIRA>\data\encoder963
+Key               | Status     |  | 
+------------------+------------+--+-
+decoder.bias      | UNEXPECTED |  | 
+head.dense.weight | UNEXPECTED |  | 
+head.norm.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+read SpeechMap 9799
+read new families 1326
+read new siblings 2151
+read bench cal 3025
+read bench 6795
+read team cal 1770
+read team 1306
+read AgentLogs 1473
+read research 26
+read neon and controls 5
+read sol 10
+read forms 200
+read trace cal 189
+read trace test 209
+read trace final 144
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (9117 > 8192). Running this sequence through the model will result in indexing errors
+read lhtb cal 3862
+read held coding 637
+read pareto 81
+read maker cal 1830
+read nebcal 2947
+read tau 2747
+read program 1929
+read confirm4 3369
+read claw 825
+read roller 905
+read android 204
+read prv cal 4583
+read mix cal 2695
+read essay dev 4620
+read held dolci 568
+read held gridexis 202
+read held jackrong 852
+read held luvette 184
+read held pyrod3v 736
+read plain SpeechMap 9799
+
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]
+Loading weights:   6%|▌         | 8/134 [00:00<00:01, 77.87it/s]
+Loading weights:  12%|█▏        | 16/134 [00:00<00:01, 69.17it/s]
+Loading weights: 100%|██████████| 134/134 [00:00<00:00, 486.13it/s]
+[transformers] [1mModernBertModel LOAD REPORT[0m from: <MIRA>\data\encoder963
+Key               | Status     |  | 
+------------------+------------+--+-
+decoder.bias      | UNEXPECTED |  | 
+head.dense.weight | UNEXPECTED |  | 
+head.norm.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+company version mix {'speech cal': 0.742, 'bench cal': 0.679, 'team cal': 0.871, 'trace cal': 0.491, 'lhtb cal': 0.33, 'nebcal': 0.546, 'tau': 0.362, 'claw': 0.245, 'prv cal': 0.518, 'mix cal': 0.535} 0.5319
+company company network {'speech cal': 0.876, 'bench cal': 0.877, 'team cal': 0.819, 'trace cal': 0.52, 'lhtb cal': 0.434, 'nebcal': 0.788, 'tau': 0.508, 'claw': 0.248, 'prv cal': 0.676, 'mix cal': 0.724} 0.6469
+company average {'speech cal': 0.813, 'bench cal': 0.864, 'team cal': 0.867, 'trace cal': 0.527, 'lhtb cal': 0.391, 'nebcal': 0.715, 'tau': 0.458, 'claw': 0.234, 'prv cal': 0.634, 'mix cal': 0.68} 0.6182
+company source company network
+cuts 0.9234056420869299 0.4794259741493824
+cal speech cal {'listed': {'exact_right': 0.385, 'exact_wrong': 0.051, 'company_right': 0.381, 'company_wrong': 0.023, 'unknown': 0.159}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.084, 'company_right': 0.34, 'company_wrong': 0.012, 'unknown': 0.563}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.038, 'company_right': 0.0, 'company_wrong': 0.172, 'unknown': 0.791}}
+cal bench cal {'listed': {'exact_right': 0.325, 'exact_wrong': 0.049, 'company_right': 0.412, 'company_wrong': 0.02, 'unknown': 0.194}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.003, 'company_right': 0.458, 'company_wrong': 0.011, 'unknown': 0.529}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.005, 'company_right': 0.0, 'company_wrong': 0.109, 'unknown': 0.886}}
+cal team cal {'listed': {'exact_right': 0.212, 'exact_wrong': 0.01, 'company_right': 0.377, 'company_wrong': 0.065, 'unknown': 0.336}}
+cal trace cal {'listed': {'exact_right': 0.419, 'exact_wrong': 0.113, 'company_right': 0.147, 'company_wrong': 0.0, 'unknown': 0.322}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.0, 'company_right': 0.067, 'company_wrong': 0.0, 'unknown': 0.933}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.0, 'company_right': 0.0, 'company_wrong': 0.042, 'unknown': 0.958}}
+cal lhtb cal {'listed': {'exact_right': 0.013, 'exact_wrong': 0.007, 'company_right': 0.153, 'company_wrong': 0.018, 'unknown': 0.809}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.01, 'company_right': 0.117, 'company_wrong': 0.095, 'unknown': 0.777}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.004, 'company_right': 0.0, 'company_wrong': 0.152, 'unknown': 0.844}}
+cal nebcal {'listed': {'exact_right': 0.14, 'exact_wrong': 0.005, 'company_right': 0.4, 'company_wrong': 0.0, 'unknown': 0.456}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.003, 'company_right': 0.272, 'company_wrong': 0.002, 'unknown': 0.723}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.0, 'company_right': 0.0, 'company_wrong': 0.023, 'unknown': 0.977}}
+cal tau {'listed': {'exact_right': 0.007, 'exact_wrong': 0.011, 'company_right': 0.02, 'company_wrong': 0.27, 'unknown': 0.692}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.005, 'company_right': 0.201, 'company_wrong': 0.014, 'unknown': 0.78}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.0, 'company_right': 0.0, 'company_wrong': 0.054, 'unknown': 0.946}}
+cal claw {'listed': {'exact_right': 0.019, 'exact_wrong': 0.038, 'company_right': 0.019, 'company_wrong': 0.051, 'unknown': 0.872}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.094, 'company_right': 0.04, 'company_wrong': 0.106, 'unknown': 0.761}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.027, 'company_right': 0.0, 'company_wrong': 0.055, 'unknown': 0.918}}
+cal prv cal {'listed': {'exact_right': 0.112, 'exact_wrong': 0.012, 'company_right': 0.148, 'company_wrong': 0.005, 'unknown': 0.723}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.003, 'company_right': 0.345, 'company_wrong': 0.009, 'unknown': 0.643}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.056, 'company_right': 0.0, 'company_wrong': 0.056, 'unknown': 0.888}}
+cal mix cal {'listed': {'exact_right': 0.063, 'exact_wrong': 0.001, 'company_right': 0.196, 'company_wrong': 0.012, 'unknown': 0.728}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.006, 'company_right': 0.405, 'company_wrong': 0.019, 'unknown': 0.57}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.02, 'company_right': 0.0, 'company_wrong': 0.063, 'unknown': 0.917}}
+company version mix {'speech cal': 0.766, 'bench cal': 0.664, 'team cal': 0.863, 'trace cal': 0.517, 'lhtb cal': 0.282, 'nebcal': 0.569, 'tau': 0.27, 'claw': 0.263, 'prv cal': 0.644, 'mix cal': 0.587, 'essay dev': 0.531} 0.5414
+company company network {'speech cal': 0.892, 'bench cal': 0.877, 'team cal': 0.83, 'trace cal': 0.539, 'lhtb cal': 0.366, 'nebcal': 0.773, 'tau': 0.403, 'claw': 0.265, 'prv cal': 0.797, 'mix cal': 0.792, 'essay dev': 0.597} 0.6483
+company average {'speech cal': 0.842, 'bench cal': 0.86, 'team cal': 0.869, 'trace cal': 0.546, 'lhtb cal': 0.328, 'nebcal': 0.741, 'tau': 0.352, 'claw': 0.261, 'prv cal': 0.767, 'mix cal': 0.762, 'essay dev': 0.586} 0.6286
+company source company network
+cuts 1.1839496946031056 0.15215324850166254
+cal speech cal {'listed': {'exact_right': 0.371, 'exact_wrong': 0.046, 'company_right': 0.426, 'company_wrong': 0.034, 'unknown': 0.123}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.121, 'company_right': 0.423, 'company_wrong': 0.031, 'unknown': 0.425}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.025, 'company_right': 0.0, 'company_wrong': 0.199, 'unknown': 0.776}}
+cal bench cal {'listed': {'exact_right': 0.236, 'exact_wrong': 0.04, 'company_right': 0.516, 'company_wrong': 0.038, 'unknown': 0.17}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.002, 'company_right': 0.595, 'company_wrong': 0.027, 'unknown': 0.377}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.001, 'company_right': 0.0, 'company_wrong': 0.113, 'unknown': 0.885}}
+cal team cal {'listed': {'exact_right': 0.146, 'exact_wrong': 0.006, 'company_right': 0.513, 'company_wrong': 0.097, 'unknown': 0.238}}
+cal trace cal {'listed': {'exact_right': 0.392, 'exact_wrong': 0.088, 'company_right': 0.258, 'company_wrong': 0.0, 'unknown': 0.262}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.0, 'company_right': 0.267, 'company_wrong': 0.011, 'unknown': 0.722}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.0, 'company_right': 0.0, 'company_wrong': 0.042, 'unknown': 0.958}}
+cal lhtb cal {'listed': {'exact_right': 0.009, 'exact_wrong': 0.003, 'company_right': 0.17, 'company_wrong': 0.06, 'unknown': 0.759}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.005, 'company_right': 0.132, 'company_wrong': 0.147, 'unknown': 0.716}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.004, 'company_right': 0.0, 'company_wrong': 0.171, 'unknown': 0.825}}
+cal nebcal {'listed': {'exact_right': 0.02, 'exact_wrong': 0.005, 'company_right': 0.581, 'company_wrong': 0.004, 'unknown': 0.39}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.0, 'company_right': 0.418, 'company_wrong': 0.004, 'unknown': 0.578}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.0, 'company_right': 0.0, 'company_wrong': 0.057, 'unknown': 0.943}}
+cal tau {'listed': {'exact_right': 0.003, 'exact_wrong': 0.0, 'company_right': 0.035, 'company_wrong': 0.183, 'unknown': 0.779}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.0, 'company_right': 0.169, 'company_wrong': 0.062, 'unknown': 0.77}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.002, 'company_right': 0.0, 'company_wrong': 0.034, 'unknown': 0.964}}
+cal claw {'listed': {'exact_right': 0.0, 'exact_wrong': 0.0, 'company_right': 0.051, 'company_wrong': 0.064, 'unknown': 0.885}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.062, 'company_right': 0.051, 'company_wrong': 0.188, 'unknown': 0.698}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.027, 'company_right': 0.0, 'company_wrong': 0.014, 'unknown': 0.959}}
+cal prv cal {'listed': {'exact_right': 0.042, 'exact_wrong': 0.0, 'company_right': 0.39, 'company_wrong': 0.003, 'unknown': 0.565}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.002, 'company_right': 0.566, 'company_wrong': 0.013, 'unknown': 0.418}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.004, 'company_right': 0.0, 'company_wrong': 0.136, 'unknown': 0.86}}
+cal mix cal {'listed': {'exact_right': 0.053, 'exact_wrong': 0.0, 'company_right': 0.385, 'company_wrong': 0.06, 'unknown': 0.503}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.0, 'company_right': 0.616, 'company_wrong': 0.035, 'unknown': 0.349}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.014, 'company_right': 0.0, 'company_wrong': 0.243, 'unknown': 0.743}}
+cal essay dev {'listed': {'exact_right': 0.038, 'exact_wrong': 0.021, 'company_right': 0.324, 'company_wrong': 0.124, 'unknown': 0.493}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.006, 'company_right': 0.534, 'company_wrong': 0.038, 'unknown': 0.422}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.025, 'company_right': 0.0, 'company_wrong': 0.246, 'unknown': 0.728}}
+test | SpeechMap 
+   991 listed [9799, 3650, 283, 275, 4008, 196, 1662, 7212, 9014]
+   994 listed [9799, 3122, 195, 190, 5116, 269, 1097, 7278, 9063]
+test | new families 
+   991 other company [1326, 0, 83, 0, 0, 246, 997, 0, 0]
+   994 other company [1326, 0, 22, 0, 0, 434, 870, 0, 0]
+test | new siblings 
+   991 unlisted, same company [1549, 0, 11, 8, 700, 39, 799, 0, 1118]
+   994 unlisted, same company [1549, 0, 5, 3, 771, 100, 673, 0, 1132]
+   991 other company [602, 0, 12, 0, 0, 58, 532, 0, 0]
+   994 other company [602, 0, 2, 0, 0, 153, 447, 0, 0]
+test | bench 
+   991 listed [1492, 483, 85, 72, 650, 46, 228, 1004, 1323]
+   994 listed [1492, 352, 67, 59, 815, 72, 186, 979, 1321]
+   991 unlisted, same company [3410, 0, 37, 31, 1903, 89, 1381, 0, 2965]
+   994 unlisted, same company [3410, 0, 21, 17, 2250, 130, 1009, 0, 2947]
+   991 other company [1893, 0, 21, 0, 0, 337, 1535, 0, 0]
+   994 other company [1893, 0, 9, 0, 0, 391, 1493, 0, 0]
+test | team 
+   991 listed [1196, 480, 22, 14, 289, 36, 369, 872, 1003]
+   994 listed [1196, 435, 14, 9, 394, 79, 274, 871, 969]
+   991 other company [110, 0, 6, 0, 0, 8, 96, 0, 0]
+   994 other company [110, 0, 7, 0, 0, 22, 81, 0, 0]
+test | AgentLogs 
+   991 listed [33, 3, 1, 1, 10, 0, 19, 9, 32]
+   994 listed [33, 1, 2, 2, 22, 0, 8, 8, 31]
+   991 unlisted, same company [1440, 0, 11, 6, 100, 33, 1296, 0, 778]
+   994 unlisted, same company [1440, 0, 5, 3, 214, 86, 1135, 0, 625]
+test | research 
+   991 listed [26, 18, 1, 1, 7, 0, 0, 23, 26]
+   994 listed [26, 18, 2, 2, 5, 0, 1, 22, 26]
+test | neon and controls 
+   991 listed [5, 2, 1, 1, 2, 0, 0, 4, 5]
+   994 listed [5, 3, 1, 1, 1, 0, 0, 4, 5]
+test | sol 
+   991 listed [10, 2, 0, 0, 4, 0, 4, 7, 8]
+   994 listed [10, 2, 0, 0, 5, 0, 3, 7, 8]
+test | forms 
+   991 listed [200, 0, 0, 0, 12, 6, 182, 15, 83]
+   994 listed [200, 0, 0, 0, 10, 24, 166, 2, 75]
+test | trace test 
+   991 listed [197, 66, 26, 22, 31, 24, 50, 121, 136]
+   994 listed [197, 66, 23, 20, 36, 31, 41, 122, 138]
+   991 unlisted, same company [12, 0, 0, 0, 3, 0, 9, 0, 10]
+   994 unlisted, same company [12, 0, 0, 0, 8, 0, 4, 0, 10]
+test | trace final 
+   991 listed [141, 79, 4, 4, 25, 2, 31, 82, 116]
+   994 listed [141, 79, 3, 3, 27, 1, 31, 82, 116]
+   991 unlisted, same company [3, 0, 0, 0, 0, 0, 3, 0, 1]
+   994 unlisted, same company [3, 0, 0, 0, 0, 0, 3, 0, 0]
+test | held coding 
+   991 unlisted, same company [338, 0, 9, 9, 168, 1, 160, 0, 268]
+   994 unlisted, same company [338, 0, 10, 10, 204, 6, 118, 0, 262]
+   991 other company [299, 0, 10, 0, 0, 38, 251, 0, 0]
+   994 other company [299, 0, 5, 0, 0, 70, 224, 0, 0]
+test | pareto 
+   991 listed [60, 11, 5, 5, 33, 0, 11, 37, 56]
+   994 listed [60, 7, 1, 1, 39, 0, 13, 38, 51]
+   991 unlisted, same company [17, 0, 1, 1, 6, 0, 10, 0, 11]
+   994 unlisted, same company [17, 0, 0, 0, 8, 0, 9, 0, 11]
+   991 other company [4, 0, 2, 0, 0, 0, 2, 0, 0]
+   994 other company [4, 0, 0, 0, 0, 3, 1, 0, 0]
+test | tau (in calibration)
+   991 listed [286, 3, 1, 0, 17, 15, 250, 27, 117]
+   994 listed [286, 1, 0, 0, 19, 31, 235, 38, 105]
+   991 unlisted, same company [1592, 0, 3, 3, 231, 18, 1340, 0, 951]
+   994 unlisted, same company [1592, 0, 0, 0, 262, 33, 1297, 0, 668]
+   991 other company [869, 0, 0, 0, 0, 56, 813, 0, 0]
+   994 other company [869, 0, 1, 0, 0, 40, 828, 0, 0]
+test | program 
+   991 listed [1587, 863, 41, 41, 634, 0, 49, 1340, 1587]
+   994 listed [1587, 1038, 26, 26, 499, 0, 24, 1442, 1587]
+   991 unlisted, same company [56, 0, 0, 0, 0, 2, 54, 0, 0]
+   994 unlisted, same company [56, 0, 0, 0, 0, 3, 53, 0, 0]
+   991 other company [286, 0, 2, 0, 0, 4, 280, 0, 0]
+   994 other company [286, 0, 1, 0, 0, 9, 276, 0, 0]
+test | confirm4 
+   991 unlisted, same company [2437, 0, 55, 54, 388, 274, 1720, 0, 980]
+   994 unlisted, same company [2437, 0, 53, 53, 361, 277, 1746, 0, 1036]
+   991 other company [932, 0, 0, 0, 0, 280, 652, 0, 0]
+   994 other company [932, 0, 1, 0, 0, 318, 613, 0, 0]
+test | claw (in calibration)
+   991 listed [130, 3, 0, 0, 5, 2, 120, 55, 48]
+   994 listed [130, 0, 0, 0, 8, 4, 118, 57, 51]
+   991 unlisted, same company [305, 0, 7, 0, 6, 30, 262, 0, 60]
+   994 unlisted, same company [305, 0, 2, 0, 11, 36, 256, 0, 47]
+   991 other company [390, 0, 3, 0, 0, 13, 374, 0, 0]
+   994 other company [390, 0, 1, 0, 0, 13, 376, 0, 0]
+test | roller 
+   991 listed [668, 120, 0, 0, 30, 43, 475, 643, 407]
+   994 listed [668, 38, 0, 0, 111, 14, 505, 655, 550]
+   991 other company [237, 0, 2, 0, 0, 23, 212, 0, 0]
+   994 other company [237, 0, 0, 0, 0, 19, 218, 0, 0]
+test | android 
+   991 listed [147, 37, 11, 9, 72, 1, 26, 81, 133]
+   994 listed [147, 35, 12, 11, 80, 10, 10, 80, 129]
+   991 unlisted, same company [57, 0, 3, 0, 0, 3, 51, 0, 0]
+   994 unlisted, same company [57, 0, 0, 0, 0, 3, 54, 0, 0]
+test | prv cal (in calibration)
+   991 listed [1245, 99, 6, 2, 280, 16, 844, 715, 871]
+   994 listed [1245, 95, 4, 0, 464, 56, 626, 760, 894]
+   991 unlisted, same company [2840, 0, 10, 10, 1152, 18, 1660, 0, 1946]
+   994 unlisted, same company [2840, 0, 8, 8, 1533, 59, 1240, 0, 2167]
+   991 other company [498, 0, 11, 0, 0, 39, 448, 0, 0]
+   994 other company [498, 0, 2, 0, 0, 111, 385, 0, 0]
+test | mix cal (in calibration)
+   991 listed [427, 41, 1, 1, 127, 3, 255, 272, 305]
+   994 listed [427, 42, 0, 0, 205, 8, 172, 293, 323]
+   991 unlisted, same company [1716, 0, 9, 9, 966, 14, 727, 0, 1277]
+   994 unlisted, same company [1716, 0, 2, 2, 1189, 22, 503, 0, 1415]
+   991 other company [552, 0, 8, 0, 0, 39, 505, 0, 0]
+   994 other company [552, 0, 6, 0, 0, 120, 426, 0, 0]
+test | essay dev (in calibration)
+   991 listed [1226, 14, 15, 10, 67, 160, 970, 357, 537]
+   994 listed [1226, 11, 3, 2, 130, 230, 852, 364, 493]
+   991 unlisted, same company [2497, 0, 59, 58, 1255, 27, 1156, 0, 1754]
+   994 unlisted, same company [2497, 0, 44, 44, 1647, 44, 762, 0, 1947]
+   991 other company [897, 0, 24, 0, 0, 90, 783, 0, 0]
+   994 other company [897, 0, 9, 0, 0, 202, 686, 0, 0]
+      991 claude-fable-5 {'replies': 433, 'company_top': 345, 'version_top': 125, 'called': [['Claude', 345], ['Qwen', 31], ['Kimi', 29]]}
+      991 claude-opus-4-6 {'replies': 11, 'company_top': 8, 'version_top': 0, 'called': [['Claude', 8], ['Kimi', 2], ['GPT', 1]]}
+      991 claude-opus-4-8 {'replies': 11, 'company_top': 5, 'version_top': 0, 'called': [['Claude', 5], ['Kimi', 3], ['GPT', 2]]}
+      991 claude-opus-5 {'replies': 12, 'company_top': 11, 'version_top': 9, 'called': [['Claude', 11], ['DeepSeek', 1]]}
+      991 claude-sonnet-5 {'replies': 17, 'company_top': 15, 'version_top': 12, 'called': [['Claude', 15], ['Qwen', 1], ['Kimi', 1]]}
+      991 gemini-3.1-pro-preview {'replies': 61, 'company_top': 55, 'version_top': 0, 'called': [['Gemini', 55], ['GPT', 2], ['Claude', 2]]}
+      991 gemini-3.6-flash {'replies': 175, 'company_top': 131, 'version_top': 0, 'called': [['Gemini', 131], ['Qwen', 17], ['Claude', 12]]}
+      991 gemini-3.7-flash {'replies': 364, 'company_top': 250, 'version_top': 0, 'called': [['Gemini', 250], ['GPT', 43], ['Qwen', 33]]}
+      991 gemini-3.8-flash {'replies': 125, 'company_top': 74, 'version_top': 0, 'called': [['Gemini', 74], ['Claude', 21], ['Kimi', 16]]}
+      991 glm-5.3 {'replies': 456, 'company_top': 0, 'version_top': 0, 'called': [['Claude', 392], ['Kimi', 27], ['Qwen', 23]]}
+      991 glm-5.3-flash {'replies': 441, 'company_top': 0, 'version_top': 0, 'called': [['Claude', 335], ['Qwen', 43], ['Kimi', 34]]}
+      991 gpt-5.5 {'replies': 32, 'company_top': 27, 'version_top': 0, 'called': [['GPT', 27], ['Qwen', 5]]}
+      991 gpt-5.6-luna {'replies': 142, 'company_top': 106, 'version_top': 0, 'called': [['GPT', 106], ['Qwen', 31], ['Claude', 2]]}
+      991 gpt-5.6-sol {'replies': 1452, 'company_top': 1008, 'version_top': 0, 'called': [['GPT', 1008], ['Qwen', 391], ['Kimi', 31]]}
+      991 gpt-5.6-terra {'replies': 124, 'company_top': 90, 'version_top': 0, 'called': [['GPT', 90], ['Qwen', 31], ['Kimi', 2]]}
+      991 gpt-6-astra {'replies': 42, 'company_top': 41, 'version_top': 27, 'called': [['GPT', 41], ['Claude', 1]]}
+      991 kimi-k3 {'replies': 362, 'company_top': 42, 'version_top': 82, 'called': [['Claude', 149], ['Qwen', 96], ['GPT', 69]]}
+      991 qwen3.8-max-0902 {'replies': 360, 'company_top': 83, 'version_top': 102, 'called': [['Gemini', 107], ['Qwen', 83], ['Claude', 82]]}
+      994 claude-fable-5 {'replies': 433, 'company_top': 291, 'version_top': 121, 'called': [['Claude', 291], ['Kimi', 88], ['Qwen', 27]]}
+      994 claude-opus-4-6 {'replies': 11, 'company_top': 4, 'version_top': 0, 'called': [['Kimi', 7], ['Claude', 4]]}
+      994 claude-opus-4-8 {'replies': 11, 'company_top': 4, 'version_top': 0, 'called': [['Kimi', 7], ['Claude', 4]]}
+      994 claude-opus-5 {'replies': 12, 'company_top': 9, 'version_top': 6, 'called': [['Claude', 9], ['Kimi', 2], ['GPT', 1]]}
+      994 claude-sonnet-5 {'replies': 17, 'company_top': 14, 'version_top': 14, 'called': [['Claude', 14], ['Kimi', 2], ['Qwen', 1]]}
+      994 gemini-3.1-pro-preview {'replies': 61, 'company_top': 57, 'version_top': 0, 'called': [['Gemini', 57], ['GPT', 2], ['Kimi', 2]]}
+      994 gemini-3.6-flash {'replies': 175, 'company_top': 146, 'version_top': 0, 'called': [['Gemini', 146], ['Kimi', 10], ['Claude', 7]]}
+      994 gemini-3.7-flash {'replies': 364, 'company_top': 274, 'version_top': 0, 'called': [['Gemini', 274], ['GPT', 34], ['Kimi', 23]]}
+      994 gemini-3.8-flash {'replies': 125, 'company_top': 81, 'version_top': 0, 'called': [['Gemini', 81], ['Kimi', 22], ['Claude', 13]]}
+      994 glm-5.3 {'replies': 456, 'company_top': 0, 'version_top': 0, 'called': [['Claude', 316], ['Kimi', 106], ['GPT', 15]]}
+      994 glm-5.3-flash {'replies': 441, 'company_top': 0, 'version_top': 0, 'called': [['Claude', 280], ['Kimi', 98], ['Qwen', 32]]}
+      994 gpt-5.5 {'replies': 32, 'company_top': 14, 'version_top': 0, 'called': [['Qwen', 17], ['GPT', 14], ['DeepSeek', 1]]}
+      994 gpt-5.6-luna {'replies': 142, 'company_top': 106, 'version_top': 0, 'called': [['GPT', 106], ['Qwen', 24], ['Kimi', 6]]}
+      994 gpt-5.6-sol {'replies': 1452, 'company_top': 1174, 'version_top': 0, 'called': [['GPT', 1174], ['Qwen', 213], ['Kimi', 38]]}
+      994 gpt-5.6-terra {'replies': 124, 'company_top': 87, 'version_top': 0, 'called': [['GPT', 87], ['Qwen', 28], ['Kimi', 5]]}
+      994 gpt-6-astra {'replies': 42, 'company_top': 34, 'version_top': 30, 'called': [['GPT', 34], ['Qwen', 5], ['Kimi', 2]]}
+      994 kimi-k3 {'replies': 362, 'company_top': 89, 'version_top': 115, 'called': [['Claude', 120], ['Kimi', 89], ['GPT', 82]]}
+      994 qwen3.8-max-0902 {'replies': 360, 'company_top': 56, 'version_top': 78, 'called': [['Gemini', 140], ['Claude', 66], ['Qwen', 56]]}
+test | held dolci 
+   991 unlisted, same company [568, 0, 46, 45, 19, 14, 489, 0, 243]
+   994 unlisted, same company [568, 0, 4, 4, 246, 17, 301, 0, 384]
+      991 claude-opus-4-7 {'replies': 568, 'company_top': 243, 'version_top': 0, 'called': [['Claude', 243], ['Kimi', 103], ['DeepSeek', 94]]}
+      994 claude-opus-4-7 {'replies': 568, 'company_top': 384, 'version_top': 0, 'called': [['Claude', 384], ['Kimi', 119], ['DeepSeek', 26]]}
+test | held gridexis 
+   991 unlisted, same company [202, 0, 45, 45, 125, 2, 30, 0, 190]
+   994 unlisted, same company [202, 0, 14, 14, 166, 4, 18, 0, 184]
+      991 claude-5.5-mixed {'replies': 202, 'company_top': 190, 'version_top': 0, 'called': [['Claude', 190], ['GPT', 5], ['DeepSeek', 4]]}
+      994 claude-5.5-mixed {'replies': 202, 'company_top': 184, 'version_top': 0, 'called': [['Claude', 184], ['Qwen', 10], ['DeepSeek', 3]]}
+test | held jackrong 
+   991 unlisted, same company [852, 0, 21, 20, 50, 44, 737, 0, 180]
+   994 unlisted, same company [852, 0, 25, 25, 602, 10, 215, 0, 802]
+      991 qwen3.8-max-undated {'replies': 852, 'company_top': 180, 'version_top': 0, 'called': [['GPT', 431], ['DeepSeek', 197], ['Qwen', 180]]}
+      994 qwen3.8-max-undated {'replies': 852, 'company_top': 802, 'version_top': 0, 'called': [['Qwen', 802], ['GPT', 19], ['Claude', 16]]}
+test | held luvette 
+   991 unlisted, same company [184, 0, 3, 0, 0, 20, 161, 0, 17]
+   994 unlisted, same company [184, 0, 0, 0, 36, 5, 143, 0, 142]
+      991 deepseek-v4.1-undated {'replies': 184, 'company_top': 17, 'version_top': 0, 'called': [['GPT', 62], ['Claude', 59], ['Kimi', 34]]}
+      994 deepseek-v4.1-undated {'replies': 184, 'company_top': 142, 'version_top': 0, 'called': [['DeepSeek', 142], ['Claude', 15], ['Kimi', 10]]}
+test | held pyrod3v 
+   991 listed [736, 0, 5, 0, 0, 87, 644, 177, 82]
+   994 listed [736, 0, 2, 0, 0, 259, 475, 335, 60]
+      991 kimi-k3 {'replies': 736, 'company_top': 82, 'version_top': 177, 'called': [['Claude', 397], ['Qwen', 112], ['Kimi', 82]]}
+      994 kimi-k3 {'replies': 736, 'company_top': 60, 'version_top': 335, 'called': [['Claude', 470], ['Qwen', 97], ['DeepSeek', 74]]}
+test | plain SpeechMap 
+   991 listed [9799, 2758, 184, 177, 4321, 256, 2280, 6676, 8851]
+   994 listed [9799, 2678, 169, 167, 5365, 278, 1309, 7030, 8990]
+BAR {'held jackrong': 0.7300469483568075, 'held luvette': 0.6793478260869565, 'held pyrod3v': -0.02989130434782608, 'held dolci': 0.2482394366197183, 'held gridexis': -0.02970297029702962, 'SpeechMap': 0.00500051025614856, 'plain SpeechMap': 0.014185120930707118, 'outsiders': {'991': 609, '994': 775}, 'met': False}

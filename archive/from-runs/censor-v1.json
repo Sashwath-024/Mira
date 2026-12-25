@@ -1,0 +1,23 @@
+{
+  "started": "2026-12-14T08:25:30.454722+00:00",
+  "status": "completed",
+  "calls": 25,
+  "generated": 3398,
+  "counts": {
+    "135M": {
+      "matched": 23,
+      "eos_by_128": 14,
+      "eos_by_256": 20
+    },
+    "360M": {
+      "matched": 2,
+      "eos_by_128": 1,
+      "eos_by_256": 2
+    }
+  },
+  "ended": "2026-12-14T08:30:09.058580+00:00",
+  "remaining_blocks": {
+    "128": 5,
+    "256": 3
+  }
+}

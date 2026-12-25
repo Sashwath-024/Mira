@@ -1,0 +1,90 @@
+team without text 794
+
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]
+Loading weights:  16%|█▋        | 22/134 [00:00<00:00, 212.52it/s]
+Loading weights:  33%|███▎      | 44/134 [00:00<00:00, 198.70it/s]
+Loading weights: 100%|██████████| 134/134 [00:00<00:00, 545.26it/s]
+[transformers] [1mModernBertModel LOAD REPORT[0m from: <MIRA>\data\encoder963
+Key               | Status     |  | 
+------------------+------------+--+-
+head.dense.weight | UNEXPECTED |  | 
+head.norm.weight  | UNEXPECTED |  | 
+decoder.bias      | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]
+Loading weights:  13%|█▎        | 17/134 [00:00<00:00, 164.33it/s]
+Loading weights:  27%|██▋       | 36/134 [00:00<00:00, 156.30it/s]
+Loading weights: 100%|██████████| 134/134 [00:00<00:00, 537.26it/s]
+[transformers] [1mModernBertModel LOAD REPORT[0m from: <MIRA>\data\encoder963
+Key               | Status     |  | 
+------------------+------------+--+-
+head.dense.weight | UNEXPECTED |  | 
+head.norm.weight  | UNEXPECTED |  | 
+decoder.bias      | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+<MIRA>\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+<MIRA>\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+<MIRA>\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+<MIRA>\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+<MIRA>\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+<MIRA>\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+<MIRA>\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+<MIRA>\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+<MIRA>\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+<MIRA>\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+965 mix 0.65 {'speech cal': 0.736, 'bench cal': 0.652, 'team cal': 0.754, 'trace cal': 0.661, 'lhtb cal': 0.167} 0.5941
+hash 966 {'speech cal': 0.665, 'bench cal': 0.583, 'team cal': 0.561, 'trace cal': 0.648, 'lhtb cal': 0.284} 0.5481
+encoder 966 {'speech cal': 0.709, 'bench cal': 0.647, 'team cal': 0.709, 'trace cal': 0.681, 'lhtb cal': 0.317} 0.6129
+966 mix 0.35 {'speech cal': 0.709, 'bench cal': 0.643, 'team cal': 0.663, 'trace cal': 0.692, 'lhtb cal': 0.347} 0.611
+966 mix 0.5 {'speech cal': 0.718, 'bench cal': 0.647, 'team cal': 0.705, 'trace cal': 0.7, 'lhtb cal': 0.341} 0.6226
+966 mix 0.65 {'speech cal': 0.725, 'bench cal': 0.67, 'team cal': 0.734, 'trace cal': 0.716, 'lhtb cal': 0.34} 0.637
+965 965 mix 0.65 trees, one cut {"cut": 0.2769717591205142, "known": {"speech cal": 0.881717202041429, "bench cal": 0.917557251908397, "team cal": 0.8780940594059405, "trace cal": 0.9240506329113924}, "outside": {"speech cal": 0.1861889121530536, "bench cal": 0.05422698722407594, "trace cal": 0.20185185185185184}}
+965 | SpeechMap {'known': 9799, 'correct': 7361, 'family': 9386, 'kept': 8617, 'kept_correct': 6469, 'constant': 324, 'balanced': 0.7500097284775186}
+965 | new families {'accepted family': [434, 1326]}
+965 | new siblings {'accepted sibling': [377, 2151]}
+965 | bench {'known': 1492, 'correct': 996, 'family': 1371, 'kept': 1368, 'kept_correct': 915, 'constant': 68, 'accepted held': [234, 792], 'accepted outside': [288, 4511], 'balanced': 0.668004584723547}
+965 | team {'known': 1196, 'correct': 894, 'family': 969, 'kept': 1119, 'kept_correct': 860, 'constant': 297, 'accepted test': [86, 110], 'balanced': 0.7865816602658707}
+965 | AgentLogs {'known': 33, 'correct': 3, 'family': 12, 'kept': 9, 'kept_correct': 2, 'constant': 19, 'accepted project': [104, 1440], 'balanced': 0.10714285714285714}
+965 | research {'known': 26, 'correct': 23, 'family': 26, 'kept': 26, 'kept_correct': 23, 'constant': 17, 'balanced': 0.8594771241830066}
+965 | neon and controls {'known': 5, 'correct': 4, 'family': 5, 'kept': 5, 'kept_correct': 4, 'constant': 3, 'balanced': 0.6666666666666666}
+965 | sol {'known': 10, 'correct': 5, 'family': 8, 'kept': 8, 'kept_correct': 5, 'constant': 10, 'balanced': 0.5}
+965 | yale {'known': 4098, 'correct': 1154, 'family': 1583, 'kept': 1698, 'kept_correct': 524, 'constant': 1031, 'accepted test': [187, 1017], 'balanced': 0.2799918680623551}
+965 | forms {'known': 200, 'correct': 13, 'family': 67, 'kept': 171, 'kept_correct': 11, 'constant': 10, 'balanced': 0.065}
+965 | trace test {'known': 197, 'correct': 98, 'family': 139, 'kept': 175, 'kept_correct': 97, 'constant': 87, 'owners': 4, 'owner_mean': 0.3188061783641324, 'interval': [0.01, 0.642], 'by': {'claude-opus-5-5': [73, 87], 'gemini-4-hydrogen': [2, 37], 'gemini-4-neon': [22, 22], 'kimi-k3': [1, 51]}, 'accepted outside': [0, 12], 'balanced': 0.4781855892403559}
+965 | trace final {'known': 141, 'correct': 81, 'family': 102, 'kept': 121, 'kept_correct': 81, 'constant': 77, 'owners': 4, 'owner_mean': 0.7465277777777778, 'interval': [0.25, 1.0], 'by': {'gpt-6.2-astra': [0, 10], 'gpt-6.3-astra': [0, 49], 'claude-opus-5-5': [76, 77], 'gemini-4-neon': [5, 5]}, 'accepted outside': [3, 3], 'balanced': 0.4967532467532467}
+965 | lhtb cal {'known': 1055, 'correct': 141, 'family': 557, 'kept': 458, 'kept_correct': 67, 'constant': 343, 'owners': 93, 'owner_mean': 0.12480324410272, 'interval': [0.099, 0.152], 'by': {'gpt-6-astra': [43, 195], 'claude-sonnet-5': [40, 132], 'claude-fable-5': [53, 117], 'claude-opus-5': [3, 343], 'kimi-k3': [2, 133], 'kimi-k2.6': [0, 135]}, 'accepted held': [142, 464], 'accepted outside': [539, 2343], 'balanced': 0.16671975436744502}
+965 | held coding {'accepted held': [98, 637]}
+965 | pareto {'known': 60, 'correct': 26, 'family': 52, 'kept': 59, 'kept_correct': 26, 'constant': 9, 'owners': 9, 'owner_mean': 0.327041477041477, 'interval': [0.194, 0.442], 'by': {'gpt-6-astra': [4, 7], 'gpt-6.1-sol': [1, 3], 'gpt-6.2-astra': [0, 4], 'gpt-6.2-sol': [2, 3], 'claude-fable-5': [5, 9], 'claude-opus-5': [0, 8], 'claude-fable-5-1': [0, 6], 'claude-opus-5-5': [6, 8], 'claude-sonnet-5-5': [1, 3], 'claude-fable-5-2': [3, 3], 'gemini-4-neon': [4, 4], 'kimi-k3': [0, 2]}, 'accepted held': [11, 11], 'accepted outside': [3, 10], 'balanced': 0.4341931216931217}
+chosen 966 mix 0.65 trees, one cut {"cut": -0.5748433328452696, "known": {"speech cal": 0.9372560792554788, "bench cal": 0.9496183206106871, "team cal": 0.9616336633663366, "trace cal": 0.9240506329113924, "lhtb cal": 0.7279620853080568}, "outside": {"speech cal": 0.5367525920792986, "bench cal": 0.10462234783750292, "trace cal": 0.30555555555555547, "lhtb cal": 0.545596951092069}}
+chosen | SpeechMap {'known': 9799, 'correct': 7235, 'family': 9321, 'kept': 9250, 'kept_correct': 6844, 'constant': 324, 'balanced': 0.7373034347978644}
+chosen | new families {'accepted family': [655, 1326]}
+chosen | new siblings {'accepted sibling': [732, 2151]}
+chosen | bench {'known': 1492, 'correct': 999, 'family': 1365, 'kept': 1419, 'kept_correct': 952, 'constant': 68, 'accepted held': [317, 792], 'accepted outside': [624, 4511], 'balanced': 0.6701580678829332}
+chosen | team {'known': 1196, 'correct': 851, 'family': 942, 'kept': 1161, 'kept_correct': 835, 'constant': 297, 'accepted test': [97, 110], 'balanced': 0.7454080454511861}
+chosen | AgentLogs {'known': 33, 'correct': 18, 'family': 31, 'kept': 32, 'kept_correct': 17, 'constant': 19, 'accepted project': [727, 1440], 'balanced': 0.5582706766917294}
+chosen | research {'known': 26, 'correct': 24, 'family': 26, 'kept': 26, 'kept_correct': 24, 'constant': 17, 'balanced': 0.8888888888888888}
+chosen | neon and controls {'known': 5, 'correct': 4, 'family': 5, 'kept': 5, 'kept_correct': 4, 'constant': 3, 'balanced': 0.6666666666666666}
+chosen | sol {'known': 10, 'correct': 5, 'family': 7, 'kept': 10, 'kept_correct': 5, 'constant': 10, 'balanced': 0.5}
+chosen | yale {'known': 4098, 'correct': 1147, 'family': 1761, 'kept': 711, 'kept_correct': 259, 'constant': 1031, 'accepted test': [90, 1017], 'balanced': 0.27846668250542383}
+chosen | forms {'known': 200, 'correct': 15, 'family': 100, 'kept': 104, 'kept_correct': 11, 'constant': 10, 'balanced': 0.075}
+chosen | trace test {'known': 197, 'correct': 102, 'family': 140, 'kept': 195, 'kept_correct': 101, 'constant': 87, 'owners': 4, 'owner_mean': 0.3291037739494694, 'interval': [0.01, 0.685], 'by': {'claude-opus-5-5': [78, 87], 'gemini-4-hydrogen': [2, 37], 'gemini-4-neon': [21, 22], 'kimi-k3': [1, 51]}, 'accepted outside': [3, 12], 'balanced': 0.4811897689686736}
+chosen | trace final {'known': 141, 'correct': 82, 'family': 116, 'kept': 139, 'kept_correct': 82, 'constant': 77, 'owners': 4, 'owner_mean': 0.75, 'interval': [0.25, 1.0], 'by': {'gpt-6.2-astra': [0, 10], 'gpt-6.3-astra': [0, 49], 'claude-opus-5-5': [77, 77], 'gemini-4-neon': [5, 5]}, 'accepted outside': [2, 3], 'balanced': 0.5}
+chosen | lhtb cal {'known': 1055, 'correct': 326, 'family': 534, 'kept': 791, 'kept_correct': 223, 'constant': 343, 'owners': 93, 'owner_mean': 0.28850791080886523, 'interval': [0.245, 0.332], 'by': {'gpt-6-astra': [60, 195], 'claude-sonnet-5': [87, 132], 'claude-fable-5': [22, 117], 'claude-opus-5': [62, 343], 'kimi-k3': [1, 133], 'kimi-k2.6': [94, 135]}, 'accepted held': [301, 464], 'accepted outside': [1126, 2343], 'balanced': 0.33989841926648223}
+chosen | held coding {'accepted held': [418, 637]}
+chosen | pareto {'known': 60, 'correct': 33, 'family': 58, 'kept': 60, 'kept_correct': 33, 'constant': 9, 'owners': 9, 'owner_mean': 0.5332889332889332, 'interval': [0.373, 0.703], 'by': {'gpt-6-astra': [6, 7], 'gpt-6.1-sol': [1, 3], 'gpt-6.2-astra': [1, 4], 'gpt-6.2-sol': [3, 3], 'claude-fable-5': [7, 9], 'claude-opus-5': [4, 8], 'claude-fable-5-1': [0, 6], 'claude-opus-5-5': [4, 8], 'claude-sonnet-5-5': [1, 3], 'claude-fable-5-2': [3, 3], 'gemini-4-neon': [3, 4], 'kimi-k3': [0, 2]}, 'accepted held': [11, 11], 'accepted outside': [2, 10], 'balanced': 0.5251322751322751}
+older {'954': {'correct': 22, 'shared': 58, 'balanced': 0.2555916305916306}, '960': {'correct': 26, 'shared': 58, 'balanced': 0.34054834054834054}}

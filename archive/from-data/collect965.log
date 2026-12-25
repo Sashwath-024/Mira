@@ -1,0 +1,13 @@
+260 datasets 4271 files 5219 MB
+0 66 8s
+500 718 78s
+1000 1124 90s
+1500 2772 180s
+2000 3494 269s
+2500 4069 290s
+3000 4913 352s
+3500 6262 410s
+4000 7910 436s
+team without text 794
+{'duplicate or tested': 2418, 'capped': 1847}
+{"train": {"known": {"replies": 2526, "owners": 46, "labels": {"gemini-4-neon": 604, "gemini-4-hydrogen": 181, "gpt-6.2-sol": 66, "claude-opus-5-5": 946, "claude-haiku-5-5": 244, "deepseek-v4.1-flash": 29, "deepseek-v4.1-flash-1017": 9, "claude-fable-5-2": 68, "gemini-4-carbon": 47, "claude-sonnet-5-5": 88, "gpt-6.1-terra": 81, "kimi-k3.1-pro": 13, "gpt-6-luna": 5, "gpt-6.3-astra": 8, "gpt-6.1-sol": 49, "claude-fable-5": 49, "gpt-6-astra": 23, "claude-fable-5-1": 4, "claude-opus-5": 11, "claude-sonnet-5": 1}}, "outside": {"replies": 578, "owners": 7, "labels": {"gpt-5.4": 44, "claude-sonnet-4-6": 99, "claude-opus-4-7": 12, "claude-opus-4-6": 168, "gpt-5.5": 46, "qwen3.7-max": 9, "gpt-5.6-sol": 64, "gpt-5.6-luna": 1, "qwen3.8-max": 60, "deepseek-v4-pro": 1, "glm-5": 6, "glm-5.1": 50, "claude-opus-4-5": 10, "claude-opus-v4-6-to": 2, "claude-sonnet-4-5": 6}}, "held": {"replies": 41, "owners": 3, "labels": {"glm-5.2": 17, "claude-opus-4-8": 18, "muse-ember-1.1-free": 6}}}, "cal": {"known": {"replies": 79, "owners": 4, "labels": {"claude-opus-5-5": 11, "kimi-k2.6": 7, "gemini-4-neon": 41, "claude-sonnet-5-5": 20}}, "outside": {"replies": 100, "owners": 3, "labels": {"qwen3.8-27b": 60, "qwen3.5-397b-a17b": 6, "glm-5.1": 7, "gpt-5.5": 5, "minimax-m2.7": 8, "claude-sonnet-4-6": 5, "gpt-5.4": 5, "glm-5.3-flash": 1, "claude-opus-4-6": 3}}, "held": {"replies": 10, "owners": 2, "labels": {"gpt-5.6-terra": 5, "grok-4.5": 2, "glm-5.2": 3}}}, "test": {"known": {"replies": 197, "owners": 4, "labels": {"claude-opus-5-5": 87, "gemini-4-neon": 22, "kimi-k3": 51, "gemini-4-hydrogen": 37}}, "outside": {"replies": 12, "owners": 1, "labels": {"gpt-5.5": 10, "gpt-5.4": 2}}, "held": {"replies": 0, "owners": 0, "labels": {}}}, "final": {"known": {"replies": 141, "owners": 4, "labels": "not shown before the choice is frozen"}, "outside": {"replies": 3, "owners": 1, "labels": "not shown before the choice is frozen"}, "held": {"replies": 0, "owners": 0, "labels": "not shown before the choice is frozen"}}}

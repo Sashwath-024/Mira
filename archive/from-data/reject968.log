@@ -1,0 +1,66 @@
+team without text 794
+
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]
+Loading weights:  16%|█▌        | 21/134 [00:00<00:00, 184.56it/s]
+Loading weights: 100%|██████████| 134/134 [00:00<00:00, 714.58it/s]
+[transformers] [1mModernBertModel LOAD REPORT[0m from: <MIRA>\data\encoder963
+Key               | Status     |  | 
+------------------+------------+--+-
+head.norm.weight  | UNEXPECTED |  | 
+decoder.bias      | UNEXPECTED |  | 
+head.dense.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]
+Loading weights:  14%|█▍        | 19/134 [00:00<00:00, 173.31it/s]
+Loading weights:  28%|██▊       | 37/134 [00:00<00:00, 166.43it/s]
+Loading weights: 100%|██████████| 134/134 [00:00<00:00, 551.28it/s]
+[transformers] [1mModernBertModel LOAD REPORT[0m from: <MIRA>\data\encoder963
+Key               | Status     |  | 
+------------------+------------+--+-
+head.norm.weight  | UNEXPECTED |  | 
+decoder.bias      | UNEXPECTED |  | 
+head.dense.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]
+Loading weights:  13%|█▎        | 17/134 [00:00<00:00, 169.32it/s]
+Loading weights:  25%|██▌       | 34/134 [00:00<00:00, 157.76it/s]
+Loading weights: 100%|██████████| 134/134 [00:00<00:00, 589.07it/s]
+[transformers] [1mModernBertModel LOAD REPORT[0m from: <MIRA>\data\encoder963
+Key               | Status     |  | 
+------------------+------------+--+-
+head.norm.weight  | UNEXPECTED |  | 
+decoder.bias      | UNEXPECTED |  | 
+head.dense.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (9117 > 8192). Running this sequence through the model will result in indexing errors
+966 {'speech cal': 0.725, 'bench cal': 0.67, 'team cal': 0.734, 'trace cal': 0.716, 'lhtb cal': 0.34} 0.637
+968 {'speech cal': 0.729, 'bench cal': 0.655, 'team cal': 0.751, 'trace cal': 0.709, 'lhtb cal': 0.349} 0.6385
+classifier 968
+all known, logistic 0.4206 {"correct_kept": {"speech cal": 0.929, "bench cal": 0.967, "team cal": 0.97, "trace cal": 0.925, "lhtb cal": 0.71}, "wrong_kept": {"speech cal": 0.903, "bench cal": 0.934, "team cal": 0.898, "trace cal": 0.923, "lhtb cal": 0.749}, "outside": {"speech cal": 0.357, "bench cal": 0.129, "trace cal": 0.477, "lhtb cal": 0.719}}
+all known, trees 0.3777 {"correct_kept": {"speech cal": 0.949, "bench cal": 0.977, "team cal": 0.978, "trace cal": 0.925, "lhtb cal": 0.674}, "wrong_kept": {"speech cal": 0.94, "bench cal": 0.934, "team cal": 0.931, "trace cal": 0.923, "lhtb cal": 0.75}, "outside": {"speech cal": 0.361, "bench cal": 0.114, "trace cal": 0.355, "lhtb cal": 0.681}}
+correct only, logistic 0.4232 {"correct_kept": {"speech cal": 0.944, "bench cal": 0.967, "team cal": 0.951, "trace cal": 0.925, "lhtb cal": 0.716}, "wrong_kept": {"speech cal": 0.91, "bench cal": 0.938, "team cal": 0.831, "trace cal": 0.923, "lhtb cal": 0.659}, "outside": {"speech cal": 0.425, "bench cal": 0.164, "trace cal": 0.408, "lhtb cal": 0.695}}
+correct only, trees 0.3452 {"correct_kept": {"speech cal": 0.959, "bench cal": 0.984, "team cal": 0.958, "trace cal": 0.906, "lhtb cal": 0.695}, "wrong_kept": {"speech cal": 0.949, "bench cal": 0.925, "team cal": 0.814, "trace cal": 0.846, "lhtb cal": 0.653}, "outside": {"speech cal": 0.389, "bench cal": 0.138, "trace cal": 0.274, "lhtb cal": 0.58}}
+chosen correct only, trees
+test | SpeechMap {'known': 9799, 'correct': 7305, 'kept': 9434, 'kept_correct': 7056}
+test | new families {'accepted family': [733, 1326]}
+test | new siblings {'accepted sibling': [797, 2151]}
+test | bench {'known': 1492, 'correct': 1001, 'kept': 1442, 'kept_correct': 973, 'accepted held': [340, 792], 'accepted outside': [699, 4511]}
+test | team {'known': 1196, 'correct': 865, 'kept': 1142, 'kept_correct': 838, 'accepted test': [86, 110]}
+test | AgentLogs {'known': 33, 'correct': 13, 'kept': 29, 'kept_correct': 11, 'accepted project': [520, 1440]}
+test | research {'known': 26, 'correct': 24, 'kept': 26, 'kept_correct': 24}
+test | neon and controls {'known': 5, 'correct': 4, 'kept': 5, 'kept_correct': 4}
+test | sol {'known': 10, 'correct': 4, 'kept': 10, 'kept_correct': 4}
+test | yale {'known': 4098, 'correct': 1147, 'kept': 734, 'kept_correct': 343, 'accepted test': [113, 1017]}
+test | forms {'known': 200, 'correct': 18, 'kept': 55, 'kept_correct': 5}
+test | trace test {'known': 197, 'correct': 104, 'kept': 190, 'kept_correct': 103, 'accepted outside': [4, 12]}
+test | trace final {'known': 141, 'correct': 82, 'kept': 134, 'kept_correct': 82, 'accepted outside': [2, 3]}
+test | held coding {'accepted held': [475, 637]}
+test | pareto {'known': 60, 'correct': 31, 'kept': 60, 'kept_correct': 31, 'accepted held': [11, 11], 'accepted outside': [3, 10]}

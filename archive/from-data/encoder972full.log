@@ -1,0 +1,26 @@
+full 26233 rows Counter({'speech': 7798, 'nebius': 4488, 'bench': 4202, 'team': 2463, 'longtail': 2225, 'trace': 1994, 'program': 1548, 'dogma': 1515}) [6911, 6921, 2974, 2151, 2532, 2790, 1954]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (8775 > 8192). Running this sequence through the model will result in indexing errors
+
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]
+Loading weights:  15%|█▍        | 20/134 [00:00<00:00, 174.93it/s]
+Loading weights: 100%|██████████| 134/134 [00:00<00:00, 692.03it/s]
+[transformers] [1mModernBertModel LOAD REPORT[0m from: <MIRA>\data\encoder963
+Key               | Status     |  | 
+------------------+------------+--+-
+head.dense.weight | UNEXPECTED |  | 
+decoder.bias      | UNEXPECTED |  | 
+head.norm.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+full 0 200 2186 1.682 87s
+full 0 400 2186 1.419 173s
+full 0 600 2186 1.32 259s
+full 0 800 2186 1.237 346s
+full 0 1000 2186 1.188 432s
+full 1 1200 2186 0.827 518s
+full 1 1400 2186 0.787 605s
+full 1 1600 2186 0.78 691s
+full 1 1800 2186 0.772 777s
+full 1 2000 2186 0.773 864s
+saved full

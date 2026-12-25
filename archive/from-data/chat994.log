@@ -1,0 +1,47 @@
+rows 240362 {np.str_('bench'): [4655, 3043, 2315, 616, 1127, 967, 4096], np.str_('developer'): [997, 638, 0, 0, 0, 0, 0], np.str_('dogma'): [926, 83, 154, 234, 137, 985, 154], np.str_('longtail'): [1165, 306, 0, 1647, 261, 1007, 249], np.str_('nebius'): [949, 2928, 188, 949, 1295, 1026, 865], np.str_('program'): [998, 428, 0, 106, 0, 55, 209], np.str_('robot'): [232, 749, 0, 138, 0, 99, 0], np.str_('roller'): [0, 0, 0, 656, 0, 452, 442], np.str_('speech'): [34593, 30763, 28123, 12374, 14390, 12706, 54734], np.str_('team_train'): [2203, 1850, 1572, 958, 369, 320, 0], np.str_('trace'): [448, 2184, 938, 14, 10, 68, 62], np.str_('train'): [893, 1722, 542, 0, 0, 0, 0]}
+
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]
+Loading weights:  16%|█▌        | 21/134 [00:00<00:00, 202.56it/s]
+Loading weights:  31%|███▏      | 42/134 [00:00<00:00, 196.31it/s]
+Loading weights: 100%|██████████| 134/134 [00:00<00:00, 543.64it/s]
+[transformers] [1mModernBertModel LOAD REPORT[0m from: <MIRA>\data\encoder963
+Key               | Status     |  | 
+------------------+------------+--+-
+head.norm.weight  | UNEXPECTED |  | 
+head.dense.weight | UNEXPECTED |  | 
+decoder.bias      | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+read chat jackrong 2778
+read chat jcudit 2559
+read chat luvette 631
+read chat pyrod3v 736
+rows 240362 {np.str_('bench'): [4655, 3043, 2315, 616, 1127, 967, 4096], np.str_('developer'): [997, 638, 0, 0, 0, 0, 0], np.str_('dogma'): [926, 83, 154, 234, 137, 985, 154], np.str_('longtail'): [1165, 306, 0, 1647, 261, 1007, 249], np.str_('nebius'): [949, 2928, 188, 949, 1295, 1026, 865], np.str_('program'): [998, 428, 0, 106, 0, 55, 209], np.str_('robot'): [232, 749, 0, 138, 0, 99, 0], np.str_('roller'): [0, 0, 0, 656, 0, 452, 442], np.str_('speech'): [34593, 30763, 28123, 12374, 14390, 12706, 54734], np.str_('team_train'): [2203, 1850, 1572, 958, 369, 320, 0], np.str_('trace'): [448, 2184, 938, 14, 10, 68, 62], np.str_('train'): [893, 1722, 542, 0, 0, 0, 0]}
+Counter({'ntl': 42703, 'speech': 21458, 'bench': 8542, 'team': 7272, 'nebius': 5325, 'longtail': 4635, 'trace': 3044, 'dogma': 1798, 'program': 1796, 'roller': 1550, 'robot': 1119})
+
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]
+Loading weights:  13%|█▎        | 18/134 [00:00<00:00, 170.90it/s]
+Loading weights:  27%|██▋       | 36/134 [00:00<00:00, 173.26it/s]
+Loading weights: 100%|██████████| 134/134 [00:00<00:00, 484.30it/s]
+[transformers] [1mModernBertModel LOAD REPORT[0m from: <MIRA>\data\encoder963
+Key               | Status     |  | 
+------------------+------------+--+-
+head.norm.weight  | UNEXPECTED |  | 
+head.dense.weight | UNEXPECTED |  | 
+decoder.bias      | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+read chat jackrong 2778
+read chat jcudit 2559
+read chat luvette 631
+read chat pyrod3v 736
+991 chat jackrong {'replies': 2778, 'company': {'network': 892, 'encoder': 532, 'average': 597}, 'version': None, 'called': {'GPT': 1313, 'DeepSeek': 724, 'Qwen': 597, 'Kimi': 66, 'Claude': 65, 'Gemini': 13}, 'versions': {'deepseek-v4.1-flash': 1431, 'qwen3.8-max-0902': 693, 'gpt-6.3-astra': 255, 'kimi-k3.1-pro': 117}}
+991 chat jcudit {'replies': 2559, 'company': {'network': 779, 'encoder': 592, 'average': 692}, 'version': 1182, 'called': {'Claude': 1235, 'Kimi': 692, 'Qwen': 212, 'DeepSeek': 200, 'GPT': 176, 'Gemini': 44}, 'versions': {'kimi-k3': 1182, 'claude-fable-5': 257, 'claude-opus-5-5': 254, 'qwen4-35b-a3b': 124}}
+991 chat luvette {'replies': 631, 'company': {'network': 59, 'encoder': 86, 'average': 52}, 'version': None, 'called': {'GPT': 222, 'Claude': 216, 'Kimi': 101, 'DeepSeek': 52, 'Qwen': 26, 'Gemini': 14}, 'versions': {'kimi-k3': 104, 'deepseek-v4.1-flash-1017': 62, 'kimi-k3.1-pro': 61, 'deepseek-v4.1-flash': 50}}
+991 chat pyrod3v {'replies': 736, 'company': {'network': 107, 'encoder': 75, 'average': 82}, 'version': 177, 'called': {'Claude': 397, 'Qwen': 112, 'Kimi': 82, 'DeepSeek': 55, 'GPT': 49, 'Gemini': 41}, 'versions': {'kimi-k3': 177, 'claude-haiku-5-5': 116, 'claude-fable-5-1': 73, 'claude-opus-5': 56}}
+993 chat jackrong {'replies': 2778, 'company': {'network': 851, 'encoder': 595, 'average': 647}, 'version': None, 'called': {'GPT': 1382, 'Qwen': 647, 'DeepSeek': 643, 'Claude': 53, 'Kimi': 38, 'Gemini': 15}, 'versions': {'deepseek-v4.1-flash': 1223, 'qwen3.8-max-0902': 734, 'gpt-6.3-astra': 371, 'kimi-k3.1-pro': 186}}
+993 chat jcudit {'replies': 2559, 'company': {'network': 811, 'encoder': 712, 'average': 782}, 'version': 1101, 'called': {'Claude': 1156, 'Kimi': 782, 'Qwen': 245, 'GPT': 177, 'DeepSeek': 162, 'Gemini': 37}, 'versions': {'kimi-k3': 1101, 'claude-opus-5-5': 252, 'claude-fable-5': 220, 'kimi-k2.6': 175}}
+993 chat luvette {'replies': 631, 'company': {'network': 75, 'encoder': 92, 'average': 65}, 'version': None, 'called': {'GPT': 227, 'Claude': 207, 'Kimi': 89, 'DeepSeek': 65, 'Qwen': 26, 'Gemini': 17}, 'versions': {'kimi-k3.1-pro': 81, 'kimi-k3': 73, 'deepseek-v4.1-flash-1017': 68, 'claude-haiku-5-5': 50}}
+993 chat pyrod3v {'replies': 736, 'company': {'network': 95, 'encoder': 49, 'average': 70}, 'version': 92, 'called': {'Claude': 423, 'Qwen': 103, 'Kimi': 70, 'DeepSeek': 65, 'Gemini': 49, 'GPT': 26}, 'versions': {'claude-haiku-5-5': 131, 'kimi-k3': 92, 'claude-fable-5-1': 85, 'claude-opus-5': 71}}

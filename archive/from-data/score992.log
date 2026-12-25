@@ -1,0 +1,315 @@
+team without text 794
+
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]
+Loading weights:  21%|██        | 28/134 [00:00<00:00, 265.30it/s]
+Loading weights:  41%|████      | 55/134 [00:00<00:00, 227.06it/s]
+Loading weights: 100%|██████████| 134/134 [00:00<00:00, 444.00it/s]
+[transformers] [1mModernBertModel LOAD REPORT[0m from: <MIRA>\data\encoder963
+Key               | Status     |  | 
+------------------+------------+--+-
+head.norm.weight  | UNEXPECTED |  | 
+head.dense.weight | UNEXPECTED |  | 
+decoder.bias      | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+read essay dev 4620
+rows 240362 {np.str_('bench'): [4655, 3043, 2315, 616, 1127, 967, 4096], np.str_('developer'): [997, 638, 0, 0, 0, 0, 0], np.str_('dogma'): [926, 83, 154, 234, 137, 985, 154], np.str_('longtail'): [1165, 306, 0, 1647, 261, 1007, 249], np.str_('nebius'): [949, 2928, 188, 949, 1295, 1026, 865], np.str_('program'): [998, 428, 0, 106, 0, 55, 209], np.str_('robot'): [232, 749, 0, 138, 0, 99, 0], np.str_('roller'): [0, 0, 0, 656, 0, 452, 442], np.str_('speech'): [34593, 30763, 28123, 12374, 14390, 12706, 54734], np.str_('team_train'): [2203, 1850, 1572, 958, 369, 320, 0], np.str_('trace'): [448, 2184, 938, 14, 10, 68, 62], np.str_('train'): [893, 1722, 542, 0, 0, 0, 0]}
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights:   5%|▍         | 8/170 [00:00<00:02, 68.32it/s]
+Loading weights:   9%|▉         | 15/170 [00:00<00:02, 68.33it/s]
+Loading weights:  13%|█▎        | 22/170 [00:00<00:02, 61.02it/s]
+Loading weights:  17%|█▋        | 29/170 [00:00<00:02, 59.27it/s]
+Loading weights:  22%|██▏       | 37/170 [00:00<00:02, 57.06it/s]
+Loading weights:  25%|██▌       | 43/170 [00:00<00:02, 47.06it/s]
+Loading weights:  29%|██▉       | 49/170 [00:00<00:02, 49.67it/s]
+Loading weights:  32%|███▏      | 55/170 [00:01<00:02, 47.42it/s]
+Loading weights: 100%|██████████| 170/170 [00:01<00:00, 154.38it/s]
+[transformers] [1mModernBertModel LOAD REPORT[0m from: <MIRA>\data\encoder992
+Key               | Status     |  | 
+------------------+------------+--+-
+head.norm.weight  | UNEXPECTED |  | 
+head.dense.weight | UNEXPECTED |  | 
+decoder.bias      | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+read speech cal 3331
+read speech cal none 1475
+read SpeechMap 9799
+read new families 1326
+read new siblings 2151
+read bench cal 3025
+read bench 6795
+read team cal 1770
+read team 1306
+read AgentLogs 1473
+read research 26
+read neon and controls 5
+read sol 10
+read forms 200
+read trace cal 189
+read trace test 209
+read trace final 144
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (9117 > 8192). Running this sequence through the model will result in indexing errors
+read lhtb cal 3862
+read held coding 637
+read pareto 81
+read maker cal 1830
+read nebcal 2947
+read tau 2747
+read program 1929
+read confirm4 3369
+read claw 825
+read roller 905
+read android 204
+read prv cal 4583
+read mix cal 2695
+read essay dev 4620
+991 mix 0.8 {'speech cal': 0.723, 'bench cal': 0.679, 'team cal': 0.727, 'trace cal': 0.741, 'lhtb cal': 0.313, 'nebcal': 0.931, 'tau': 0.094, 'prv cal': 0.69, 'mix cal': 0.498, 'essay dev': 0.483} 0.588
+992 mix 0.5 {'speech cal': 0.692, 'bench cal': 0.646, 'team cal': 0.731, 'trace cal': 0.662, 'lhtb cal': 0.314, 'nebcal': 0.921, 'tau': 0.151, 'prv cal': 0.687, 'mix cal': 0.466, 'essay dev': 0.449} 0.5719
+992 mix 0.65 {'speech cal': 0.685, 'bench cal': 0.666, 'team cal': 0.775, 'trace cal': 0.681, 'lhtb cal': 0.31, 'nebcal': 0.928, 'tau': 0.114, 'prv cal': 0.706, 'mix cal': 0.487, 'essay dev': 0.484} 0.5837
+992 mix 0.8 {'speech cal': 0.672, 'bench cal': 0.635, 'team cal': 0.809, 'trace cal': 0.681, 'lhtb cal': 0.298, 'nebcal': 0.924, 'tau': 0.083, 'prv cal': 0.724, 'mix cal': 0.511, 'essay dev': 0.495} 0.5834
+both 0.8 {'speech cal': 0.716, 'bench cal': 0.676, 'team cal': 0.801, 'trace cal': 0.749, 'lhtb cal': 0.309, 'nebcal': 0.936, 'tau': 0.084, 'prv cal': 0.729, 'mix cal': 0.527, 'essay dev': 0.502} 0.6027
+991 choice                   0.535 0.441 0.629 0.83  
+992 encoder                  0.516 0.384 0.649 0.815  
+991 network + 992 encoder    0.531 0.417 0.645 0.826  
+all three                    0.536 0.421 0.65 0.83  <- chosen
+   991 choice lhtb cal {'GPT': 0.68, 'Claude': 0.34, 'Gemini': 0.19, 'Kimi': 0.3, 'Qwen': 0.24, 'DeepSeek': 0.23}
+   991 choice tau {'GPT': 0.45, 'Claude': 0.67, 'Gemini': 0.65, 'Kimi': 0.19}
+   991 choice claw {'GPT': 0.29, 'Claude': 0.31, 'Kimi': 0.41, 'Qwen': 0.0}
+   991 choice android {'GPT': 0.87, 'Claude': 1.0, 'Kimi': 0.89, 'Qwen': 0.0}
+   991 choice prv cal {'GPT': 0.42, 'Claude': 0.88, 'Gemini': 0.87, 'Qwen': 0.87}
+   991 choice mix cal {'GPT': 0.46, 'Claude': 0.78, 'Gemini': 0.9, 'Kimi': 0.0, 'Qwen': 0.94}
+   991 choice essay dev {'GPT': 0.71, 'Claude': 0.79, 'Gemini': 0.7, 'Kimi': 0.12, 'Qwen': 0.23}
+   991 choice speech cal {'GPT': 1.0, 'Claude': 0.9, 'Gemini': 1.0, 'Kimi': 0.67, 'Qwen': 0.9, 'DeepSeek': 0.87}
+   991 choice bench cal {'GPT': 0.93, 'Claude': 0.94, 'Gemini': 0.95, 'Kimi': 0.45, 'Qwen': 0.74, 'DeepSeek': 0.61}
+   all three lhtb cal {'GPT': 0.71, 'Claude': 0.28, 'Gemini': 0.16, 'Kimi': 0.3, 'Qwen': 0.25, 'DeepSeek': 0.24}
+   all three tau {'GPT': 0.31, 'Claude': 0.61, 'Gemini': 0.74, 'Kimi': 0.26}
+   all three claw {'GPT': 0.2, 'Claude': 0.12, 'Kimi': 0.52, 'Qwen': 0.01}
+   all three android {'GPT': 0.83, 'Claude': 0.97, 'Kimi': 0.89, 'Qwen': 0.0}
+   all three prv cal {'GPT': 0.48, 'Claude': 0.88, 'Gemini': 0.9, 'Qwen': 0.88}
+   all three mix cal {'GPT': 0.52, 'Claude': 0.8, 'Gemini': 0.93, 'Kimi': 0.0, 'Qwen': 0.94}
+   all three essay dev {'GPT': 0.8, 'Claude': 0.76, 'Gemini': 0.73, 'Kimi': 0.14, 'Qwen': 0.23}
+   all three speech cal {'GPT': 1.0, 'Claude': 0.87, 'Gemini': 1.0, 'Kimi': 0.7, 'Qwen': 0.88, 'DeepSeek': 0.87}
+   all three bench cal {'GPT': 0.95, 'Claude': 0.93, 'Gemini': 0.95, 'Kimi': 0.44, 'Qwen': 0.76, 'DeepSeek': 0.61}
+
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]
+Loading weights:  19%|█▊        | 25/134 [00:00<00:00, 246.58it/s]
+Loading weights:  37%|███▋      | 50/134 [00:00<00:00, 158.11it/s]
+Loading weights: 100%|██████████| 134/134 [00:00<00:00, 445.35it/s]
+[transformers] [1mModernBertModel LOAD REPORT[0m from: <MIRA>\data\encoder963
+Key               | Status     |  | 
+------------------+------------+--+-
+head.norm.weight  | UNEXPECTED |  | 
+head.dense.weight | UNEXPECTED |  | 
+decoder.bias      | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]
+Loading weights:   9%|▉         | 12/134 [00:00<00:01, 111.16it/s]
+Loading weights: 100%|██████████| 134/134 [00:00<00:00, 684.22it/s]
+[transformers] [1mModernBertModel LOAD REPORT[0m from: <MIRA>\data\encoder963
+Key               | Status     |  | 
+------------------+------------+--+-
+head.norm.weight  | UNEXPECTED |  | 
+head.dense.weight | UNEXPECTED |  | 
+decoder.bias      | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+company version mix {'speech cal': 0.689, 'bench cal': 0.603, 'team cal': 0.842, 'trace cal': 0.539, 'lhtb cal': 0.284, 'nebcal': 0.529, 'tau': 0.366, 'claw': 0.262} 0.5144
+company company network {'speech cal': 0.861, 'bench cal': 0.821, 'team cal': 0.751, 'trace cal': 0.581, 'lhtb cal': 0.399, 'nebcal': 0.76, 'tau': 0.565, 'claw': 0.25} 0.6236
+company average {'speech cal': 0.835, 'bench cal': 0.826, 'team cal': 0.808, 'trace cal': 0.569, 'lhtb cal': 0.375, 'nebcal': 0.737, 'tau': 0.54, 'claw': 0.264} 0.6192
+company source company network
+cuts 0.6040289082313263 1.084544978158586
+cal speech cal {'listed': {'exact_right': 0.428, 'exact_wrong': 0.053, 'company_right': 0.313, 'company_wrong': 0.01, 'unknown': 0.197}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.096, 'company_right': 0.019, 'company_wrong': 0.001, 'unknown': 0.884}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.074, 'company_right': 0.0, 'company_wrong': 0.05, 'unknown': 0.876}}
+cal bench cal {'listed': {'exact_right': 0.396, 'exact_wrong': 0.08, 'company_right': 0.235, 'company_wrong': 0.004, 'unknown': 0.285}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.008, 'company_right': 0.159, 'company_wrong': 0.002, 'unknown': 0.83}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.008, 'company_right': 0.0, 'company_wrong': 0.016, 'unknown': 0.976}}
+cal team cal {'listed': {'exact_right': 0.214, 'exact_wrong': 0.022, 'company_right': 0.142, 'company_wrong': 0.015, 'unknown': 0.607}}
+cal trace cal {'listed': {'exact_right': 0.455, 'exact_wrong': 0.063, 'company_right': 0.149, 'company_wrong': 0.0, 'unknown': 0.334}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.003, 'company_right': 0.067, 'company_wrong': 0.006, 'unknown': 0.925}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.0, 'company_right': 0.0, 'company_wrong': 0.0, 'unknown': 1.0}}
+cal lhtb cal {'listed': {'exact_right': 0.008, 'exact_wrong': 0.027, 'company_right': 0.041, 'company_wrong': 0.007, 'unknown': 0.916}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.066, 'company_right': 0.021, 'company_wrong': 0.011, 'unknown': 0.903}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.046, 'company_right': 0.0, 'company_wrong': 0.02, 'unknown': 0.933}}
+cal nebcal {'listed': {'exact_right': 0.085, 'exact_wrong': 0.005, 'company_right': 0.246, 'company_wrong': 0.002, 'unknown': 0.663}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.005, 'company_right': 0.063, 'company_wrong': 0.001, 'unknown': 0.931}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.006, 'company_right': 0.0, 'company_wrong': 0.0, 'unknown': 0.994}}
+cal tau {'listed': {'exact_right': 0.004, 'exact_wrong': 0.007, 'company_right': 0.017, 'company_wrong': 0.158, 'unknown': 0.814}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.043, 'company_right': 0.107, 'company_wrong': 0.009, 'unknown': 0.841}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.009, 'company_right': 0.0, 'company_wrong': 0.018, 'unknown': 0.973}}
+cal claw {'listed': {'exact_right': 0.0, 'exact_wrong': 0.029, 'company_right': 0.029, 'company_wrong': 0.058, 'unknown': 0.885}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.057, 'company_right': 0.017, 'company_wrong': 0.06, 'unknown': 0.866}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.027, 'company_right': 0.0, 'company_wrong': 0.055, 'unknown': 0.918}}
+company version mix {'speech cal': 0.742, 'bench cal': 0.679, 'team cal': 0.871, 'trace cal': 0.491, 'lhtb cal': 0.33, 'nebcal': 0.546, 'tau': 0.362, 'claw': 0.245, 'prv cal': 0.518, 'mix cal': 0.535} 0.5319
+company company network {'speech cal': 0.876, 'bench cal': 0.877, 'team cal': 0.819, 'trace cal': 0.52, 'lhtb cal': 0.434, 'nebcal': 0.788, 'tau': 0.508, 'claw': 0.248, 'prv cal': 0.676, 'mix cal': 0.724} 0.6469
+company average {'speech cal': 0.813, 'bench cal': 0.864, 'team cal': 0.867, 'trace cal': 0.527, 'lhtb cal': 0.391, 'nebcal': 0.715, 'tau': 0.458, 'claw': 0.234, 'prv cal': 0.634, 'mix cal': 0.68} 0.6182
+company source company network
+cuts 0.9234056420869299 0.4794259741493824
+cal speech cal {'listed': {'exact_right': 0.385, 'exact_wrong': 0.051, 'company_right': 0.381, 'company_wrong': 0.023, 'unknown': 0.159}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.084, 'company_right': 0.34, 'company_wrong': 0.012, 'unknown': 0.563}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.038, 'company_right': 0.0, 'company_wrong': 0.172, 'unknown': 0.791}}
+cal bench cal {'listed': {'exact_right': 0.325, 'exact_wrong': 0.049, 'company_right': 0.412, 'company_wrong': 0.02, 'unknown': 0.194}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.003, 'company_right': 0.458, 'company_wrong': 0.011, 'unknown': 0.529}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.005, 'company_right': 0.0, 'company_wrong': 0.109, 'unknown': 0.886}}
+cal team cal {'listed': {'exact_right': 0.212, 'exact_wrong': 0.01, 'company_right': 0.377, 'company_wrong': 0.065, 'unknown': 0.336}}
+cal trace cal {'listed': {'exact_right': 0.419, 'exact_wrong': 0.113, 'company_right': 0.147, 'company_wrong': 0.0, 'unknown': 0.322}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.0, 'company_right': 0.067, 'company_wrong': 0.0, 'unknown': 0.933}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.0, 'company_right': 0.0, 'company_wrong': 0.042, 'unknown': 0.958}}
+cal lhtb cal {'listed': {'exact_right': 0.013, 'exact_wrong': 0.007, 'company_right': 0.153, 'company_wrong': 0.018, 'unknown': 0.809}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.01, 'company_right': 0.117, 'company_wrong': 0.095, 'unknown': 0.777}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.004, 'company_right': 0.0, 'company_wrong': 0.152, 'unknown': 0.844}}
+cal nebcal {'listed': {'exact_right': 0.14, 'exact_wrong': 0.005, 'company_right': 0.4, 'company_wrong': 0.0, 'unknown': 0.456}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.003, 'company_right': 0.272, 'company_wrong': 0.002, 'unknown': 0.723}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.0, 'company_right': 0.0, 'company_wrong': 0.023, 'unknown': 0.977}}
+cal tau {'listed': {'exact_right': 0.007, 'exact_wrong': 0.011, 'company_right': 0.02, 'company_wrong': 0.27, 'unknown': 0.692}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.005, 'company_right': 0.201, 'company_wrong': 0.014, 'unknown': 0.78}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.0, 'company_right': 0.0, 'company_wrong': 0.054, 'unknown': 0.946}}
+cal claw {'listed': {'exact_right': 0.019, 'exact_wrong': 0.038, 'company_right': 0.019, 'company_wrong': 0.051, 'unknown': 0.872}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.094, 'company_right': 0.04, 'company_wrong': 0.106, 'unknown': 0.761}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.027, 'company_right': 0.0, 'company_wrong': 0.055, 'unknown': 0.918}}
+cal prv cal {'listed': {'exact_right': 0.112, 'exact_wrong': 0.012, 'company_right': 0.148, 'company_wrong': 0.005, 'unknown': 0.723}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.003, 'company_right': 0.345, 'company_wrong': 0.009, 'unknown': 0.643}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.056, 'company_right': 0.0, 'company_wrong': 0.056, 'unknown': 0.888}}
+cal mix cal {'listed': {'exact_right': 0.063, 'exact_wrong': 0.001, 'company_right': 0.196, 'company_wrong': 0.012, 'unknown': 0.728}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.006, 'company_right': 0.405, 'company_wrong': 0.019, 'unknown': 0.57}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.02, 'company_right': 0.0, 'company_wrong': 0.063, 'unknown': 0.917}}
+company version mix {'speech cal': 0.74, 'bench cal': 0.669, 'team cal': 0.901, 'trace cal': 0.492, 'lhtb cal': 0.32, 'nebcal': 0.546, 'tau': 0.363, 'claw': 0.255, 'prv cal': 0.607, 'mix cal': 0.558, 'essay dev': 0.539} 0.5446
+company company network {'speech cal': 0.878, 'bench cal': 0.882, 'team cal': 0.863, 'trace cal': 0.528, 'lhtb cal': 0.417, 'nebcal': 0.796, 'tau': 0.477, 'claw': 0.238, 'prv cal': 0.779, 'mix cal': 0.759, 'essay dev': 0.607} 0.6566
+company average {'speech cal': 0.815, 'bench cal': 0.863, 'team cal': 0.901, 'trace cal': 0.528, 'lhtb cal': 0.381, 'nebcal': 0.716, 'tau': 0.446, 'claw': 0.258, 'prv cal': 0.741, 'mix cal': 0.725, 'essay dev': 0.595} 0.6336
+company source company network
+cuts 1.325517333637988 0.2849493006353821
+cal speech cal {'listed': {'exact_right': 0.323, 'exact_wrong': 0.037, 'company_right': 0.477, 'company_wrong': 0.046, 'unknown': 0.116}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.063, 'company_right': 0.43, 'company_wrong': 0.016, 'unknown': 0.491}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.019, 'company_right': 0.0, 'company_wrong': 0.187, 'unknown': 0.794}}
+cal bench cal {'listed': {'exact_right': 0.227, 'exact_wrong': 0.034, 'company_right': 0.552, 'company_wrong': 0.056, 'unknown': 0.131}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.001, 'company_right': 0.625, 'company_wrong': 0.03, 'unknown': 0.345}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.001, 'company_right': 0.0, 'company_wrong': 0.139, 'unknown': 0.86}}
+cal team cal {'listed': {'exact_right': 0.197, 'exact_wrong': 0.004, 'company_right': 0.471, 'company_wrong': 0.076, 'unknown': 0.252}}
+cal trace cal {'listed': {'exact_right': 0.376, 'exact_wrong': 0.125, 'company_right': 0.231, 'company_wrong': 0.0, 'unknown': 0.268}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.0, 'company_right': 0.167, 'company_wrong': 0.017, 'unknown': 0.817}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.0, 'company_right': 0.0, 'company_wrong': 0.0, 'unknown': 1.0}}
+cal lhtb cal {'listed': {'exact_right': 0.011, 'exact_wrong': 0.004, 'company_right': 0.158, 'company_wrong': 0.042, 'unknown': 0.785}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.005, 'company_right': 0.136, 'company_wrong': 0.136, 'unknown': 0.723}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.004, 'company_right': 0.0, 'company_wrong': 0.216, 'unknown': 0.781}}
+cal nebcal {'listed': {'exact_right': 0.075, 'exact_wrong': 0.005, 'company_right': 0.518, 'company_wrong': 0.003, 'unknown': 0.399}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.001, 'company_right': 0.36, 'company_wrong': 0.004, 'unknown': 0.636}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.0, 'company_right': 0.0, 'company_wrong': 0.057, 'unknown': 0.943}}
+cal tau {'listed': {'exact_right': 0.0, 'exact_wrong': 0.007, 'company_right': 0.051, 'company_wrong': 0.266, 'unknown': 0.676}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.001, 'company_right': 0.204, 'company_wrong': 0.023, 'unknown': 0.772}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.0, 'company_right': 0.0, 'company_wrong': 0.035, 'unknown': 0.965}}
+cal claw {'listed': {'exact_right': 0.006, 'exact_wrong': 0.019, 'company_right': 0.032, 'company_wrong': 0.058, 'unknown': 0.885}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.088, 'company_right': 0.04, 'company_wrong': 0.143, 'unknown': 0.73}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.014, 'company_right': 0.0, 'company_wrong': 0.068, 'unknown': 0.918}}
+cal prv cal {'listed': {'exact_right': 0.034, 'exact_wrong': 0.0, 'company_right': 0.345, 'company_wrong': 0.002, 'unknown': 0.618}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.001, 'company_right': 0.453, 'company_wrong': 0.012, 'unknown': 0.535}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.002, 'company_right': 0.0, 'company_wrong': 0.09, 'unknown': 0.908}}
+cal mix cal {'listed': {'exact_right': 0.034, 'exact_wrong': 0.0, 'company_right': 0.334, 'company_wrong': 0.063, 'unknown': 0.569}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.004, 'company_right': 0.542, 'company_wrong': 0.031, 'unknown': 0.423}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.002, 'company_right': 0.0, 'company_wrong': 0.156, 'unknown': 0.842}}
+cal essay dev {'listed': {'exact_right': 0.055, 'exact_wrong': 0.021, 'company_right': 0.247, 'company_wrong': 0.094, 'unknown': 0.582}, 'unlisted, same company': {'exact_right': 0.0, 'exact_wrong': 0.013, 'company_right': 0.54, 'company_wrong': 0.016, 'unknown': 0.431}, 'other company': {'exact_right': 0.0, 'exact_wrong': 0.021, 'company_right': 0.0, 'company_wrong': 0.203, 'unknown': 0.776}}
+test | SpeechMap 
+   970 listed [9799, 4051, 327, 302, 3370, 65, 1986, 7267, 8485]
+   991 listed [9799, 3650, 283, 275, 4008, 196, 1662, 7212, 9014]
+   992 listed [9799, 2917, 168, 168, 5208, 435, 1071, 7122, 8943]
+test | new families 
+   970 other company [1326, 0, 134, 0, 0, 59, 1133, 0, 0]
+   991 other company [1326, 0, 83, 0, 0, 246, 997, 0, 0]
+   992 other company [1326, 0, 33, 0, 0, 470, 823, 0, 0]
+test | new siblings 
+   970 unlisted, same company [1549, 0, 18, 5, 365, 8, 1158, 0, 1156]
+   991 unlisted, same company [1549, 0, 11, 8, 700, 39, 799, 0, 1118]
+   992 unlisted, same company [1549, 0, 6, 2, 800, 85, 658, 0, 1129]
+   970 other company [602, 0, 49, 0, 0, 24, 529, 0, 0]
+   991 other company [602, 0, 12, 0, 0, 58, 532, 0, 0]
+   992 other company [602, 0, 2, 0, 0, 160, 440, 0, 0]
+test | bench 
+   970 listed [1492, 575, 146, 124, 460, 18, 293, 996, 1264]
+   991 listed [1492, 483, 85, 72, 650, 46, 228, 1004, 1323]
+   992 listed [1492, 354, 39, 33, 843, 74, 182, 1028, 1321]
+   970 unlisted, same company [3410, 0, 70, 55, 1000, 21, 2319, 0, 2891]
+   991 unlisted, same company [3410, 0, 37, 31, 1903, 89, 1381, 0, 2965]
+   992 unlisted, same company [3410, 0, 15, 14, 2274, 141, 980, 0, 3000]
+   970 other company [1893, 0, 44, 0, 0, 137, 1712, 0, 0]
+   991 other company [1893, 0, 21, 0, 0, 337, 1535, 0, 0]
+   992 other company [1893, 0, 6, 0, 0, 389, 1498, 0, 0]
+test | team 
+   970 listed [1196, 541, 46, 26, 144, 17, 448, 875, 903]
+   991 listed [1196, 480, 22, 14, 289, 36, 369, 872, 1003]
+   992 listed [1196, 505, 11, 6, 367, 43, 270, 948, 1039]
+   970 other company [110, 0, 12, 0, 0, 8, 90, 0, 0]
+   991 other company [110, 0, 6, 0, 0, 8, 96, 0, 0]
+   992 other company [110, 0, 7, 0, 0, 19, 84, 0, 0]
+test | AgentLogs 
+   970 listed [33, 1, 2, 2, 3, 0, 27, 9, 30]
+   991 listed [33, 3, 1, 1, 10, 0, 19, 9, 32]
+   992 listed [33, 4, 1, 1, 18, 0, 10, 8, 31]
+   970 unlisted, same company [1440, 0, 3, 2, 27, 21, 1389, 0, 812]
+   991 unlisted, same company [1440, 0, 11, 6, 100, 33, 1296, 0, 778]
+   992 unlisted, same company [1440, 0, 8, 3, 175, 90, 1167, 0, 625]
+test | research 
+   970 listed [26, 21, 3, 3, 1, 0, 1, 23, 25]
+   991 listed [26, 18, 1, 1, 7, 0, 0, 23, 26]
+   992 listed [26, 18, 1, 1, 7, 0, 0, 23, 26]
+test | neon and controls 
+   970 listed [5, 4, 1, 1, 0, 0, 0, 4, 5]
+   991 listed [5, 2, 1, 1, 2, 0, 0, 4, 5]
+   992 listed [5, 2, 0, 0, 3, 0, 0, 4, 5]
+test | sol 
+   970 listed [10, 0, 0, 0, 3, 0, 7, 6, 7]
+   991 listed [10, 2, 0, 0, 4, 0, 4, 7, 8]
+   992 listed [10, 2, 0, 0, 4, 0, 4, 7, 8]
+test | forms 
+   970 listed [200, 0, 0, 0, 0, 3, 197, 22, 87]
+   991 listed [200, 0, 0, 0, 12, 6, 182, 15, 83]
+   992 listed [200, 0, 0, 0, 25, 3, 172, 14, 97]
+test | trace test 
+   970 listed [197, 72, 34, 22, 14, 7, 70, 111, 124]
+   991 listed [197, 66, 26, 22, 31, 24, 50, 121, 136]
+   992 listed [197, 70, 16, 16, 34, 37, 40, 123, 137]
+   970 unlisted, same company [12, 0, 0, 0, 5, 0, 7, 0, 11]
+   991 unlisted, same company [12, 0, 0, 0, 3, 0, 9, 0, 10]
+   992 unlisted, same company [12, 0, 0, 0, 6, 0, 6, 0, 8]
+test | trace final 
+   970 listed [141, 78, 2, 2, 14, 4, 43, 81, 108]
+   991 listed [141, 79, 4, 4, 25, 2, 31, 82, 116]
+   992 listed [141, 76, 7, 7, 28, 3, 27, 82, 124]
+   970 unlisted, same company [3, 0, 0, 0, 0, 0, 3, 0, 1]
+   991 unlisted, same company [3, 0, 0, 0, 0, 0, 3, 0, 1]
+   992 unlisted, same company [3, 0, 0, 0, 0, 0, 3, 0, 1]
+test | held coding 
+   970 unlisted, same company [338, 0, 12, 11, 85, 0, 241, 0, 292]
+   991 unlisted, same company [338, 0, 9, 9, 168, 1, 160, 0, 268]
+   992 unlisted, same company [338, 0, 3, 3, 202, 1, 132, 0, 260]
+   970 other company [299, 0, 7, 0, 0, 15, 277, 0, 0]
+   991 other company [299, 0, 10, 0, 0, 38, 251, 0, 0]
+   992 other company [299, 0, 4, 0, 0, 55, 240, 0, 0]
+test | pareto 
+   970 listed [60, 16, 12, 11, 20, 0, 12, 32, 58]
+   991 listed [60, 11, 5, 5, 33, 0, 11, 37, 56]
+   992 listed [60, 6, 1, 1, 43, 2, 8, 37, 55]
+   970 unlisted, same company [17, 0, 2, 2, 4, 0, 11, 0, 13]
+   991 unlisted, same company [17, 0, 1, 1, 6, 0, 10, 0, 11]
+   992 unlisted, same company [17, 0, 1, 1, 9, 0, 7, 0, 13]
+   970 other company [4, 0, 1, 0, 0, 0, 3, 0, 0]
+   991 other company [4, 0, 2, 0, 0, 0, 2, 0, 0]
+   992 other company [4, 0, 1, 0, 0, 0, 3, 0, 0]
+test | program 
+   970 listed [1587, 865, 51, 51, 595, 0, 76, 1324, 1587]
+   991 listed [1587, 863, 41, 41, 634, 0, 49, 1340, 1587]
+   992 listed [1587, 671, 31, 31, 826, 0, 59, 1357, 1587]
+   970 unlisted, same company [56, 0, 1, 0, 0, 2, 53, 0, 0]
+   991 unlisted, same company [56, 0, 0, 0, 0, 2, 54, 0, 0]
+   992 unlisted, same company [56, 0, 0, 0, 0, 2, 54, 0, 0]
+   970 other company [286, 0, 0, 0, 0, 0, 286, 0, 0]
+   991 other company [286, 0, 2, 0, 0, 4, 280, 0, 0]
+   992 other company [286, 0, 0, 0, 0, 8, 278, 0, 0]
+test | confirm4 
+   970 unlisted, same company [2437, 0, 84, 75, 163, 94, 2096, 0, 1135]
+   991 unlisted, same company [2437, 0, 55, 54, 388, 274, 1720, 0, 980]
+   992 unlisted, same company [2437, 0, 43, 43, 464, 349, 1581, 0, 980]
+   970 other company [932, 0, 3, 0, 0, 123, 806, 0, 0]
+   991 other company [932, 0, 0, 0, 0, 280, 652, 0, 0]
+   992 other company [932, 0, 1, 0, 0, 337, 594, 0, 0]
+test | roller 
+   970 listed [668, 23, 14, 0, 0, 34, 597, 223, 105]
+   991 listed [668, 120, 0, 0, 30, 43, 475, 643, 407]
+   992 listed [668, 54, 0, 0, 113, 14, 487, 650, 540]
+   970 other company [237, 0, 6, 0, 0, 12, 219, 0, 0]
+   991 other company [237, 0, 2, 0, 0, 23, 212, 0, 0]
+   992 other company [237, 0, 0, 0, 0, 19, 218, 0, 0]
+test | android 
+   970 listed [147, 44, 14, 12, 50, 2, 37, 81, 125]
+   991 listed [147, 37, 11, 9, 72, 1, 26, 81, 133]
+   992 listed [147, 27, 13, 12, 81, 6, 20, 82, 128]
+   970 unlisted, same company [57, 0, 10, 0, 0, 0, 47, 0, 0]
+   991 unlisted, same company [57, 0, 3, 0, 0, 3, 51, 0, 0]
+   992 unlisted, same company [57, 0, 0, 0, 0, 4, 53, 0, 0]
+test | prv cal (in calibration)
+   970 listed [1245, 8, 34, 17, 53, 26, 1124, 153, 524]
+   991 listed [1245, 99, 6, 2, 280, 16, 844, 715, 871]
+   992 listed [1245, 74, 2, 0, 386, 30, 753, 755, 896]
+   970 unlisted, same company [2840, 0, 89, 65, 405, 42, 2304, 0, 1276]
+   991 unlisted, same company [2840, 0, 10, 10, 1152, 18, 1660, 0, 1946]
+   992 unlisted, same company [2840, 0, 3, 3, 1379, 39, 1419, 0, 2036]
+   970 other company [498, 0, 16, 0, 0, 20, 462, 0, 0]
+   991 other company [498, 0, 11, 0, 0, 39, 448, 0, 0]
+   992 other company [498, 0, 4, 0, 0, 69, 425, 0, 0]
+test | mix cal (in calibration)
+   970 listed [427, 0, 16, 11, 27, 8, 376, 38, 199]
+   991 listed [427, 41, 1, 1, 127, 3, 255, 272, 305]
+   992 listed [427, 27, 0, 0, 190, 7, 203, 295, 316]
+   970 unlisted, same company [1716, 0, 30, 22, 307, 10, 1369, 0, 972]
+   991 unlisted, same company [1716, 0, 9, 9, 966, 14, 727, 0, 1277]
+   992 unlisted, same company [1716, 0, 3, 3, 1134, 24, 555, 0, 1344]
+   970 other company [552, 0, 9, 0, 0, 12, 531, 0, 0]
+   991 other company [552, 0, 8, 0, 0, 39, 505, 0, 0]
+   992 other company [552, 0, 1, 0, 0, 76, 475, 0, 0]
+test | essay dev (in calibration)
+   970 listed [1226, 0, 49, 30, 39, 54, 1084, 44, 320]
+   991 listed [1226, 14, 15, 10, 67, 160, 970, 357, 537]
+   992 listed [1226, 7, 6, 3, 111, 187, 915, 356, 528]
+   970 unlisted, same company [2497, 0, 128, 120, 375, 28, 1966, 0, 1468]
+   991 unlisted, same company [2497, 0, 59, 58, 1255, 27, 1156, 0, 1754]
+   992 unlisted, same company [2497, 0, 17, 17, 1593, 33, 854, 0, 1922]
+   970 other company [897, 0, 65, 0, 0, 79, 753, 0, 0]
+   991 other company [897, 0, 24, 0, 0, 90, 783, 0, 0]
+   992 other company [897, 0, 12, 0, 0, 140, 745, 0, 0]
+BAR {'everyday_company_gain': 0.02117969805192088, 'version_gain': 0.014757472502695657, 'outsiders_named': {'991': 609, '992': 841}, 'met': False}

@@ -1,0 +1,47 @@
+A 20466 rows Counter({'speech': 7798, 'nebius': 4488, 'bench': 4202, 'team': 2463, 'dogma': 1515}) [5274, 5231, 2496, 1532, 2273, 2220, 1440]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (9542 > 8192). Running this sequence through the model will result in indexing errors
+
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]
+Loading weights:  16%|█▌        | 21/134 [00:00<00:00, 202.65it/s]
+Loading weights: 100%|██████████| 134/134 [00:00<00:00, 701.65it/s]
+[transformers] [1mModernBertModel LOAD REPORT[0m from: <MIRA>\data\encoder963
+Key               | Status     |  | 
+------------------+------------+--+-
+decoder.bias      | UNEXPECTED |  | 
+head.dense.weight | UNEXPECTED |  | 
+head.norm.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+A 0 200 1704 1.75 87s
+A 0 400 1704 1.451 173s
+A 0 600 1704 1.311 259s
+A 0 800 1704 1.228 345s
+A 1 1000 1704 0.837 431s
+A 1 1200 1704 0.822 517s
+A 1 1400 1704 0.79 603s
+A 1 1600 1704 0.793 690s
+saved A
+B 17767 rows Counter({'speech': 7798, 'bench': 4202, 'longtail': 2225, 'trace': 1994, 'program': 1548}) [4603, 5029, 2249, 1514, 1392, 1690, 1290]
+
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]
+Loading weights:  13%|█▎        | 18/134 [00:00<00:00, 170.21it/s]
+Loading weights:  27%|██▋       | 36/134 [00:00<00:00, 151.74it/s]
+Loading weights: 100%|██████████| 134/134 [00:00<00:00, 569.09it/s]
+[transformers] [1mModernBertModel LOAD REPORT[0m from: <MIRA>\data\encoder963
+Key               | Status     |  | 
+------------------+------------+--+-
+decoder.bias      | UNEXPECTED |  | 
+head.dense.weight | UNEXPECTED |  | 
+head.norm.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+B 0 200 1480 1.565 86s
+B 0 400 1480 1.302 173s
+B 0 600 1480 1.211 259s
+B 1 800 1480 0.813 346s
+B 1 1000 1480 0.751 432s
+B 1 1200 1480 0.745 518s
+B 1 1400 1480 0.771 605s
+saved B
