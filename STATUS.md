@@ -2,7 +2,7 @@
 
 **New here? Read [START-HERE.md](START-HERE.md).**
 
-[Study 1200](research/study1200.md), a fair test of Ask mode on Qwen4-Max and Qwen3.8-Max in the Qwen app: rules locked, replies not collected yet.
+[Study 1200](reports/study1200.md), a fair test of Ask mode on Qwen4-Max and Qwen3.8-Max in the Qwen app: not completed. Four of six replies ran far past 300 numbers. The two that count came out as unknown, and none got a wrong name.
 
 [Study 1106](reports/study1106.md), the first fair test of Ask mode in real chats: five of six models exact from three replies, none wrong, Kimi K3.1 Pro unknown. The mark was five. Gemini 4 Argon and Carbon, GPT-6.3 Astra and Qwen are not tested yet.
 
