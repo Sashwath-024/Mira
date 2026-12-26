@@ -60,3 +60,12 @@ Once, with `twin1201.py` as committed with this plan. Each reply alone, then the
 With fewer than 12 replies that count, the result is "not completed". The four groups are reported but do not decide.
 
 **Limits known now.** Twelve replies is a small test: pure guessing would reach 10 of 12 about 2 times in 100. A pass covers this pair, this app and this setting only. The labels rest on the name the app shows.
+
+## Outcome so far: not run (26 December 2026)
+
+No app reply was collected, so nothing was scored. The rules above are unchanged.
+
+- **Gemini website, free account:** the menu lists Auto, Helium, Neon and Carbon. All but Auto are locked, and Argon is not listed. Auto does not say which version answers, so its replies cannot be labelled.
+- **Antigravity:** the part of the menu seen lists Helium and Hydrogen. It is a coding tool, not the Gemini app or site this plan requires.
+
+The questions are still unused. Anyone whose Gemini menu offers both Argon and Carbon can run the plan as written.

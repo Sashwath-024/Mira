@@ -2,7 +2,7 @@
 
 **New here? Read [START-HERE.md](START-HERE.md).**
 
-[Study 1201](research/study1201.md), three ordinary questions to split Gemini 4 Argon from Carbon: questions, scoring and pass marks are locked, app replies not collected yet. In practice on public data one reply is right 76% of the time and three replies 90%.
+[Study 1201](research/study1201.md), three ordinary questions to split Gemini 4 Argon from Carbon: questions, scoring and pass marks are locked, not run, because the free Gemini site does not offer both versions by name. In practice on public data one reply is right 76% of the time and three replies 90%.
 
 [Study 1106](reports/study1106.md), the first fair test of Ask mode in real chats: five of six models exact from three replies, none wrong, Kimi K3.1 Pro unknown. The mark was five. Gemini 4 Argon and Carbon, GPT-6.3 Astra and Qwen are not tested yet.
 
