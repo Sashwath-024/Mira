@@ -46,3 +46,5 @@ Each reply that does not count may be replaced by one more new chat, at most two
 | Qwen3.8-Max | over 800, still running when copied | **297, counts** | 671 |
 
 Four of six ignored the 300-number limit. Under the rules above each model gets its two extra chats, which is the most allowed. If either model still has fewer than three replies that count, its group is "not completed" and no more chats are added. The helper has still to confirm that every chat was on Fast.
+
+**Closed, 26 December 2026, before any score.** The helper is not adding the optional extra chats. Both three-reply groups are therefore "not completed", so the result cannot be a pass. The two replies that count are scored alone, once. The four long ones are scored alone and shown, but not counted. Nothing is scored as a group. The helper did not confirm the Fast setting or that web search was off.
