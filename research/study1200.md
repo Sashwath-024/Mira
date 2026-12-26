@@ -37,3 +37,12 @@ Each reply that does not count may be replaced by one more new chat, at most two
 **Limits known now.** Two models and six replies are a small test. A pass would show that Qwen can work in this app and setting, not that it is reliable. It says nothing about Thinking mode or Qwen4 35B. If Qwen3.8-Max comes out wrong, the site may be serving another version; that gets a note, not a correction.
 
 **Note, 25 December 2026, before any reply was collected.** The [Qwen terms](https://qwen.ai/termsservice) forbid bots and "extracting data or outputting content through automated or programmatic means". So a person collects every reply by hand in the normal chat. No script or AI helper sends the question or copies the answer. The terms also forbid using replies to develop or train competing AI models, which is one more reason these replies are for testing only.
+
+**Collection log, 26 December 2026. Nothing has been scored.** First three chats per model, numbers counted only:
+
+| Model | Chat 1 | Chat 2 | Chat 3 |
+|---|---|---|---|
+| Qwen4-Max | over 7,400, still running when copied | over 7,700, still running when copied | **368, counts** |
+| Qwen3.8-Max | over 800, still running when copied | **297, counts** | 671 |
+
+Four of six ignored the 300-number limit. Under the rules above each model gets its two extra chats, which is the most allowed. If either model still has fewer than three replies that count, its group is "not completed" and no more chats are added. The helper has still to confirm that every chat was on Fast.
