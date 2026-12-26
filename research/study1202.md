@@ -40,3 +40,7 @@ A reply that does not count may be replaced by one more new chat, at most two ex
 - Only visible steps show whether code was used. A hidden step would be missed.
 
 **Terms, read 26 December 2026.** [Antigravity's terms](https://antigravity.google/terms) sit on top of the [Google Terms of Service](https://policies.google.com/terms). Neither page forbids copying a reply by hand. The Google terms do forbid using AI content from their services to develop machine learning models. These replies are never used for learning, but the terms do not say whether testing a model counts as developing it. **That point is open, and collection waits until the helper has been told about it and decides to go ahead.**
+
+**Collection log, 26 December 2026. Nothing had been scored when this was committed.** Three chats, no extra chats used. Each reply has exactly 300 whole numbers from 1 to 355 and nothing else. The helper was told about the open point in Google's terms and then collected the replies. The helper confirms: Gemini Hydrogen, Medium, in all three; no code, tool or file step seen; a new, empty folder; no personal rules or memories. **All three count.**
+
+Seen while counting: the replies have 299, 299 and 297 different numbers out of 300, so there are almost no repeats. This changes nothing about which replies count.
