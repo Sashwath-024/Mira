@@ -2,7 +2,7 @@
 
 **New here? Read [START-HERE.md](START-HERE.md).**
 
-[Study 1202](research/study1202.md), Ask mode on Gemini Hydrogen inside Antigravity: rules are locked, no replies collected yet.
+[Study 1202](reports/study1202.md), a small fair test of Ask mode on Gemini Hydrogen inside Antigravity: passed. Three replies together gave the exact version; alone, two were exact and one was a right short list. One model and one group only.
 
 [Study 1106](reports/study1106.md), the first fair test of Ask mode in real chats: five of six models exact from three replies, none wrong, Kimi K3.1 Pro unknown. The mark was five. Gemini 4 Argon and Carbon, GPT-6.3 Astra and Qwen are not tested yet.
 
