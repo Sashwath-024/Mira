@@ -2,7 +2,7 @@
 
 **New here? Read [START-HERE.md](START-HERE.md).**
 
-[Study 1203](research/study1203.md), Ask mode on GPT-6.2 Sol and GPT-6.2 Astra in the ChatGPT app: rules are locked, no replies collected yet.
+[Study 1203](reports/study1203.md), a small fair test of Ask mode on GPT-6.2 Sol and GPT-6.2 Astra in ChatGPT (Work mode): passed. Both exact from three replies together, and all six replies exact alone. GPT-6.1 Sol, reported separately, got its shared name each time. One account and one setting only.
 
 [Study 1106](reports/study1106.md), the first fair test of Ask mode in real chats: five of six models exact from three replies, none wrong, Kimi K3.1 Pro unknown. The mark was five. Gemini 4 Argon and Carbon, GPT-6.3 Astra and Qwen are not tested yet.
 
