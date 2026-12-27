@@ -59,3 +59,9 @@ A reply that does not count may be replaced by one more new chat, at most two ex
 **GPT-6.1 Sol.** The helper also collected three chats with this model, which is one of MIRA's targets. The rules were locked without it, so it is **reported separately and does not change the pass, fail or mixed result**. The same rules decide which replies count. MIRA cannot tell GPT-6.1 Sol from GPT-6 Astra and gives them one shared name (`gpt-6-astra`), so that shared name, or a short list that contains it, is right. Two of its lists hold one number above 355 (362 and 356). They are kept as given, and the live rules decide what to do with such numbers.
 
 **Still open before scoring.** The helper has to confirm the model names and thinking setting, that no code, tool or search was seen, and whether memory and custom instructions were off.
+
+**Confirmed by the helper, 27 December 2026. Nothing had been scored when this was committed.** No code, tool or search was seen. Memory and custom instructions were off. Thinking setting: medium. The ordinary Chat tab did not offer Sol or Astra, so the chats were done in ChatGPT's **Work** mode, where the models are chosen by name. The rules allow this, but the result is for Work mode, not ordinary Chat. No screenshot of the menu was seen.
+
+The replacement Astra chat has 300 whole numbers, 252 of them different, and one list was sent.
+
+**What counts:** GPT-6.2 Sol chats 1, 2 and 3. GPT-6.2 Astra chats 2, 3 and 4. Separately, GPT-6.1 Sol chats 1, 2 and 3. Shown only: the two answers of Astra chat 1.
