@@ -2,6 +2,8 @@
 
 **New here? Read [START-HERE.md](START-HERE.md).**
 
+[Study 1203](reports/study1203.md), a small fair test of Ask mode on GPT-6.2 Sol and GPT-6.2 Astra in ChatGPT (Work mode): passed. Both exact from three replies together, and all six replies exact alone. GPT-6.1 Sol, reported separately, got its shared name each time. One account and one setting only.
+
 [Study 1202](reports/study1202.md), a small fair test of Ask mode on Gemini Hydrogen inside Antigravity: passed. Three replies together gave the exact version; alone, two were exact and one was a right short list. One model and one group only.
 
 [Study 1200](reports/study1200.md), a fair test of Ask mode on Qwen4-Max and Qwen3.8-Max in the Qwen app: not completed. Four of six replies ran far past 300 numbers. The two that count came out as unknown, and none got a wrong name.
