@@ -29,3 +29,9 @@ A reply that does not count may be replaced by one more helper, at most two extr
 - One model and three replies. A pass means "worked once in Claude Code".
 - Claude Code is a coding tool, not the normal chat app. As in 986, this counts towards nothing in the 981 mark, so it does not change [study 1204](../reports/study1204.md).
 - The helpers are started by a Claude that knows the project. They get only the question from it, but this is less independent than a person using the app.
+
+## Outcome so far: not run (29 December 2026)
+
+Three helpers were started. The service refused all three before any reply, because this account has no paid usage credits for Fable 5.2. The requests did name `claude-fable-5-2`. No reply exists, nothing was scored, and nothing was charged as far as the account shows: paid extra usage is off.
+
+The rules above are unchanged. The refused requests gave no answer, so they do not use up the two extra helpers. If three chats are done by hand in the normal Claude app instead, that needs its own rules first, and it could count toward the 981 mark.
