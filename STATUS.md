@@ -2,6 +2,8 @@
 
 **New here? Read [START-HERE.md](START-HERE.md).**
 
+[Study 1202](reports/study1202.md), a small fair test of Ask mode on Gemini Hydrogen inside Antigravity: passed. Three replies together gave the exact version; alone, two were exact and one was a right short list. One model and one group only.
+
 [Study 1200](reports/study1200.md), a fair test of Ask mode on Qwen4-Max and Qwen3.8-Max in the Qwen app: not completed. Four of six replies ran far past 300 numbers. The two that count came out as unknown, and none got a wrong name.
 
 Ask mode now warns when a reply has more than 400 numbers, on the page file and in `decide978.py`. The question asks for 300, and the limit is a round third above that, chosen without using the replies of study 1106. Answers and scores are unchanged. The published page needs the owner to update it.
