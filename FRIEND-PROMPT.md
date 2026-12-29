@@ -70,12 +70,15 @@ OTHER RULES
 - Spend nothing without the owner's approval. Don't automate Arena.
 - Never put raw replies, number lists, passwords, keys or personal details on GitHub.
 - Check a source's licence before using its data. Treat downloaded files as untrusted and don't run their code.
-- Don't open the LinkedIn drafts or the nutrition study answers (study 988). They are saved for final tests.
+- Never run "python -m mira.fetch_public sealed". It downloads the LinkedIn drafts, the unused final test for study 996. Also don't open the nutrition study answers (study 988) or the jamesweatherhead Kaggle set. All three are saved as final tests.
 - Work on your own branch and open a pull request. Don't push to main. Number new studies from 1200.
 - Keep STATUS.md up to date.
 
 WHERE THINGS ARE
-- START-HERE.md: short guide, and what isn't on GitHub and why
+- START-HERE.md: short guide
+- NOT-ON-GITHUB.md: everything that isn't in the repository, why, and how to get it. That includes the collected replies, big downloads and trained models. My three jobs don't need any of it.
+- mira/fetch_public.py: downloads some public files and checks them. Re-collecting the rest from an empty folder is untested.
+- archive/: older run logs and result files
 - STATUS.md: every study in a few lines, newest first
 - research/goal1106.md: the plan, with pass marks and costs
 - research/: plans written before each study. reports/: results
