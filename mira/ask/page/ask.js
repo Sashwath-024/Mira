@@ -1,6 +1,6 @@
 // Browser copy of pool977.features and decide978. Checked against Python by tests/test_ask978.py.
 (function(root){
-const TOP=355;
+const TOP=355,LONG=400;
 const company=m=>m.match(/[a-z]+/)[0];
 // Removes what chat apps and AIs put around the numbers: line numbers, row labels, headings, a few numbers out of range.
 function tidy(text){
@@ -19,6 +19,8 @@ function numbers(text){
   }
   return best;
 }
+// How many numbers a reply holds if it is far too long to trust, else 0. Counts the whole reply, not only the part that is scored.
+function long(text){const n=(tidy(text).match(/\d+/g)||[]).length;return n>LONG?n:0}
 const share=c=>{const s=c.reduce((a,b)=>a+b,0)+.5*c.length;return c.map(v=>Math.sqrt((v+.5)/s))};
 const count=(v,n)=>{const c=Array(n).fill(0);for(const i of v)c[i]++;return c};
 function features(a){
@@ -76,6 +78,6 @@ function answer({all:s,within},model,lists){
   }
   return{kind:"unknown",names:[]};
 }
-const api={numbers,features,score,answer,company};
+const api={numbers,long,features,score,answer,company};
 if(typeof module!=="undefined")module.exports=api;else root.Ask=api;
 })(typeof self!=="undefined"?self:this);
