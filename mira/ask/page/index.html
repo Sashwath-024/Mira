@@ -9,7 +9,7 @@
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
 h1,h2,#says{font-family:"Space Grotesk",system-ui,sans-serif;font-weight:600;line-height:1.1;margin:0}
-h1{font-size:34px}h2{font-size:21px}p{margin:8px 0;max-width:66ch}
+h1{font-size:34px}h2{font-size:21px}p{margin:8px 0;max-width:66ch}ul{margin:8px 0;padding-left:22px;max-width:66ch}
 section,header{padding:24px max(16px,calc((100vw - 1080px)/2))}
 header{padding-bottom:0}
 #answer{background:var(--blue);color:#fff}#says{font-size:clamp(28px,5vw,46px);overflow-wrap:anywhere}
@@ -41,9 +41,12 @@ canvas{width:100%;height:190px;display:block;background:var(--soft);border-radiu
 <section id="more" hidden><h2>The numbers it picked</h2><p>Each dot is one number, in the order it was given. Higher dots are bigger numbers.</p><canvas id="plot"></canvas>
 <h2 style="margin-top:26px">Closest matches</h2><p>Longer bars mean a closer match. This is not a percentage.</p><div id="rows"></div></section>
 <section><h2>How far to trust it</h2>
-<p>In practice runs across all the AIs on its list, three replies gave exactly the right version about 83 times in 100, and a short list holding it another 8 times. About 5 in 100 came out as unknown, and about 1 in 100 got a wrong name. One reply gave the right version or short list about 77 times in 100. Kimi is the weakest: about half of Kimi replies come out as unknown.</p>
-<p>An earlier version passed a one-time test on GPT and Claude replies it had never seen: 184 of 187 right, none wrong. This version hasn't had its own one-time test yet.</p>
-<p>AIs that are not on its list can still get a wrong name now and then, most often an older version from the same company. In practice runs on an app or setting it had never seen, three replies gave the right version or short list about 76 times in 100, unknown 15 times and a wrong name 3 times. Real chats are probably closer to that. A real Kimi K3.1 Pro chat still comes out as unknown, because MIRA has no examples of it with thinking on. Kimi K3 with thinking on is recognised through SWE-2.1, an AI that was built on it, so the two share one answer.</p>
+<p><b>In real chats it has done well with GPT, Claude and Gemini, and badly with Kimi and Qwen.</b> In small tests from 25 to 27 December 2026, one reply gave the right version or short list 24 times out of 33, and never a wrong name. The rest came out as unknown, or as the company only.</p>
+<ul><li><b>GPT:</b> 12 of 12 right (GPT-6 Luna, 6.1 Sol, 6.2 Sol and 6.2 Astra)</li><li><b>Claude:</b> 8 of 9 (Haiku 5.5, Opus 5.6 and Sonnet 5.6)</li><li><b>Gemini:</b> 3 of 3 (Helium)</li><li><b>Kimi:</b> 1 of 3 (K3.1 Pro)</li><li><b>Qwen:</b> 0 of 6 (Qwen4 Max and Qwen3.8 Max)</li></ul>
+<p><b>Use three replies.</b> Three together gave the right answer for 8 of the 9 models tested that way. The ninth, Kimi, came out as unknown.</p>
+<p>These are small tests: 11 of the 32 AIs on its list, usually three chats each, in one app. Nine of the GPT replies came from ChatGPT's Work mode. Without those nine the count is 15 of 24. Gemini 4 Hydrogen was also right in 3 of 3, but inside a coding tool, so it is not counted here. The other AIs on the list have not had this test, so be more careful with them.</p>
+<p>In practice runs on an app or setting it had never seen, three replies gave the right version or short list about 76 times in 100, unknown 15 times and a wrong name 3 times. An AI that is not on the list can still get a wrong name, most often an older version from the same company.</p>
+<p>Some AIs share one answer because their numbers look the same: GPT-6 Astra with GPT-6.1 Sol, and Kimi K3 with SWE-2.1, which was built on it.</p>
 <p>Your lists stay in this browser. The number patterns come from <a href="https://github.com/Ikaleio/dubias" style="color:inherit">Dubias</a>, <a href="https://github.com/xqy2006/ModelTrace" style="color:inherit">ModelTrace</a> and <a href="https://github.com/kiss-kedaya/chanshui" style="color:inherit">Chanshui</a>, all shared under the MIT licence.</p></section>
 <script src="ask.js"></script>
 <script>{
@@ -61,7 +64,8 @@ function draw(){
 }
 function run(){
   const all=ids.map(i=>Ask.numbers($("list"+i).value).slice(0,300));
-  ids.forEach((i,j)=>{const n=all[j].length;$("n"+i).textContent=!$("list"+i).value.trim()?"":n<165?`Only ${n} usable numbers in a row. It needs at least 165.`:`${n} numbers found`});
+  const long=ids.map(i=>Ask.long($("list"+i).value)),over=ids.filter((i,j)=>long[j]&&all[j].length>=165);
+  ids.forEach((i,j)=>{const n=all[j].length;$("n"+i).textContent=!$("list"+i).value.trim()?"":long[j]?`Warning: ${long[j]} numbers, but the question asks for 300. Ask again in a new chat.`:n<165?`Only ${n} usable numbers in a row. It needs at least 165.`:`${n} numbers found`});
   shown=all.filter(a=>a.length>=165);const twice=new Set(shown.map(String)).size<shown.length;
   $("more").hidden=!shown.length||!model;
   if(!model)return;
@@ -69,7 +73,7 @@ function run(){
   if(twice)return say("Same list twice","Two boxes hold the same reply. Ask again in a new chat and paste the new one.");
   const s=Ask.score(shown,model),k=shown.length,r=Ask.answer(s,model,k);
   if(r.kind==="random"){$("more").hidden=true;return say("These look computer-made","The numbers look like they came from a random number tool, not from the AI's own choices. Ask again in a new chat.")}
-  const tip=k<3?` This uses ${k} of 3 replies, so treat it as a hint.`:"";
+  const tip=(k<3?` This uses ${k} of 3 replies, so treat it as a hint.`:"")+(over.length?` Warning: reply ${over.join(" and ")} is far too long, so the AI ignored the question. Don't trust this answer. Replace that reply with one from a new chat.`:"");
   if(r.kind==="exact")say(nice(r.names[0]),"This is the closest match by a clear gap."+tip);
   else if(r.kind==="short list")say(r.names.map(nice).join(", or "),"These versions are too alike to pick just one. Closest first."+tip);
   else if(r.kind==="company")say(FIRM[r.names[0]],"The company looks clear, but the version does not. It may also be an older version that MIRA is not meant to name."+tip);
