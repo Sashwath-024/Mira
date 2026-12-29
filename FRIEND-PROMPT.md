@@ -25,6 +25,7 @@ WHAT HAPPENED SO FAR (December 2026)
 4. Studies 973 to 986: a new idea, "Ask mode". It worked, and it is now the main path.
 5. Studies 990 to 995: ordinary everyday text. The company guess on another publisher's essays rose to 767 of 1,704, but answers from real chat apps stayed poor. A main cause was quote marks: curly ones made MIRA call Claude GPT. Training with straight quotes fixed Claude but made ChatGPT and Gemini answers worse (995), so it wasn't adopted.
 6. Studies 1100 to 1106: Kimi lists added, the limits of ordinary replies measured, a new plan, and the first fair test in real chats.
+7. Studies 1200 to 1205: more real-chat tests (results below), questions for Argon and Carbon that are ready but not run, and a try at Fable 5.2 that was refused.
 
 BEST METHOD NOW: ASK MODE
 We ask an AI for exactly 300 whole numbers from 1 to 355, chosen by instinct. Each AI has favourite numbers and habits. MIRA turns each list into 930 measurements, compares them with known AIs using a simple linear method, then answers: exact version, short list, company, unknown, or computer-made numbers. Three replies from three new chats work much better than one.
@@ -34,9 +35,12 @@ We ask an AI for exactly 300 whole numbers from 1 to 355, chosen by instinct. Ea
 
 RESULTS OF ASK MODE
 - Fair test in real chats, 25 December (1106), three replies each: Gemini 4 Helium, Claude Haiku 5.5, Opus 5.6, Sonnet 5.6 and GPT-6 Luna exact, Kimi K3.1 Pro unknown, none wrong. That is 5 of 6, and it had some of the easier models.
+- GPT-6.2 Sol and Astra in ChatGPT's Work mode (1203) and Gemini Hydrogen in Antigravity (1202): all exact from three replies together.
+- Qwen in its own app (1200): not completed. Most replies ran far too long, and the two that counted came out as unknown.
+- All real-chat tests together (1204): 24 of 33 single replies right, none with a wrong name. This meets the "good enough to rely on" mark of study 981 only if ChatGPT's Work mode counts. Without it, 15 of 24 is not enough.
 - Practice runs with three replies: right version or short list about 9 times in 10 in settings it knows, and 76% in settings it hasn't seen.
 - Weak: Kimi K3.1 Pro and K3 look alike when thinking is on. Gemini 4 Argon and Carbon are hard to separate, and so are DeepSeek V4.1 Flash and its 1017 update.
-- Not fairly tested: Qwen, GPT-6.3 Astra, Argon, Carbon and most others.
+- Not fairly tested: Fable 5.2, Neon, GPT-6.3 Astra, Argon, Carbon and several others.
 
 WHAT WE LEARNED ABOUT ORDINARY REPLIES
 - The exact version doesn't carry over to a new app or website. Nine Claude versions: 76% right in a known place, 21% in a new one, and still 22% after averaging 20 replies (1103). Published research points the same way.
@@ -50,16 +54,18 @@ OPEN PROBLEMS
 1. Settings and apps MIRA hasn't seen.
 2. Kimi, and near-twin versions.
 3. AIs that aren't on the list, when we only have an ordinary reply.
-4. Replies that ignore the question. One that ran past 2,000 numbers got a wrong company.
+4. Replies that ignore the question. One that ran past 2,000 numbers got a wrong company. MIRA now warns above 400 numbers, but the answer itself is unchanged.
 
-MY JOBS (they don't overlap with the owner's work)
-1. Test AIs the owner can't open, Qwen first. Also useful: GPT-6.2 Sol, GPT-6.2 Astra, Claude Fable 5.2, Gemini 4 Neon. Three new chats per model, the page's question unchanged, only in apps that show the model's name. Note the app and thinking setting.
-2. Build "twin questions": three ordinary questions that split Argon from Carbon. On public benchmark data they got 89%, against 77% for numbers (1103). Nobody has tried them in a real app. Pass: 80% of single app replies on the right side. Drop it under 65%.
-3. Make the page and decide978.py warn when a reply is far too long, with a test.
+MY JOBS
+1. Test Claude Fable 5.2 in the normal Claude app, if I have it. Three new chats by hand, the page's question unchanged. Note the app and thinking setting. A try inside Claude Code was refused because it needs paid credits (1205).
+2. Test Gemini 4 Neon the same way, in an app that shows the name Neon. Nice to have.
+3. Try the three Argon and Carbon questions (research/study1201.md). They are ready, but need a Gemini menu that shows both names. Agree with the owner first.
+4. Find Qwen number lists whose terms allow using them for teaching. More app tests won't fix Qwen.
+Already done, don't repeat: GPT-6.2 Sol and Astra, Gemini Hydrogen, the Qwen app test, and the warning for replies that are far too long.
 The owner is working on Kimi, on testing Argon, Carbon and GPT-6.3 Astra, and on ordinary replies (study 996), so leave those alone.
 
 RULES FOR A FAIR TEST
-- Before scoring, write down and commit which replies count and what counts as a pass.
+- Before collecting any reply, write down and commit which replies count and what counts as a pass.
 - Label every reply "learn" or "test" first. Never use one for both.
 - Score once, with the rules unchanged. Report everything, including failures.
 - A test set is used up after one look.
@@ -76,7 +82,7 @@ OTHER RULES
 
 WHERE THINGS ARE
 - START-HERE.md: short guide
-- NOT-ON-GITHUB.md: everything that isn't in the repository, why, and how to get it. That includes the collected replies, big downloads and trained models. My three jobs don't need any of it.
+- NOT-ON-GITHUB.md: everything that isn't in the repository, why, and how to get it. That includes the collected replies, big downloads and trained models. Jobs 1 to 3 don't need any of it.
 - mira/fetch_public.py: downloads some public files and checks them. Re-collecting the rest from an empty folder is untested.
 - archive/: older run logs and result files
 - STATUS.md: every study in a few lines, newest first

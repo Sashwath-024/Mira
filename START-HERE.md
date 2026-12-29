@@ -1,6 +1,6 @@
 # Start here
 
-For anyone joining MIRA, and for the AI helping them. Last updated 25 December 2026.
+For anyone joining MIRA, and for the AI helping them. Last updated 29 December 2026.
 
 ## The goal
 
@@ -25,7 +25,11 @@ Open the [Ask mode page](https://claude.ai/artifact/GxWqvbkX4L4XZAU7GSpofW). Cop
 Ask mode asks for 300 numbers from 1 to 355. Every AI has favourite numbers, and the pattern gives it away.
 
 - [Fair test in real chats](reports/study1106.md), 25 December: with three replies each, 5 of 6 models were named exactly and none wrongly. Kimi K3.1 Pro came out as unknown.
-- Not fairly tested yet: Gemini 4 Argon and Carbon, GPT-6.3 Astra, Qwen and most others.
+- [GPT-6.2 Sol and Astra](reports/study1203.md) in ChatGPT's Work mode, and [Gemini Hydrogen](reports/study1202.md) in Antigravity: all three exact from three replies together.
+- [Qwen](reports/study1200.md): not completed. Most replies ran far too long, and the two that counted came out as unknown.
+- [All real-chat tests together](reports/study1204.md): 24 of 33 single replies right, none with a wrong name. That meets our "good enough to rely on" mark, but only if ChatGPT's Work mode counts. GPT, Claude and Gemini do well. Kimi and Qwen don't.
+- Not fairly tested yet: Claude Fable 5.2, Gemini 4 Neon, Argon and Carbon, GPT-6.3 Astra and several others.
+- Replies with more than 400 numbers now get a warning. The public page may still be an older version without it.
 - The code is in `mira/ask`. The live rules are in `decide978.py` and the live model is `page/model.json`.
 
 To score replies on your computer you need Python and numpy. Put one reply on each line of a text file, all from the same AI:
@@ -63,20 +67,27 @@ The full list, with sizes and how to get each thing, is in [NOT-ON-GITHUB.md](NO
 
 **Never run `python -m mira.fetch_public sealed`.** It downloads the unused final test for study 996, and a test that someone has read is spoiled.
 
-You can use Ask mode, run its tests and do the three jobs below without any of this. Older run logs and result files are in [archive](archive/README.md).
+You can use Ask mode, run its tests and do jobs 1 to 3 below without any of this. Older run logs and result files are in [archive](archive/README.md).
 
 ## Good next jobs
 
 The owner is already working on Kimi, on the test of Gemini 4 Argon, Gemini 4 Carbon and GPT-6.3 Astra, and on reading ordinary replies (study 996). These jobs don't overlap with that.
 
-**1. Test AIs the owner can't open.** Best for a beginner. Qwen matters most. Also useful: GPT-6.2 Sol, GPT-6.2 Astra, Claude Fable 5.2 and Gemini 4 Neon.
-   - Only use an app that shows the model's name. Use the page's question unchanged, in a new chat each time, three replies per model.
-   - Write down the app, the model name and the thinking setting.
-   - Before scoring, write which replies count and what would be a pass, as in [this example](research/study1106.md). Score once and report every result, good or bad.
+**1. Test Claude Fable 5.2 in the normal Claude app.** This matters most. Someone who has Fable 5.2 opens three new chats by hand. A try inside Claude Code was refused because it needs paid credits (study 1205).
 
-**2. Build the twin questions.** Three ordinary questions split Gemini 4 Argon from Carbon better than numbers did, on benchmark data only. Nobody has tried it in a real app. Start from [1103, part 3](reports/study1103.md), `mira/unified/fixed1103.py` and `pick1105.py`, which use the public MIT-licensed [BullshitBench](https://github.com/petergpt/bullshit-benchmark). Pass: 8 in 10 single app replies on the right side. Drop it under 65 in 100.
+**2. Test Gemini 4 Neon.** Nice to have. Three new chats, in any app that shows the name Neon.
 
-**3. Warn about replies that ignore the question.** Some AIs run on past 1,000 numbers, and one such reply got a wrong company. Make the page and `decide978.py` warn when a reply is far too long, and add a test. Choose the limit without using the replies in study 1106.
+**3. Try the Argon and Carbon questions.** Three ordinary questions, the scoring and the pass marks are ready (study 1201, `research/study1201.md`). They need a Gemini menu that shows both Argon and Carbon by name. The free site doesn't. In practice on public data one reply was right 76% of the time, just under the 80% pass mark, so it may fail. Agree with the owner first, who is also testing these two.
+
+**4. Find Qwen examples we may learn from.** MIRA doesn't recognise Qwen yet ([1200](reports/study1200.md)). More app tests won't fix that. It needs number lists from a source whose terms allow using them for teaching.
+
+For any test:
+
+- Only use an app that shows the model's name. For jobs 1 and 2, use the page's question unchanged, in a new chat each time, three replies per model.
+- Write down the app, the model name and the thinking setting.
+- Before anyone collects a reply, write and commit which replies count and what would be a pass, as in [this example](research/study1203.md). Score once and report every result, good or bad.
+
+**Already done, so please don't repeat:** GPT-6.2 Sol and Astra (1203), Gemini Hydrogen (1202), the Qwen app test (1200), and the warning for replies that are far too long.
 
 ## Working together
 
