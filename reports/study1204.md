@@ -27,7 +27,7 @@ Of the 33: 21 exact (three of them the shared name for GPT-6.1 Sol), 3 right sho
 | Kimi | 1 of 3 | 0 of 1 | K3.1 Pro |
 | Qwen | 0 of 6 | not scored | Qwen4 Max, Qwen3.8 Max |
 
-Three replies together: 8 of 9 groups right, all exact, none wrong. The two Qwen groups were never completed, so they were not scored together.
+Three replies together: 8 of 9 groups right (7 exact, and the shared name for GPT-6.1 Sol), none wrong. The two Qwen groups were never completed, so they were not scored together.
 
 ## Which replies count
 
