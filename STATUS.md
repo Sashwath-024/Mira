@@ -2,6 +2,16 @@
 
 **New here? Read [START-HERE.md](START-HERE.md).**
 
+[Study 1204](reports/study1204.md) adds up the real-chat tests. Study 981's "good enough to rely on" mark is met as written: 24 of 33 single replies right (73%, two thirds needed), 0 wrong names, 11 models. It depends on counting ChatGPT's Work mode; without it, 15 of 24 (63%) is not enough. GPT, Claude and Gemini do well, Kimi and Qwen do not.
+
+[Study 1203](reports/study1203.md), a small fair test of Ask mode on GPT-6.2 Sol and GPT-6.2 Astra in ChatGPT (Work mode): passed. Both exact from three replies together, and all six replies exact alone. GPT-6.1 Sol, reported separately, got its shared name each time. One account and one setting only.
+
+[Study 1202](reports/study1202.md), a small fair test of Ask mode on Gemini Hydrogen inside Antigravity: passed. Three replies together gave the exact version; alone, two were exact and one was a right short list. One model and one group only.
+
+[Study 1200](reports/study1200.md), a fair test of Ask mode on Qwen4-Max and Qwen3.8-Max in the Qwen app: not completed. Four of six replies ran far past 300 numbers. The two that count came out as unknown, and none got a wrong name.
+
+Ask mode now warns when a reply has more than 400 numbers, on the page file and in `decide978.py`. The question asks for 300, and the limit is a round third above that, chosen without using the replies of study 1106. Answers and scores are unchanged. The published page needs the owner to update it.
+
 [Study 1106](reports/study1106.md), the first fair test of Ask mode in real chats: five of six models exact from three replies, none wrong, Kimi K3.1 Pro unknown. The mark was five. Gemini 4 Argon and Carbon, GPT-6.3 Astra and Qwen are not tested yet.
 
 [How MIRA can reach its goal](research/goal1106.md). Exact versions from ordinary replies should be dropped: trained in one place and read in another, they come out near chance, however many replies are averaged ([1103 to 1105](reports/study1103.md)). Asking works: three number replies split most near-twin versions, and a few fixed ordinary questions split Gemini 4 Argon from Carbon better than numbers do. Filters trained on outside models don't carry over to a new place. The path, pass marks, costs and the laptop's next jobs are in the plan. [Plan if 996 misses only one mark](research/study1102.md) and [review of its code](reports/study1102-review.md).
