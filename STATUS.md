@@ -2,6 +2,8 @@
 
 **New here? Read [START-HERE.md](START-HERE.md).**
 
+[Study 1205](research/study1205.md), Ask mode on Claude Fable 5.2 in Claude Code: rules are locked, not run. The service refused all three requests because the model needs paid credits, as in study 986.
+
 [Study 1204](reports/study1204.md) adds up the real-chat tests. Study 981's "good enough to rely on" mark is met as written: 24 of 33 single replies right (73%, two thirds needed), 0 wrong names, 11 models. It depends on counting ChatGPT's Work mode; without it, 15 of 24 (63%) is not enough. GPT, Claude and Gemini do well, Kimi and Qwen do not.
 
 [Study 1203](reports/study1203.md), a small fair test of Ask mode on GPT-6.2 Sol and GPT-6.2 Astra in ChatGPT (Work mode): passed. Both exact from three replies together, and all six replies exact alone. GPT-6.1 Sol, reported separately, got its shared name each time. One account and one setting only.
