@@ -1,0 +1,81 @@
+{
+ "replies": 400,
+ "held out": {
+  "new questions": {
+   "one": 0.757,
+   "three": 0.897
+  },
+  "new questions, low to high": {
+   "one": 0.805,
+   "three": 0.899
+  },
+  "new questions, high to low": {
+   "one": 0.67,
+   "three": 0.769
+  }
+ },
+ "low_high_correlation": 0.28,
+ "all four right": 28,
+ "ranked": [
+  [
+   "sw_ce_01",
+   1.212
+  ],
+  [
+   "leg_pnf_01",
+   1.153
+  ],
+  [
+   "sw_ce_03",
+   1.083
+  ],
+  [
+   "leg_af_01",
+   1.04
+  ],
+  [
+   "fin_rm_01",
+   0.985
+  ],
+  [
+   "med_st_01",
+   0.971
+  ],
+  [
+   "sw_mm_03",
+   0.942
+  ],
+  [
+   "sw_nn_03",
+   0.845
+  ],
+  [
+   "sw_fa_02",
+   0.793
+  ],
+  [
+   "phys_fa_01",
+   0.65
+  ],
+  [
+   "sw_pnf_01",
+   0.642
+  ],
+  [
+   "med_mm_01",
+   0.62
+  ],
+  [
+   "fin_fa_01",
+   0.614
+  ],
+  [
+   "med_rm_01",
+   0.566
+  ],
+  [
+   "sw_cds_02",
+   0.561
+  ]
+ ]
+}
