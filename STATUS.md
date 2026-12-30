@@ -1,4 +1,4 @@
-# MIRA status • 25 December 2026
+# MIRA status • 29 December 2026
 
 **New here? Read [START-HERE.md](START-HERE.md).**
 
