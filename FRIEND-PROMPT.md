@@ -57,7 +57,7 @@ OPEN PROBLEMS
 4. Replies that ignore the question. One that ran past 2,000 numbers got a wrong company. MIRA now warns above 400 numbers, but the answer itself is unchanged.
 
 MY JOBS
-1. Test Claude Fable 5.2 in the normal Claude app, if I have it. Three new chats by hand, the page's question unchanged. Note the app and thinking setting. A try inside Claude Code was refused because it needs paid credits (1205).
+1. Test Claude Fable 5.2 in the normal Claude app, if I have it. Three new chats by hand, the page's question unchanged. The rules are ready in research/study1206.md. Note the app and thinking setting. A try inside Claude Code was refused because it needs paid credits (1205).
 2. Test Gemini 4 Neon the same way, in an app that shows the name Neon. Nice to have.
 3. Try the three Argon and Carbon questions (research/study1201.md). They are ready, but need a Gemini menu that shows both names. Agree with the owner first.
 4. Find Qwen number lists whose terms allow using them for teaching. More app tests won't fix Qwen.

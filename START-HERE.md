@@ -1,6 +1,6 @@
 # Start here
 
-For anyone joining MIRA, and for the AI helping them. Last updated 29 December 2026.
+For anyone joining MIRA, and for the AI helping them. Last updated 30 December 2026.
 
 ## The goal
 
@@ -73,7 +73,7 @@ You can use Ask mode, run its tests and do jobs 1 to 3 below without any of this
 
 The owner is already working on Kimi, on the test of Gemini 4 Argon, Gemini 4 Carbon and GPT-6.3 Astra, and on reading ordinary replies (study 996). These jobs don't overlap with that.
 
-**1. Test Claude Fable 5.2 in the normal Claude app.** This matters most. Someone who has Fable 5.2 opens three new chats by hand. A try inside Claude Code was refused because it needs paid credits (study 1205).
+**1. Test Claude Fable 5.2 in the normal Claude app.** This matters most. Someone who has Fable 5.2 opens three new chats by hand. The rules and a message to send them are ready in [study 1206](research/study1206.md). A try inside Claude Code was refused because it needs paid credits (study 1205).
 
 **2. Test Gemini 4 Neon.** Nice to have. Three new chats, in any app that shows the name Neon.
 

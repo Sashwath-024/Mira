@@ -1,6 +1,8 @@
-# MIRA status • 29 December 2026
+# MIRA status • 30 December 2026
 
 **New here? Read [START-HERE.md](START-HERE.md).**
+
+[Study 1206](research/study1206.md), Ask mode on Claude Fable 5.2 in the normal Claude app: rules are locked, no chats yet. It needs a person who has Fable 5.2. The message to send them is in the plan.
 
 [Study 1205](research/study1205.md), Ask mode on Claude Fable 5.2 in Claude Code: rules are locked, not run. The service refused all three requests because the model needs paid credits, as in study 986.
 
