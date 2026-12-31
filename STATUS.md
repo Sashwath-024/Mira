@@ -2,6 +2,8 @@
 
 **New here? Read [START-HERE.md](START-HERE.md).**
 
+[Study 1207](research/study1207.md), teaching Ask mode the open Qwen4 35B in many settings: rules and a free Kaggle script are ready, nothing collected yet. Its Apache 2.0 licence allows learning from it, unlike the Qwen app's terms. It covers Qwen4 35B only, not the Max models.
+
 [Study 1206](research/study1206.md), Ask mode on Claude Fable 5.2 in the normal Claude app: rules are locked, no chats yet. **Paused on 31 December 2026:** nobody we know has Fable 5.2. Gemini 4 Neon is paused for the same reason, with no rules written yet. To continue, it needs a person who has Fable 5.2. The message to send them is in the plan.
 
 [Study 1205](research/study1205.md), Ask mode on Claude Fable 5.2 in Claude Code: rules are locked, not run. The service refused all three requests because the model needs paid credits, as in study 986.
