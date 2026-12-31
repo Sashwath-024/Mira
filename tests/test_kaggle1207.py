@@ -1,4 +1,4 @@
-import json,tempfile,threading,time,unittest
+import json,subprocess,tempfile,threading,time,unittest
 from http.server import BaseHTTPRequestHandler,ThreadingHTTPServer
 from pathlib import Path
 from mira.ask import kaggle1207 as k
@@ -38,5 +38,23 @@ class Kaggle1207(unittest.TestCase):
     def test_stops_when_time_is_up(self):
         with tempfile.TemporaryDirectory() as d:
             k.collect(self.url,Path(d)/"o.jsonl",True,time.time()-1,{});self.assertEqual(Fake.seen,[])
+
+    def test_finds_the_driver_library(self):
+        with tempfile.TemporaryDirectory() as d:
+            a=Path(d)/"a";b=Path(d)/"b";a.mkdir();b.mkdir();self.assertIsNone(k.driver([a,b]))
+            (b/"libcuda.so.1").write_text("");self.assertEqual(k.driver([a,b]),str(b/"libcuda.so.1"))
+
+    def test_build_falls_back_once_then_gives_up(self):
+        def runner(bad):
+            calls=[]
+            def run(*a):
+                calls.append(" ".join(map(str,a)))
+                if any(b in calls[-1] for b in bad):raise subprocess.CalledProcessError(1,a)
+            return calls,run
+        src=Path("x");calls,run=runner([]);self.assertIn("/lib/libcuda.so.1",k.build(src,"/lib/libcuda.so.1",run)[0]);self.assertEqual(len(calls),2)
+        calls,run=runner(["cuda_driver"]);self.assertEqual(k.build(src,"/lib/libcuda.so.1",run),["-DGGML_CUDA_NO_VMM=ON"]);self.assertEqual(len(calls),3)
+        calls,run=runner([]);self.assertEqual(k.build(src,None,run),["-DGGML_CUDA_NO_VMM=ON"])
+        calls,run=runner(["cmake"])
+        with self.assertRaises(subprocess.CalledProcessError):k.build(src,None,run)
 
 if __name__=="__main__":unittest.main()

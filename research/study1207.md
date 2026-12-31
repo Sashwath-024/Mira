@@ -43,3 +43,7 @@ Right is `qwen4-35b-a3b`, or a short list that contains it.
 - The 4-bit copy is slightly simplified. Its favourite numbers may differ from the full model's.
 - Learning and test replies come from the same copy on the same computer. A pass means "works in new settings of this copy", not "works in the Qwen app". It does not count toward the mark of [study 981](study981.md).
 - Step 2 needs the full training table. Most of it can be rebuilt from public lists, but the Kimi lists added by hand are with the owner, so the final version for the page has to be built there.
+
+## Repairs
+
+- **31 December 2026, before any reply existed.** The first Kaggle run stopped while building llama.cpp, because the build could not find NVIDIA's driver library. The model was never downloaded and no question was asked. The script now finds that library itself, and otherwise uses llama.cpp's own option that does not need it. The question, settings, uses, seeds and pass marks are unchanged.

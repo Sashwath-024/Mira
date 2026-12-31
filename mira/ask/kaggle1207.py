@@ -77,6 +77,25 @@ def collect(url,path,think,stop,notes,workers=4):
 
 def run(*a):print("$"," ".join(map(str,a)),flush=True);subprocess.run(list(map(str,a)),check=True)
 
+DRIVER_DIRS=("/usr/local/nvidia/lib64","/usr/lib/x86_64-linux-gnu","/usr/lib64-nvidia","/usr/lib64","/opt/nvidia/lib64","/usr/lib/wsl/lib")
+def driver(dirs=None):
+    """NVIDIA's driver library. Kaggle keeps it where the build does not look, or only under the name libcuda.so.1."""
+    dirs=dirs if dirs is not None else [d for d in os.environ.get("LD_LIBRARY_PATH","").split(":") if d]+list(DRIVER_DIRS)
+    for d in dirs:
+        for n in ("libcuda.so","libcuda.so.1"):
+            if (Path(d)/n).exists():return str(Path(d)/n)
+
+def build(src,lib,run=run):
+    """Build with the driver library if it was found. If that fails, or it was not found, use llama.cpp's own option that does not need it."""
+    ways=([[f"-DCUDA_cuda_driver_LIBRARY={lib}","-DGGML_CUDA_NO_VMM=OFF"]] if lib else [])+[["-DGGML_CUDA_NO_VMM=ON"]]
+    for i,way in enumerate(ways):
+        try:
+            run("cmake",src,"-B",src/"build","-DBUILD_SHARED_LIBS=OFF","-DGGML_CUDA=ON","-DCMAKE_BUILD_TYPE=Release",*way)
+            run("cmake","--build",src/"build","-j","4","--target","llama-server");return way
+        except subprocess.CalledProcessError:
+            if i==len(ways)-1:raise
+            print("That build failed. Trying again without the driver library.",flush=True)
+
 def main():
     start=time.time();stop=start+HOURS*3600;out=Path("/kaggle/working/qwen1207.jsonl");tmp=Path("/tmp/mira");tmp.mkdir(exist_ok=True)
     gpus=subprocess.run(["nvidia-smi","--query-gpu=name,memory.total","--format=csv,noheader"],capture_output=True,text=True).stdout.strip().splitlines() if os.path.exists("/usr/bin/nvidia-smi") or os.path.exists("/opt/bin/nvidia-smi") else []
@@ -87,7 +106,7 @@ def main():
     src=tmp/"llama.cpp";server=src/"build/bin/llama-server"
     if not server.exists():
         if not src.exists():run("git","clone","--depth","1","https://github.com/ggml-org/llama.cpp",src)
-        run("cmake",src,"-B",src/"build","-DBUILD_SHARED_LIBS=OFF","-DGGML_CUDA=ON","-DCMAKE_BUILD_TYPE=Release");run("cmake","--build",src/"build","-j","4","--target","llama-server")
+        lib=driver();print("driver library:",lib,flush=True);print("built with:",build(src,lib),flush=True)
     from huggingface_hub import HfApi,snapshot_download
     commit=subprocess.run(["git","-C",str(src),"rev-parse","HEAD"],capture_output=True,text=True).stdout.strip();rev=HfApi().model_info(MODEL).sha
     snapshot_download(MODEL,revision=rev,allow_patterns=[PART+"/*"],local_dir=tmp/"model");first=sorted((tmp/"model"/PART).glob("*.gguf"))[0]
