@@ -90,3 +90,7 @@ Please send me privately:
 
 Thank you! The replies are only used to test our tool, never to train it, and they won't be published.
 ```
+
+## Paused, 31 December 2026
+
+Nobody we know has Fable 5.2 in the Claude app, so no chat was done and nothing was scored. The rules above are unchanged and can be used as they are when someone does.
