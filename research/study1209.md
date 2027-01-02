@@ -96,3 +96,7 @@ All twelve planned chats are in, with no extra chats used. No two lists are the 
 Sonnet 5 chat 3 was sent as "sonnet chat 3", without a version. It is taken as Sonnet 5 from its place in the message, and the helper is asked to confirm that.
 
 **Still open before scoring:** the version of that chat, and the helper's answers on the app, the thinking settings, what was switched off, and whether a tool, a second answer or a change of model was seen.
+
+**Confirmed by the helper, 2 January 2027. Nothing had been scored when this was committed.** All chats were done in the Claude app, each reply from its own new chat with only the question in it. The unmarked chat is Sonnet 5. Thinking was on medium. Memory, personal instructions, custom styles, web search and code tools were off. No tool, second answer or change of model was seen. No screenshot of the menu was sent.
+
+**What counts:** all twelve planned replies. Separately, one Opus 5.6 and one Sonnet 5.6.
