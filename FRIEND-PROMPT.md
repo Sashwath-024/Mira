@@ -37,7 +37,7 @@ RESULTS OF ASK MODE
 - Fair test in real chats, 25 December (1106), three replies each: Gemini 4 Helium, Claude Haiku 5.5, Opus 5.6, Sonnet 5.6 and GPT-6 Luna exact, Kimi K3.1 Pro unknown, none wrong. That is 5 of 6, and it had some of the easier models.
 - GPT-6.2 Sol and Astra in ChatGPT's Work mode (1203) and Gemini Hydrogen in Antigravity (1202): all exact from three replies together.
 - Qwen in its own app (1200): not completed. Most replies ran far too long, and the two that counted came out as unknown.
-- All real-chat tests together (1204): 24 of 33 single replies right, none with a wrong name. This meets the "good enough to rely on" mark of study 981 only if ChatGPT's Work mode counts. Without it, 15 of 24 is not enough.
+- All real-chat tests together (1209): 27 of 47 single replies right, one wrong name. This does not meet the "good enough to rely on" mark of study 981, which needs two thirds. With three replies together, 10 of 13 models are right and none wrong.
 - Practice runs with three replies: right version or short list about 9 times in 10 in settings it knows, and 76% in settings it hasn't seen.
 - Weak: Kimi K3.1 Pro and K3 look alike when thinking is on. Gemini 4 Argon and Carbon are hard to separate, and so are DeepSeek V4.1 Flash and its 1017 update.
 - Not fairly tested: Fable 5.2, Neon, GPT-6.3 Astra, Argon, Carbon and several others.
