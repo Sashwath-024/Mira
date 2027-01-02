@@ -81,3 +81,18 @@ Extra replies that are too long would change these totals.
 **Sonnet 5** has one number above 355 (356). The list is kept as given, and the live rules decide what to do with it.
 
 **Still open before scoring.** Two more chats for each of the four planned models. The helper also has to confirm the app used, the thinking settings, that memory, personal instructions, styles, search and code tools were off, and that no tool, second answer or change of model was seen.
+
+## Second collection log, 2 January 2027. Still nothing scored when this was committed
+
+All twelve planned chats are in, with no extra chats used. No two lists are the same.
+
+| Model, as named by the helper | Whole numbers in chats 1, 2, 3 | Length counts? |
+|---|---|---|
+| Opus 5 | 300, 300, 306 | all three |
+| Opus 5.5 | 300, 300, 303 | all three |
+| Sonnet 5 | 350, 311, 304 | all three |
+| Sonnet 5.5 | 300, 307, 293 | all three |
+
+Sonnet 5 chat 3 was sent as "sonnet chat 3", without a version. It is taken as Sonnet 5 from its place in the message, and the helper is asked to confirm that.
+
+**Still open before scoring:** the version of that chat, and the helper's answers on the app, the thinking settings, what was switched off, and whether a tool, a second answer or a change of model was seen.
