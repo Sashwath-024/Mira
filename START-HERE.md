@@ -81,6 +81,8 @@ The owner is already working on Kimi, on the test of Gemini 4 Argon, Gemini 4 Ca
 
 **4. Find Qwen examples we may learn from.** MIRA doesn't recognise Qwen yet ([1200](reports/study1200.md)). More app tests won't fix that. It needs number lists from a source whose terms allow using them for teaching. Started for Qwen4 35B, which is free to download. The first run was not completed ([study 1207](reports/study1207.md)): Qwen keeps to 300 numbers only with thinking on, so [study 1208](research/study1208.md) uses that. Qwen4 Max and Qwen3.8 Max still need a source.
 
+**5. Test the older Claude models.** Opus 5, Opus 5.5, Sonnet 5 and Sonnet 5.5 in the normal Claude app. Taken: the rules are ready in [study 1209](research/study1209.md) and the chats are being done.
+
 For any test:
 
 - Only use an app that shows the model's name. For jobs 1 and 2, use the page's question unchanged, in a new chat each time, three replies per model.
