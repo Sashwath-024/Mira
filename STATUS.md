@@ -2,6 +2,8 @@
 
 **New here? Read [START-HERE.md](START-HERE.md).**
 
+[Study 1210](research/study1210.md), Ask mode on Qwen4 Max, Qwen3.8 Max and DeepSeek V4.1 Flash 1214, all on High: rules are locked, no chats yet.
+
 [Study 1209](research/study1209.md), Ask mode on Claude Opus 5, Opus 5.5, Sonnet 5 and Sonnet 5.5 in the Claude app: rules are locked, no chats yet.
 
 [Study 1208](research/study1208.md), the same teaching test for Qwen4 35B with thinking on only: rules and a free Kaggle script are ready, nothing collected yet.

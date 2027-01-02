@@ -83,7 +83,7 @@ The owner is already working on Kimi, on the test of Gemini 4 Argon, Gemini 4 Ca
 
 **5. Test the older Claude models.** Opus 5, Opus 5.5, Sonnet 5 and Sonnet 5.5 in the normal Claude app. Taken: the rules are ready in [study 1209](research/study1209.md) and the chats are being done.
 
-**6. The other untested models.** Also taken, by the same partner (2 January 2027): GPT-6 Astra, GPT-6 Sol, GPT-6.1 Terra, Claude Fable 5 and 5.1, the three DeepSeek V4.1 Flash versions, and finding a way forward for Qwen4 Max and Qwen3.8 Max. No rules are written yet. Each needs an app that shows the exact model name, and its rules must be locked before the first chat.
+**6. The other untested models.** Also taken, by the same partner (2 January 2027): GPT-6 Astra, GPT-6 Sol, GPT-6.1 Terra, Claude Fable 5 and 5.1, the three DeepSeek V4.1 Flash versions, and finding a way forward for Qwen4 Max and Qwen3.8 Max. Rules are ready for the two Qwen Max models and DeepSeek 1214 ([study 1210](research/study1210.md)). Each of the others needs an app that shows the exact model name, and its rules must be locked before the first chat.
 
 For any test:
 
