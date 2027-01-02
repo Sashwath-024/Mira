@@ -2,7 +2,9 @@
 
 **New here? Read [START-HERE.md](START-HERE.md).**
 
-[Study 1207](reports/study1207.md), teaching Ask mode the open Qwen4 35B in many settings: **not completed**, nothing scored or taught. The free Kaggle run worked, but with thinking off Qwen ran far past 300 numbers, so only 6 of 12 test groups are complete and 9 were needed. With thinking on, all 42 replies count. Next is a new study with thinking on only. Its Apache 2.0 licence allows learning from it, unlike the Qwen app's terms. It covers Qwen4 35B only, not the Max models.
+[Study 1208](research/study1208.md), the same teaching test for Qwen4 35B with thinking on only: rules and a free Kaggle script are ready, nothing collected yet.
+
+[Study 1207](reports/study1207.md), teaching Ask mode the open Qwen4 35B in many settings: **not completed**, nothing scored or taught. The free Kaggle run worked, but with thinking off Qwen ran far past 300 numbers, so only 6 of 12 test groups are complete and 9 were needed. With thinking on, all 42 replies count. Study 1208 continues with thinking on only. Its Apache 2.0 licence allows learning from it, unlike the Qwen app's terms. It covers Qwen4 35B only, not the Max models.
 
 [Study 1206](research/study1206.md), Ask mode on Claude Fable 5.2 in the normal Claude app: rules are locked, no chats yet. **Paused on 31 December 2026:** nobody we know has Fable 5.2. Gemini 4 Neon is paused for the same reason, with no rules written yet. To continue, it needs a person who has Fable 5.2. The message to send them is in the plan.
 

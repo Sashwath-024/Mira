@@ -79,7 +79,7 @@ The owner is already working on Kimi, on the test of Gemini 4 Argon, Gemini 4 Ca
 
 **3. Try the Argon and Carbon questions.** Three ordinary questions, the scoring and the pass marks are ready (study 1201, `research/study1201.md`). They need a Gemini menu that shows both Argon and Carbon by name. The free site doesn't. In practice on public data one reply was right 76% of the time, just under the 80% pass mark, so it may fail. Agree with the owner first, who is also testing these two.
 
-**4. Find Qwen examples we may learn from.** MIRA doesn't recognise Qwen yet ([1200](reports/study1200.md)). More app tests won't fix that. It needs number lists from a source whose terms allow using them for teaching. Started for Qwen4 35B, which is free to download. The first run was not completed ([study 1207](reports/study1207.md)): Qwen keeps to 300 numbers only with thinking on, so the next study uses that. Qwen4 Max and Qwen3.8 Max still need a source.
+**4. Find Qwen examples we may learn from.** MIRA doesn't recognise Qwen yet ([1200](reports/study1200.md)). More app tests won't fix that. It needs number lists from a source whose terms allow using them for teaching. Started for Qwen4 35B, which is free to download. The first run was not completed ([study 1207](reports/study1207.md)): Qwen keeps to 300 numbers only with thinking on, so [study 1208](research/study1208.md) uses that. Qwen4 Max and Qwen3.8 Max still need a source.
 
 For any test:
 
