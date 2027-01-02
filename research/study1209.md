@@ -64,3 +64,20 @@ Extra replies that are too long would change these totals.
 - The labels rest on the name the app shows. A hidden tool step or a silent change of model would be missed.
 
 **Terms.** As read on 30 December 2026 for [study 1206](study1206.md): no bots, no shared logins, no training on the replies. The terms do not say whether testing a classifier is allowed. So a person does every chat by hand, and the replies are only ever used for testing.
+
+## Collection log, 2 January 2027. Nothing had been scored when this was committed
+
+| Model, as named by the helper | Chats so far | Whole numbers | Length counts? |
+|---|---|---|---|
+| Opus 5 | 1 of 3 | 300 | yes |
+| Opus 5.5 | 1 of 3 | 300 | yes |
+| Sonnet 5 | 1 of 3 | 350 | yes |
+| Sonnet 5.5 | 1 of 3 | 300 | yes |
+| Opus 5.6, not planned | 1 | 300 | yes |
+| Sonnet 5.6, not planned | 1 | 293 | yes |
+
+**Opus 5.6 and Sonnet 5.6.** The rules were locked without them, so they are scored alone, **reported separately and do not change the pass, fail or mixed result**. Both already passed in [study 1106](../reports/study1106.md), so no more chats are needed. They count toward the 981 mark like any other reply from a chat app.
+
+**Sonnet 5** has one number above 355 (356). The list is kept as given, and the live rules decide what to do with it.
+
+**Still open before scoring.** Two more chats for each of the four planned models. The helper also has to confirm the app used, the thinking settings, that memory, personal instructions, styles, search and code tools were off, and that no tool, second answer or change of model was seen.
