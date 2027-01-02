@@ -4,7 +4,7 @@
 
 [Study 1210](research/study1210.md), Ask mode on Qwen4 Max, Qwen3.8 Max and DeepSeek V4.1 Flash 1214, all on High: rules are locked, no chats yet.
 
-[Study 1209](research/study1209.md), Ask mode on Claude Opus 5, Opus 5.5, Sonnet 5 and Sonnet 5.5 in the Claude app: rules are locked, all twelve chats collected, nothing scored until the settings are confirmed.
+[Study 1209](reports/study1209.md), a fair test of Ask mode on Claude Opus 5, Opus 5.5, Sonnet 5 and Sonnet 5.5 in the Claude app: **mixed**. Three replies together gave Opus 5.5 and Sonnet 5.5 exactly; Opus 5 and Sonnet 5 came out as unknown; none was wrong. Alone, only 2 of 12 were right, and one extra Opus 5.6 reply was called Sonnet 5.6. **The "good enough to rely on" mark is no longer met:** 27 of 47 single replies right (57%, two thirds needed).
 
 [Study 1208](research/study1208.md), the same teaching test for Qwen4 35B with thinking on only: rules and a free Kaggle script are ready, nothing collected yet.
 
@@ -14,7 +14,7 @@
 
 [Study 1205](research/study1205.md), Ask mode on Claude Fable 5.2 in Claude Code: rules are locked, not run. The service refused all three requests because the model needs paid credits, as in study 986.
 
-[Study 1204](reports/study1204.md) adds up the real-chat tests. Study 981's "good enough to rely on" mark is met as written: 24 of 33 single replies right (73%, two thirds needed), 0 wrong names, 11 models. It depends on counting ChatGPT's Work mode; without it, 15 of 24 (63%) is not enough. GPT, Claude and Gemini do well, Kimi and Qwen do not.
+[Study 1204](reports/study1204.md) adds up the real-chat tests. Study 981's "good enough to rely on" mark was met as written on 28 December (no longer, see 1209): 24 of 33 single replies right (73%, two thirds needed), 0 wrong names, 11 models. It depends on counting ChatGPT's Work mode; without it, 15 of 24 (63%) is not enough. GPT, Claude and Gemini do well, Kimi and Qwen do not.
 
 [Study 1203](reports/study1203.md), a small fair test of Ask mode on GPT-6.2 Sol and GPT-6.2 Astra in ChatGPT (Work mode): passed. Both exact from three replies together, and all six replies exact alone. GPT-6.1 Sol, reported separately, got its shared name each time. One account and one setting only.
 

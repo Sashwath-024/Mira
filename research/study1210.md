@@ -68,3 +68,5 @@ Expected, written down now: the Qwen models may well come out as unknown, becaus
 - Only visible steps show whether code was used. A hidden step would be missed.
 
 **Terms.** [Qwen's](https://qwen.ai/termsservice), read for study 1200, forbid bots and using replies to train competing models. [DeepSeek's](https://cdn.deepseek.com/policies/en-US/deepseek-terms-of-use.html), last changed 27 March 2026 and read 2 January 2027, forbid automated copying, and allow outputs to be used for research and for training other models. The DeepSeek tool may have extra terms of its own, which were not checked. Every chat here is done by hand, and the replies are only ever used for testing.
+
+**Note, 2 January 2027, before any chat of this study.** After [study 1209](../reports/study1209.md) the 981 mark stands at 27 of 47 and is not met. The sums above were written before that. Nothing else changes.

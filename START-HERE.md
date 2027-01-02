@@ -27,7 +27,8 @@ Ask mode asks for 300 numbers from 1 to 355. Every AI has favourite numbers, and
 - [Fair test in real chats](reports/study1106.md), 25 December: with three replies each, 5 of 6 models were named exactly and none wrongly. Kimi K3.1 Pro came out as unknown.
 - [GPT-6.2 Sol and Astra](reports/study1203.md) in ChatGPT's Work mode, and [Gemini Hydrogen](reports/study1202.md) in Antigravity: all three exact from three replies together.
 - [Qwen](reports/study1200.md): not completed. Most replies ran far too long, and the two that counted came out as unknown.
-- [All real-chat tests together](reports/study1204.md): 24 of 33 single replies right, none with a wrong name. That meets our "good enough to rely on" mark, but only if ChatGPT's Work mode counts. GPT, Claude and Gemini do well. Kimi and Qwen don't.
+- [Four older Claude models](reports/study1209.md) in the Claude app: mixed. Opus 5.5 and Sonnet 5.5 were exact from three replies, Opus 5 and Sonnet 5 came out as unknown.
+- [All real-chat tests together](reports/study1209.md): 27 of 47 single replies right, one wrong name. **That no longer meets our "good enough to rely on" mark**, which needs two thirds. With three replies together, 10 of 13 models are right and none wrong.
 - Not fairly tested yet: Claude Fable 5.2, Gemini 4 Neon, Argon and Carbon, GPT-6.3 Astra and several others.
 - Replies with more than 400 numbers now get a warning. The public page may still be an older version without it.
 - The code is in `mira/ask`. The live rules are in `decide978.py` and the live model is `page/model.json`.
@@ -81,7 +82,7 @@ The owner is already working on Kimi, on the test of Gemini 4 Argon, Gemini 4 Ca
 
 **4. Find Qwen examples we may learn from.** MIRA doesn't recognise Qwen yet ([1200](reports/study1200.md)). More app tests won't fix that. It needs number lists from a source whose terms allow using them for teaching. Started for Qwen4 35B, which is free to download. The first run was not completed ([study 1207](reports/study1207.md)): Qwen keeps to 300 numbers only with thinking on, so [study 1208](research/study1208.md) uses that. Qwen4 Max and Qwen3.8 Max still need a source.
 
-**5. Test the older Claude models.** Opus 5, Opus 5.5, Sonnet 5 and Sonnet 5.5 in the normal Claude app. Taken: the rules are ready in [study 1209](research/study1209.md) and the chats are being done.
+**5. Test the older Claude models.** Opus 5, Opus 5.5, Sonnet 5 and Sonnet 5.5 in the normal Claude app. **Done, with a mixed result** ([study 1209](reports/study1209.md)). Please don't repeat it. MIRA needs better examples of Sonnet 5.
 
 **6. The other untested models.** Also taken, by the same partner (2 January 2027): GPT-6 Astra, GPT-6 Sol, GPT-6.1 Terra, Claude Fable 5 and 5.1, the three DeepSeek V4.1 Flash versions, and finding a way forward for Qwen4 Max and Qwen3.8 Max. Rules are ready for the two Qwen Max models and DeepSeek 1214 ([study 1210](research/study1210.md)). Each of the others needs an app that shows the exact model name, and its rules must be locked before the first chat.
 
